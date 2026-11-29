@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [42.22.2-0.31.0] - 2026-11-29
 
 ### 新增
 
@@ -8,6 +8,12 @@
 - **補上三月嶺擴張區的導航資料**：本包依原作者的世界地圖補上 6 條路，接上被蓋住的原版 Folger St、Yorktown St 西段，從三月嶺可以導航進來。搜尋名稱如「三月嶺擴張區 01 號路（小地圖補）」（英文「March Ridge Expansion Rd 01 (MiniMap)」）。
 - **新增支援 C.O.N. 研究測試設施（C.O.N. Research & Testing Facility，玩家許願）**：三月嶺擴張區西邊的研究園區，和擴張區在同一個訂閱裡，可以分開啟用。啟用後小地圖會顯示它的圖片、框線與名稱，也會標出資源點。園區內的車道沒有補導航資料。
 - **兩張新圖可以和鏽堡鎮、白森嶺一起用**：四張圖共用幾個地塊，但內容互不重疊，小地圖會把它們拼在一起顯示，伺服器地圖順序（`Map=`）不影響。原作者只測過單人。
+
+### 更新
+
+- **路易斯維爾貨運港、Snake Numark 複合區的小地圖圖像更新**：原作者 11-28 更新了這兩張（港區一棟建築旁的物件、Numark 園區內的零星物件），小地圖圖像已依最新資料重新產生。Numark 上一版因缺圖留用舊圖，這次沒有多出透明小洞，改用新圖。
+- **路易斯維爾貨運港有 4 棟建築改標「軍事」**：原作者把這 4 棟的房間改成軍用品店，小地圖的資源點跟著從「槍店」改成「軍事」。
+- **Snake's ModPack 的其他地圖維持原圖**：原作者同時更新了軍事複合區、豪宅、SnakeVille、廢棄船、工廠與三處修車廠，重新產生後圖像沒有變化，沿用原本的圖。範圍、名稱、街名與導航資料都不變。
 
 ### 修正
 
@@ -18,6 +24,8 @@
 - 更新後請重新啟動遊戲。
 
 > 技術要點：3846974567（Zanthyn 移植，原作 Nerd）含兩個 mod：`MRE`（地圖資料夾 `MarcH RiDge ExPansion`，cell 37–38 × 49–50）與 `CONRTF`（`C.O.N. ResearcH & TesTing FaciliTy`，cell 36–37 × 49–50），都沒有 `require=`，`fixed2x=true`，沒有 `streets.xml`。內容逐格：鏽堡鎮 x 9000–9299、CON x 9300–9599、MRE x 9600–9899（都在 y 12600–12899），白森嶺 y ≤12599，逐格重疊 0；`check_map_conflicts.ps1` 兩種順序 0 危險；四張各自佔住的 300 格（`hasCell300`）互不重疊，四張的 24 種 `Map=` 排列都不會丟建築的房間定義（0 棟）。四顆 zip 都加 `CLEAR`（鏽堡鎮、白森嶺重算既有 zip）。MRE sprites skipped 6928（42.22 缺的 `floors_exterior_natural_01_*`），自身範圍 5361/90000 px 透明；CON skipped 5，透明 0。補充道路 `march-ridge-expansion` 6 條（`worldmap-highway-skeleton-v1`，中線取樣全在路面）。房名審查：CON `ridge_con_medical`→`medicalstorage`，armory／laboffice／security 不別名（armory 別名成 `armystorage` 會讓整棟設施改標軍事）；MRE `ridge_mre_classroom`→`classroom`。
+
+> 技術要點（追蹤器）：#104 3149613879（11-28 12:58 UTC）、#105 3800233932（11-28 01:16 UTC）steamcmd 副本 timeupdated＝API。重渲 11 顆比第 0 層：`lvharbor` 91 px、`NumarkComplex` 981 px 差 >2，新破洞都是 0；其餘 9 顆各通道差 ≤2，留原檔。`lvharbor` 與機場逐格重疊仍 0（`mask2.py`），CLEAR 不變。資源點：`lvharbor` 48_17_0、48_18_3、48_18_12、48_18_13 的房名 `gunstore`→`armysurplus`（作者改），另一處餐飲點平移 1 格；Snake 10 顆不變。`road-scan`、`deps-scan` 無變更。#102 2844685624、#103 3821109144 的 acf timeupdated 與最後一次判定相同（沒有更新）。
 
 ## [42.22.2-0.30.0] - 2026-11-23
 
