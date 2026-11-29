@@ -17,7 +17,7 @@
 
 - 更新後請重新啟動遊戲。
 
-> 技術要點：3846974567（Zanthyn 移植，原作 Nerd）含兩個 mod：`MRE`（地圖資料夾 `MarcH RiDge ExPansion`，cell 37–38 × 49–50）與 `CONRTF`（`C.O.N. ResearcH & TesTing FaciliTy`，cell 36–37 × 49–50），都沒有 `require=`，`fixed2x=true`，沒有 `streets.xml`。內容逐格：鏽堡鎮 x 9000–9299、CON x 9300–9599、MRE x 9600–9899（都在 y 12600–12899），白森嶺 y ≤12599，逐格重疊 0；`check_map_conflicts.ps1` 兩種順序 0 危險。四顆 zip 都加 `CLEAR`（鏽堡鎮、白森嶺重算既有 zip）。MRE sprites skipped 6928（42.22 缺的 `floors_exterior_natural_01_*`），自身範圍 5361/90000 px 透明；CON skipped 5，透明 0。補充道路 `march-ridge-expansion` 6 條（`worldmap-highway-skeleton-v1`，中線取樣全在路面）。房名審查：CON `ridge_con_medical`→`medicalstorage`，armory／laboffice／security 不別名（armory 別名成 `armystorage` 會讓整棟設施改標軍事）；MRE `ridge_mre_classroom`→`classroom`。
+> 技術要點：3846974567（Zanthyn 移植，原作 Nerd）含兩個 mod：`MRE`（地圖資料夾 `MarcH RiDge ExPansion`，cell 37–38 × 49–50）與 `CONRTF`（`C.O.N. ResearcH & TesTing FaciliTy`，cell 36–37 × 49–50），都沒有 `require=`，`fixed2x=true`，沒有 `streets.xml`。內容逐格：鏽堡鎮 x 9000–9299、CON x 9300–9599、MRE x 9600–9899（都在 y 12600–12899），白森嶺 y ≤12599，逐格重疊 0；`check_map_conflicts.ps1` 兩種順序 0 危險；四張各自佔住的 300 格（`hasCell300`）互不重疊，四張的 24 種 `Map=` 排列都不會丟建築的房間定義（0 棟）。四顆 zip 都加 `CLEAR`（鏽堡鎮、白森嶺重算既有 zip）。MRE sprites skipped 6928（42.22 缺的 `floors_exterior_natural_01_*`），自身範圍 5361/90000 px 透明；CON skipped 5，透明 0。補充道路 `march-ridge-expansion` 6 條（`worldmap-highway-skeleton-v1`，中線取樣全在路面）。房名審查：CON `ridge_con_medical`→`medicalstorage`，armory／laboffice／security 不別名（armory 別名成 `armystorage` 會讓整棟設施改標軍事）；MRE `ridge_mre_classroom`→`classroom`。
 
 ## [42.22.2-0.30.0] - 2026-11-23
 
