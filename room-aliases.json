@@ -84,6 +84,16 @@
       "3"
     ]
   },
+  "C.O.N. ResearcH & TesTing FaciliTy.pyramid.zip": {
+    "aliases": {
+      "ridge_con_medical": "medicalstorage"
+    },
+    "ignored": [
+      "ridge_con_armory",
+      "ridge_con_laboffice",
+      "ridge_con_security"
+    ]
+  },
   "Cathaya Valley2.0.pyramid.zip": {
     "aliases": {
       "Zidan": "gunstore"
@@ -306,6 +316,14 @@
       "armyhanger": "armystorage"
     },
     "ignored": []
+  },
+  "MarcH RiDge ExPansion.pyramid.zip": {
+    "aliases": {
+      "ridge_mre_classroom": "classroom"
+    },
+    "ignored": [
+      "ridge_mre_lounge"
+    ]
   },
   "Megurigaoka City, Kanagawa.pyramid.zip": {
     "aliases": {},

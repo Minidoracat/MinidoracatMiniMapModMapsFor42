@@ -1,0 +1,16 @@
+{
+  "zip": "C.O.N. ResearcH & TesTing FaciliTy.pyramid.zip",
+  "mapDir": "C.O.N. ResearcH & TesTing FaciliTy",
+  "rawRecords": 2,
+  "aliases": {"ridge_con_medical": "medicalstorage"},
+  "cells300": [[31, 42]],
+  "entries": [
+    {"cat": "medical", "rects": [[9466, 12702, 5, 60]], "bbox": [9439, 12685, 56, 87], "underground": false},
+    {"cat": "police", "rects": [[9526, 12739, 5, 4]], "bbox": [9526, 12739, 8, 7], "underground": false}
+  ],
+  "parking": [
+    {"rects": [[9429, 12714, 6, 4]], "box": [9429, 12714, 9434, 12717], "icon": true},
+    {"rects": [[9473, 12780, 4, 18], [9473, 12802, 4, 15], [9481, 12780, 8, 18], [9481, 12802, 8, 15], [9493, 12780, 4, 18], [9493, 12802, 4, 15]], "box": [9473, 12780, 9496, 12816], "icon": true},
+    {"rects": [[9516, 12741, 6, 4]], "box": [9516, 12741, 9521, 12744], "icon": true}
+  ]
+}

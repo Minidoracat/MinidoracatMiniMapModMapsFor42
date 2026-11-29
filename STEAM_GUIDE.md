@@ -2,7 +2,7 @@
 <!-- Steam 指南稿源（繁中）：MOD 的完整說明以本指南為準，簡介只放摘要。格式與同步方式見 pz-family-docs/release.md「完整說明：Steam 指南」 -->
 <!-- 支援地圖表來自 docs/road-data.md（road-scan 產生）；新增／移除地圖或道路資料變動時，同步更新本檔與 STEAM_GUIDE_EN.md -->
 <!-- 標題：📖 小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突 -->
-<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 105 個地圖 MOD（137 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
+<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 106 個地圖 MOD（139 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
 === 🚀 快速上手
 [b]English version:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide[/url]
 
@@ -24,7 +24,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/olist]
 {{img:01-mod-map-outlines-zh.jpg}}
 === 🧰 支援地圖（A–M）
-共 105 個地圖 MOD、137 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
+共 106 個地圖 MOD、139 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
 [*] [b]🛠️[/b]：本包修正或補上了道路資料，見「本包補上的鎮內道路」與兩章「本包修正或補上的道路」。
@@ -47,6 +47,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Blackpine County[/td][td]黑松郡[/td][td][/td][/tr]
 [tr][td]Bunker 42[/td][td]42 號地堡[/td][td][/td][/tr]
 [tr][td]Bunker: Last Minute Prepper[/td][td]最後一刻末日地堡[/td][td]🛠️[/td][/tr]
+[tr][td]C.O.N. Research & Testing Facility[/td][td]C.O.N. 研究測試設施[/td][td][/td][/tr]
 [tr][td]Camden County[/td][td]卡姆登郡[/td][td]✅ 40 條 🛠️[/td][/tr]
 [tr][td]Cathaya Valley 2.0[/td][td]銀杉谷 2.0[/td][td][/td][/tr]
 [tr][td]Cathaya Valley 2.0 Highway[/td][td]銀杉谷 2.0－公路[/td][td][/td][/tr]
@@ -96,6 +97,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]LV International Airport[/td][td]路易斯維爾國際機場[/td][td]✅ 22 條[/td][/tr]
 [tr][td]Macon (TWD)[/td][td]梅肯（陰屍路）[/td][td][/td][/tr]
 [tr][td]Maplewood[/td][td]楓木林鎮[/td][td]✅ 12 條[/td][/tr]
+[tr][td]March Ridge Expansion[/td][td]三月嶺擴張區[/td][td]🛠️[/td][/tr]
 [tr][td]Megurigaoka, Kanagawa[/td][td]巡之丘市（學園孤島）[/td][td]✅ 2 條[/td][/tr]
 [tr][td]Moores Mechanic[/td][td]摩爾修車廠[/td][td]🛠️[/td][/tr]
 [tr][td]Mount Crow City[/td][td]烏鴉山市[/td][td]✅ 87 條[/td][/tr]
@@ -196,6 +198,12 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 原作者日後提供道路資料時，自動改用原作者的。
 [*] 地圖蓋住鎮旁原版 River Walk Road、Riverside Road（兩段）與 Riverside Link Road，那幾段沒有導航資料、要繞一大圈（例：沿 River Walk Road 穿過鎮北約 1,200 格的路要繞約 9,200 格）；本包沿原版路線補上（01、42、76、88 號），從鎮外可以一路導航進鎮。原版 Riverside Road 有一段彎路被原作者改成湖與樹林，那段沒有補。
 [/list]
+[*] [b]March Ridge Expansion（三月嶺擴張區）[/b]：原作者沒附道路資料，本包依原作者的世界地圖補上鎮內 6 條路，可以搜尋與導航。
+[list]
+[*] 路名是「三月嶺擴張區 01 號路（小地圖補）」這種格式。
+[*] 原作者日後提供道路資料時，自動改用原作者的。
+[*] 地圖蓋住原版 Folger St、Yorktown St 的西段，補的路和原版接上，從三月嶺可以一路導航進擴張區。研究設施（C.O.N. Research & Testing Facility）園區內的車道沒有補。
+[/list]
 [/list]
 === 🧰 本包修正或補上的道路（A–J）
 [list]
@@ -268,6 +276,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Li Shiya's Safehouse[/b]：與 Erika's Furniture Store、SecretZ Checkpoint 1 各重疊兩個地塊、與 Nekomata Ridge 重疊一個地塊，請擇一；伺服器地圖順序（Map=）排在後面的那張，在重疊地塊的內容會不見。
 [*] [b]Wheatfield Town[/b]：與 Kentucky Center Manor 重疊兩個地塊，請擇一；伺服器地圖順序（Map=）排在後面的那張，在重疊地塊的內容會不見。
 [*] [b]Louisville Shipping Port[/b]：與同作者的 LV International Airport 共用三個地塊，兩張可以一起用，小地圖會把兩邊拼在一起顯示。伺服器地圖順序（Map=）請把機場（lvinternationalairport）排在港口（lvharbor）前面；港口排前面時，遊戲會略過機場西側 4 棟建築的房間資料。
+[*] [b]March Ridge Expansion、C.O.N. Research & Testing Facility[/b]：同一個訂閱裡的兩張圖，可以分開啟用；作者只測過單人。兩張共用兩個地塊，也和 RustBury、White Forest Ridge 同格，但四張的內容互不重疊，可以一起用，小地圖會把它們拼在一起顯示。伺服器地圖順序（Map=）不影響；作者建議三月嶺擴張區排在研究設施前面。
 [*] [b]Atlas Underground Complex[/b]：只有地表圖、沒有地下樓層；和附近多張地圖部分重疊，不保證能一起用。
 [/list]
 === ❓ 常見問題

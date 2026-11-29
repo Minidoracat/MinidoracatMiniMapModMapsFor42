@@ -1,0 +1,131 @@
+{
+  "dataset": "march-ridge-expansion",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3846974567",
+    "map_mod": "MRE",
+    "map_dir": "MarcH RiDge ExPansion",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "dec5f6d1607f8fd796e92a9ccfea3e3ce9eac72955fb95e9163f38afed8f6e96",
+    "captured": "2026-11-29",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "en": "March Ridge Expansion",
+    "ch": "三月嶺擴張區",
+    "cn": "三月岭扩张区",
+    "jp": "マーチリッジ拡張"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        9890.5,
+        12697.5,
+        9605.5,
+        12697.5,
+        9604.5,
+        12842.5,
+        9606.5,
+        12844.5,
+        9655.5,
+        12843.5,
+        9658.5,
+        12846.5,
+        9659.5,
+        12894.5
+      ],
+      "evidence": {
+        "samples": 534,
+        "on_road": 534
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        9649.5,
+        12730.5,
+        9891.5,
+        12730.5
+      ],
+      "evidence": {
+        "samples": 243,
+        "on_road": 243
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        9649.5,
+        12782.5,
+        9891.5,
+        12782.5
+      ],
+      "evidence": {
+        "samples": 243,
+        "on_road": 243
+      }
+    },
+    {
+      "no": 4,
+      "width": 8,
+      "points": [
+        9891.5,
+        12698.5,
+        9891.5,
+        12894.5
+      ],
+      "evidence": {
+        "samples": 197,
+        "on_road": 197
+      }
+    },
+    {
+      "no": 5,
+      "width": 6,
+      "points": [
+        9891.5,
+        12834.5,
+        9641.5,
+        12834.5,
+        9639.5,
+        12836.5,
+        9638.5,
+        12846.5,
+        9638.5,
+        12894.5,
+        9640.5,
+        12896.5,
+        9891.5,
+        12894.5
+      ],
+      "evidence": {
+        "samples": 564,
+        "on_road": 564
+      }
+    },
+    {
+      "no": 6,
+      "width": 4,
+      "points": [
+        9803.5,
+        12854.5,
+        9808.5,
+        12853.5,
+        9811.5,
+        12855.5,
+        9811.5,
+        12894.5
+      ],
+      "evidence": {
+        "samples": 48,
+        "on_road": 48
+      }
+    }
+  ],
+  "retired": []
+}

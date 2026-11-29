@@ -1,0 +1,50 @@
+<streets version="1">
+    <street name="March Ridge Expansion Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="9890.5" y="12697.5"/>
+            <point x="9605.5" y="12697.5"/>
+            <point x="9604.5" y="12842.5"/>
+            <point x="9606.5" y="12844.5"/>
+            <point x="9655.5" y="12843.5"/>
+            <point x="9658.5" y="12846.5"/>
+            <point x="9659.5" y="12894.5"/>
+        </points>
+    </street>
+    <street name="March Ridge Expansion Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="9649.5" y="12730.5"/>
+            <point x="9891.5" y="12730.5"/>
+        </points>
+    </street>
+    <street name="March Ridge Expansion Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="9649.5" y="12782.5"/>
+            <point x="9891.5" y="12782.5"/>
+        </points>
+    </street>
+    <street name="March Ridge Expansion Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="9891.5" y="12698.5"/>
+            <point x="9891.5" y="12894.5"/>
+        </points>
+    </street>
+    <street name="March Ridge Expansion Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="9891.5" y="12834.5"/>
+            <point x="9641.5" y="12834.5"/>
+            <point x="9639.5" y="12836.5"/>
+            <point x="9638.5" y="12846.5"/>
+            <point x="9638.5" y="12894.5"/>
+            <point x="9640.5" y="12896.5"/>
+            <point x="9891.5" y="12894.5"/>
+        </points>
+    </street>
+    <street name="March Ridge Expansion Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="9803.5" y="12854.5"/>
+            <point x="9808.5" y="12853.5"/>
+            <point x="9811.5" y="12855.5"/>
+            <point x="9811.5" y="12894.5"/>
+        </points>
+    </street>
+</streets>

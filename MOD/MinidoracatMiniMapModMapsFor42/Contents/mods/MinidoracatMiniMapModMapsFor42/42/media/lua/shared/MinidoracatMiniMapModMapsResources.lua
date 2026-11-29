@@ -2,7 +2,7 @@
 -- 由 scripts/gen_map_resources.py render 從 map-resources/*.json＋註冊清單產生；
 -- 資料用 bake 重烘，房名別名改 room-aliases.json。分類規則在主 MOD scripts/gen_poi_data.py，
 -- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令）。
--- 139 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
+-- 141 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
 -- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀，舊版主 MOD 不讀）。
 
 local R = MinidoracatMiniMapResourceAPI
@@ -1773,6 +1773,27 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "military", rn = 2, r = { { x = 11158, y = 9976, w = 16, h = 6 }, { x = 11179, y = 9956, w = 6, h = 15 } }, b = { x = 11150, y = 9953, w = 36, h = 41 }, u = 1 },
         { cat = "military", rn = 1, r = { { x = 11163, y = 10005, w = 6, h = 7 } }, b = { x = 11163, y = 10005, w = 6, h = 7 } },
         count = 4,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "CONRTF", mapDir = "C.O.N. ResearcH & TesTing FaciliTy",
+    cells300 = {
+        31, 42,
+    },
+    poi = {
+        { cat = "medical", rn = 1, r = { { x = 9466, y = 12702, w = 5, h = 60 } }, b = { x = 9439, y = 12685, w = 56, h = 87 } },
+        { cat = "police", rn = 1, r = { { x = 9526, y = 12739, w = 5, h = 4 } }, b = { x = 9526, y = 12739, w = 8, h = 7 } },
+        count = 2,
+    },
+    parking = {
+        { rn = 1, r = { { x = 9429, y = 12714, w = 6, h = 4 } }, b = { x = 9429, y = 12714, w = 6, h = 4 }, i = 1 },
+        { rn = 6, r = { { x = 9473, y = 12780, w = 4, h = 18 }, { x = 9473, y = 12802, w = 4, h = 15 }, { x = 9481, y = 12780, w = 8, h = 18 }, { x = 9481, y = 12802, w = 8, h = 15 }, { x = 9493, y = 12780, w = 4, h = 18 }, { x = 9493, y = 12802, w = 4, h = 15 } }, b = { x = 9473, y = 12780, w = 24, h = 37 }, i = 1 },
+        { rn = 1, r = { { x = 9516, y = 12741, w = 6, h = 4 } }, b = { x = 9516, y = 12741, w = 6, h = 4 }, i = 1 },
+        count = 3,
+    },
+    aliases = {
+        ["ridge_con_medical"] = "medicalstorage",
     },
 })
 
@@ -7148,6 +7169,34 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8259, y = 8532, w = 4, h = 21 } }, b = { x = 8259, y = 8532, w = 4, h = 21 }, i = 1 },
         { rn = 2, r = { { x = 8316, y = 8535, w = 4, h = 9 }, { x = 8316, y = 8547, w = 4, h = 6 } }, b = { x = 8316, y = 8535, w = 4, h = 18 }, i = 1 },
         count = 7,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "MRE", mapDir = "MarcH RiDge ExPansion",
+    cells300 = {
+        32, 42,
+    },
+    poi = {
+        { cat = "books", rn = 1, r = { { x = 9797, y = 12871, w = 7, h = 14 } }, b = { x = 9794, y = 12871, w = 10, h = 14 } },
+        { cat = "food", rn = 4, r = { { x = 9774, y = 12883, w = 8, h = 6 }, { x = 9774, y = 12875, w = 8, h = 4 }, { x = 9778, y = 12879, w = 4, h = 4 }, { x = 9774, y = 12881, w = 4, h = 2 } }, b = { x = 9768, y = 12875, w = 14, h = 14 } },
+        { cat = "food", rn = 1, r = { { x = 9784, y = 12871, w = 7, h = 8 } }, b = { x = 9784, y = 12871, w = 7, h = 14 } },
+        { cat = "grocery", rn = 1, r = { { x = 9666, y = 12856, w = 4, h = 4 } }, b = { x = 9666, y = 12856, w = 4, h = 4 } },
+        { cat = "military", rn = 4, r = { { x = 9611, y = 12829, w = 16, h = 5 }, { x = 9610, y = 12826, w = 17, h = 3 }, { x = 9610, y = 12834, w = 17, h = 3 }, { x = 9627, y = 12830, w = 4, h = 7 } }, b = { x = 9610, y = 12760, w = 21, h = 77 } },
+        { cat = "outdoor", rn = 4, r = { { x = 9662, y = 12649, w = 5, h = 3 }, { x = 9663, y = 12646, w = 4, h = 2 }, { x = 9660, y = 12648, w = 7, h = 1 }, { x = 9664, y = 12652, w = 3, h = 1 } }, b = { x = 9660, y = 12646, w = 7, h = 7 } },
+        { cat = "school", rn = 4, r = { { x = 9611, y = 12850, w = 7, h = 32 }, { x = 9621, y = 12850, w = 9, h = 17 }, { x = 9610, y = 12882, w = 8, h = 10 }, { x = 9621, y = 12882, w = 5, h = 10 } }, b = { x = 9610, y = 12850, w = 20, h = 46 } },
+        { cat = "storage", rn = 1, r = { { x = 9786, y = 12849, w = 16, h = 17 } }, b = { x = 9786, y = 12849, w = 16, h = 17 } },
+        count = 8,
+    },
+    parking = {
+        { rn = 2, r = { { x = 9610, y = 12742, w = 21, h = 4 }, { x = 9610, y = 12753, w = 21, h = 4 } }, b = { x = 9610, y = 12742, w = 21, h = 15 }, i = 1 },
+        { rn = 1, r = { { x = 9645, y = 12857, w = 6, h = 25 } }, b = { x = 9645, y = 12857, w = 6, h = 25 }, i = 1 },
+        { rn = 1, r = { { x = 9646, y = 12727, w = 236, h = 3 } }, b = { x = 9646, y = 12727, w = 236, h = 3 }, i = 1 },
+        { rn = 10, r = { { x = 9805, y = 12870, w = 4, h = 15 }, { x = 9817, y = 12865, w = 18, h = 4 }, { x = 9817, y = 12871, w = 18, h = 4 }, { x = 9817, y = 12877, w = 18, h = 4 }, { x = 9817, y = 12883, w = 18, h = 4 }, { x = 9840, y = 12870, w = 18, h = 8 }, { x = 9840, y = 12884, w = 18, h = 4 }, { x = 9864, y = 12863, w = 21, h = 4 }, { x = 9864, y = 12870, w = 21, h = 8 }, { x = 9864, y = 12884, w = 10, h = 4 } }, b = { x = 9805, y = 12863, w = 80, h = 25 }, i = 1 },
+        count = 4,
+    },
+    aliases = {
+        ["ridge_mre_classroom"] = "classroom",
     },
 })
 

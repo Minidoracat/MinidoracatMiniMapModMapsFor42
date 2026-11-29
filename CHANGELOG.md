@@ -1,5 +1,24 @@
 # Changelog
 
+## [Unreleased]
+
+### 新增
+
+- **新增支援三月嶺擴張區（March Ridge Expansion，玩家許願）**：原版三月嶺西邊的擴建街區，有學校、運動場與住宅。啟用後小地圖會顯示它的圖片、框線與名稱，也會標出資源點。少數地面圖磚在遊戲 42.22 沒有圖片，運動場與一排院子（約全圖 6%）是透明的，會露出原版草地。
+- **補上三月嶺擴張區的導航資料**：本包依原作者的世界地圖補上 6 條路，接上被蓋住的原版 Folger St、Yorktown St 西段，從三月嶺可以導航進來。搜尋名稱如「三月嶺擴張區 01 號路（小地圖補）」（英文「March Ridge Expansion Rd 01 (MiniMap)」）。
+- **新增支援 C.O.N. 研究測試設施（C.O.N. Research & Testing Facility，玩家許願）**：三月嶺擴張區西邊的研究園區，和擴張區在同一個訂閱裡，可以分開啟用。啟用後小地圖會顯示它的圖片、框線與名稱，也會標出資源點。園區內的車道沒有補導航資料。
+- **兩張新圖可以和鏽堡鎮、白森嶺一起用**：四張圖共用幾個地塊，但內容互不重疊，小地圖會把它們拼在一起顯示，伺服器地圖順序（`Map=`）不影響。原作者只測過單人。
+
+### 修正
+
+- **鏽堡鎮與白森嶺一起用時，不再互相蓋掉一部分**：兩張圖的小地圖圖片在對方的範圍內畫的是原版地景，會依順序蓋住對方的建築。這一版把那幾塊改成透明：一起用時兩邊都看得到，單獨用時照樣顯示原版底圖。
+
+### 備註
+
+- 更新後請重新啟動遊戲。
+
+> 技術要點：3846974567（Zanthyn 移植，原作 Nerd）含兩個 mod：`MRE`（地圖資料夾 `MarcH RiDge ExPansion`，cell 37–38 × 49–50）與 `CONRTF`（`C.O.N. ResearcH & TesTing FaciliTy`，cell 36–37 × 49–50），都沒有 `require=`，`fixed2x=true`，沒有 `streets.xml`。內容逐格：鏽堡鎮 x 9000–9299、CON x 9300–9599、MRE x 9600–9899（都在 y 12600–12899），白森嶺 y ≤12599，逐格重疊 0；`check_map_conflicts.ps1` 兩種順序 0 危險。四顆 zip 都加 `CLEAR`（鏽堡鎮、白森嶺重算既有 zip）。MRE sprites skipped 6928（42.22 缺的 `floors_exterior_natural_01_*`），自身範圍 5361/90000 px 透明；CON skipped 5，透明 0。補充道路 `march-ridge-expansion` 6 條（`worldmap-highway-skeleton-v1`，中線取樣全在路面）。房名審查：CON `ridge_con_medical`→`medicalstorage`，armory／laboffice／security 不別名（armory 別名成 `armystorage` 會讓整棟設施改標軍事）；MRE `ridge_mre_classroom`→`classroom`。
+
 ## [42.22.2-0.30.0] - 2026-11-23
 
 ### 新增

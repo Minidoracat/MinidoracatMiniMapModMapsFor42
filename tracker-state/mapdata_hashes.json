@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:34:35Z",
+  "generated_at": "2026-11-29T12:10:25Z",
   "items": {
     "2384329562": {
       "assets": "64012b95cae93375667707ef603dbf894ead7e8c7fa022aa100a1ac6c6675c4f",
@@ -2441,6 +2441,37 @@
       "mods": {
         "WheatfieldTown": [
           "WheatfieldTown"
+        ]
+      }
+    },
+    "3846974567": {
+      "assets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "maps": {
+        "C.O.N. ResearcH & TesTing FaciliTy": {
+          "bounds": [
+            9216,
+            12544,
+            9728,
+            13056
+          ],
+          "hash": "a073d22deb7bc9336b67080ddb357cbba56c0ad2bad5d1b1f0707546c42a3b50"
+        },
+        "MarcH RiDge ExPansion": {
+          "bounds": [
+            9472,
+            12544,
+            9984,
+            13056
+          ],
+          "hash": "cc4d50d727071fa5fc7c0527036e246dc8357cfa21b2935531f18b0536133022"
+        }
+      },
+      "mods": {
+        "CONRTF": [
+          "C.O.N. ResearcH & TesTing FaciliTy"
+        ],
+        "MRE": [
+          "MarcH RiDge ExPansion"
         ]
       }
     }

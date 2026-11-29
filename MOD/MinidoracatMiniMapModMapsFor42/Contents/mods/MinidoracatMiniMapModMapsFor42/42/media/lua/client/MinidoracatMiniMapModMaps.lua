@@ -502,6 +502,16 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "lvharbor.pyramid.zip", mapMod = "SimonMDLVHarbor",
             mapDir = "lvharbor", streetSupplement = StreetSupplements["lv-shipping-port"],
             bounds = { 12288, 4352, 13056, 5120 }, nameKey = "UI_MinidoracatMiniMapModMaps_LVShippingPort" },
+        -- March Ridge Expansion + C.O.N. Research & Testing Facility（3846974567，B41 兩張單格圖的 B42 移植，同一 Workshop
+        -- 項目兩個 mod）：MRE 4 cell（x 37–38、y 49–50）內容恰好佔滿 300 格 (32,42)，CONRTF 4 cell（x 36–37）佔滿 (31,42)。
+        -- 兩張共用 37_49、37_50，和鏽堡鎮（(30,42)，共用 36_49、36_50）、白森嶺（y<12600，共用 36_49、37_49）同樣逐格重疊 0：
+        -- 四顆 zip 在彼此有內容的範圍是透明的（rebuild_pyramids.py CLEAR）。作者沒有 streets.xml：MRE 補充道路照作者 worldmap
+        -- 推導 6 條，連同被裁的原版 Folger St、Yorktown St 西段；CONRTF 只有園區內車道，不補
+        { zip = "MarcH RiDge ExPansion.pyramid.zip", mapMod = "MRE",
+            mapDir = "MarcH RiDge ExPansion", streetSupplement = StreetSupplements["march-ridge-expansion"],
+            bounds = { 9472, 12544, 9984, 13056 }, nameKey = "UI_MinidoracatMiniMapModMaps_MarchRidgeExpansion" },
+        { zip = "C.O.N. ResearcH & TesTing FaciliTy.pyramid.zip", mapMod = "CONRTF", mapDir = "C.O.N. ResearcH & TesTing FaciliTy",
+            bounds = { 9216, 12544, 9728, 13056 }, nameKey = "UI_MinidoracatMiniMapModMaps_CONResearchFacility" },
     })
 else
     print("[MinidoracatMiniMapModMaps] main MOD API (MinidoracatMiniMapAPI) not found -- install and enable the Minidoracat MiniMap for B42 main MOD")

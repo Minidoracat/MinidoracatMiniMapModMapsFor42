@@ -64,6 +64,10 @@
       "map_dir": "Bunker 42",
       "workshop_id": "3762184916"
     },
+    "C.O.N. ResearcH & TesTing FaciliTy.pyramid.zip": {
+      "map_dir": "C.O.N. ResearcH & TesTing FaciliTy",
+      "workshop_id": "3846974567"
+    },
     "Camden County B42.pyramid.zip": {
       "map_dir": "Camden County B42",
       "workshop_id": "3504080284"
@@ -255,6 +259,10 @@
     "Maplewood.pyramid.zip": {
       "map_dir": "Maplewood",
       "workshop_id": "3644794945"
+    },
+    "MarcH RiDge ExPansion.pyramid.zip": {
+      "map_dir": "MarcH RiDge ExPansion",
+      "workshop_id": "3846974567"
     },
     "Megurigaoka City, Kanagawa.pyramid.zip": {
       "map_dir": "Megurigaoka City, Kanagawa",
@@ -549,7 +557,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-11-23T04:08:06Z",
+  "generated_at": "2026-11-29T12:10:25Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -1823,6 +1831,21 @@
           "street_count": 0,
           "streets_sha256": null,
           "worldmap_sha256": "a7ac986b6e15926edae34eb8364a969b67979690d6c8665c17170d98ea495b43"
+        }
+      }
+    },
+    "3846974567": {
+      "checked": "2026-11-29T12:10:25Z",
+      "maps": {
+        "C.O.N. ResearcH & TesTing FaciliTy": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "36b8ad4fcd3282ecbe8cd1374556f92405bb450a2af1abefbd36562b129696ec"
+        },
+        "MarcH RiDge ExPansion": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "dec5f6d1607f8fd796e92a9ccfea3e3ce9eac72955fb95e9163f38afed8f6e96"
         }
       }
     }

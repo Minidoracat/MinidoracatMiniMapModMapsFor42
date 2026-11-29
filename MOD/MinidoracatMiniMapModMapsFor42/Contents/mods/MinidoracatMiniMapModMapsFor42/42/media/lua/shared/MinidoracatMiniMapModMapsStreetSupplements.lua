@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 22 個 dataset／257 條補充道路
+-- 23 個 dataset／263 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -264,6 +264,20 @@ Supplements["lv-shipping-port"] = {
         ["Louisville Shipping Port Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_lv-shipping-port_03",
         ["Louisville Shipping Port Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_lv-shipping-port_04",
         ["Louisville Shipping Port Rd 05 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_lv-shipping-port_05",
+    },
+}
+
+-- ==== march-ridge-expansion (MRE / MarcH RiDge ExPansion) ====
+Supplements["march-ridge-expansion"] = {
+    schemaVersion = 1, mapMod = "MRE", mapDir = "MarcH RiDge ExPansion",
+    file = "media/minimap/streets/march-ridge-expansion.xml", upstreamStreetCount = 0, roadCount = 6,
+    names = {
+        ["March Ridge Expansion Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_march-ridge-expansion_01",
+        ["March Ridge Expansion Rd 02 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_march-ridge-expansion_02",
+        ["March Ridge Expansion Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_march-ridge-expansion_03",
+        ["March Ridge Expansion Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_march-ridge-expansion_04",
+        ["March Ridge Expansion Rd 05 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_march-ridge-expansion_05",
+        ["March Ridge Expansion Rd 06 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_march-ridge-expansion_06",
     },
 }
 
