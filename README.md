@@ -19,7 +19,7 @@
 
 ## 收錄地圖
 
-共 **139 張**（106 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **140 張**（107 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
 **街名翻譯**：下列 **26 組**地圖資料提供繁中／簡中／
@@ -202,6 +202,7 @@
 | 路易斯維爾貨運港 | `SimonMDLVHarbor` | 12288,4352 – 13056,5120 |
 | 三月嶺擴張區 | `MRE` | 9472,12544 – 9984,13056 |
 | C.O.N. 研究測試設施 | `CONRTF` | 9216,12544 – 9728,13056 |
+| 陽光農場 | `Sunshine Farm` | 4352,13824 – 4608,14080 |
 
 ### 新增地圖的限制與衝突
 
@@ -222,6 +223,7 @@
 - [Research Facility B42 Test](https://steamcommunity.com/sharedfiles/filedetails/?id=3826245228)（SCP-Vandelli 移植，原作 StormFather）：和已收錄地圖都不重疊。必要項目的 mod id `UnofficialMappersCommunityTilePack` 有兩個 Workshop 項目提供：Community Tile Pack（3628736763）與作者頁面列的 Community Tiles Pack B42 Redux Test（3827415627），2026-11-23 比對兩者的材質檔相同，本包追蹤前者。作者沒附 `streets.xml`，沒有原版道路被裁，園區內道路不補。42.22 少了部分地面圖磚，第 0 層 445 個像素（約 0.08%）透明、露出原版底圖（同李詩雅的安全屋，照現況收錄）。
 - [Louisville Shipping Port [B41/B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3149613879)（原作者 Simon MD）：和同作者的路易斯維爾國際機場共用 3 個地塊（x 12544–13056、y 4352–4864 裡的 49_17、49_18、50_18）。兩張的內容照 300 格切開、逐格互不重疊（港口是 x<12600 與 y≥4800，機場是 x≥12600 且 y<4800），遊戲逐格合併，兩張可以一起用；兩顆 zip 在對方有內容的範圍是透明的（`scripts/rebuild_pyramids.py` 的 `CLEAR`），小地圖任何順序都拼得起來。`Map=` 仍要把機場（`lvinternationalairport`）排在港口（`lvharbor`）前面：港口排前面時，遊戲會丟掉機場西側 4 棟建築的房間定義，主 MOD 也會把機場在 300 格 (42,15) 的街道裁掉。作者的 `streets.xml` 是空的，沿原版補回被裁的 Dixie Highway（Route 31W）、Bearcamp Road、Tinsley Road、Oliver Road、Appletree Lane 共 5 條；港區內道路與鐵道不補。不加入全地圖測試組合，掛載、順序與補充道路用 E2E 情境 `wheat-rf-lvport-mp` 驗。
 - [March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.21)](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567)（Zanthyn 移植，原作 Nerd）：一個 Workshop 項目含兩張圖，三月嶺擴張區（`MRE`）與 C.O.N. 研究測試設施（`CONRTF`），可以分開啟用；作者只測過單人。兩張共用 2 個地塊（37_49、37_50），研究設施又和鏽堡鎮（36_49、36_50）、白森嶺（36_49、37_49）同格、擴張區和白森嶺同格（37_49）。四張的內容照 300 格切開、逐格互不重疊（y 12600–12899 由西到東是鏽堡鎮 x 9000–9299、研究設施 x 9300–9599、擴張區 x 9600–9899，白森嶺在 y 12600 以北），四張可以一起用；四顆 zip 在別張有內容的範圍是透明的（`CLEAR`），小地圖任何順序都拼得起來。`Map=` 順序不影響房間與街道（`check_map_conflicts.ps1` 兩種順序都 0 危險），作者建議擴張區排在研究設施前。擴張區作者沒附 `streets.xml`，鎮內 6 條路由本包依作者世界地圖補上，含被裁的原版 Folger St、Yorktown St 西段；研究設施園區內道路不補。42.22 少了部分地面圖磚，擴張區第 0 層約 6% 像素透明（集中在運動場與一排院子），露出原版草地底圖。不加入全地圖測試組合，掛載與補充道路用 E2E 情境 `march-ridge-mp` 驗。
+- [Sunshine Farm](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518)（原作者 AromiaFlyce）：和已收錄地圖都不重疊；南邊隔一個地塊是渡鴉溪兩版，`Map=` 兩種順序都不會崩服（`check_map_conflicts.ps1` 0 危險）。作者沒附 `streets.xml`，世界地圖也沒有道路；只佔一個地塊，沒有原版道路被裁，農場內車道不補。
 
 ### 已下架地圖（記錄保留、每日追蹤不含）
 

@@ -2,7 +2,7 @@
 -- 由 scripts/gen_map_resources.py render 從 map-resources/*.json＋註冊清單產生；
 -- 資料用 bake 重烘，房名別名改 room-aliases.json。分類規則在主 MOD scripts/gen_poi_data.py，
 -- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令）。
--- 141 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
+-- 142 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
 -- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀，舊版主 MOD 不讀）。
 
 local R = MinidoracatMiniMapResourceAPI
@@ -10935,6 +10935,20 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11452, y = 7209, w = 15, h = 4 } }, b = { x = 11452, y = 7209, w = 15, h = 4 }, i = 1 },
         { rn = 4, r = { { x = 11461, y = 7237, w = 4, h = 39 }, { x = 11471, y = 7237, w = 4, h = 39 }, { x = 11478, y = 7237, w = 4, h = 39 }, { x = 11488, y = 7237, w = 4, h = 39 } }, b = { x = 11461, y = 7237, w = 31, h = 39 }, i = 1 },
         count = 3,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "Sunshine Farm", mapDir = "Sunshine Farm",
+    cells300 = {
+    },
+    poi = {
+        { cat = "fire", rn = 1, r = { { x = 4440, y = 13942, w = 12, h = 6 } }, b = { x = 4440, y = 13942, w = 12, h = 6 } },
+        { cat = "food", rn = 1, r = { { x = 4472, y = 13937, w = 8, h = 11 } }, b = { x = 4472, y = 13937, w = 8, h = 11 } },
+        { cat = "military", rn = 3, r = { { x = 4366, y = 13923, w = 17, h = 10 }, { x = 4366, y = 13933, w = 14, h = 8 }, { x = 4366, y = 13941, w = 6, h = 4 } }, b = { x = 4366, y = 13923, w = 17, h = 22 }, u = 1 },
+        { cat = "outdoor", rn = 1, r = { { x = 4565, y = 13995, w = 3, h = 4 } }, b = { x = 4558, y = 13995, w = 10, h = 12 } },
+        { cat = "storage", rn = 1, r = { { x = 4420, y = 13941, w = 14, h = 7 } }, b = { x = 4420, y = 13941, w = 14, h = 7 } },
+        count = 5,
     },
 })
 

@@ -1,0 +1,15 @@
+{
+  "zip": "Sunshine Farm.pyramid.zip",
+  "mapDir": "Sunshine Farm",
+  "rawRecords": 11,
+  "aliases": {},
+  "cells300": [],
+  "entries": [
+    {"cat": "fire", "rects": [[4440, 13942, 12, 6]], "bbox": [4440, 13942, 12, 6], "underground": false},
+    {"cat": "food", "rects": [[4472, 13937, 8, 11]], "bbox": [4472, 13937, 8, 11], "underground": false},
+    {"cat": "military", "rects": [[4366, 13923, 17, 10], [4366, 13933, 14, 8], [4366, 13941, 6, 4]], "bbox": [4366, 13923, 17, 22], "underground": true},
+    {"cat": "outdoor", "rects": [[4565, 13995, 3, 4]], "bbox": [4558, 13995, 10, 12], "underground": false},
+    {"cat": "storage", "rects": [[4420, 13941, 14, 7]], "bbox": [4420, 13941, 14, 7], "underground": false}
+  ],
+  "parking": []
+}

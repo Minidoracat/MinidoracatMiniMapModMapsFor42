@@ -25,8 +25,8 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**139** 張
-- 作者附道路資料（Author road data）：**34** 張；沒有 **105** 張
+- 收錄地圖（Maps）：**140** 張
+- 作者附道路資料（Author road data）：**34** 張；沒有 **106** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**6** 張
 - 本包補充道路（Added roads）：**22** 張
@@ -240,3 +240,4 @@
 | 路易斯維爾貨運港<br>Louisville Shipping Port | [3149613879](https://steamcommunity.com/sharedfiles/filedetails/?id=3149613879) | ❌ 無 | — | — | ✅ 5 條 |
 | 三月嶺擴張區<br>March Ridge Expansion | [3846974567](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567) | ❌ 無 | — | — | ✅ 6 條 |
 | C.O.N. 研究測試設施<br>C.O.N. Research & Testing Facility | [3846974567](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567) | ❌ 無 | — | — | — |
+| 陽光農場<br>Sunshine Farm | [3569932518](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518) | ❌ 無 | — | — | — |

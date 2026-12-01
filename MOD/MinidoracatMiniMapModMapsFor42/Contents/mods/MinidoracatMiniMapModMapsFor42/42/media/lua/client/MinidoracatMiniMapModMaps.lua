@@ -512,6 +512,10 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             bounds = { 9472, 12544, 9984, 13056 }, nameKey = "UI_MinidoracatMiniMapModMaps_MarchRidgeExpansion" },
         { zip = "C.O.N. ResearcH & TesTing FaciliTy.pyramid.zip", mapMod = "CONRTF", mapDir = "C.O.N. ResearcH & TesTing FaciliTy",
             bounds = { 9216, 12544, 9728, 13056 }, nameKey = "UI_MinidoracatMiniMapModMaps_CONResearchFacility" },
+        -- Sunshine Farm（3569932518）：1 cell（17_54），和已支援地圖都不重疊（南邊隔一格是渡鴉溪兩版，y 56 起；
+        -- 兩種 Map= 順序都 0 危險）。作者沒有 streets.xml、worldmap 也沒有道路；單格佔不滿任何 300 格，不裁原版道路
+        { zip = "Sunshine Farm.pyramid.zip", mapMod = "Sunshine Farm",
+            bounds = { 4352, 13824, 4608, 14080 }, nameKey = "UI_MinidoracatMiniMapModMaps_SunshineFarm" },
     })
 else
     print("[MinidoracatMiniMapModMaps] main MOD API (MinidoracatMiniMapAPI) not found -- install and enable the Minidoracat MiniMap for B42 main MOD")
