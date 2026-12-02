@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:37:54Z",
+  "generated_at": "2026-12-02T00:26:03Z",
   "items": {
     "2384329562": {
       "assets": "64012b95cae93375667707ef603dbf894ead7e8c7fa022aa100a1ac6c6675c4f",
@@ -2196,7 +2196,7 @@
       }
     },
     "3800233932": {
-      "assets": "f6712a1fde6abbbca19539f37f3bfc2ad6b6fd5ff8b8e35b16b0350ed85fee19",
+      "assets": "a95003d4d495f9e55c6c8832cb17ea0d0fcc087c64857b7987ee20a01b6b3d38",
       "maps": {
         "BarcoAbandonado": {
           "bounds": [
@@ -2250,7 +2250,7 @@
             6400,
             6144
           ],
-          "hash": "8b867fe9d9a82c12bdabf0618a42503406c498bde3f28593ab8f6fd7637bb0f8"
+          "hash": "8fd21a5bb874082efc5b485b6033c2fd4f7ff8330bb97977419bc2121d1c596f"
         },
         "snakeville_1": {
           "bounds": [
