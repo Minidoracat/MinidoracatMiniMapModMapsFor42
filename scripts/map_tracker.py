@@ -16,8 +16,9 @@ MOD 軸（time_updated 變動）→ steamcmd 下載該項 → hash 圖資（medi
   下架（API result=9，且更新紀錄頁讀不到；不公開項目 API 也回 9，見 probe_unlisted）→
   開「[地圖下架]」issue 一次；自下輪起不再查詢（tombstone 保留），
   重新上架要恢復追蹤＝手動把 state 該項 removed 改回 false。
-  不公開項目的更新紀錄頁連續 PROBE_FAIL_ISSUE 輪讀不到（429 等）→ 開「[追蹤失敗]」issue
-  （計數記在 state 該項 probe_fail；讀到就歸零），提示本機用 steamcmd acf 補判。
+  不公開項目的更新紀錄頁讀不到（429 等）→ diff 用 steamcmd 匿名下載、讀 acf 的 timeupdated 補判
+  （resolve_probe）；兩種都失敗連續 PROBE_FAIL_ISSUE 輪 → 開「[追蹤失敗]」issue（計數記在
+  state 該項 probe_fail；讀到或補判成功就歸零），提示本機用 steamcmd acf 補判。
   首次見到（含 --bootstrap 首建）→ 靜默記基準，零 issue。收錄的地圖要在收錄時本機
   `accept` 先記基準：CI 首見時記的是當下版本，收錄到加進收藏之間的上游更新會被吞掉
   （2026-10-29 摩爾修車廠；verify_mod 擋註冊項目不在 timestamps.json）。
@@ -31,7 +32,7 @@ MOD 軸（time_updated 變動）→ steamcmd 下載該項 → hash 圖資（medi
 
 CI 三 job（權限逐 job 最小化；diff 下載第三方內容故無 GitHub 寫權限，只靜態 hash 絕不執行）：
   check --out changed.json   查時間戳＋分類（contents:read）
-  diff  --in --out --steamcmd  下載變更項＋hash 判定＋查遊戲 buildid（contents:read）
+  diff  --in --out --steamcmd  下載變更項＋追蹤失敗補判＋hash 判定＋查遊戲 buildid（contents:read）
   issue --in mapdiff.json    冪等開/更 issue＋commit state（issues+contents:write）
 本機：
   run --dry-run       查詢＋印計畫（零 issue、不寫 state）
@@ -281,7 +282,8 @@ def probe_unlisted(
     （公開項目的這個值等於 API 的 time_updated）照常追蹤；錯誤頁或認不出的頁面維持 9，
     照舊開下架 issue。讀取失敗（429、逾時）＝本輪不判，從 details 拿掉（state 不推進、
     下輪再試）：下架會 tombstone、從此不再查詢，一次 429 不該留下永久結果。
-    給 failed 時把讀取失敗的 id 加進去：classify 據此累計連續失敗輪數（追蹤失敗 issue）。"""
+    給 failed 時把讀取失敗的 id 加進去：classify 據此累計連續失敗輪數，diff 再用 steamcmd
+    補判（resolve_probe），補判也失敗才留著計數（追蹤失敗 issue）。"""
     out = dict(details)
     for wid, detail in details.items():
         if int(detail.get("result", 0)) != RESULT_NOT_FOUND:
@@ -289,7 +291,7 @@ def probe_unlisted(
         try:
             text = get(CHANGELOG_URL.format(wid))
         except OSError as exc:  # 含 HTTPError（429）/URLError/TimeoutError
-            warn(f"id={wid} API result=9，更新紀錄頁讀不到（{exc}），本輪不判")
+            warn(f"id={wid} API result=9，更新紀錄頁讀不到（{exc}）")
             del out[wid]
             if failed is not None:
                 failed.add(wid)
@@ -799,7 +801,8 @@ def classify(
     tilepack_deps＝{材質包 workshop id: {mod_ids, used_by}}：命中的 id 改走材質包
     plan（時間戳追蹤邏輯完全相同，只有 issue 用語與處置不同）。不給＝行為與原本一致。
     probe_failed＝本輪讀不到更新紀錄頁的 id（probe_unlisted 的 failed）：累計進 entry 的
-    probe_fail，連續 PROBE_FAIL_ISSUE 輪起開追蹤失敗 plan；API 回 1／9 就歸零。"""
+    probe_fail，連續 PROBE_FAIL_ISSUE 輪起開追蹤失敗 plan（diff 的 steamcmd 補判成功時由
+    resolve_probe 撤回）；API 回 1／9 就歸零。"""
     plans: list[dict] = []
     meta: dict[str, dict] = {}
     baselined = 0
@@ -1012,9 +1015,10 @@ def build_removed_plan(wid: str, title: str, *, tilepack_used_by: list | None = 
 
 
 def build_probe_plan(wid: str, title: str, fails: int, last_tu) -> dict:
-    """不公開項目連續 fails 輪讀不到更新紀錄頁（probe_unlisted 失敗，多半 429）→「追蹤失敗」plan。
-    這幾輪都沒判更新，作者若有更新就漏開 issue（2026-10-30 德克丹 Map Fix）。hash 綁輪數：
-    issue 開著時每輪 comment＋換 body，輪數停在最新；讀到後計數歸零、不再產 plan，issue 手動關。"""
+    """不公開項目連續 fails 輪讀不到更新紀錄頁（probe_unlisted 失敗，多半 429）、diff 的 steamcmd
+    補判也失敗 →「追蹤失敗」plan。這幾輪都沒判更新，作者若有更新就漏開 issue（2026-10-30 德克丹
+    Map Fix）。hash 綁輪數：issue 開著時每輪 comment＋換 body，輪數停在最新；讀到或補判成功後
+    計數歸零、不再產 plan，issue 手動關。"""
     label = neutralize(title)
     content_hash = hashlib.sha256(f"probe|{wid}|{fails}".encode("utf-8")).hexdigest()
     body = "\n".join([
@@ -1022,7 +1026,8 @@ def build_probe_plan(wid: str, title: str, fails: int, last_tu) -> dict:
         f"## 追蹤失敗：`{label}`（Workshop {wid}）",
         "",
         f"這個項目的 Steam API 回 result=9（不公開），追蹤器靠讀[更新紀錄頁]({CHANGELOG_URL.format(wid)})"
-        f"判斷有沒有更新，已**連續 {fails} 輪**讀不到（429 限流或逾時，見 run log 的 warning）。",
+        "判斷有沒有更新，讀不到時 CI 用 steamcmd 匿名下載、讀 acf 的 timeupdated 補判。"
+        f"兩種都失敗已**連續 {fails} 輪**（429 限流、逾時或 steamcmd 下載失敗，見 run log 的 warning）。",
         "讀不到的這幾輪都沒判更新：作者這段時間若有更新，不會開「地圖更新」issue。",
         "",
         f"- 最後一次成功判定的版本：{fmt_ts(last_tu)}（time_updated `{last_tu}`）",
@@ -1032,10 +1037,13 @@ def build_probe_plan(wid: str, title: str, fails: int, last_tu) -> dict:
         "",
         f"- [ ] 匿名下載：`<steamcmd.exe> +login anonymous +workshop_download_item {GAME_APPID} {wid} +quit`",
         f"- [ ] 看 steamcmd 同層 `steamapps/workshop/appworkshop_{GAME_APPID}.acf` 裡 `{wid}` 的 `timeupdated`",
-        "- [ ] 比上面記錄的 time_updated 新＝有更新：照知識庫 `maps.md`「追蹤器 issue 處置」處置，"
-        f"處置完 `uv run scripts/map_tracker.py accept {wid} --steamcmd <steamcmd.exe> --time-updated <acf 的 timeupdated>` 推進基準",
-        "- [ ] 相同＝沒更新：直接關閉",
-        "- 之後哪一輪讀到更新紀錄頁，計數自動歸零（state 該項 `probe_fail`）。",
+        "- [ ] 比上面記錄的 time_updated 新＝有更新：先照知識庫 `maps.md`「追蹤器 issue 處置」處置；"
+        "相同＝沒更新，不必處置。兩種都跑下面這行推進基準（沒更新時 time_updated 不變、只把計數歸零；"
+        "不歸零的話下一輪失敗就再開一張）：",
+        f"  `uv run scripts/map_tracker.py accept {wid} --steamcmd <steamcmd.exe> --time-updated <acf 的 timeupdated>`",
+        "- [ ] 推進後關閉本 issue",
+        "- 之後哪一輪讀到更新紀錄頁或 steamcmd 補判成功，計數自動歸零（state 該項 `probe_fail`），"
+        "本 issue 不再更新，直接關閉即可。",
     ])
     return {
         "type": TYPE_PROBE,
@@ -1043,8 +1051,33 @@ def build_probe_plan(wid: str, title: str, fails: int, last_tu) -> dict:
         "content_hash": content_hash,
         "title": f"[追蹤失敗] {label} 讀不到更新紀錄（{wid}）",
         "body": body,
-        "comment": f"仍讀不到更新紀錄頁：已連續 {fails} 輪。",
+        "comment": f"更新紀錄頁與 steamcmd 補判都失敗：已連續 {fails} 輪。",
     }
+
+
+def resolve_probe(data: dict, wid: str, acf_tu: int | None, used_by: list | None) -> bool | None:
+    """diff 的 steamcmd 補判（更新紀錄頁讀不到的不公開項目）：acf 的 timeupdated 當成 API 回 1，
+    照 accept_item 的寫法對這一項重跑 classify，就地改寫 artifact 的 plans／meta——計數歸零、
+    拿掉追蹤失敗 plan；比 check 記的 time_updated 新（或舊）就補 update plan（材質包帶受影響地圖）。
+    回傳 None＝補判失敗（artifact 不動、計數保留）；否則回傳有沒有補 update plan（有＝接著照常 hash 判圖資）。"""
+    if not acf_tu:  # 0 也算讀不到：classify 先歸零計數才擋無效值，會被當成沒更新吞掉
+        return None
+    plans, meta, _ = classify(
+        [wid], {wid: {"result": RESULT_OK, "time_updated": acf_tu}}, {wid: data["meta"][wid]},
+        tilepack_deps={wid: {"used_by": used_by}} if used_by is not None else None)
+    data["meta"][wid] = meta[wid]
+    data["plans"] = sorted(
+        [p for p in data["plans"] if (p["type"], p["workshop_id"]) != (TYPE_PROBE, wid)] + plans,
+        key=lambda p: (p["type"], int(p["workshop_id"])))
+    return bool(plans)
+
+
+def _fresh_acf_tu(root: Path, wid: str) -> int | None:
+    """steamcmd 剛下載的項目（content/<appid>/<wid>）→ acf 裡它的 timeupdated。"""
+    import gen_streets_i18n as gsi
+    # _acf_timeupdated 有 lru_cache：同一輪下載第二項後不清，會讀到第一項時那份 acf（缺第二項）
+    gsi._acf_timeupdated.cache_clear()
+    return gsi._acf_timeupdated(root.parent).get(wid)
 
 
 def build_game_plan(old_build: str, new_build: str) -> dict:
@@ -1267,7 +1300,7 @@ def ci_baseline_guard(*, bootstrap: bool = False) -> bool:
 
 
 def collect() -> dict:
-    """共用前段：state → 收藏 → details → classify → plans（check 與 run 共用）。"""
+    """共用前段：state → 收藏 → details → classify → plans＋待 diff 補判的 probe_failed（check 與 run 共用）。"""
     state = load_json(STATE_JSON) if STATE_JSON.exists() else {"items": {}}
     old_items = state.get("items", {})
 
@@ -1323,20 +1356,22 @@ def collect() -> dict:
     if both:
         warn(f"下列項目同時是收錄地圖與材質包依賴，以地圖語意開單："
              f"{', '.join(both)}——請一併確認依賴它的其他地圖是否要重渲")
+    tilepack_deps = {k: v for k, v in tile_deps.items() if k not in set(map_ids)}
     plans, meta, baselined = classify(
-        track_ids, details, old_items,
-        tilepack_deps={k: v for k, v in tile_deps.items() if k not in set(map_ids)},
-        probe_failed=probe_failed,
+        track_ids, details, old_items, tilepack_deps=tilepack_deps, probe_failed=probe_failed,
     )
     plans.sort(key=lambda p: (p["type"], int(p["workshop_id"])))
+    # 更新紀錄頁讀不到的既有項目 → diff job 用 steamcmd 補判（resolve_probe）；值＝材質包的受影響地圖
+    probe = {w: tilepack_deps.get(w, {}).get("used_by") for w in sorted(probe_failed) if w in meta}
     print(f"  計畫：更新 {sum(1 for p in plans if p['type'] == TYPE_UPDATE)} 筆、"
           f"下架 {sum(1 for p in plans if p['type'] == TYPE_REMOVED)} 筆、"
-          f"追蹤失敗 {sum(1 for p in plans if p['type'] == TYPE_PROBE)} 筆、新基準 {baselined} 筆")
+          f"追蹤失敗 {sum(1 for p in plans if p['type'] == TYPE_PROBE)} 筆、"
+          f"待 diff 用 steamcmd 補判 {len(probe)} 項、新基準 {baselined} 筆")
     for plan in plans:
         print(f"    - {plan['title']}")
     # 首見且非下架的 id → diff job 建圖資基準（零 issue）
     baseline_new = [w for w in meta if w not in old_items and not meta[w].get("removed")]
-    return {"plans": plans, "meta": meta, "baseline_new": baseline_new}
+    return {"plans": plans, "meta": meta, "baseline_new": baseline_new, "probe_failed": probe}
 
 
 def cmd_run(args) -> int:
@@ -1364,9 +1399,10 @@ def cmd_run(args) -> int:
     return 2
 
 
-ARTIFACT_SCHEMA = 4  # check→diff→issue 的 artifact 契約版本；不符即 fail-closed
+ARTIFACT_SCHEMA = 5  # check→diff→issue 的 artifact 契約版本；不符即 fail-closed
 # v3：update plan 可帶 tilepack_used_by（材質包 issue 的受影響地圖清單）
 # v4：diff 產出 new_roads（成功下載項的道路資料掃描，issue 階段判定＋更新 road_status）
+# v5：check 產出 probe_failed（{id: 材質包 used_by 或 None}），diff 用 steamcmd 補判後改寫 plans／meta
 
 
 def _schema_guard(data: dict, stage: str) -> bool:
@@ -1402,7 +1438,8 @@ def cmd_diff(args) -> int:
         warn("取得遊戲 buildid 失敗（本輪略過遊戲軸，下輪再試）")
 
     update_ids = [p["workshop_id"] for p in data.get("plans", []) if p.get("type") == TYPE_UPDATE]
-    todo = list(dict.fromkeys(update_ids + data.get("baseline_new", [])))
+    probe = data.get("probe_failed", {})
+    todo = list(dict.fromkeys(update_ids + data.get("baseline_new", []) + list(probe)))
     random.shuffle(todo)  # 每輪隨機序：單一慢項不會永久餓死其他項（unknown 明日重試）
     baseline = load_json(MAPDATA_JSON) if MAPDATA_JSON.exists() else {"items": {}}
     # 全域時間預算：超支項目以 unknown 收場（timestamp 會被 issue 階段撤回，明日重試），
@@ -1420,6 +1457,9 @@ def cmd_diff(args) -> int:
             continue
         remaining = deadline - time.monotonic()
         if remaining <= MIN_ITEM_BUDGET:
+            if wid in probe:  # 補判沒跑：artifact 不動、計數保留；不記 unknown（不是 update 項目）
+                warn(f"{wid} steamcmd 補判失敗（時間預算用盡），追蹤失敗計數保留")
+                continue
             verdicts[wid] = {"status": "unknown", "note": "時間預算用盡（明日重試）",
                              "changed_maps": [], "bounds_changed": {}}
             print(f"  ⏱️ {wid} 時間預算用盡，本輪略過")
@@ -1431,6 +1471,20 @@ def cmd_diff(args) -> int:
         try:
             root = steamcmd_download(args.steamcmd, str(wid),
                                      retries=retries, timeout=item_timeout)
+            if wid in probe:  # 更新紀錄頁讀不到的不公開項目：用 acf 的 timeupdated 補判
+                updated = resolve_probe(data, wid, _fresh_acf_tu(root, wid) if root is not None else None,
+                                        probe[wid])
+                if updated is None:
+                    acf = root.parents[2] / f"appworkshop_{GAME_APPID}.acf" if root is not None else None
+                    warn(f"{wid} steamcmd 補判失敗（"
+                         + ("下載失敗或逾時" if acf is None else
+                            f"下載成功但 {acf}（{'存在' if acf.is_file() else '不存在'}）沒有該項有效的 timeupdated")
+                         + "），追蹤失敗計數保留")
+                    continue
+                print(f"    steamcmd 補判：acf timeupdated {fmt_ts(data['meta'][wid]['time_updated'])}，"
+                      + ("有更新，接著判圖資" if updated else "沒更新，計數歸零"))
+                if not updated:
+                    continue
             new = hash_mod_mapdata(root) if root is not None else None
         except OSError as exc:  # 單項壞檔/IO 例外隔離，不拖垮其他項與遊戲軸
             root, new = None, None
@@ -2528,9 +2582,46 @@ def cmd_self_test() -> int:
     p3, _m3, _ = classify(["93"], {}, m2, probe_failed={"93"})
     assert apply_issue_plan(p3[0], idx21, gh21, dry_run=False) == "comment"  # 第 3 輪：留言＋換 body
     assert apply_issue_plan(p3[0], idx21, gh21, dry_run=False) == "skip"
-    assert len(gh21.created) == 1 and gh21.comments[0][1] == "仍讀不到更新紀錄頁：已連續 3 輪。"
+    assert len(gh21.created) == 1 and gh21.comments[0][1] == "更新紀錄頁與 steamcmd 補判都失敗：已連續 3 輪。"
     # accept（本機補判後推進）也把計數歸零
     assert "probe_fail" not in classify(["93"], {"93": {"result": 1, "time_updated": 600}}, m2)[1]["93"]
+    # 21b) diff 的 steamcmd 補判（resolve_probe）：沒更新＝拿掉追蹤失敗 plan、計數歸零、state 不變；
+    #      有更新＝補 update plan（材質包帶受影響地圖）；hash 失敗照 unknown 撤回 time_updated
+    d_same = {"plans": [p2[0], build_update_plan("94", "Y", 1, 2)], "meta": {"93": dict(m2["93"])}}
+    assert resolve_probe(d_same, "93", 500, None) is False
+    assert [(p["type"], p["workshop_id"]) for p in d_same["plans"]] == [(TYPE_UPDATE, "94")]
+    assert {**st21, **apply_verdict_state(st21, d_same["meta"], {})}["93"] == st21["93"]
+    d_first = {"plans": [], "meta": {"93": dict(m1["93"])}}  # 第 1 輪：還沒有追蹤失敗 plan
+    assert resolve_probe(d_first, "93", 500, None) is False
+    assert d_first["plans"] == [] and "probe_fail" not in d_first["meta"]["93"]
+    for bad in (0, None):  # acf 讀不到或值為 0＝補判失敗，不得當成沒更新把計數歸零
+        d_bad = {"plans": [p2[0]], "meta": {"93": dict(m2["93"])}}
+        assert resolve_probe(d_bad, "93", bad, None) is None
+        assert d_bad["plans"] == [p2[0]] and d_bad["meta"]["93"]["probe_fail"] == 2
+    for acf_tu in (600, 400):  # acf 比 state 舊也照 time_updated 變動開單，不特判
+        d_new = {"plans": [p2[0]], "meta": {"93": dict(m2["93"])}}
+        assert resolve_probe(d_new, "93", acf_tu, None) is True
+        assert [(p["type"], p["workshop_id"], p["new_tu"]) for p in d_new["plans"]] == [(TYPE_UPDATE, "93", acf_tu)]
+        assert d_new["meta"]["93"]["time_updated"] == acf_tu and "probe_fail" not in d_new["meta"]["93"]
+        assert apply_verdict_state(st21, d_new["meta"], {"93": {"status": "unknown"}})["93"]["time_updated"] == 500
+    used21 = [{"zip": "A.pyramid.zip", "workshop_id": "95"}]
+    d_tile = {"plans": [p2[0]], "meta": {"93": dict(m2["93"])}}
+    assert resolve_probe(d_tile, "93", 600, used21) is True
+    assert d_tile["plans"][0]["tilepack_used_by"] == used21 and d_tile["plans"][0]["title"].startswith("[材質包更新]")
+    # acf 的 lru_cache：同一輪下載第二項後要讀得到第二項
+    with tempfile.TemporaryDirectory() as td:
+        content = Path(td) / "steamapps" / "workshop" / "content" / GAME_APPID
+        acf21 = content.parent.parent / f"appworkshop_{GAME_APPID}.acf"
+
+        def write_acf(items: dict[str, int]) -> None:
+            body = "".join(f'\t\t"{w}"\n\t\t{{\n\t\t\t"timeupdated"\t\t"{t}"\n\t\t}}\n' for w, t in items.items())
+            acf21.write_text(f'"AppWorkshop"\n{{\n\t"WorkshopItemsInstalled"\n\t{{\n{body}\t}}\n}}\n', encoding="utf-8")
+        for w in ("990011", "990012"):
+            (content / w).mkdir(parents=True)
+        write_acf({"990011": 100})
+        assert _fresh_acf_tu(content / "990011", "990011") == 100
+        write_acf({"990011": 100, "990012": 200})
+        assert _fresh_acf_tu(content / "990012", "990012") == 200
 
     print("✅ self-test 全數通過")
     return 0

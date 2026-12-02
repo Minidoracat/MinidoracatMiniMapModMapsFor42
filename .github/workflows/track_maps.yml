@@ -4,10 +4,11 @@
 # 兩軸偵測（watchlist＝Steam 收藏 3766382352，排除自家項目；免 Steam API key）：
 #   MOD 軸：time_updated 變動 → steamcmd 下載該項 → hash 圖資與基準比對 →
 #           issue 直接標「需重渲（哪些 mapDir／bounds 變動）」或「免重渲（僅腳本/loot）」
+#           不公開項目（API result=9）改讀更新紀錄頁；讀不到（429）由 diff 用 steamcmd 讀 acf 補判
 #   遊戲軸：public branch buildid 變動 → 開「[遊戲更新]」issue 提醒評估全量重渲
 #
-# 流程：check（查時間戳，無寫權限）→ diff（steamcmd 下載+hash，無 GitHub 寫權限；
-#       Workshop 內容只靜態 hash、絕不執行）→ issue（冪等開/更 issue + commit state）。
+# 流程：check（查時間戳，無寫權限）→ diff（steamcmd 下載+hash＋追蹤失敗補判，無 GitHub 寫權限；
+#       Workshop 內容只靜態 hash／讀 acf、絕不執行）→ issue（冪等開/更 issue + commit state）。
 # 三 job 以 artifact 傳遞，permission 逐 job 最小化。
 #
 # ⚠️ GitHub Actions 對 60 天無活動的 repo 會自動停用排程工作流。
