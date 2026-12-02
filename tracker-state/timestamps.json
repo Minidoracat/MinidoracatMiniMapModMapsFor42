@@ -3,7 +3,7 @@
     "build": "26486631",
     "detected_at": "2026-11-09T14:22:17Z"
   },
-  "generated_at": "2026-12-02T00:26:03Z",
+  "generated_at": "2026-12-02T18:04:07Z",
   "items": {
     "2384329562": {
       "last_result": 1,
@@ -35,7 +35,6 @@
     },
     "2844685624": {
       "last_result": 1,
-      "probe_fail": 2,
       "removed": false,
       "removed_at": null,
       "time_updated": 1785336695,
@@ -829,7 +828,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1796147864,
+      "time_updated": 1796221095,
       "title": "Snake's ModPack Build 42"
     },
     "3816175183": {
@@ -855,7 +854,6 @@
     },
     "3821109144": {
       "last_result": 1,
-      "probe_fail": 2,
       "removed": false,
       "removed_at": null,
       "time_updated": 1793401228,
