@@ -11,7 +11,7 @@
 
 - 更新後請重新啟動遊戲。
 
-> 技術要點（追蹤器）：#112 3846974567（12-04 19:58 UTC，timeupdated 1796414326）steamcmd 副本 timeupdated＝API；`hash_mod_mapdata` 兩個 mapDir 都變，bounds、`mods` 不變。重渲比第 0 層：`MarcH RiDge ExPansion` 新破洞 0、補上 5,361 px（上一版 42.22 缺圖磚的透明處）、差 >2 共 6,054 px，pzmap 沒有 `warn:`；`C.O.N. ResearcH & TesTing FaciliTy` 0 差異，留原檔。新版內容逐格仍是 MRE x 9600–9899、CON x 9300–9599（y 12600–12899，各 90,000 格），`CLEAR` 不變；四圖疊圖各 zip 在別張內容範圍內不透明 0、兩種疊放順序差 818 px（同 #101）；24 種 `Map=` 排列丟房間定義 0 棟。資源點兩顆重烘不變；`road-scan`、`gen_road_supplements.py verify` 無變更。#111 3800233932（12-02 19:16 UTC）只改服裝子 MOD，免重渲已關。
+> 技術要點（追蹤器）：#112 3846974567（12-04 19:58 UTC，timeupdated 1796414326）steamcmd 副本 timeupdated＝API；`hash_mod_mapdata` 兩個 mapDir 都變，bounds、`mods` 不變。重渲比第 0 層：`MarcH RiDge ExPansion` 新破洞 0、補上 5,361 px（上一版 42.22 缺圖磚的透明處）、差 >2 共 6,054 px，pzmap 沒有 `warn:`；`C.O.N. ResearcH & TesTing FaciliTy` 0 差異，留原檔。新版內容逐格仍是 MRE x 9600–9899、CON x 9300–9599（y 12600–12899，各 90,000 格），`CLEAR` 不變；四圖疊圖各 zip 在別張內容範圍內不透明 0、兩種疊放順序差 818 px（同 #101）；24 種 `Map=` 排列丟房間定義 0 棟；`check_map_conflicts.ps1` 兩種順序 0 危險。資源點兩顆重烘不變；`road-scan`、`gen_road_supplements.py verify` 無變更，補充道路 6 條中線 ±1 格沒有物件。E2E `march-ridge-mp`（9950X3D，`modmaps-march-1205a`）PASS steps=8 checks=30。#111 3800233932（12-02 19:16 UTC）只改服裝子 MOD，免重渲已關。
 
 ## [42.22.2-0.32.0] - 2026-12-01
 
