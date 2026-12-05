@@ -193,10 +193,10 @@
     ]
   },
   "FCooperTWDPrison.pyramid.zip": {
-    "aliases": {},
-    "ignored": [
-      "fcooperprisonkeystorage"
-    ]
+    "aliases": {
+      "fcooperprisonkeystorage": "prisonstorage"
+    },
+    "ignored": []
   },
   "Factory.pyramid.zip": {
     "aliases": {
