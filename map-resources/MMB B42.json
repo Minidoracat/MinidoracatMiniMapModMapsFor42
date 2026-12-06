@@ -14,5 +14,6 @@
     {"cat": "police", "rects": [[9724, 10351, 7, 15], [9720, 10355, 4, 3]], "bbox": [9712, 10349, 19, 19], "underground": false},
     {"cat": "tools", "rects": [[9718, 10305, 19, 12], [9718, 10302, 15, 3]], "bbox": [9718, 10302, 19, 15], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": []
 }

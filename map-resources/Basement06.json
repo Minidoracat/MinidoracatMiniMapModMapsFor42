@@ -9,5 +9,6 @@
     {"cat": "food", "rects": [[5177, 11797, 6, 6]], "bbox": [5177, 11797, 6, 6], "underground": false},
     {"cat": "grocery", "rects": [[5212, 11782, 5, 6]], "bbox": [5209, 11782, 8, 6], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": []
 }

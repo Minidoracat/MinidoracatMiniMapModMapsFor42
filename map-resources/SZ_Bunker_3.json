@@ -9,5 +9,8 @@
     {"cat": "military", "rects": [[6030, 11857, 15, 7]], "bbox": [6030, 11857, 15, 7], "underground": false},
     {"cat": "military", "rects": [[6030, 11870, 15, 7]], "bbox": [6030, 11870, 15, 7], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": [
+    {"rects": [[6067, 11820, 2, 1]], "box": [6067, 11820, 6068, 11820]}
+  ]
 }

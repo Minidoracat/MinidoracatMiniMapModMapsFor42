@@ -1,9 +1,11 @@
 -- MinidoracatMiniMapModMapsResources.lua（生成檔，勿手編）
 -- 由 scripts/gen_map_resources.py render 從 map-resources/*.json＋註冊清單產生；
 -- 資料用 bake 重烘，房名別名改 room-aliases.json。分類規則在主 MOD scripts/gen_poi_data.py，
--- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令）。
+-- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令），
+-- 加油機判定在主 MOD scripts/gen_pump_data.py（只重算加油機用 pumps 子命令）。
 -- 142 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
--- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀，舊版主 MOD 不讀）。
+-- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀），
+-- pumps 條目格式同 MinidoracatMiniMapPumpData（5 起才讀；舊版主 MOD 不讀這兩欄，不會出錯）。
 
 local R = MinidoracatMiniMapResourceAPI
 if not (R and type(R.registerMapResources) == "function"
@@ -116,6 +118,13 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 3, r = { { x = 12738, y = 11873, w = 18, h = 4 }, { x = 12738, y = 11878, w = 18, h = 4 }, { x = 12738, y = 11888, w = 27, h = 4 } }, b = { x = 12738, y = 11873, w = 27, h = 19 }, i = 1 },
         count = 30,
     },
+    pumps = {
+        { n = 2, r = { { x = 12085, y = 11485, w = 2, h = 1 }, { x = 12103, y = 11485, w = 2, h = 1 } }, b = { x = 12085, y = 11485, w = 20, h = 1 } },
+        { n = 4, r = { { x = 12117, y = 11713, w = 2, h = 1 }, { x = 12117, y = 11720, w = 2, h = 1 }, { x = 12122, y = 11713, w = 2, h = 1 }, { x = 12122, y = 11720, w = 2, h = 1 } }, b = { x = 12117, y = 11713, w = 7, h = 8 } },
+        { n = 4, r = { { x = 12147, y = 11582, w = 2, h = 1 }, { x = 12147, y = 11589, w = 2, h = 1 }, { x = 12152, y = 11582, w = 2, h = 1 }, { x = 12152, y = 11589, w = 2, h = 1 } }, b = { x = 12147, y = 11582, w = 7, h = 8 } },
+        { n = 3, r = { { x = 12598, y = 11528, w = 1, h = 2 }, { x = 12598, y = 11534, w = 1, h = 2 }, { x = 12598, y = 11540, w = 1, h = 2 } }, b = { x = 12598, y = 11528, w = 1, h = 14 } },
+        count = 4,
+    },
     aliases = {
         ["A12GUNXXX"] = "gunstore",
         ["A625GUNXXX"] = "gunstore",
@@ -196,6 +205,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 8, r = { { x = 10884, y = 11873, w = 3, h = 4 }, { x = 10884, y = 11882, w = 3, h = 4 }, { x = 10888, y = 11873, w = 3, h = 4 }, { x = 10889, y = 11882, w = 3, h = 4 }, { x = 10893, y = 11873, w = 3, h = 4 }, { x = 10894, y = 11882, w = 3, h = 4 }, { x = 10898, y = 11873, w = 3, h = 4 }, { x = 10899, y = 11882, w = 3, h = 4 } }, b = { x = 10884, y = 11873, w = 18, h = 13 }, i = 1 },
         count = 6,
     },
+    pumps = {
+        { n = 3, r = { { x = 10617, y = 11490, w = 1, h = 2 }, { x = 10617, y = 11494, w = 1, h = 2 }, { x = 10617, y = 11498, w = 1, h = 2 } }, b = { x = 10617, y = 11490, w = 1, h = 10 } },
+        { n = 1, r = { { x = 10717, y = 11730, w = 2, h = 1 } }, b = { x = 10717, y = 11730, w = 2, h = 1 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -256,6 +270,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 11628, y = 11614, w = 18, h = 4 }, { x = 11629, y = 11602, w = 12, h = 4 } }, b = { x = 11628, y = 11602, w = 18, h = 16 }, i = 1 },
         count = 17,
     },
+    pumps = {
+        { n = 1, r = { { x = 11477, y = 11229, w = 1, h = 2 } }, b = { x = 11477, y = 11229, w = 1, h = 2 } },
+        { n = 1, r = { { x = 11609, y = 11319, w = 1, h = 2 } }, b = { x = 11609, y = 11319, w = 1, h = 2 } },
+        { n = 1, r = { { x = 11616, y = 11570, w = 1, h = 2 } }, b = { x = 11616, y = 11570, w = 1, h = 2 } },
+        count = 3,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -294,6 +314,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8861, y = 8301, w = 27, h = 4 } }, b = { x = 8861, y = 8301, w = 27, h = 4 }, i = 1 },
         { rn = 1, r = { { x = 8864, y = 8229, w = 21, h = 4 } }, b = { x = 8864, y = 8229, w = 21, h = 4 }, i = 1 },
         count = 5,
+    },
+    pumps = {
+        { n = 8, r = { { x = 8819, y = 8036, w = 2, h = 1 }, { x = 8819, y = 8047, w = 2, h = 1 }, { x = 8824, y = 8036, w = 2, h = 1 }, { x = 8824, y = 8047, w = 2, h = 1 }, { x = 8829, y = 8036, w = 2, h = 1 }, { x = 8829, y = 8047, w = 2, h = 1 }, { x = 8834, y = 8036, w = 2, h = 1 }, { x = 8834, y = 8047, w = 2, h = 1 } }, b = { x = 8819, y = 8036, w = 17, h = 12 } },
+        count = 1,
     },
 })
 
@@ -575,6 +599,15 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 11932, y = 13029, w = 4, h = 18 }, { x = 11944, y = 13043, w = 15, h = 4 } }, b = { x = 11932, y = 13029, w = 27, h = 18 }, i = 1 },
         { rn = 5, r = { { x = 12620, y = 14139, w = 4, h = 3 }, { x = 12620, y = 14144, w = 4, h = 3 }, { x = 12621, y = 14153, w = 16, h = 12 }, { x = 12621, y = 14173, w = 9, h = 12 }, { x = 12626, y = 14140, w = 4, h = 3 } }, b = { x = 12620, y = 14139, w = 17, h = 46 }, i = 1 },
         count = 64,
+    },
+    pumps = {
+        { n = 6, r = { { x = 10569, y = 14059, w = 1, h = 2 }, { x = 10569, y = 14063, w = 1, h = 2 }, { x = 10569, y = 14067, w = 1, h = 2 }, { x = 10569, y = 14071, w = 1, h = 2 }, { x = 10569, y = 14075, w = 1, h = 2 }, { x = 10569, y = 14079, w = 1, h = 2 } }, b = { x = 10569, y = 14059, w = 1, h = 22 } },
+        { n = 2, r = { { x = 10708, y = 13104, w = 2, h = 1 }, { x = 10713, y = 13104, w = 2, h = 1 } }, b = { x = 10708, y = 13104, w = 7, h = 1 } },
+        { n = 6, r = { { x = 10867, y = 12786, w = 3, h = 1 }, { x = 10868, y = 12790, w = 3, h = 1 }, { x = 10868, y = 12794, w = 3, h = 1 }, { x = 10871, y = 12786, w = 3, h = 1 }, { x = 10872, y = 12790, w = 3, h = 1 }, { x = 10872, y = 12794, w = 3, h = 1 } }, b = { x = 10867, y = 12786, w = 8, h = 9 } },
+        { n = 1, r = { { x = 11155, y = 12832, w = 2, h = 1 } }, b = { x = 11155, y = 12832, w = 2, h = 1 } },
+        { n = 2, r = { { x = 11416, y = 13107, w = 1, h = 2 }, { x = 11416, y = 13111, w = 1, h = 2 } }, b = { x = 11416, y = 13107, w = 1, h = 6 } },
+        { n = 2, r = { { x = 11514, y = 14278, w = 1, h = 2 }, { x = 11514, y = 14281, w = 1, h = 2 } }, b = { x = 11514, y = 14278, w = 1, h = 5 } },
+        count = 6,
     },
 })
 
@@ -894,6 +927,14 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 5702, y = 7955, w = 4, h = 27 } }, b = { x = 5702, y = 7955, w = 4, h = 27 }, i = 1 },
         { rn = 3, r = { { x = 5721, y = 7977, w = 21, h = 5 }, { x = 5723, y = 7949, w = 5, h = 15 }, { x = 5731, y = 7966, w = 12, h = 4 } }, b = { x = 5721, y = 7949, w = 22, h = 33 }, i = 1 },
         count = 106,
+    },
+    pumps = {
+        { n = 2, r = { { x = 3710, y = 8487, w = 1, h = 2 }, { x = 3710, y = 8492, w = 1, h = 2 } }, b = { x = 3710, y = 8487, w = 1, h = 7 } },
+        { n = 4, r = { { x = 4227, y = 6981, w = 2, h = 1 }, { x = 4227, y = 6988, w = 2, h = 1 }, { x = 4236, y = 6981, w = 2, h = 1 }, { x = 4236, y = 6988, w = 2, h = 1 } }, b = { x = 4227, y = 6981, w = 11, h = 8 } },
+        { n = 2, r = { { x = 4816, y = 8139, w = 2, h = 1 }, { x = 4821, y = 8139, w = 2, h = 1 } }, b = { x = 4816, y = 8139, w = 7, h = 1 } },
+        { n = 6, r = { { x = 5477, y = 8058, w = 2, h = 1 }, { x = 5477, y = 8065, w = 2, h = 1 }, { x = 5477, y = 8072, w = 2, h = 1 }, { x = 5481, y = 8058, w = 2, h = 1 }, { x = 5481, y = 8065, w = 2, h = 1 }, { x = 5481, y = 8072, w = 2, h = 1 } }, b = { x = 5477, y = 8058, w = 6, h = 15 } },
+        { n = 4, r = { { x = 5577, y = 7753, w = 2, h = 1 }, { x = 5577, y = 7760, w = 2, h = 1 }, { x = 5582, y = 7753, w = 2, h = 1 }, { x = 5582, y = 7760, w = 2, h = 1 } }, b = { x = 5577, y = 7753, w = 7, h = 8 } },
+        count = 5,
     },
 })
 
@@ -1250,6 +1291,16 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 14022, y = 9959, w = 15, h = 4 }, { x = 14040, y = 9968, w = 12, h = 4 } }, b = { x = 14022, y = 9959, w = 30, h = 13 }, i = 1 },
         count = 15,
     },
+    pumps = {
+        { n = 6, r = { { x = 13259, y = 11197, w = 1, h = 2 }, { x = 13259, y = 11202, w = 1, h = 2 }, { x = 13263, y = 11197, w = 1, h = 2 }, { x = 13263, y = 11202, w = 1, h = 2 }, { x = 13267, y = 11197, w = 1, h = 2 }, { x = 13267, y = 11202, w = 1, h = 2 } }, b = { x = 13259, y = 11197, w = 9, h = 7 } },
+        { n = 4, r = { { x = 13297, y = 11023, w = 2, h = 1 }, { x = 13297, y = 11030, w = 2, h = 1 }, { x = 13304, y = 11023, w = 2, h = 1 }, { x = 13304, y = 11030, w = 2, h = 1 } }, b = { x = 13297, y = 11023, w = 9, h = 8 } },
+        { n = 4, r = { { x = 13707, y = 10653, w = 2, h = 1 }, { x = 13707, y = 10660, w = 2, h = 1 }, { x = 13714, y = 10653, w = 2, h = 1 }, { x = 13714, y = 10660, w = 2, h = 1 } }, b = { x = 13707, y = 10653, w = 9, h = 8 } },
+        { n = 6, r = { { x = 13785, y = 10867, w = 1, h = 2 }, { x = 13785, y = 10872, w = 1, h = 2 }, { x = 13789, y = 10867, w = 1, h = 2 }, { x = 13789, y = 10872, w = 1, h = 2 }, { x = 13793, y = 10867, w = 1, h = 2 }, { x = 13793, y = 10872, w = 1, h = 2 } }, b = { x = 13785, y = 10867, w = 9, h = 7 } },
+        { n = 4, r = { { x = 13930, y = 10876, w = 2, h = 1 }, { x = 13930, y = 10883, w = 2, h = 1 }, { x = 13937, y = 10876, w = 2, h = 1 }, { x = 13937, y = 10883, w = 2, h = 1 } }, b = { x = 13930, y = 10876, w = 9, h = 8 } },
+        { n = 6, r = { { x = 13960, y = 11197, w = 1, h = 2 }, { x = 13960, y = 11202, w = 1, h = 2 }, { x = 13964, y = 11197, w = 1, h = 2 }, { x = 13964, y = 11202, w = 1, h = 2 }, { x = 13968, y = 11197, w = 1, h = 2 }, { x = 13968, y = 11202, w = 1, h = 2 } }, b = { x = 13960, y = 11197, w = 9, h = 7 } },
+        { n = 6, r = { { x = 14025, y = 10481, w = 1, h = 2 }, { x = 14030, y = 10481, w = 1, h = 2 }, { x = 14035, y = 10481, w = 1, h = 2 }, { x = 14040, y = 10481, w = 1, h = 2 }, { x = 14045, y = 10481, w = 1, h = 2 }, { x = 14051, y = 10481, w = 1, h = 2 } }, b = { x = 14025, y = 10481, w = 27, h = 2 } },
+        count = 7,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -1346,6 +1397,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 10, r = { { x = 12198, y = 7774, w = 3, h = 4 }, { x = 12202, y = 7774, w = 3, h = 4 }, { x = 12206, y = 7774, w = 3, h = 4 }, { x = 12210, y = 7774, w = 3, h = 4 }, { x = 12216, y = 7774, w = 3, h = 4 }, { x = 12220, y = 7774, w = 3, h = 4 }, { x = 12224, y = 7774, w = 3, h = 4 }, { x = 12228, y = 7774, w = 3, h = 4 }, { x = 12233, y = 7754, w = 4, h = 18 }, { x = 12242, y = 7754, w = 4, h = 18 } }, b = { x = 12198, y = 7754, w = 48, h = 24 }, i = 1 },
         { rn = 1, r = { { x = 12266, y = 7750, w = 4, h = 33 } }, b = { x = 12266, y = 7750, w = 4, h = 33 }, i = 1 },
         count = 26,
+    },
+    pumps = {
+        { n = 4, r = { { x = 11803, y = 7597, w = 2, h = 1 }, { x = 11803, y = 7605, w = 2, h = 1 }, { x = 11808, y = 7597, w = 2, h = 1 }, { x = 11808, y = 7605, w = 2, h = 1 } }, b = { x = 11803, y = 7597, w = 7, h = 9 } },
+        count = 1,
     },
 })
 
@@ -1461,6 +1516,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "tools", rn = 1, r = { { x = 16183, y = 3518, w = 5, h = 21 } }, b = { x = 16174, y = 3517, w = 23, h = 23 } },
         count = 104,
     },
+    pumps = {
+        { n = 2, r = { { x = 16084, y = 3409, w = 2, h = 1 }, { x = 16091, y = 3409, w = 2, h = 1 } }, b = { x = 16084, y = 3409, w = 9, h = 1 } },
+        { n = 2, r = { { x = 16186, y = 3595, w = 2, h = 1 }, { x = 16189, y = 3595, w = 2, h = 1 } }, b = { x = 16186, y = 3595, w = 5, h = 1 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -1574,6 +1634,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "tools", rn = 1, r = { { x = 11074, y = 6551, w = 5, h = 5 } }, b = { x = 11074, y = 6545, w = 23, h = 11 } },
         { cat = "tools", rn = 1, r = { { x = 11083, y = 6518, w = 5, h = 21 } }, b = { x = 11074, y = 6517, w = 23, h = 23 } },
         count = 104,
+    },
+    pumps = {
+        { n = 2, r = { { x = 10984, y = 6409, w = 2, h = 1 }, { x = 10991, y = 6409, w = 2, h = 1 } }, b = { x = 10984, y = 6409, w = 9, h = 1 } },
+        { n = 2, r = { { x = 11086, y = 6595, w = 2, h = 1 }, { x = 11089, y = 6595, w = 2, h = 1 } }, b = { x = 11086, y = 6595, w = 5, h = 1 } },
+        count = 2,
     },
 })
 
@@ -1760,6 +1825,14 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11537, y = 14622, w = 4, h = 12 } }, b = { x = 11537, y = 14622, w = 4, h = 12 }, i = 1 },
         count = 58,
     },
+    pumps = {
+        { n = 2, r = { { x = 10019, y = 14708, w = 1, h = 2 }, { x = 10019, y = 14713, w = 1, h = 2 } }, b = { x = 10019, y = 14708, w = 1, h = 7 } },
+        { n = 2, r = { { x = 10382, y = 14330, w = 2, h = 1 }, { x = 10385, y = 14330, w = 2, h = 1 } }, b = { x = 10382, y = 14330, w = 5, h = 1 } },
+        { n = 4, r = { { x = 10569, y = 14654, w = 1, h = 2 }, { x = 10569, y = 14659, w = 1, h = 2 }, { x = 10578, y = 14654, w = 1, h = 2 }, { x = 10578, y = 14659, w = 1, h = 2 } }, b = { x = 10569, y = 14654, w = 10, h = 7 } },
+        { n = 2, r = { { x = 10569, y = 14904, w = 1, h = 2 }, { x = 10569, y = 14907, w = 1, h = 2 } }, b = { x = 10569, y = 14904, w = 1, h = 5 } },
+        { n = 4, r = { { x = 11268, y = 14729, w = 1, h = 2 }, { x = 11268, y = 14734, w = 1, h = 2 }, { x = 11286, y = 14729, w = 1, h = 2 }, { x = 11286, y = 14734, w = 1, h = 2 } }, b = { x = 11268, y = 14729, w = 19, h = 7 } },
+        count = 5,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -1791,6 +1864,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 6, r = { { x = 9473, y = 12780, w = 4, h = 18 }, { x = 9473, y = 12802, w = 4, h = 15 }, { x = 9481, y = 12780, w = 8, h = 18 }, { x = 9481, y = 12802, w = 8, h = 15 }, { x = 9493, y = 12780, w = 4, h = 18 }, { x = 9493, y = 12802, w = 4, h = 15 } }, b = { x = 9473, y = 12780, w = 24, h = 37 }, i = 1 },
         { rn = 1, r = { { x = 9516, y = 12741, w = 6, h = 4 } }, b = { x = 9516, y = 12741, w = 6, h = 4 }, i = 1 },
         count = 3,
+    },
+    pumps = {
+        { n = 2, r = { { x = 9439, y = 12711, w = 1, h = 2 }, { x = 9439, y = 12720, w = 1, h = 2 } }, b = { x = 9439, y = 12711, w = 1, h = 11 } },
+        count = 1,
     },
     aliases = {
         ["ridge_con_medical"] = "medicalstorage",
@@ -2114,6 +2191,14 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 18272, y = 13058, w = 24, h = 4 } }, b = { x = 18272, y = 13058, w = 24, h = 4 }, i = 1 },
         count = 75,
     },
+    pumps = {
+        { n = 2, r = { { x = 15097, y = 12413, w = 2, h = 1 }, { x = 15102, y = 12413, w = 2, h = 1 } }, b = { x = 15097, y = 12413, w = 7, h = 1 } },
+        { n = 4, r = { { x = 15339, y = 9795, w = 1, h = 2 }, { x = 15339, y = 9801, w = 1, h = 2 }, { x = 15345, y = 9795, w = 1, h = 2 }, { x = 15345, y = 9801, w = 1, h = 2 } }, b = { x = 15339, y = 9795, w = 7, h = 8 } },
+        { n = 4, r = { { x = 16653, y = 12957, w = 2, h = 1 }, { x = 16653, y = 12964, w = 2, h = 1 }, { x = 16658, y = 12957, w = 2, h = 1 }, { x = 16658, y = 12964, w = 2, h = 1 } }, b = { x = 16653, y = 12957, w = 7, h = 8 } },
+        { n = 2, r = { { x = 16906, y = 11831, w = 1, h = 2 }, { x = 16906, y = 11835, w = 1, h = 2 } }, b = { x = 16906, y = 11831, w = 1, h = 6 } },
+        { n = 1, r = { { x = 17382, y = 13561, w = 1, h = 2 } }, b = { x = 17382, y = 13561, w = 1, h = 2 } },
+        count = 5,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -2185,6 +2270,13 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 5, r = { { x = 7435, y = 13069, w = 46, h = 4 }, { x = 7435, y = 13078, w = 21, h = 4 }, { x = 7435, y = 13089, w = 21, h = 4 }, { x = 7460, y = 13078, w = 21, h = 4 }, { x = 7460, y = 13089, w = 21, h = 4 } }, b = { x = 7435, y = 13069, w = 46, h = 24 }, i = 1 },
         { rn = 1, r = { { x = 7444, y = 12741, w = 4, h = 36 } }, b = { x = 7444, y = 12741, w = 4, h = 36 }, i = 1 },
         count = 12,
+    },
+    pumps = {
+        { n = 1, r = { { x = 7211, y = 13179, w = 1, h = 1 } }, b = { x = 7211, y = 13179, w = 1, h = 1 } },
+        { n = 3, r = { { x = 7306, y = 12809, w = 1, h = 1 }, { x = 7308, y = 12809, w = 1, h = 1 }, { x = 7308, y = 12812, w = 1, h = 1 } }, b = { x = 7306, y = 12809, w = 3, h = 4 } },
+        { n = 4, r = { { x = 7416, y = 12819, w = 1, h = 2 }, { x = 7416, y = 12823, w = 1, h = 2 }, { x = 7430, y = 12819, w = 1, h = 2 }, { x = 7430, y = 12823, w = 1, h = 2 } }, b = { x = 7416, y = 12819, w = 15, h = 6 } },
+        { n = 4, r = { { x = 7468, y = 13154, w = 1, h = 2 }, { x = 7468, y = 13163, w = 1, h = 2 }, { x = 7475, y = 13154, w = 1, h = 2 }, { x = 7475, y = 13163, w = 1, h = 2 } }, b = { x = 7468, y = 13154, w = 8, h = 11 } },
+        count = 4,
     },
     aliases = {
         ["Zidan"] = "gunstore",
@@ -2273,6 +2365,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11364, y = 8893, w = 5, h = 15 } }, b = { x = 11364, y = 8893, w = 5, h = 15 }, i = 1 },
         { rn = 1, r = { { x = 11364, y = 8925, w = 5, h = 15 } }, b = { x = 11364, y = 8925, w = 5, h = 15 }, i = 1 },
         count = 31,
+    },
+    pumps = {
+        { n = 2, r = { { x = 11112, y = 8746, w = 2, h = 1 }, { x = 11118, y = 8746, w = 2, h = 1 } }, b = { x = 11112, y = 8746, w = 8, h = 1 } },
+        { n = 4, r = { { x = 11121, y = 9191, w = 2, h = 1 }, { x = 11121, y = 9200, w = 2, h = 1 }, { x = 11124, y = 9191, w = 2, h = 1 }, { x = 11124, y = 9200, w = 2, h = 1 } }, b = { x = 11121, y = 9191, w = 5, h = 10 } },
+        count = 2,
     },
     aliases = {
         ["hammer"] = "toolstore",
@@ -2407,6 +2504,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11077, y = 8776, w = 18, h = 4 } }, b = { x = 11077, y = 8776, w = 18, h = 4 }, i = 1 },
         count = 29,
     },
+    pumps = {
+        { n = 4, r = { { x = 10828, y = 8594, w = 2, h = 1 }, { x = 10828, y = 8601, w = 2, h = 1 }, { x = 10833, y = 8594, w = 2, h = 1 }, { x = 10833, y = 8601, w = 2, h = 1 } }, b = { x = 10828, y = 8594, w = 7, h = 8 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -2534,6 +2635,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11077, y = 8776, w = 18, h = 4 } }, b = { x = 11077, y = 8776, w = 18, h = 4 }, i = 1 },
         count = 29,
     },
+    pumps = {
+        { n = 4, r = { { x = 10828, y = 8594, w = 2, h = 1 }, { x = 10828, y = 8601, w = 2, h = 1 }, { x = 10833, y = 8594, w = 2, h = 1 }, { x = 10833, y = 8601, w = 2, h = 1 } }, b = { x = 10828, y = 8594, w = 7, h = 8 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -2575,6 +2680,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 9790, y = 9714, w = 4, h = 9 } }, b = { x = 9790, y = 9714, w = 4, h = 9 }, i = 1 },
         { rn = 2, r = { { x = 9811, y = 9116, w = 3, h = 4 }, { x = 9814, y = 9117, w = 3, h = 4 } }, b = { x = 9811, y = 9116, w = 6, h = 5 }, i = 1 },
         count = 4,
+    },
+    pumps = {
+        { n = 2, r = { { x = 9703, y = 9018, w = 1, h = 2 }, { x = 9703, y = 9022, w = 1, h = 2 } }, b = { x = 9703, y = 9018, w = 1, h = 6 } },
+        { n = 2, r = { { x = 9794, y = 9732, w = 2, h = 1 }, { x = 9798, y = 9732, w = 2, h = 1 } }, b = { x = 9794, y = 9732, w = 6, h = 1 } },
+        count = 2,
     },
 })
 
@@ -2748,6 +2858,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 6067, y = 11149, w = 5, h = 36 } }, b = { x = 6067, y = 11149, w = 5, h = 36 }, i = 1 },
         { rn = 1, r = { { x = 6091, y = 11172, w = 36, h = 5 } }, b = { x = 6091, y = 11172, w = 36, h = 5 }, i = 1 },
         count = 46,
+    },
+    pumps = {
+        { n = 2, r = { { x = 5344, y = 11228, w = 2, h = 1 }, { x = 5349, y = 11228, w = 2, h = 1 } }, b = { x = 5344, y = 11228, w = 7, h = 1 } },
+        { n = 4, r = { { x = 6138, y = 11160, w = 1, h = 2 }, { x = 6138, y = 11165, w = 1, h = 2 }, { x = 6145, y = 11160, w = 1, h = 2 }, { x = 6145, y = 11165, w = 1, h = 2 } }, b = { x = 6138, y = 11160, w = 8, h = 7 } },
+        count = 2,
     },
 })
 
@@ -3027,6 +3142,15 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 10358, y = 6223, w = 6, h = 9 }, { x = 10363, y = 6212, w = 6, h = 9 } }, b = { x = 10358, y = 6212, w = 11, h = 20 }, i = 1 },
         count = 68,
     },
+    pumps = {
+        { n = 3, r = { { x = 7866, y = 5752, w = 1, h = 2 }, { x = 7866, y = 5756, w = 1, h = 2 }, { x = 7866, y = 5760, w = 1, h = 2 } }, b = { x = 7866, y = 5752, w = 1, h = 10 } },
+        { n = 6, r = { { x = 8274, y = 6319, w = 4, h = 1 }, { x = 8274, y = 6328, w = 4, h = 1 }, { x = 8281, y = 6319, w = 4, h = 1 }, { x = 8281, y = 6328, w = 4, h = 1 }, { x = 8288, y = 6319, w = 4, h = 1 }, { x = 8288, y = 6328, w = 4, h = 1 } }, b = { x = 8274, y = 6319, w = 18, h = 10 } },
+        { n = 4, r = { { x = 8480, y = 6369, w = 3, h = 1 }, { x = 8481, y = 6377, w = 3, h = 1 }, { x = 8484, y = 6369, w = 3, h = 1 }, { x = 8485, y = 6377, w = 3, h = 1 } }, b = { x = 8480, y = 6369, w = 8, h = 9 } },
+        { n = 3, r = { { x = 8834, y = 6222, w = 1, h = 2 }, { x = 8834, y = 6226, w = 1, h = 2 }, { x = 8834, y = 6230, w = 1, h = 2 } }, b = { x = 8834, y = 6222, w = 1, h = 10 } },
+        { n = 6, r = { { x = 8887, y = 6713, w = 3, h = 1 }, { x = 8888, y = 6717, w = 3, h = 1 }, { x = 8888, y = 6721, w = 3, h = 1 }, { x = 8891, y = 6713, w = 3, h = 1 }, { x = 8892, y = 6717, w = 3, h = 1 }, { x = 8892, y = 6721, w = 3, h = 1 } }, b = { x = 8887, y = 6713, w = 8, h = 9 } },
+        { n = 6, r = { { x = 9313, y = 5975, w = 4, h = 1 }, { x = 9313, y = 5984, w = 4, h = 1 }, { x = 9320, y = 5975, w = 4, h = 1 }, { x = 9320, y = 5984, w = 4, h = 1 }, { x = 9327, y = 5975, w = 4, h = 1 }, { x = 9327, y = 5984, w = 4, h = 1 } }, b = { x = 9313, y = 5975, w = 18, h = 10 } },
+        count = 6,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -3304,6 +3428,15 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 7, r = { { x = 9602, y = 5960, w = 45, h = 4 }, { x = 9602, y = 5968, w = 18, h = 4 }, { x = 9602, y = 5974, w = 18, h = 4 }, { x = 9602, y = 5982, w = 45, h = 4 }, { x = 9626, y = 5968, w = 21, h = 4 }, { x = 9626, y = 5974, w = 21, h = 4 }, { x = 9654, y = 5973, w = 4, h = 6 } }, b = { x = 9602, y = 5960, w = 56, h = 26 }, i = 1 },
         count = 65,
     },
+    pumps = {
+        { n = 3, r = { { x = 7866, y = 5752, w = 1, h = 2 }, { x = 7866, y = 5756, w = 1, h = 2 }, { x = 7866, y = 5760, w = 1, h = 2 } }, b = { x = 7866, y = 5752, w = 1, h = 10 } },
+        { n = 6, r = { { x = 8274, y = 6319, w = 4, h = 1 }, { x = 8274, y = 6328, w = 4, h = 1 }, { x = 8281, y = 6319, w = 4, h = 1 }, { x = 8281, y = 6328, w = 4, h = 1 }, { x = 8288, y = 6319, w = 4, h = 1 }, { x = 8288, y = 6328, w = 4, h = 1 } }, b = { x = 8274, y = 6319, w = 18, h = 10 } },
+        { n = 4, r = { { x = 8480, y = 6369, w = 3, h = 1 }, { x = 8481, y = 6377, w = 3, h = 1 }, { x = 8484, y = 6369, w = 3, h = 1 }, { x = 8485, y = 6377, w = 3, h = 1 } }, b = { x = 8480, y = 6369, w = 8, h = 9 } },
+        { n = 3, r = { { x = 8834, y = 6222, w = 1, h = 2 }, { x = 8834, y = 6226, w = 1, h = 2 }, { x = 8834, y = 6230, w = 1, h = 2 } }, b = { x = 8834, y = 6222, w = 1, h = 10 } },
+        { n = 6, r = { { x = 8887, y = 6713, w = 3, h = 1 }, { x = 8888, y = 6717, w = 3, h = 1 }, { x = 8888, y = 6721, w = 3, h = 1 }, { x = 8891, y = 6713, w = 3, h = 1 }, { x = 8892, y = 6717, w = 3, h = 1 }, { x = 8892, y = 6721, w = 3, h = 1 } }, b = { x = 8887, y = 6713, w = 8, h = 9 } },
+        { n = 6, r = { { x = 9313, y = 5975, w = 4, h = 1 }, { x = 9313, y = 5984, w = 4, h = 1 }, { x = 9320, y = 5975, w = 4, h = 1 }, { x = 9320, y = 5984, w = 4, h = 1 }, { x = 9327, y = 5975, w = 4, h = 1 }, { x = 9327, y = 5984, w = 4, h = 1 } }, b = { x = 9313, y = 5975, w = 18, h = 10 } },
+        count = 6,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -3445,6 +3578,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 10474, y = 7213, w = 4, h = 126 } }, b = { x = 10474, y = 7213, w = 4, h = 126 }, i = 1 },
         count = 46,
     },
+    pumps = {
+        { n = 4, r = { { x = 10046, y = 8070, w = 1, h = 2 }, { x = 10046, y = 8074, w = 1, h = 2 }, { x = 10053, y = 8070, w = 1, h = 2 }, { x = 10053, y = 8074, w = 1, h = 2 } }, b = { x = 10046, y = 8070, w = 8, h = 6 } },
+        { n = 4, r = { { x = 10078, y = 7281, w = 1, h = 2 }, { x = 10078, y = 7287, w = 1, h = 2 }, { x = 10086, y = 7281, w = 1, h = 2 }, { x = 10086, y = 7287, w = 1, h = 2 } }, b = { x = 10078, y = 7281, w = 9, h = 8 } },
+        { n = 1, r = { { x = 10404, y = 7479, w = 2, h = 1 } }, b = { x = 10404, y = 7479, w = 2, h = 1 } },
+        count = 3,
+    },
     aliases = {
         ["Dachui"] = "toolstore",
         ["Daojudian"] = "knifestore",
@@ -3523,6 +3662,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 3198, y = 8315, w = 4, h = 15 } }, b = { x = 3198, y = 8315, w = 4, h = 15 }, i = 1 },
         count = 12,
     },
+    pumps = {
+        { n = 2, r = { { x = 3182, y = 8331, w = 2, h = 1 }, { x = 3186, y = 8331, w = 2, h = 1 } }, b = { x = 3182, y = 8331, w = 6, h = 1 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -3545,6 +3688,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     },
     parking = {
         { rn = 4, r = { { x = 6427, y = 8426, w = 9, h = 4 }, { x = 6427, y = 8436, w = 4, h = 18 }, { x = 6427, y = 8456, w = 4, h = 15 }, { x = 6443, y = 8425, w = 6, h = 4 } }, b = { x = 6427, y = 8425, w = 22, h = 46 }, i = 1 },
+        count = 1,
+    },
+    pumps = {
+        { n = 1, r = { { x = 6318, y = 8575, w = 2, h = 1 } }, b = { x = 6318, y = 8575, w = 2, h = 1 } },
         count = 1,
     },
 })
@@ -4432,6 +4579,16 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 10092, y = 3503, w = 21, h = 4 }, { x = 10110, y = 3477, w = 4, h = 18 } }, b = { x = 10092, y = 3477, w = 22, h = 30 }, i = 1 },
         count = 344,
     },
+    pumps = {
+        { n = 2, r = { { x = 2677, y = 2845, w = 1, h = 2 }, { x = 2677, y = 2849, w = 1, h = 2 } }, b = { x = 2677, y = 2845, w = 1, h = 6 } },
+        { n = 4, r = { { x = 6856, y = 2722, w = 1, h = 2 }, { x = 6856, y = 2727, w = 1, h = 2 }, { x = 6865, y = 2722, w = 1, h = 2 }, { x = 6865, y = 2727, w = 1, h = 2 } }, b = { x = 6856, y = 2722, w = 10, h = 7 } },
+        { n = 4, r = { { x = 7142, y = 3184, w = 2, h = 1 }, { x = 7142, y = 3191, w = 2, h = 1 }, { x = 7147, y = 3184, w = 2, h = 1 }, { x = 7147, y = 3191, w = 2, h = 1 } }, b = { x = 7142, y = 3184, w = 7, h = 8 } },
+        { n = 2, r = { { x = 7773, y = 2732, w = 2, h = 1 }, { x = 7777, y = 2732, w = 2, h = 1 } }, b = { x = 7773, y = 2732, w = 6, h = 1 } },
+        { n = 2, r = { { x = 8275, y = 4009, w = 2, h = 1 }, { x = 8280, y = 4009, w = 2, h = 1 } }, b = { x = 8275, y = 4009, w = 7, h = 1 } },
+        { n = 2, r = { { x = 8551, y = 2577, w = 2, h = 1 }, { x = 8558, y = 2577, w = 2, h = 1 } }, b = { x = 8551, y = 2577, w = 9, h = 1 } },
+        { n = 2, r = { { x = 9168, y = 4778, w = 2, h = 1 }, { x = 9172, y = 4778, w = 2, h = 1 } }, b = { x = 9168, y = 4778, w = 6, h = 1 } },
+        count = 7,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -4937,6 +5094,18 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 6585, y = 8526, w = 4, h = 18 } }, b = { x = 6585, y = 8526, w = 4, h = 18 }, i = 1 },
         count = 168,
     },
+    pumps = {
+        { n = 4, r = { { x = 5351, y = 9026, w = 3, h = 1 }, { x = 5352, y = 9034, w = 3, h = 1 }, { x = 5355, y = 9026, w = 3, h = 1 }, { x = 5356, y = 9034, w = 3, h = 1 } }, b = { x = 5351, y = 9026, w = 8, h = 9 } },
+        { n = 4, r = { { x = 5579, y = 8757, w = 2, h = 1 }, { x = 5579, y = 8764, w = 2, h = 1 }, { x = 5584, y = 8757, w = 2, h = 1 }, { x = 5584, y = 8764, w = 2, h = 1 } }, b = { x = 5579, y = 8757, w = 7, h = 8 } },
+        { n = 4, r = { { x = 5610, y = 7840, w = 3, h = 1 }, { x = 5611, y = 7848, w = 3, h = 1 }, { x = 5614, y = 7840, w = 3, h = 1 }, { x = 5615, y = 7848, w = 3, h = 1 } }, b = { x = 5610, y = 7840, w = 8, h = 9 } },
+        { n = 4, r = { { x = 5832, y = 8887, w = 1, h = 2 }, { x = 5832, y = 8892, w = 1, h = 2 }, { x = 5850, y = 8887, w = 1, h = 2 }, { x = 5850, y = 8892, w = 1, h = 2 } }, b = { x = 5832, y = 8887, w = 19, h = 7 } },
+        { n = 2, r = { { x = 5859, y = 8035, w = 1, h = 2 }, { x = 5859, y = 8039, w = 1, h = 2 } }, b = { x = 5859, y = 8035, w = 1, h = 6 } },
+        { n = 4, r = { { x = 6046, y = 8382, w = 2, h = 1 }, { x = 6046, y = 8389, w = 2, h = 1 }, { x = 6051, y = 8382, w = 2, h = 1 }, { x = 6051, y = 8389, w = 2, h = 1 } }, b = { x = 6046, y = 8382, w = 7, h = 8 } },
+        { n = 4, r = { { x = 6234, y = 9035, w = 3, h = 1 }, { x = 6235, y = 9043, w = 3, h = 1 }, { x = 6238, y = 9035, w = 3, h = 1 }, { x = 6239, y = 9043, w = 3, h = 1 } }, b = { x = 6234, y = 9035, w = 8, h = 9 } },
+        { n = 1, r = { { x = 6346, y = 8440, w = 3, h = 8 } }, b = { x = 6346, y = 8440, w = 3, h = 8 } },
+        { n = 4, r = { { x = 6569, y = 8494, w = 1, h = 2 }, { x = 6569, y = 8498, w = 1, h = 2 }, { x = 6581, y = 8494, w = 1, h = 2 }, { x = 6581, y = 8498, w = 1, h = 2 } }, b = { x = 6569, y = 8494, w = 13, h = 6 } },
+        count = 9,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -4958,6 +5127,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 3481, y = 10268, w = 27, h = 4 } }, b = { x = 3481, y = 10268, w = 27, h = 4 }, i = 1 },
         { rn = 2, r = { { x = 3481, y = 10287, w = 27, h = 4 }, { x = 3481, y = 10296, w = 27, h = 4 } }, b = { x = 3481, y = 10287, w = 27, h = 13 }, i = 1 },
         count = 2,
+    },
+    pumps = {
+        { n = 2, r = { { x = 3459, y = 10279, w = 1, h = 2 }, { x = 3459, y = 10285, w = 1, h = 2 } }, b = { x = 3459, y = 10279, w = 1, h = 8 } },
+        count = 1,
     },
     aliases = {
         ["M16gun"] = "armystorage",
@@ -4982,6 +5155,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "tools", rn = 1, r = { { x = 8720, y = 8526, w = 1, h = 2 } }, b = { x = 8720, y = 8526, w = 14, h = 7 } },
         { cat = "tools", rn = 1, r = { { x = 8823, y = 8611, w = 1, h = 3 } }, b = { x = 8823, y = 8611, w = 6, h = 5 } },
         count = 8,
+    },
+    pumps = {
+        { n = 1, r = { { x = 8734, y = 8530, w = 1, h = 2 } }, b = { x = 8734, y = 8530, w = 1, h = 2 } },
+        count = 1,
     },
 })
 
@@ -5008,6 +5185,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11666, y = 8270, w = 24, h = 5 } }, b = { x = 11666, y = 8270, w = 24, h = 5 }, i = 1 },
         { rn = 1, r = { { x = 11685, y = 8291, w = 5, h = 18 } }, b = { x = 11685, y = 8291, w = 5, h = 18 }, i = 1 },
         count = 6,
+    },
+    pumps = {
+        { n = 2, r = { { x = 11609, y = 8304, w = 1, h = 2 }, { x = 11609, y = 8308, w = 1, h = 2 } }, b = { x = 11609, y = 8304, w = 1, h = 6 } },
+        count = 1,
     },
     aliases = {
         ["erika_bathroomstore"] = "departmentstore",
@@ -5162,6 +5343,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 11305, y = 8924, w = 4, h = 9 } }, b = { x = 11305, y = 8924, w = 4, h = 9 }, i = 1 },
         count = 3,
     },
+    pumps = {
+        { n = 2, r = { { x = 11193, y = 8941, w = 1, h = 2 }, { x = 11193, y = 8949, w = 1, h = 2 } }, b = { x = 11193, y = 8941, w = 1, h = 10 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -5192,6 +5377,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 10309, y = 11018, w = 3, h = 4 }, { x = 10314, y = 11018, w = 24, h = 4 } }, b = { x = 10309, y = 11018, w = 29, h = 4 }, i = 1 },
         { rn = 1, r = { { x = 10316, y = 11034, w = 18, h = 4 } }, b = { x = 10316, y = 11034, w = 18, h = 4 }, i = 1 },
         count = 9,
+    },
+    pumps = {
+        { n = 2, r = { { x = 10284, y = 11021, w = 1, h = 2 }, { x = 10284, y = 11024, w = 1, h = 1 } }, b = { x = 10284, y = 11021, w = 1, h = 4 } },
+        { n = 2, r = { { x = 10322, y = 11047, w = 2, h = 1 }, { x = 10330, y = 11047, w = 2, h = 1 } }, b = { x = 10322, y = 11047, w = 10, h = 1 } },
+        count = 2,
     },
     aliases = {
         ["armysurplustorage"] = "armystorage",
@@ -5263,6 +5453,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     },
     parking = {
         { rn = 4, r = { { x = 10679, y = 13453, w = 8, h = 7 }, { x = 10688, y = 13453, w = 4, h = 7 }, { x = 10693, y = 13453, w = 5, h = 7 }, { x = 10699, y = 13453, w = 4, h = 7 } }, b = { x = 10679, y = 13453, w = 24, h = 7 }, i = 1 },
+        count = 1,
+    },
+    pumps = {
+        { n = 1, r = { { x = 10717, y = 13368, w = 2, h = 1 } }, b = { x = 10717, y = 13368, w = 2, h = 1 } },
         count = 1,
     },
 })
@@ -5351,6 +5545,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 3810, y = 7251, w = 4, h = 15 } }, b = { x = 3810, y = 7251, w = 4, h = 15 }, i = 1 },
         { rn = 1, r = { { x = 3827, y = 7288, w = 18, h = 4 } }, b = { x = 3827, y = 7288, w = 18, h = 4 }, i = 1 },
         count = 36,
+    },
+    pumps = {
+        { n = 2, r = { { x = 3720, y = 6993, w = 2, h = 1 }, { x = 3725, y = 6993, w = 2, h = 1 } }, b = { x = 3720, y = 6993, w = 7, h = 1 } },
+        count = 1,
     },
 })
 
@@ -5489,6 +5687,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 7270, y = 11166, w = 15, h = 4 } }, b = { x = 7270, y = 11166, w = 15, h = 4 }, i = 1 },
         count = 32,
     },
+    pumps = {
+        { n = 2, r = { { x = 6488, y = 11187, w = 2, h = 1 }, { x = 6497, y = 11187, w = 2, h = 1 } }, b = { x = 6488, y = 11187, w = 11, h = 1 } },
+        { n = 2, r = { { x = 7215, y = 11219, w = 2, h = 1 }, { x = 7220, y = 11219, w = 2, h = 1 } }, b = { x = 7215, y = 11219, w = 7, h = 1 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -5600,6 +5803,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 6853, y = 10737, w = 24, h = 4 } }, b = { x = 6853, y = 10737, w = 24, h = 4 }, i = 1 },
         count = 32,
     },
+    pumps = {
+        { n = 2, r = { { x = 6377, y = 10446, w = 1, h = 2 }, { x = 6377, y = 10450, w = 1, h = 2 } }, b = { x = 6377, y = 10446, w = 1, h = 6 } },
+        { n = 1, r = { { x = 6571, y = 10218, w = 1, h = 2 } }, b = { x = 6571, y = 10218, w = 1, h = 2 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -5701,6 +5909,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 8599, y = 7573, w = 4, h = 9 }, { x = 8609, y = 7590, w = 9, h = 4 } }, b = { x = 8599, y = 7573, w = 19, h = 21 }, i = 1 },
         count = 21,
     },
+    pumps = {
+        { n = 2, r = { { x = 8556, y = 7532, w = 2, h = 1 }, { x = 8560, y = 7532, w = 2, h = 1 } }, b = { x = 8556, y = 7532, w = 6, h = 1 } },
+        count = 1,
+    },
     aliases = {
         ["greenportelectronicstorage"] = "electronicsstore",
         ["greenporthippystore"] = "departmentstore",
@@ -5754,6 +5966,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 6817, y = 11263, w = 5, h = 39 } }, b = { x = 6817, y = 11263, w = 5, h = 39 }, i = 1 },
         { rn = 1, r = { { x = 6863, y = 11267, w = 5, h = 33 } }, b = { x = 6863, y = 11267, w = 5, h = 33 }, i = 1 },
         count = 11,
+    },
+    pumps = {
+        { n = 4, r = { { x = 6690, y = 11180, w = 2, h = 1 }, { x = 6693, y = 11180, w = 2, h = 1 }, { x = 6699, y = 11180, w = 2, h = 1 }, { x = 6702, y = 11180, w = 2, h = 1 } }, b = { x = 6690, y = 11180, w = 14, h = 1 } },
+        count = 1,
     },
 })
 
@@ -5851,6 +6067,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 4645, y = 9144, w = 9, h = 4 }, { x = 4654, y = 9125, w = 4, h = 18 } }, b = { x = 4645, y = 9125, w = 13, h = 23 }, i = 1 },
         count = 25,
     },
+    pumps = {
+        { n = 4, r = { { x = 4382, y = 9249, w = 2, h = 1 }, { x = 4382, y = 9258, w = 2, h = 1 }, { x = 4388, y = 9249, w = 2, h = 1 }, { x = 4388, y = 9258, w = 2, h = 1 } }, b = { x = 4382, y = 9249, w = 8, h = 10 } },
+        count = 1,
+    },
     aliases = {
         ["beans"] = "grocery",
     },
@@ -5868,6 +6088,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 12665, y = 6192, w = 9, h = 4 } }, b = { x = 12665, y = 6192, w = 9, h = 4 }, i = 1 },
         count = 1,
     },
+    pumps = {
+        { n = 2, r = { { x = 12650, y = 6204, w = 2, h = 1 }, { x = 12654, y = 6204, w = 2, h = 1 } }, b = { x = 12650, y = 6204, w = 6, h = 1 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -5877,6 +6101,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     },
     poi = {
         count = 0,
+    },
+    pumps = {
+        { n = 2, r = { { x = 12650, y = 6204, w = 2, h = 1 }, { x = 12654, y = 6204, w = 2, h = 1 } }, b = { x = 12650, y = 6204, w = 6, h = 1 } },
+        count = 1,
     },
 })
 
@@ -5923,6 +6151,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     parking = {
         { rn = 6, r = { { x = 4597, y = 11335, w = 18, h = 4 }, { x = 4600, y = 11299, w = 12, h = 3 }, { x = 4600, y = 11328, w = 9, h = 4 }, { x = 4604, y = 11304, w = 9, h = 4 }, { x = 4609, y = 11322, w = 3, h = 4 }, { x = 4615, y = 11308, w = 4, h = 9 } }, b = { x = 4597, y = 11299, w = 22, h = 40 }, i = 1 },
         count = 1,
+    },
+    pumps = {
+        { n = 2, r = { { x = 4481, y = 11273, w = 2, h = 1 }, { x = 4488, y = 11263, w = 1, h = 1 } }, b = { x = 4481, y = 11263, w = 8, h = 11 } },
+        { n = 1, r = { { x = 4618, y = 11331, w = 2, h = 1 } }, b = { x = 4618, y = 11331, w = 2, h = 1 } },
+        { n = 1, r = { { x = 4657, y = 11349, w = 1, h = 1 } }, b = { x = 4657, y = 11349, w = 1, h = 1 } },
+        count = 3,
     },
 })
 
@@ -6849,6 +7083,18 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 4, r = { { x = 5885, y = 15652, w = 4, h = 12 }, { x = 5892, y = 15667, w = 4, h = 15 }, { x = 5901, y = 15655, w = 4, h = 12 }, { x = 5908, y = 15670, w = 4, h = 12 } }, b = { x = 5885, y = 15652, w = 27, h = 30 }, i = 1 },
         count = 98,
     },
+    pumps = {
+        { n = 4, r = { { x = 4355, y = 15249, w = 1, h = 2 }, { x = 4355, y = 15257, w = 1, h = 2 }, { x = 4362, y = 15249, w = 1, h = 2 }, { x = 4362, y = 15257, w = 1, h = 2 } }, b = { x = 4355, y = 15249, w = 8, h = 10 } },
+        { n = 2, r = { { x = 4438, y = 16496, w = 2, h = 1 }, { x = 4447, y = 16496, w = 2, h = 1 } }, b = { x = 4438, y = 16496, w = 11, h = 1 } },
+        { n = 4, r = { { x = 4862, y = 17439, w = 2, h = 1 }, { x = 4862, y = 17447, w = 2, h = 1 }, { x = 4867, y = 17439, w = 2, h = 1 }, { x = 4867, y = 17447, w = 2, h = 1 } }, b = { x = 4862, y = 17439, w = 7, h = 9 } },
+        { n = 3, r = { { x = 4928, y = 15483, w = 1, h = 2 }, { x = 4928, y = 15487, w = 1, h = 2 }, { x = 4928, y = 15491, w = 1, h = 2 } }, b = { x = 4928, y = 15483, w = 1, h = 10 } },
+        { n = 2, r = { { x = 5053, y = 16030, w = 1, h = 2 }, { x = 5053, y = 16038, w = 1, h = 2 } }, b = { x = 5053, y = 16030, w = 1, h = 10 } },
+        { n = 8, r = { { x = 5207, y = 17443, w = 2, h = 1 }, { x = 5207, y = 17453, w = 2, h = 1 }, { x = 5211, y = 17443, w = 2, h = 1 }, { x = 5211, y = 17453, w = 2, h = 1 }, { x = 5219, y = 17443, w = 2, h = 1 }, { x = 5219, y = 17453, w = 2, h = 1 }, { x = 5223, y = 17443, w = 2, h = 1 }, { x = 5223, y = 17453, w = 2, h = 1 } }, b = { x = 5207, y = 17443, w = 18, h = 11 } },
+        { n = 4, r = { { x = 5226, y = 15548, w = 2, h = 1 }, { x = 5226, y = 15554, w = 2, h = 1 }, { x = 5231, y = 15548, w = 2, h = 1 }, { x = 5231, y = 15554, w = 2, h = 1 } }, b = { x = 5226, y = 15548, w = 7, h = 7 } },
+        { n = 3, r = { { x = 5654, y = 15907, w = 3, h = 1 }, { x = 5658, y = 15907, w = 2, h = 1 }, { x = 5661, y = 15907, w = 3, h = 1 } }, b = { x = 5654, y = 15907, w = 10, h = 1 } },
+        { n = 8, r = { { x = 6527, y = 15233, w = 2, h = 1 }, { x = 6527, y = 15243, w = 2, h = 1 }, { x = 6531, y = 15233, w = 2, h = 1 }, { x = 6531, y = 15243, w = 2, h = 1 }, { x = 6539, y = 15233, w = 2, h = 1 }, { x = 6539, y = 15243, w = 2, h = 1 }, { x = 6543, y = 15233, w = 2, h = 1 }, { x = 6543, y = 15243, w = 2, h = 1 } }, b = { x = 6527, y = 15233, w = 18, h = 11 } },
+        count = 9,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -6866,6 +7112,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8236, y = 9679, w = 12, h = 4 } }, b = { x = 8236, y = 9679, w = 12, h = 4 }, i = 1 },
         { rn = 2, r = { { x = 8266, y = 9717, w = 4, h = 9 }, { x = 8266, y = 9727, w = 4, h = 9 } }, b = { x = 8266, y = 9717, w = 4, h = 19 }, i = 1 },
         count = 3,
+    },
+    pumps = {
+        { n = 2, r = { { x = 8223, y = 9835, w = 2, h = 1 }, { x = 8233, y = 9835, w = 2, h = 1 } }, b = { x = 8223, y = 9835, w = 12, h = 1 } },
+        count = 1,
     },
 })
 
@@ -7006,6 +7256,14 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 965, y = 4071, w = 12, h = 4 } }, b = { x = 965, y = 4071, w = 12, h = 4 }, i = 1 },
         count = 35,
     },
+    pumps = {
+        { n = 1, r = { { x = 240, y = 4708, w = 2, h = 1 } }, b = { x = 240, y = 4708, w = 2, h = 1 } },
+        { n = 1, r = { { x = 240, y = 4735, w = 2, h = 1 } }, b = { x = 240, y = 4735, w = 2, h = 1 } },
+        { n = 2, r = { { x = 379, y = 4767, w = 2, h = 1 }, { x = 384, y = 4767, w = 2, h = 1 } }, b = { x = 379, y = 4767, w = 7, h = 1 } },
+        { n = 2, r = { { x = 735, y = 4518, w = 1, h = 2 }, { x = 735, y = 4523, w = 1, h = 2 } }, b = { x = 735, y = 4518, w = 1, h = 7 } },
+        { n = 1, r = { { x = 896, y = 4245, w = 1, h = 2 } }, b = { x = 896, y = 4245, w = 1, h = 2 } },
+        count = 5,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -7029,6 +7287,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "grocery", rn = 1, r = { { x = 11714, y = 8207, w = 4, h = 2 } }, b = { x = 11711, y = 8207, w = 13, h = 7 } },
         { cat = "tools", rn = 1, r = { { x = 11962, y = 8303, w = 3, h = 6 } }, b = { x = 11962, y = 8303, w = 6, h = 6 } },
         count = 2,
+    },
+    pumps = {
+        { n = 2, r = { { x = 11765, y = 8266, w = 1, h = 2 }, { x = 11765, y = 8273, w = 1, h = 2 } }, b = { x = 11765, y = 8266, w = 1, h = 9 } },
+        count = 1,
     },
 })
 
@@ -7061,6 +7323,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 3, r = { { x = 8353, y = 8522, w = 5, h = 24 }, { x = 8364, y = 8522, w = 5, h = 24 }, { x = 8367, y = 8547, w = 18, h = 5 } }, b = { x = 8353, y = 8522, w = 32, h = 30 }, i = 1 },
         { rn = 2, r = { { x = 8365, y = 8580, w = 12, h = 5 }, { x = 8378, y = 8575, w = 3, h = 5 } }, b = { x = 8365, y = 8575, w = 16, h = 10 }, i = 1 },
         count = 5,
+    },
+    pumps = {
+        { n = 2, r = { { x = 8365, y = 8573, w = 2, h = 1 }, { x = 8371, y = 8573, w = 2, h = 1 } }, b = { x = 8365, y = 8573, w = 8, h = 1 } },
+        count = 1,
     },
     aliases = {
         ["armyhanger"] = "armystorage",
@@ -7134,6 +7400,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 4092, y = 6793, w = 27, h = 4 }, { x = 4116, y = 6777, w = 5, h = 9 } }, b = { x = 4092, y = 6777, w = 29, h = 20 }, i = 1 },
         count = 6,
     },
+    pumps = {
+        { n = 6, r = { { x = 3952, y = 6750, w = 3, h = 1 }, { x = 3953, y = 6754, w = 3, h = 1 }, { x = 3953, y = 6758, w = 3, h = 1 }, { x = 3956, y = 6750, w = 3, h = 1 }, { x = 3957, y = 6754, w = 3, h = 1 }, { x = 3957, y = 6758, w = 3, h = 1 } }, b = { x = 3952, y = 6750, w = 8, h = 9 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -7170,6 +7440,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8259, y = 8532, w = 4, h = 21 } }, b = { x = 8259, y = 8532, w = 4, h = 21 }, i = 1 },
         { rn = 2, r = { { x = 8316, y = 8535, w = 4, h = 9 }, { x = 8316, y = 8547, w = 4, h = 6 } }, b = { x = 8316, y = 8535, w = 4, h = 18 }, i = 1 },
         count = 7,
+    },
+    pumps = {
+        { n = 2, r = { { x = 8308, y = 8575, w = 1, h = 2 }, { x = 8308, y = 8578, w = 1, h = 2 } }, b = { x = 8308, y = 8575, w = 1, h = 5 } },
+        count = 1,
     },
 })
 
@@ -7274,6 +7548,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 849, y = 3515, w = 18, h = 4 } }, b = { x = 849, y = 3515, w = 18, h = 4 }, i = 1 },
         { rn = 1, r = { { x = 886, y = 3101, w = 3, h = 8 } }, b = { x = 886, y = 3101, w = 3, h = 8 }, i = 1 },
         count = 15,
+    },
+    pumps = {
+        { n = 2, r = { { x = 357, y = 3545, w = 2, h = 1 }, { x = 365, y = 3545, w = 2, h = 1 } }, b = { x = 357, y = 3545, w = 10, h = 1 } },
+        { n = 4, r = { { x = 756, y = 3807, w = 1, h = 2 }, { x = 756, y = 3811, w = 1, h = 2 }, { x = 761, y = 3807, w = 1, h = 2 }, { x = 761, y = 3811, w = 1, h = 2 } }, b = { x = 756, y = 3807, w = 6, h = 6 } },
+        { n = 4, r = { { x = 1037, y = 3360, w = 1, h = 2 }, { x = 1037, y = 3364, w = 1, h = 2 }, { x = 1042, y = 3360, w = 1, h = 2 }, { x = 1042, y = 3364, w = 1, h = 2 } }, b = { x = 1037, y = 3360, w = 6, h = 6 } },
+        count = 3,
     },
 })
 
@@ -8056,6 +8336,18 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 14591, y = 10699, w = 4, h = 39 } }, b = { x = 14591, y = 10699, w = 4, h = 39 }, i = 1 },
         count = 227,
     },
+    pumps = {
+        { n = 8, r = { { x = 13089, y = 10418, w = 1, h = 2 }, { x = 13089, y = 10423, w = 1, h = 2 }, { x = 13089, y = 10435, w = 1, h = 2 }, { x = 13089, y = 10440, w = 1, h = 2 }, { x = 13096, y = 10418, w = 1, h = 2 }, { x = 13096, y = 10423, w = 1, h = 2 }, { x = 13096, y = 10435, w = 1, h = 2 }, { x = 13096, y = 10440, w = 1, h = 2 } }, b = { x = 13089, y = 10418, w = 8, h = 24 } },
+        { n = 4, r = { { x = 13308, y = 10183, w = 3, h = 1 }, { x = 13308, y = 10190, w = 3, h = 1 }, { x = 13315, y = 10183, w = 3, h = 1 }, { x = 13315, y = 10190, w = 3, h = 1 } }, b = { x = 13308, y = 10183, w = 10, h = 8 } },
+        { n = 4, r = { { x = 13366, y = 10371, w = 2, h = 1 }, { x = 13366, y = 10377, w = 2, h = 1 }, { x = 13371, y = 10371, w = 2, h = 1 }, { x = 13371, y = 10377, w = 2, h = 1 } }, b = { x = 13366, y = 10371, w = 7, h = 7 } },
+        { n = 6, r = { { x = 13373, y = 10623, w = 3, h = 1 }, { x = 13374, y = 10627, w = 3, h = 1 }, { x = 13374, y = 10631, w = 3, h = 1 }, { x = 13377, y = 10623, w = 3, h = 1 }, { x = 13378, y = 10627, w = 3, h = 1 }, { x = 13378, y = 10631, w = 3, h = 1 } }, b = { x = 13373, y = 10623, w = 8, h = 9 } },
+        { n = 6, r = { { x = 13452, y = 9673, w = 3, h = 1 }, { x = 13453, y = 9677, w = 3, h = 1 }, { x = 13453, y = 9681, w = 3, h = 1 }, { x = 13456, y = 9673, w = 3, h = 1 }, { x = 13457, y = 9677, w = 3, h = 1 }, { x = 13457, y = 9681, w = 3, h = 1 } }, b = { x = 13452, y = 9673, w = 8, h = 9 } },
+        { n = 3, r = { { x = 13625, y = 10071, w = 1, h = 2 }, { x = 13625, y = 10075, w = 1, h = 2 }, { x = 13625, y = 10079, w = 1, h = 2 } }, b = { x = 13625, y = 10071, w = 1, h = 10 } },
+        { n = 3, r = { { x = 13814, y = 11279, w = 1, h = 2 }, { x = 13814, y = 11283, w = 1, h = 2 }, { x = 13814, y = 11287, w = 1, h = 2 } }, b = { x = 13814, y = 11279, w = 1, h = 10 } },
+        { n = 6, r = { { x = 13926, y = 10319, w = 3, h = 1 }, { x = 13927, y = 10323, w = 3, h = 1 }, { x = 13927, y = 10327, w = 3, h = 1 }, { x = 13930, y = 10319, w = 3, h = 1 }, { x = 13931, y = 10323, w = 3, h = 1 }, { x = 13931, y = 10327, w = 3, h = 1 } }, b = { x = 13926, y = 10319, w = 8, h = 9 } },
+        { n = 6, r = { { x = 13928, y = 9983, w = 3, h = 1 }, { x = 13929, y = 9987, w = 3, h = 1 }, { x = 13929, y = 9991, w = 3, h = 1 }, { x = 13932, y = 9983, w = 3, h = 1 }, { x = 13933, y = 9987, w = 3, h = 1 }, { x = 13933, y = 9991, w = 3, h = 1 } }, b = { x = 13928, y = 9983, w = 8, h = 9 } },
+        count = 9,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -8155,6 +8447,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 10865, y = 10378, w = 3, h = 120 }, { x = 10873, y = 10371, w = 3, h = 125 } }, b = { x = 10865, y = 10371, w = 11, h = 127 }, i = 1 },
         count = 45,
     },
+    pumps = {
+        { n = 5, r = { { x = 10605, y = 10030, w = 2, h = 1 }, { x = 10605, y = 10038, w = 2, h = 1 }, { x = 10608, y = 10052, w = 2, h = 1 }, { x = 10608, y = 10057, w = 2, h = 1 }, { x = 10608, y = 10062, w = 2, h = 1 } }, b = { x = 10605, y = 10030, w = 5, h = 33 } },
+        { n = 4, r = { { x = 10607, y = 9497, w = 2, h = 1 }, { x = 10607, y = 9502, w = 2, h = 1 }, { x = 10607, y = 9507, w = 2, h = 1 }, { x = 10627, y = 9502, w = 1, h = 4 } }, b = { x = 10607, y = 9497, w = 21, h = 11 } },
+        { n = 4, r = { { x = 10607, y = 9754, w = 2, h = 1 }, { x = 10607, y = 9763, w = 2, h = 1 }, { x = 10614, y = 9754, w = 2, h = 1 }, { x = 10614, y = 9763, w = 2, h = 1 } }, b = { x = 10607, y = 9754, w = 9, h = 10 } },
+        count = 3,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -8209,6 +8507,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 10669, y = 10857, w = 16, h = 8 }, { x = 10670, y = 10845, w = 12, h = 9 } }, b = { x = 10669, y = 10845, w = 16, h = 20 }, i = 1 },
         { rn = 3, r = { { x = 10669, y = 10876, w = 16, h = 3 }, { x = 10669, y = 10884, w = 16, h = 3 }, { x = 10669, y = 10890, w = 16, h = 3 } }, b = { x = 10669, y = 10876, w = 16, h = 17 }, i = 1 },
         count = 16,
+    },
+    pumps = {
+        { n = 3, r = { { x = 10615, y = 10998, w = 2, h = 1 }, { x = 10615, y = 11005, w = 2, h = 1 }, { x = 10615, y = 11012, w = 2, h = 1 } }, b = { x = 10615, y = 10998, w = 2, h = 15 } },
+        { n = 4, r = { { x = 10663, y = 10979, w = 1, h = 2 }, { x = 10671, y = 10979, w = 1, h = 2 }, { x = 10678, y = 10979, w = 1, h = 2 }, { x = 10686, y = 10979, w = 1, h = 2 } }, b = { x = 10663, y = 10979, w = 24, h = 2 } },
+        count = 2,
     },
 })
 
@@ -8391,6 +8694,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 13065, y = 8791, w = 4, h = 51 } }, b = { x = 13065, y = 8791, w = 4, h = 51 }, i = 1 },
         count = 42,
     },
+    pumps = {
+        { n = 2, r = { { x = 12213, y = 8605, w = 1, h = 2 }, { x = 12230, y = 8592, w = 1, h = 2 } }, b = { x = 12213, y = 8592, w = 18, h = 15 } },
+        { n = 2, r = { { x = 12610, y = 8857, w = 2, h = 1 }, { x = 12615, y = 8857, w = 2, h = 1 } }, b = { x = 12610, y = 8857, w = 7, h = 1 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -8546,6 +8854,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 5, r = { { x = 11221, y = 14590, w = 4, h = 18 }, { x = 11227, y = 14590, w = 4, h = 18 }, { x = 11235, y = 14590, w = 4, h = 18 }, { x = 11241, y = 14590, w = 4, h = 18 }, { x = 11249, y = 14590, w = 4, h = 18 } }, b = { x = 11221, y = 14590, w = 32, h = 18 }, i = 1 },
         count = 12,
     },
+    pumps = {
+        { n = 6, r = { { x = 10878, y = 14186, w = 2, h = 1 }, { x = 10878, y = 14229, w = 2, h = 1 }, { x = 10885, y = 14186, w = 2, h = 1 }, { x = 10885, y = 14229, w = 2, h = 1 }, { x = 10887, y = 14203, w = 2, h = 1 }, { x = 10887, y = 14210, w = 2, h = 1 } }, b = { x = 10878, y = 14186, w = 11, h = 44 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -8650,6 +8962,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 7167, y = 9264, w = 30, h = 4 } }, b = { x = 7167, y = 9264, w = 30, h = 4 }, i = 1 },
         count = 39,
     },
+    pumps = {
+        { n = 4, r = { { x = 6646, y = 9510, w = 1, h = 2 }, { x = 6646, y = 9515, w = 1, h = 2 }, { x = 6654, y = 9510, w = 1, h = 2 }, { x = 6654, y = 9515, w = 1, h = 2 } }, b = { x = 6646, y = 9510, w = 9, h = 7 } },
+        { n = 2, r = { { x = 6860, y = 9199, w = 2, h = 1 }, { x = 6864, y = 9199, w = 2, h = 1 } }, b = { x = 6860, y = 9199, w = 6, h = 1 } },
+        { n = 4, r = { { x = 7048, y = 9455, w = 3, h = 1 }, { x = 7049, y = 9463, w = 3, h = 1 }, { x = 7052, y = 9455, w = 3, h = 1 }, { x = 7053, y = 9463, w = 3, h = 1 } }, b = { x = 7048, y = 9455, w = 8, h = 9 } },
+        count = 3,
+    },
     aliases = {
         ["Duanzao"] = "factory",
     },
@@ -8704,6 +9022,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 5669, y = 10121, w = 4, h = 3 }, { x = 5674, y = 10112, w = 4, h = 34 } }, b = { x = 5669, y = 10112, w = 9, h = 34 }, i = 1 },
         { rn = 1, r = { { x = 5688, y = 10112, w = 4, h = 30 } }, b = { x = 5688, y = 10112, w = 4, h = 30 }, i = 1 },
         count = 12,
+    },
+    pumps = {
+        { n = 2, r = { { x = 5268, y = 10399, w = 1, h = 2 }, { x = 5268, y = 10404, w = 1, h = 2 } }, b = { x = 5268, y = 10399, w = 1, h = 7 } },
+        { n = 1, r = { { x = 5419, y = 10262, w = 2, h = 1 } }, b = { x = 5419, y = 10262, w = 2, h = 1 } },
+        count = 2,
     },
 })
 
@@ -8761,6 +9084,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 7094, y = 11412, w = 5, h = 42 } }, b = { x = 7094, y = 11412, w = 5, h = 42 }, i = 1 },
         { rn = 1, r = { { x = 7143, y = 11337, w = 9, h = 5 } }, b = { x = 7143, y = 11337, w = 9, h = 5 }, i = 1 },
         count = 9,
+    },
+    pumps = {
+        { n = 4, r = { { x = 6797, y = 11176, w = 2, h = 1 }, { x = 6800, y = 11176, w = 2, h = 1 }, { x = 6806, y = 11176, w = 2, h = 1 }, { x = 6809, y = 11176, w = 2, h = 1 } }, b = { x = 6797, y = 11176, w = 14, h = 1 } },
+        count = 1,
     },
 })
 
@@ -8945,6 +9272,13 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8888, y = 7955, w = 4, h = 15 } }, b = { x = 8888, y = 7955, w = 4, h = 15 }, i = 1 },
         count = 51,
     },
+    pumps = {
+        { n = 2, r = { { x = 8145, y = 7827, w = 2, h = 1 }, { x = 8150, y = 7827, w = 2, h = 1 } }, b = { x = 8145, y = 7827, w = 7, h = 1 } },
+        { n = 2, r = { { x = 8251, y = 7512, w = 1, h = 2 }, { x = 8251, y = 7515, w = 1, h = 2 } }, b = { x = 8251, y = 7512, w = 1, h = 5 } },
+        { n = 4, r = { { x = 8585, y = 7812, w = 2, h = 1 }, { x = 8585, y = 7818, w = 2, h = 1 }, { x = 8589, y = 7812, w = 2, h = 1 }, { x = 8589, y = 7818, w = 2, h = 1 } }, b = { x = 8585, y = 7812, w = 6, h = 7 } },
+        { n = 4, r = { { x = 8732, y = 8202, w = 2, h = 1 }, { x = 8737, y = 8202, w = 2, h = 1 }, { x = 8750, y = 8214, w = 1, h = 2 }, { x = 8750, y = 8219, w = 1, h = 2 } }, b = { x = 8732, y = 8202, w = 19, h = 19 } },
+        count = 4,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -8954,6 +9288,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     },
     poi = {
         { cat = "military", rn = 2, r = { { x = 13104, y = 1182, w = 4, h = 5 }, { x = 13097, y = 1185, w = 2, h = 2 } }, b = { x = 12987, y = 1163, w = 192, h = 29 } },
+        count = 1,
+    },
+    pumps = {
+        { n = 4, r = { { x = 12995, y = 1168, w = 1, h = 4 }, { x = 12995, y = 1173, w = 1, h = 2 }, { x = 12995, y = 1181, w = 1, h = 2 }, { x = 12995, y = 1184, w = 1, h = 4 } }, b = { x = 12995, y = 1168, w = 1, h = 20 } },
         count = 1,
     },
 })
@@ -9093,6 +9431,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 10450, y = 10088, w = 15, h = 4 }, { x = 10453, y = 10096, w = 12, h = 4 } }, b = { x = 10450, y = 10088, w = 15, h = 12 }, i = 1 },
         { rn = 1, r = { { x = 10451, y = 9906, w = 21, h = 4 } }, b = { x = 10451, y = 9906, w = 21, h = 4 }, i = 1 },
         count = 39,
+    },
+    pumps = {
+        { n = 3, r = { { x = 9948, y = 10177, w = 1, h = 1 }, { x = 9952, y = 10177, w = 1, h = 1 }, { x = 9956, y = 10177, w = 1, h = 1 } }, b = { x = 9948, y = 10177, w = 9, h = 1 } },
+        { n = 3, r = { { x = 10034, y = 10433, w = 1, h = 1 }, { x = 10034, y = 10437, w = 1, h = 1 }, { x = 10034, y = 10441, w = 1, h = 1 } }, b = { x = 10034, y = 10433, w = 1, h = 9 } },
+        { n = 1, r = { { x = 10055, y = 10122, w = 2, h = 1 } }, b = { x = 10055, y = 10122, w = 2, h = 1 } },
+        count = 3,
     },
     aliases = {
         ["ConstructionSite"] = "construction",
@@ -9991,6 +10335,18 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 4, r = { { x = 5893, y = 15756, w = 4, h = 12 }, { x = 5900, y = 15771, w = 4, h = 15 }, { x = 5909, y = 15759, w = 4, h = 12 }, { x = 5916, y = 15774, w = 4, h = 12 } }, b = { x = 5893, y = 15756, w = 27, h = 30 }, i = 1 },
         count = 143,
     },
+    pumps = {
+        { n = 4, r = { { x = 4363, y = 15353, w = 1, h = 2 }, { x = 4363, y = 15361, w = 1, h = 2 }, { x = 4370, y = 15353, w = 1, h = 2 }, { x = 4370, y = 15361, w = 1, h = 2 } }, b = { x = 4363, y = 15353, w = 8, h = 10 } },
+        { n = 2, r = { { x = 4446, y = 16600, w = 2, h = 1 }, { x = 4455, y = 16600, w = 2, h = 1 } }, b = { x = 4446, y = 16600, w = 11, h = 1 } },
+        { n = 4, r = { { x = 4870, y = 17543, w = 2, h = 1 }, { x = 4870, y = 17551, w = 2, h = 1 }, { x = 4875, y = 17543, w = 2, h = 1 }, { x = 4875, y = 17551, w = 2, h = 1 } }, b = { x = 4870, y = 17543, w = 7, h = 9 } },
+        { n = 3, r = { { x = 4934, y = 15587, w = 1, h = 2 }, { x = 4934, y = 15591, w = 1, h = 2 }, { x = 4934, y = 15595, w = 1, h = 2 } }, b = { x = 4934, y = 15587, w = 1, h = 10 } },
+        { n = 2, r = { { x = 5061, y = 16134, w = 1, h = 2 }, { x = 5061, y = 16142, w = 1, h = 2 } }, b = { x = 5061, y = 16134, w = 1, h = 10 } },
+        { n = 8, r = { { x = 5215, y = 17547, w = 2, h = 1 }, { x = 5215, y = 17557, w = 2, h = 1 }, { x = 5219, y = 17547, w = 2, h = 1 }, { x = 5219, y = 17557, w = 2, h = 1 }, { x = 5227, y = 17547, w = 2, h = 1 }, { x = 5227, y = 17557, w = 2, h = 1 }, { x = 5231, y = 17547, w = 2, h = 1 }, { x = 5231, y = 17557, w = 2, h = 1 } }, b = { x = 5215, y = 17547, w = 18, h = 11 } },
+        { n = 4, r = { { x = 5234, y = 15652, w = 2, h = 1 }, { x = 5234, y = 15658, w = 2, h = 1 }, { x = 5239, y = 15652, w = 2, h = 1 }, { x = 5239, y = 15658, w = 2, h = 1 } }, b = { x = 5234, y = 15652, w = 7, h = 7 } },
+        { n = 3, r = { { x = 5662, y = 16011, w = 3, h = 1 }, { x = 5666, y = 16011, w = 2, h = 1 }, { x = 5669, y = 16011, w = 3, h = 1 } }, b = { x = 5662, y = 16011, w = 10, h = 1 } },
+        { n = 8, r = { { x = 6535, y = 15337, w = 2, h = 1 }, { x = 6535, y = 15347, w = 2, h = 1 }, { x = 6539, y = 15337, w = 2, h = 1 }, { x = 6539, y = 15347, w = 2, h = 1 }, { x = 6547, y = 15337, w = 2, h = 1 }, { x = 6547, y = 15347, w = 2, h = 1 }, { x = 6551, y = 15337, w = 2, h = 1 }, { x = 6551, y = 15347, w = 2, h = 1 } }, b = { x = 6535, y = 15337, w = 18, h = 11 } },
+        count = 9,
+    },
     aliases = {
         ["armyhanger"] = "armystorage",
     },
@@ -10046,6 +10402,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 3, r = { { x = 5872, y = 12401, w = 4, h = 9 }, { x = 5878, y = 12415, w = 4, h = 3 }, { x = 5884, y = 12415, w = 4, h = 3 } }, b = { x = 5872, y = 12401, w = 16, h = 17 }, i = 1 },
         count = 16,
     },
+    pumps = {
+        { n = 1, r = { { x = 5735, y = 12482, w = 1, h = 2 } }, b = { x = 5735, y = 12482, w = 1, h = 2 } },
+        { n = 2, r = { { x = 5763, y = 12526, w = 1, h = 2 }, { x = 5763, y = 12533, w = 1, h = 2 } }, b = { x = 5763, y = 12526, w = 1, h = 9 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -10089,6 +10450,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 9162, y = 12813, w = 5, h = 12 } }, b = { x = 9162, y = 12813, w = 5, h = 12 }, i = 1 },
         count = 8,
     },
+    pumps = {
+        { n = 4, r = { { x = 9194, y = 12820, w = 1, h = 2 }, { x = 9194, y = 12824, w = 1, h = 2 }, { x = 9203, y = 12820, w = 1, h = 2 }, { x = 9203, y = 12824, w = 1, h = 2 } }, b = { x = 9194, y = 12820, w = 10, h = 6 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -10101,6 +10466,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "military", rn = 1, r = { { x = 6030, y = 11857, w = 15, h = 7 } }, b = { x = 6030, y = 11857, w = 15, h = 7 } },
         { cat = "military", rn = 1, r = { { x = 6030, y = 11870, w = 15, h = 7 } }, b = { x = 6030, y = 11870, w = 15, h = 7 } },
         count = 3,
+    },
+    pumps = {
+        { n = 1, r = { { x = 6067, y = 11820, w = 2, h = 1 } }, b = { x = 6067, y = 11820, w = 2, h = 1 } },
+        count = 1,
     },
     aliases = {
         ["armyhanger"] = "armystorage",
@@ -10204,6 +10573,13 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "military", rn = 1, r = { { x = 4743, y = 8596, w = 3, h = 6 } }, b = { x = 4743, y = 8596, w = 3, h = 6 } },
         count = 13,
     },
+    pumps = {
+        { n = 3, r = { { x = 4657, y = 8480, w = 2, h = 1 }, { x = 4657, y = 8486, w = 1, h = 1 }, { x = 4663, y = 8494, w = 1, h = 1 } }, b = { x = 4657, y = 8480, w = 7, h = 15 } },
+        { n = 3, r = { { x = 4664, y = 8609, w = 1, h = 1 }, { x = 4668, y = 8613, w = 1, h = 1 }, { x = 4687, y = 8611, w = 1, h = 1 } }, b = { x = 4664, y = 8609, w = 24, h = 5 } },
+        { n = 4, r = { { x = 4713, y = 8494, w = 1, h = 1 }, { x = 4714, y = 8508, w = 1, h = 1 }, { x = 4732, y = 8505, w = 1, h = 1 }, { x = 4733, y = 8506, w = 1, h = 1 } }, b = { x = 4713, y = 8494, w = 21, h = 15 } },
+        { n = 8, r = { { x = 4731, y = 8609, w = 1, h = 1 }, { x = 4732, y = 8613, w = 1, h = 1 }, { x = 4733, y = 8611, w = 1, h = 1 }, { x = 4734, y = 8610, w = 1, h = 1 }, { x = 4736, y = 8611, w = 1, h = 1 }, { x = 4741, y = 8573, w = 1, h = 1 }, { x = 4741, y = 8594, w = 1, h = 1 }, { x = 4742, y = 8595, w = 1, h = 1 } }, b = { x = 4731, y = 8573, w = 12, h = 41 } },
+        count = 4,
+    },
     aliases = {
         ["armystoragebunkerspecial"] = "armystorage",
         ["laboratorybunker"] = "medicalstorage",
@@ -10261,6 +10637,18 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     parking = {
         { rn = 4, r = { { x = 13827, y = 1915, w = 5, h = 99 }, { x = 13838, y = 1918, w = 10, h = 93 }, { x = 13843, y = 1884, w = 5, h = 27 }, { x = 13854, y = 1891, w = 5, h = 120 } }, b = { x = 13827, y = 1884, w = 32, h = 130 }, i = 1 },
         count = 1,
+    },
+    pumps = {
+        { n = 2, r = { { x = 14843, y = 2195, w = 2, h = 1 }, { x = 14843, y = 2201, w = 2, h = 1 } }, b = { x = 14843, y = 2195, w = 2, h = 7 } },
+        { n = 1, r = { { x = 14864, y = 1896, w = 1, h = 1 } }, b = { x = 14864, y = 1896, w = 1, h = 1 } },
+        { n = 5, r = { { x = 14865, y = 2113, w = 1, h = 1 }, { x = 14872, y = 2107, w = 1, h = 1 }, { x = 14872, y = 2109, w = 1, h = 1 }, { x = 14872, y = 2112, w = 1, h = 1 }, { x = 14873, y = 2110, w = 1, h = 1 } }, b = { x = 14865, y = 2107, w = 9, h = 7 } },
+        { n = 10, r = { { x = 14875, y = 1919, w = 1, h = 2 }, { x = 14892, y = 1919, w = 1, h = 2 }, { x = 14897, y = 1925, w = 1, h = 1 }, { x = 14897, y = 1936, w = 1, h = 1 }, { x = 14898, y = 1927, w = 1, h = 2 }, { x = 14899, y = 1915, w = 1, h = 1 }, { x = 14901, y = 1939, w = 1, h = 1 }, { x = 14906, y = 1923, w = 1, h = 1 }, { x = 14912, y = 1942, w = 1, h = 1 }, { x = 14918, y = 1942, w = 1, h = 1 } }, b = { x = 14875, y = 1915, w = 44, h = 28 } },
+        { n = 2, r = { { x = 14879, y = 2294, w = 1, h = 1 }, { x = 14880, y = 2289, w = 1, h = 1 } }, b = { x = 14879, y = 2289, w = 2, h = 6 } },
+        { n = 11, r = { { x = 15068, y = 2155, w = 1, h = 1 }, { x = 15069, y = 2147, w = 1, h = 1 }, { x = 15080, y = 2165, w = 1, h = 1 }, { x = 15085, y = 2154, w = 1, h = 1 }, { x = 15098, y = 2124, w = 1, h = 1 }, { x = 15099, y = 2116, w = 2, h = 1 }, { x = 15100, y = 2145, w = 1, h = 1 }, { x = 15101, y = 2119, w = 1, h = 1 }, { x = 15102, y = 2121, w = 1, h = 1 }, { x = 15102, y = 2154, w = 2, h = 1 }, { x = 15104, y = 2155, w = 1, h = 1 } }, b = { x = 15068, y = 2116, w = 37, h = 50 } },
+        { n = 2, r = { { x = 15109, y = 2260, w = 2, h = 2 }, { x = 15117, y = 2254, w = 1, h = 1 } }, b = { x = 15109, y = 2254, w = 9, h = 8 } },
+        { n = 1, r = { { x = 15151, y = 2235, w = 1, h = 1 } }, b = { x = 15151, y = 2235, w = 1, h = 1 } },
+        { n = 2, r = { { x = 15152, y = 2332, w = 1, h = 1 }, { x = 15152, y = 2338, w = 1, h = 1 } }, b = { x = 15152, y = 2332, w = 1, h = 7 } },
+        count = 9,
     },
     aliases = {
         ["armystoragebunker"] = "armystorage",
@@ -10385,6 +10773,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "retail", rn = 1, r = { { x = 4016, y = 6757, w = 3, h = 5 } }, b = { x = 4016, y = 6757, w = 3, h = 5 } },
         count = 18,
     },
+    pumps = {
+        { n = 1, r = { { x = 4058, y = 6754, w = 2, h = 1 } }, b = { x = 4058, y = 6754, w = 2, h = 1 } },
+        count = 1,
+    },
     aliases = {
         ["kitchenbunker"] = "restaurant",
     },
@@ -10500,6 +10892,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 14011, y = 5870, w = 10, h = 60 }, { x = 14029, y = 5871, w = 10, h = 60 } }, b = { x = 14011, y = 5870, w = 28, h = 61 }, i = 1 },
         count = 27,
     },
+    pumps = {
+        { n = 4, r = { { x = 13730, y = 5664, w = 1, h = 2 }, { x = 13730, y = 5668, w = 1, h = 2 }, { x = 13744, y = 5664, w = 1, h = 2 }, { x = 13744, y = 5668, w = 1, h = 2 } }, b = { x = 13730, y = 5664, w = 15, h = 6 } },
+        count = 1,
+    },
     aliases = {
         ["laboratorybunker"] = "medicalstorage",
     },
@@ -10514,6 +10910,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "food", rn = 7, r = { { x = 12727, y = 6453, w = 12, h = 5 }, { x = 12727, y = 6451, w = 14, h = 2 }, { x = 12730, y = 6447, w = 11, h = 2 }, { x = 12731, y = 6449, w = 10, h = 2 }, { x = 12734, y = 6445, w = 7, h = 2 }, { x = 12727, y = 6458, w = 4, h = 1 }, { x = 12735, y = 6458, w = 4, h = 1 } }, b = { x = 12727, y = 6445, w = 14, h = 14 } },
         { cat = "gas", rn = 1, r = { { x = 12687, y = 6515, w = 7, h = 12 } }, b = { x = 12687, y = 6511, w = 7, h = 16 } },
         count = 2,
+    },
+    pumps = {
+        { n = 4, r = { { x = 12660, y = 6513, w = 1, h = 2 }, { x = 12660, y = 6520, w = 1, h = 2 }, { x = 12672, y = 6513, w = 1, h = 2 }, { x = 12672, y = 6520, w = 1, h = 2 } }, b = { x = 12660, y = 6513, w = 13, h = 9 } },
+        count = 1,
     },
 })
 
@@ -10568,6 +10968,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 12839, y = 11297, w = 4, h = 48 }, { x = 12848, y = 11297, w = 4, h = 54 } }, b = { x = 12839, y = 11297, w = 13, h = 54 }, i = 1 },
         { rn = 1, r = { { x = 12853, y = 11185, w = 9, h = 4 } }, b = { x = 12853, y = 11185, w = 9, h = 4 }, i = 1 },
         count = 7,
+    },
+    pumps = {
+        { n = 2, r = { { x = 12607, y = 11183, w = 2, h = 1 }, { x = 12613, y = 11183, w = 2, h = 1 } }, b = { x = 12607, y = 11183, w = 8, h = 1 } },
+        count = 1,
     },
 })
 
@@ -10740,6 +11144,16 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 12566, y = 10606, w = 4, h = 30 }, { x = 12574, y = 10606, w = 4, h = 30 } }, b = { x = 12566, y = 10606, w = 12, h = 30 }, i = 1 },
         count = 23,
     },
+    pumps = {
+        { n = 6, r = { { x = 11710, y = 11181, w = 2, h = 1 }, { x = 11711, y = 11185, w = 2, h = 1 }, { x = 11711, y = 11189, w = 2, h = 1 }, { x = 11714, y = 11181, w = 2, h = 1 }, { x = 11715, y = 11185, w = 2, h = 1 }, { x = 11715, y = 11189, w = 2, h = 1 } }, b = { x = 11710, y = 11181, w = 7, h = 9 } },
+        { n = 6, r = { { x = 11744, y = 10639, w = 2, h = 1 }, { x = 11745, y = 10643, w = 2, h = 1 }, { x = 11745, y = 10647, w = 2, h = 1 }, { x = 11748, y = 10639, w = 2, h = 1 }, { x = 11749, y = 10643, w = 2, h = 1 }, { x = 11749, y = 10647, w = 2, h = 1 } }, b = { x = 11744, y = 10639, w = 7, h = 9 } },
+        { n = 1, r = { { x = 11904, y = 10843, w = 1, h = 2 } }, b = { x = 11904, y = 10843, w = 1, h = 2 } },
+        { n = 2, r = { { x = 12092, y = 10666, w = 1, h = 2 }, { x = 12092, y = 10670, w = 1, h = 2 } }, b = { x = 12092, y = 10666, w = 1, h = 6 } },
+        { n = 1, r = { { x = 12255, y = 10776, w = 2, h = 1 } }, b = { x = 12255, y = 10776, w = 2, h = 1 } },
+        { n = 2, r = { { x = 12328, y = 10567, w = 1, h = 2 }, { x = 12328, y = 10573, w = 1, h = 2 } }, b = { x = 12328, y = 10567, w = 1, h = 8 } },
+        { n = 4, r = { { x = 12425, y = 10728, w = 1, h = 2 }, { x = 12425, y = 10732, w = 1, h = 2 }, { x = 12433, y = 10728, w = 1, h = 2 }, { x = 12433, y = 10732, w = 1, h = 2 } }, b = { x = 12425, y = 10728, w = 9, h = 6 } },
+        count = 7,
+    },
     aliases = {
         ["M16gun"] = "armystorage",
         ["Militarydormitory"] = "armystorage",
@@ -10909,6 +11323,13 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 10118, y = 11275, w = 4, h = 15 } }, b = { x = 10118, y = 11275, w = 4, h = 15 }, i = 1 },
         { rn = 1, r = { { x = 10138, y = 11346, w = 4, h = 48 } }, b = { x = 10138, y = 11346, w = 4, h = 48 }, i = 1 },
         count = 22,
+    },
+    pumps = {
+        { n = 1, r = { { x = 9628, y = 11482, w = 1, h = 2 } }, b = { x = 9628, y = 11482, w = 1, h = 2 } },
+        { n = 1, r = { { x = 9859, y = 11218, w = 1, h = 2 } }, b = { x = 9859, y = 11218, w = 1, h = 2 } },
+        { n = 1, r = { { x = 10015, y = 11943, w = 2, h = 1 } }, b = { x = 10015, y = 11943, w = 2, h = 1 } },
+        { n = 4, r = { { x = 10065, y = 11176, w = 1, h = 2 }, { x = 10065, y = 11181, w = 1, h = 2 }, { x = 10074, y = 11176, w = 1, h = 2 }, { x = 10074, y = 11181, w = 1, h = 2 } }, b = { x = 10065, y = 11176, w = 10, h = 7 } },
+        count = 4,
     },
     aliases = {
         ["SSLDupin"] = "medicalstorage",
@@ -11114,6 +11535,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 10399, y = 6903, w = 6, h = 18 } }, b = { x = 10399, y = 6903, w = 6, h = 18 }, i = 1 },
         { rn = 2, r = { { x = 10406, y = 6634, w = 18, h = 5 }, { x = 10427, y = 6634, w = 21, h = 5 } }, b = { x = 10406, y = 6634, w = 42, h = 5 }, i = 1 },
         count = 60,
+    },
+    pumps = {
+        { n = 2, r = { { x = 9660, y = 6991, w = 1, h = 2 }, { x = 9660, y = 6995, w = 1, h = 2 } }, b = { x = 9660, y = 6991, w = 1, h = 6 } },
+        { n = 2, r = { { x = 9689, y = 6888, w = 2, h = 1 }, { x = 9693, y = 6888, w = 2, h = 1 } }, b = { x = 9689, y = 6888, w = 6, h = 1 } },
+        { n = 2, r = { { x = 10380, y = 6914, w = 2, h = 1 }, { x = 10385, y = 6914, w = 2, h = 1 } }, b = { x = 10380, y = 6914, w = 7, h = 1 } },
+        count = 3,
     },
 })
 
@@ -11599,6 +12026,15 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 7771, y = 7154, w = 3, h = 4 }, { x = 7776, y = 7148, w = 4, h = 12 } }, b = { x = 7771, y = 7148, w = 9, h = 12 }, i = 1 },
         count = 151,
     },
+    pumps = {
+        { n = 2, r = { { x = 6855, y = 7237, w = 2, h = 1 }, { x = 6858, y = 7237, w = 2, h = 1 } }, b = { x = 6855, y = 7237, w = 5, h = 1 } },
+        { n = 8, r = { { x = 7219, y = 7437, w = 2, h = 1 }, { x = 7222, y = 7478, w = 2, h = 1 }, { x = 7224, y = 7437, w = 2, h = 1 }, { x = 7227, y = 7478, w = 2, h = 1 }, { x = 7229, y = 7437, w = 2, h = 1 }, { x = 7232, y = 7478, w = 2, h = 1 }, { x = 7247, y = 7453, w = 1, h = 2 }, { x = 7247, y = 7462, w = 1, h = 2 } }, b = { x = 7219, y = 7437, w = 29, h = 42 } },
+        { n = 2, r = { { x = 7515, y = 7762, w = 1, h = 2 }, { x = 7515, y = 7767, w = 1, h = 2 } }, b = { x = 7515, y = 7762, w = 1, h = 7 } },
+        { n = 4, r = { { x = 7580, y = 7131, w = 1, h = 2 }, { x = 7580, y = 7136, w = 1, h = 2 }, { x = 7594, y = 7131, w = 1, h = 2 }, { x = 7594, y = 7136, w = 1, h = 2 } }, b = { x = 7580, y = 7131, w = 15, h = 7 } },
+        { n = 1, r = { { x = 7664, y = 7100, w = 1, h = 2 } }, b = { x = 7664, y = 7100, w = 1, h = 2 } },
+        { n = 1, r = { { x = 7686, y = 7619, w = 2, h = 1 } }, b = { x = 7686, y = 7619, w = 2, h = 1 } },
+        count = 6,
+    },
     aliases = {
         ["bssolocker"] = "policestorage",
         ["bssosheriff"] = "policestorage",
@@ -11702,6 +12138,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 19, r = { { x = 8878, y = 11740, w = 4, h = 3 }, { x = 8878, y = 11744, w = 4, h = 3 }, { x = 8878, y = 11748, w = 4, h = 3 }, { x = 8878, y = 11752, w = 4, h = 3 }, { x = 8879, y = 11763, w = 4, h = 3 }, { x = 8879, y = 11767, w = 4, h = 3 }, { x = 8879, y = 11771, w = 4, h = 3 }, { x = 8884, y = 11744, w = 4, h = 3 }, { x = 8884, y = 11761, w = 4, h = 3 }, { x = 8885, y = 11768, w = 3, h = 4 }, { x = 8885, y = 11774, w = 3, h = 4 }, { x = 8886, y = 11765, w = 4, h = 3 }, { x = 8888, y = 11749, w = 4, h = 3 }, { x = 8889, y = 11739, w = 4, h = 3 }, { x = 8889, y = 11761, w = 4, h = 3 }, { x = 8889, y = 11771, w = 4, h = 3 }, { x = 8889, y = 11775, w = 4, h = 3 }, { x = 8890, y = 11744, w = 3, h = 4 }, { x = 8891, y = 11766, w = 3, h = 4 } }, b = { x = 8878, y = 11739, w = 16, h = 39 }, i = 1 },
         { rn = 9, r = { { x = 8922, y = 11965, w = 4, h = 3 }, { x = 8922, y = 11969, w = 4, h = 3 }, { x = 8922, y = 11973, w = 4, h = 3 }, { x = 8922, y = 11977, w = 4, h = 3 }, { x = 8931, y = 11975, w = 3, h = 4 }, { x = 8935, y = 11975, w = 3, h = 4 }, { x = 8939, y = 11975, w = 3, h = 4 }, { x = 8943, y = 11975, w = 3, h = 4 }, { x = 8947, y = 11975, w = 3, h = 4 } }, b = { x = 8922, y = 11965, w = 28, h = 15 }, i = 1 },
         count = 10,
+    },
+    pumps = {
+        { n = 1, r = { { x = 8465, y = 11957, w = 1, h = 2 } }, b = { x = 8465, y = 11957, w = 1, h = 2 } },
+        { n = 4, r = { { x = 8534, y = 11907, w = 1, h = 2 }, { x = 8534, y = 11911, w = 1, h = 2 }, { x = 8546, y = 11907, w = 1, h = 2 }, { x = 8546, y = 11911, w = 1, h = 2 } }, b = { x = 8534, y = 11907, w = 13, h = 6 } },
+        { n = 6, r = { { x = 8849, y = 11958, w = 3, h = 1 }, { x = 8850, y = 11962, w = 3, h = 1 }, { x = 8850, y = 11966, w = 3, h = 1 }, { x = 8853, y = 11958, w = 3, h = 1 }, { x = 8854, y = 11962, w = 3, h = 1 }, { x = 8854, y = 11966, w = 3, h = 1 } }, b = { x = 8849, y = 11958, w = 8, h = 9 } },
+        count = 3,
     },
     aliases = {
         ["solarroom"] = "electronicsstore",
@@ -12155,6 +12597,34 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 7764, y = 7713, w = 24, h = 4 } }, b = { x = 7764, y = 7713, w = 24, h = 4 }, i = 1 },
         count = 73,
     },
+    pumps = {
+        { n = 1, r = { { x = 6638, y = 7425, w = 1, h = 1 } }, b = { x = 6638, y = 7425, w = 1, h = 1 } },
+        { n = 2, r = { { x = 6665, y = 6936, w = 1, h = 1 }, { x = 6675, y = 6931, w = 1, h = 1 } }, b = { x = 6665, y = 6931, w = 11, h = 6 } },
+        { n = 3, r = { { x = 6670, y = 7033, w = 1, h = 1 }, { x = 6675, y = 7033, w = 1, h = 1 }, { x = 6678, y = 7036, w = 2, h = 1 } }, b = { x = 6670, y = 7033, w = 10, h = 4 } },
+        { n = 6, r = { { x = 6681, y = 6842, w = 1, h = 2 }, { x = 6681, y = 6847, w = 1, h = 2 }, { x = 6687, y = 6826, w = 2, h = 1 }, { x = 6687, y = 6830, w = 2, h = 1 }, { x = 6687, y = 6842, w = 1, h = 2 }, { x = 6687, y = 6847, w = 1, h = 2 } }, b = { x = 6681, y = 6826, w = 8, h = 23 } },
+        { n = 2, r = { { x = 6692, y = 7470, w = 2, h = 1 }, { x = 6698, y = 7470, w = 2, h = 1 } }, b = { x = 6692, y = 7470, w = 8, h = 1 } },
+        { n = 1, r = { { x = 6710, y = 7507, w = 1, h = 1 } }, b = { x = 6710, y = 7507, w = 1, h = 1 } },
+        { n = 1, r = { { x = 6793, y = 7674, w = 1, h = 2 } }, b = { x = 6793, y = 7674, w = 1, h = 2 } },
+        { n = 1, r = { { x = 6890, y = 7513, w = 1, h = 1 } }, b = { x = 6890, y = 7513, w = 1, h = 1 } },
+        { n = 1, r = { { x = 6909, y = 7661, w = 2, h = 1 } }, b = { x = 6909, y = 7661, w = 2, h = 1 } },
+        { n = 1, r = { { x = 6973, y = 7707, w = 1, h = 2 } }, b = { x = 6973, y = 7707, w = 1, h = 2 } },
+        { n = 2, r = { { x = 7051, y = 7143, w = 1, h = 1 }, { x = 7056, y = 7143, w = 1, h = 1 } }, b = { x = 7051, y = 7143, w = 6, h = 1 } },
+        { n = 8, r = { { x = 7131, y = 7726, w = 1, h = 1 }, { x = 7131, y = 7728, w = 1, h = 1 }, { x = 7131, y = 7730, w = 1, h = 1 }, { x = 7141, y = 7756, w = 1, h = 1 }, { x = 7142, y = 7739, w = 1, h = 1 }, { x = 7161, y = 7739, w = 1, h = 1 }, { x = 7161, y = 7755, w = 1, h = 1 }, { x = 7162, y = 7740, w = 1, h = 1 } }, b = { x = 7131, y = 7726, w = 32, h = 31 } },
+        { n = 1, r = { { x = 7144, y = 6790, w = 1, h = 1 } }, b = { x = 7144, y = 6790, w = 1, h = 1 } },
+        { n = 1, r = { { x = 7219, y = 7629, w = 1, h = 1 } }, b = { x = 7219, y = 7629, w = 1, h = 1 } },
+        { n = 1, r = { { x = 7340, y = 7634, w = 1, h = 1 } }, b = { x = 7340, y = 7634, w = 1, h = 1 } },
+        { n = 1, r = { { x = 7375, y = 7675, w = 1, h = 1 } }, b = { x = 7375, y = 7675, w = 1, h = 1 } },
+        { n = 3, r = { { x = 7397, y = 6905, w = 1, h = 1 }, { x = 7407, y = 6923, w = 2, h = 1 }, { x = 7407, y = 6937, w = 1, h = 1 } }, b = { x = 7397, y = 6905, w = 12, h = 33 } },
+        { n = 3, r = { { x = 7469, y = 7011, w = 1, h = 1 }, { x = 7472, y = 7007, w = 1, h = 1 }, { x = 7472, y = 7011, w = 1, h = 1 } }, b = { x = 7469, y = 7007, w = 4, h = 5 } },
+        { n = 2, r = { { x = 7478, y = 6970, w = 1, h = 1 }, { x = 7484, y = 6972, w = 1, h = 1 } }, b = { x = 7478, y = 6970, w = 7, h = 3 } },
+        { n = 3, r = { { x = 7498, y = 7707, w = 1, h = 1 }, { x = 7505, y = 7708, w = 1, h = 1 }, { x = 7507, y = 7708, w = 1, h = 1 } }, b = { x = 7498, y = 7707, w = 10, h = 2 } },
+        { n = 1, r = { { x = 7591, y = 7129, w = 1, h = 1 } }, b = { x = 7591, y = 7129, w = 1, h = 1 } },
+        { n = 1, r = { { x = 7614, y = 7696, w = 1, h = 2 } }, b = { x = 7614, y = 7696, w = 1, h = 2 } },
+        { n = 6, r = { { x = 7637, y = 7331, w = 1, h = 1 }, { x = 7637, y = 7333, w = 1, h = 1 }, { x = 7637, y = 7335, w = 1, h = 1 }, { x = 7647, y = 7361, w = 1, h = 1 }, { x = 7648, y = 7344, w = 1, h = 1 }, { x = 7665, y = 7349, w = 1, h = 1 } }, b = { x = 7637, y = 7331, w = 29, h = 31 } },
+        { n = 2, r = { { x = 7671, y = 7315, w = 1, h = 2 }, { x = 7671, y = 7319, w = 1, h = 2 } }, b = { x = 7671, y = 7315, w = 1, h = 6 } },
+        { n = 1, r = { { x = 7779, y = 7154, w = 1, h = 1 } }, b = { x = 7779, y = 7154, w = 1, h = 1 } },
+        count = 25,
+    },
     aliases = {
         ["FireClothes"] = "firestorage",
     },
@@ -12218,6 +12688,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 12535, y = 9206, w = 15, h = 4 } }, b = { x = 12535, y = 9206, w = 15, h = 4 }, i = 1 },
         count = 4,
     },
+    pumps = {
+        { n = 2, r = { { x = 12576, y = 9150, w = 1, h = 2 }, { x = 12576, y = 9154, w = 1, h = 2 } }, b = { x = 12576, y = 9150, w = 1, h = 6 } },
+        count = 1,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -12266,6 +12740,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 6279, y = 10576, w = 4, h = 21 } }, b = { x = 6279, y = 10576, w = 4, h = 21 }, i = 1 },
         { rn = 2, r = { { x = 6279, y = 10617, w = 4, h = 12 }, { x = 6279, y = 10617, w = 4, h = 12 } }, b = { x = 6279, y = 10617, w = 4, h = 12 }, i = 1 },
         count = 13,
+    },
+    pumps = {
+        { n = 1, r = { { x = 6041, y = 10616, w = 2, h = 1 } }, b = { x = 6041, y = 10616, w = 2, h = 1 } },
+        count = 1,
     },
 })
 
@@ -12359,6 +12837,14 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 14508, y = 5796, w = 11, h = 11 } }, b = { x = 14508, y = 5796, w = 11, h = 11 }, i = 1 },
         { rn = 2, r = { { x = 14546, y = 5812, w = 6, h = 14 }, { x = 14546, y = 5833, w = 6, h = 167 } }, b = { x = 14546, y = 5812, w = 6, h = 188 }, i = 1 },
         count = 2,
+    },
+    pumps = {
+        { n = 1, r = { { x = 14413, y = 5796, w = 2, h = 1 } }, b = { x = 14413, y = 5796, w = 2, h = 1 } },
+        { n = 2, r = { { x = 14463, y = 5975, w = 2, h = 1 }, { x = 14467, y = 5975, w = 2, h = 1 } }, b = { x = 14463, y = 5975, w = 6, h = 1 } },
+        { n = 2, r = { { x = 14500, y = 5823, w = 2, h = 1 }, { x = 14503, y = 5823, w = 2, h = 1 } }, b = { x = 14500, y = 5823, w = 5, h = 1 } },
+        { n = 2, r = { { x = 14507, y = 5793, w = 2, h = 1 }, { x = 14510, y = 5793, w = 2, h = 1 } }, b = { x = 14507, y = 5793, w = 5, h = 1 } },
+        { n = 2, r = { { x = 14691, y = 5733, w = 1, h = 2 }, { x = 14691, y = 5737, w = 1, h = 2 } }, b = { x = 14691, y = 5733, w = 1, h = 6 } },
+        count = 5,
     },
 })
 
@@ -12513,6 +12999,12 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 12647, y = 6981, w = 4, h = 21 } }, b = { x = 12647, y = 6981, w = 4, h = 21 }, i = 1 },
         count = 80,
     },
+    pumps = {
+        { n = 4, r = { { x = 12084, y = 7144, w = 2, h = 1 }, { x = 12084, y = 7151, w = 2, h = 1 }, { x = 12089, y = 7144, w = 2, h = 1 }, { x = 12089, y = 7151, w = 2, h = 1 } }, b = { x = 12084, y = 7144, w = 7, h = 8 } },
+        { n = 4, r = { { x = 12451, y = 6984, w = 1, h = 2 }, { x = 12451, y = 6989, w = 1, h = 2 }, { x = 12461, y = 6984, w = 1, h = 2 }, { x = 12461, y = 6989, w = 1, h = 2 } }, b = { x = 12451, y = 6984, w = 11, h = 7 } },
+        { n = 1, r = { { x = 12703, y = 6949, w = 2, h = 1 } }, b = { x = 12703, y = 6949, w = 2, h = 1 } },
+        count = 3,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -12559,6 +13051,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8285, y = 9315, w = 4, h = 33 } }, b = { x = 8285, y = 9315, w = 4, h = 33 }, i = 1 },
         { rn = 1, r = { { x = 8313, y = 9518, w = 15, h = 4 } }, b = { x = 8313, y = 9518, w = 15, h = 4 }, i = 1 },
         count = 8,
+    },
+    pumps = {
+        { n = 4, r = { { x = 8313, y = 9535, w = 1, h = 2 }, { x = 8313, y = 9538, w = 1, h = 2 }, { x = 8313, y = 9541, w = 1, h = 2 }, { x = 8313, y = 9544, w = 1, h = 2 } }, b = { x = 8313, y = 9535, w = 1, h = 11 } },
+        count = 1,
     },
 })
 
@@ -12752,6 +13248,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 9366, y = 9801, w = 9, h = 4 } }, b = { x = 9366, y = 9801, w = 9, h = 4 }, i = 1 },
         { rn = 3, r = { { x = 9455, y = 10008, w = 4, h = 9 }, { x = 9460, y = 10002, w = 3, h = 4 }, { x = 9460, y = 10008, w = 4, h = 9 } }, b = { x = 9455, y = 10002, w = 9, h = 15 }, i = 1 },
         count = 60,
+    },
+    pumps = {
+        { n = 4, r = { { x = 8729, y = 9755, w = 1, h = 4 }, { x = 8729, y = 9762, w = 1, h = 4 }, { x = 8740, y = 9755, w = 1, h = 4 }, { x = 8740, y = 9762, w = 1, h = 4 } }, b = { x = 8729, y = 9755, w = 12, h = 11 } },
+        { n = 2, r = { { x = 9061, y = 9883, w = 2, h = 1 }, { x = 9064, y = 9883, w = 2, h = 1 } }, b = { x = 9061, y = 9883, w = 5, h = 1 } },
+        count = 2,
     },
     aliases = {
         ["dianhan"] = "toolstore",
@@ -12958,6 +13459,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 3, r = { { x = 9455, y = 10008, w = 4, h = 9 }, { x = 9460, y = 10002, w = 3, h = 4 }, { x = 9460, y = 10008, w = 4, h = 9 } }, b = { x = 9455, y = 10002, w = 9, h = 15 }, i = 1 },
         count = 60,
     },
+    pumps = {
+        { n = 4, r = { { x = 8729, y = 9755, w = 1, h = 4 }, { x = 8729, y = 9762, w = 1, h = 4 }, { x = 8740, y = 9755, w = 1, h = 4 }, { x = 8740, y = 9762, w = 1, h = 4 } }, b = { x = 8729, y = 9755, w = 12, h = 11 } },
+        { n = 2, r = { { x = 9061, y = 9883, w = 2, h = 1 }, { x = 9064, y = 9883, w = 2, h = 1 } }, b = { x = 9061, y = 9883, w = 5, h = 1 } },
+        count = 2,
+    },
     aliases = {
         ["dianhan"] = "toolstore",
         ["fangzhi"] = "tailoringworkshop",
@@ -13116,6 +13622,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 9466, y = 9999, w = 4, h = 9 }, { x = 9478, y = 9999, w = 4, h = 9 } }, b = { x = 9466, y = 9999, w = 16, h = 9 }, i = 1 },
         count = 40,
     },
+    pumps = {
+        { n = 1, r = { { x = 8712, y = 9756, w = 2, h = 1 } }, b = { x = 8712, y = 9756, w = 2, h = 1 } },
+        { n = 2, r = { { x = 9034, y = 9860, w = 2, h = 1 }, { x = 9037, y = 9860, w = 2, h = 1 } }, b = { x = 9034, y = 9860, w = 5, h = 1 } },
+        count = 2,
+    },
     aliases = {
         ["dianhan"] = "toolstore",
         ["fangzhi"] = "tailoringworkshop",
@@ -13140,6 +13651,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "military", rn = 4, r = { { x = 7598, y = 8277, w = 12, h = 4 }, { x = 7606, y = 8270, w = 4, h = 7 }, { x = 7598, y = 8266, w = 12, h = 2 }, { x = 7598, y = 8270, w = 3, h = 7 } }, b = { x = 7598, y = 8266, w = 40, h = 40 }, u = 1 },
         { cat = "military", rn = 2, r = { { x = 7610, y = 8343, w = 6, h = 8 }, { x = 7610, y = 8339, w = 6, h = 2 } }, b = { x = 7604, y = 8339, w = 16, h = 12 }, u = 1 },
         count = 4,
+    },
+    pumps = {
+        { n = 1, r = { { x = 7552, y = 8219, w = 1, h = 1 } }, b = { x = 7552, y = 8219, w = 1, h = 1 } },
+        { n = 1, r = { { x = 7645, y = 8236, w = 1, h = 1 } }, b = { x = 7645, y = 8236, w = 1, h = 1 } },
+        count = 2,
     },
 })
 
@@ -13280,6 +13796,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 9379, y = 9264, w = 9, h = 4 }, { x = 9389, y = 9264, w = 9, h = 4 } }, b = { x = 9379, y = 9264, w = 19, h = 4 }, i = 1 },
         { rn = 2, r = { { x = 9421, y = 9301, w = 4, h = 12 }, { x = 9421, y = 9316, w = 4, h = 12 } }, b = { x = 9421, y = 9301, w = 4, h = 27 }, i = 1 },
         count = 40,
+    },
+    pumps = {
+        { n = 2, r = { { x = 8719, y = 9118, w = 2, h = 1 }, { x = 8722, y = 9118, w = 2, h = 1 } }, b = { x = 8719, y = 9118, w = 5, h = 1 } },
+        { n = 4, r = { { x = 9392, y = 9274, w = 1, h = 4 }, { x = 9392, y = 9281, w = 1, h = 4 }, { x = 9403, y = 9274, w = 1, h = 4 }, { x = 9403, y = 9281, w = 1, h = 4 } }, b = { x = 9392, y = 9274, w = 12, h = 11 } },
+        count = 2,
     },
     aliases = {
         ["biao"] = "departmentstore",
@@ -13471,6 +13992,14 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 6, r = { { x = 9526, y = 11337, w = 39, h = 4 }, { x = 9553, y = 11329, w = 12, h = 4 }, { x = 9569, y = 11315, w = 9, h = 4 }, { x = 9569, y = 11323, w = 9, h = 4 }, { x = 9569, y = 11329, w = 9, h = 4 }, { x = 9569, y = 11337, w = 9, h = 4 } }, b = { x = 9526, y = 11315, w = 52, h = 26 }, i = 1 },
         count = 7,
     },
+    pumps = {
+        { n = 2, r = { { x = 9051, y = 11190, w = 4, h = 1 }, { x = 9059, y = 11190, w = 4, h = 1 } }, b = { x = 9051, y = 11190, w = 12, h = 1 } },
+        { n = 1, r = { { x = 9111, y = 11627, w = 2, h = 1 } }, b = { x = 9111, y = 11627, w = 2, h = 1 } },
+        { n = 1, r = { { x = 9246, y = 11465, w = 2, h = 1 } }, b = { x = 9246, y = 11465, w = 2, h = 1 } },
+        { n = 2, r = { { x = 9381, y = 11330, w = 1, h = 2 }, { x = 9387, y = 11330, w = 1, h = 2 } }, b = { x = 9381, y = 11330, w = 7, h = 2 } },
+        { n = 3, r = { { x = 9399, y = 11269, w = 2, h = 1 }, { x = 9399, y = 11274, w = 2, h = 1 }, { x = 9399, y = 11279, w = 2, h = 1 } }, b = { x = 9399, y = 11269, w = 2, h = 11 } },
+        count = 5,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -13537,6 +14066,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 12848, y = 4887, w = 27, h = 4 } }, b = { x = 12848, y = 4887, w = 27, h = 4 }, i = 1 },
         { rn = 2, r = { { x = 12848, y = 4904, w = 33, h = 4 }, { x = 12854, y = 4916, w = 4, h = 21 } }, b = { x = 12848, y = 4904, w = 33, h = 33 }, i = 1 },
         count = 14,
+    },
+    pumps = {
+        { n = 4, r = { { x = 12476, y = 4820, w = 2, h = 1 }, { x = 12476, y = 4825, w = 2, h = 1 }, { x = 12483, y = 4820, w = 2, h = 1 }, { x = 12483, y = 4825, w = 2, h = 1 } }, b = { x = 12476, y = 4820, w = 9, h = 6 } },
+        { n = 2, r = { { x = 12746, y = 5053, w = 1, h = 2 }, { x = 12746, y = 5057, w = 1, h = 2 } }, b = { x = 12746, y = 5053, w = 1, h = 6 } },
+        count = 2,
     },
 })
 
@@ -13606,6 +14140,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 4, r = { { x = 9055, y = 10954, w = 4, h = 18 }, { x = 9062, y = 10954, w = 4, h = 21 }, { x = 9068, y = 10954, w = 4, h = 24 }, { x = 9076, y = 10954, w = 4, h = 24 } }, b = { x = 9055, y = 10954, w = 25, h = 24 }, i = 1 },
         { rn = 2, r = { { x = 9159, y = 11062, w = 21, h = 4 }, { x = 9176, y = 11048, w = 4, h = 9 } }, b = { x = 9159, y = 11048, w = 21, h = 18 }, i = 1 },
         count = 5,
+    },
+    pumps = {
+        { n = 3, r = { { x = 8929, y = 10957, w = 1, h = 2 }, { x = 8929, y = 10967, w = 1, h = 2 }, { x = 8929, y = 10974, w = 1, h = 2 } }, b = { x = 8929, y = 10957, w = 1, h = 19 } },
+        { n = 1, r = { { x = 9131, y = 11021, w = 1, h = 2 } }, b = { x = 9131, y = 11021, w = 1, h = 2 } },
+        count = 2,
     },
 })
 
@@ -13697,6 +14236,11 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 9414, y = 12362, w = 4, h = 12 }, { x = 9426, y = 12362, w = 4, h = 12 } }, b = { x = 9414, y = 12362, w = 16, h = 12 }, i = 1 },
         count = 5,
     },
+    pumps = {
+        { n = 6, r = { { x = 9469, y = 12263, w = 1, h = 2 }, { x = 9469, y = 12268, w = 1, h = 2 }, { x = 9476, y = 12250, w = 1, h = 2 }, { x = 9476, y = 12255, w = 1, h = 2 }, { x = 9476, y = 12263, w = 1, h = 2 }, { x = 9476, y = 12268, w = 1, h = 2 } }, b = { x = 9469, y = 12250, w = 8, h = 20 } },
+        { n = 1, r = { { x = 9556, y = 12017, w = 1, h = 1 } }, b = { x = 9556, y = 12017, w = 1, h = 1 } },
+        count = 2,
+    },
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
@@ -13745,6 +14289,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 2, r = { { x = 3102, y = 8506, w = 12, h = 5 }, { x = 3102, y = 8516, w = 12, h = 6 } }, b = { x = 3102, y = 8506, w = 12, h = 16 }, i = 1 },
         { rn = 1, r = { { x = 3260, y = 8365, w = 6, h = 5 } }, b = { x = 3260, y = 8365, w = 6, h = 5 }, i = 1 },
         count = 11,
+    },
+    pumps = {
+        { n = 2, r = { { x = 3025, y = 8404, w = 2, h = 1 }, { x = 3028, y = 8404, w = 2, h = 1 } }, b = { x = 3025, y = 8404, w = 5, h = 1 } },
+        count = 1,
     },
 })
 
@@ -13853,6 +14401,10 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "retail", rn = 3, r = { { x = 6388, y = 5736, w = 13, h = 4 }, { x = 6390, y = 5733, w = 11, h = 3 }, { x = 6386, y = 5733, w = 2, h = 7 } }, b = { x = 6386, y = 5733, w = 15, h = 7 } },
         { cat = "retail", rn = 3, r = { { x = 6423, y = 5756, w = 8, h = 5 }, { x = 6424, y = 5752, w = 7, h = 4 }, { x = 6424, y = 5761, w = 7, h = 4 } }, b = { x = 6423, y = 5752, w = 8, h = 13 } },
         count = 17,
+    },
+    pumps = {
+        { n = 4, r = { { x = 6397, y = 5847, w = 1, h = 2 }, { x = 6397, y = 5850, w = 1, h = 2 }, { x = 6403, y = 5847, w = 1, h = 2 }, { x = 6403, y = 5850, w = 1, h = 2 } }, b = { x = 6397, y = 5847, w = 7, h = 5 } },
+        count = 1,
     },
     aliases = {
         ["apicultureshop"] = "grocery",
@@ -14150,6 +14702,15 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 8901, y = 11457, w = 8, h = 60 } }, b = { x = 8901, y = 11457, w = 8, h = 60 }, i = 1 },
         count = 70,
     },
+    pumps = {
+        { n = 1, r = { { x = 8360, y = 11054, w = 1, h = 2 } }, b = { x = 8360, y = 11054, w = 1, h = 2 } },
+        { n = 3, r = { { x = 8470, y = 10995, w = 1, h = 2 }, { x = 8470, y = 10999, w = 1, h = 2 }, { x = 8470, y = 11003, w = 1, h = 2 } }, b = { x = 8470, y = 10995, w = 1, h = 10 } },
+        { n = 1, r = { { x = 8593, y = 10700, w = 1, h = 2 } }, b = { x = 8593, y = 10700, w = 1, h = 2 } },
+        { n = 1, r = { { x = 8607, y = 11250, w = 1, h = 2 } }, b = { x = 8607, y = 11250, w = 1, h = 2 } },
+        { n = 1, r = { { x = 8613, y = 10640, w = 2, h = 1 } }, b = { x = 8613, y = 10640, w = 2, h = 1 } },
+        { n = 1, r = { { x = 8687, y = 11041, w = 2, h = 1 } }, b = { x = 8687, y = 11041, w = 2, h = 1 } },
+        count = 6,
+    },
     aliases = {
         ["baseball"] = "knifestore",
         ["cakeroom"] = "bakery",
@@ -14256,5 +14817,9 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 9791, y = 9702, w = 5, h = 12 } }, b = { x = 9791, y = 9702, w = 5, h = 12 }, i = 1 },
         { rn = 2, r = { { x = 9860, y = 9797, w = 15, h = 5 }, { x = 9860, y = 9804, w = 15, h = 5 } }, b = { x = 9860, y = 9797, w = 15, h = 12 }, i = 1 },
         count = 10,
+    },
+    pumps = {
+        { n = 4, r = { { x = 9617, y = 9805, w = 2, h = 1 }, { x = 9617, y = 9811, w = 2, h = 1 }, { x = 9622, y = 9805, w = 2, h = 1 }, { x = 9622, y = 9811, w = 2, h = 1 } }, b = { x = 9617, y = 9805, w = 7, h = 7 } },
+        count = 1,
     },
 })

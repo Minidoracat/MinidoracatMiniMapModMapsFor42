@@ -10,5 +10,6 @@
     {"cat": "school", "rects": [[11294, 12799, 25, 9], [11302, 12808, 17, 13], [11304, 12798, 15, 1]], "bbox": [11263, 12765, 56, 56], "underground": false},
     {"cat": "school", "rects": [[11335, 12760, 4, 2]], "bbox": [11335, 12760, 4, 2], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": []
 }

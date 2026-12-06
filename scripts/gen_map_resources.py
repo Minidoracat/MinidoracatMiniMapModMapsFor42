@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""地圖包資源點（POI）與停車場生成器：每張註冊地圖的資源點、停車場、300 格擁有清單與房名別名。
+"""地圖包資源點（POI）、停車場與加油機生成器：每張註冊地圖的資源點、停車場、加油機、300 格擁有清單與房名別名。
 
-主 MOD 的資源點與停車場只烘了原版地圖；地圖 MOD 的建築與停車場由本檔離線烘好，經主 MOD 的
-`MinidoracatMiniMapResourceAPI.registerMapResources`（resourceApiVersion 2 起讀 poi，3 起另讀 parking）
-交給主 MOD。分類與判定規則**只有一份**：直接匯入主 MOD `scripts/gen_poi_data.py`（類別房名、優先序、
-住宅門檻、附屬房 10%、整棟合併、cells300 規則都在那裡）與 `scripts/gen_parking_data.py`（停車場），
-本檔不複製任何規則。
+主 MOD 的資源點、停車場與加油機只烘了原版地圖；地圖 MOD 的由本檔離線烘好，經主 MOD 的
+`MinidoracatMiniMapResourceAPI.registerMapResources`（resourceApiVersion 2 起讀 poi，3 起另讀 parking，
+5 起另讀 pumps）交給主 MOD。分類與判定規則**只有一份**：直接匯入主 MOD `scripts/gen_poi_data.py`（類別房名、
+優先序、住宅門檻、附屬房 10%、整棟合併、cells300 規則都在那裡）、`scripts/gen_parking_data.py`（停車場）與
+`scripts/gen_pump_data.py`（加油機），本檔不複製任何規則。
 
 ## 資料流
 
@@ -15,8 +15,9 @@
    該 zip 底下審過：`aliases`（改名成某個類別房名後再分類）或 `ignored`（不算資源點）。
    沒有 loot 表的自訂房名自動略過、不必審。有沒審過的名字 → bake 整批不寫檔、exit 1。
 3. 套別名 → `gen_poi_data.build_entries`；停車場 → `gen_parking_data.bake(use_roads=False)`（地圖 MOD 的
-   worldmap.xml 把停車場也畫成道路，不做貼路排除）→ `map-resources/<zip 主檔名>.json`（進版控的
-   唯一來源：zip、mapDir、rawRecords、cells300、aliases、entries、parking）。
+   worldmap.xml 把停車場也畫成道路，不做貼路排除）；加油機 → `gen_pump_data.bake`（原版 tiledef＋這個地圖 MOD
+   在 mod.info 宣告的 .tiles）→ `map-resources/<zip 主檔名>.json`（進版控的唯一來源：zip、mapDir、rawRecords、
+   cells300、aliases、entries、parking、pumps）。
 4. `render` 從全部 json＋註冊清單產生 shared
    `MinidoracatMiniMapModMapsResources.lua`（每個註冊條目 zip＋mapMod 一次註冊；註冊明寫的 mapDir 不是
    烘焙的地圖目錄＝那個目錄沒有這批建築（Dirkerdam Map Fix 只帶街道），不註冊）。
@@ -26,6 +27,7 @@
     uv run scripts/gen_map_resources.py bake [--only 子字串] [--prefer 根 ...]
     uv run scripts/gen_map_resources.py candidates [--only] [--prefer] --out temp/room-review/candidates.json
     uv run scripts/gen_map_resources.py parking [--only] [--prefer]   # 只重算停車場，資源點不動
+    uv run scripts/gen_map_resources.py pumps [--only] [--prefer]     # 只重算加油機，資源點與停車場不動
     uv run scripts/gen_map_resources.py render      # map-resources/*.json → Lua
     uv run scripts/gen_map_resources.py check       # 離線閘門（不需 Workshop 副本）
     uv run scripts/gen_map_resources.py --selftest  # 合成資料自我測試
@@ -75,6 +77,11 @@ def _poi():
 def _parking():
     """主 MOD 的停車場判定模組（唯一來源，不複製）。"""
     return _main_module("gen_parking_data")
+
+
+def _pumps():
+    """主 MOD 的加油機判定模組（唯一來源，不複製）。"""
+    return _main_module("gen_pump_data")
 
 
 def category_rooms(poi) -> frozenset[str]:
@@ -192,6 +199,7 @@ def plan_bake(scans: list[dict], aliases_doc: dict, cat_rooms: frozenset[str],
                          "bbox": list(e["bbox"]) if e["bbox"] else None,
                          "underground": bool(e["underground"])} for e in entries],
             "parking": parking_rows(s.get("parking", [])),
+            "pumps": s.get("pumps") or [],
         }
     return {}, docs
 
@@ -200,6 +208,11 @@ def parking_rows(areas: list[dict]) -> list[dict]:
     """主 MOD gen_parking_data.bake 的停車區 → json 列（rects、box、icon＝這區帶整座停車場的 P）。"""
     return [{"rects": [list(r) for r in a["rects"]], "box": list(a["box"]), "icon": bool(a.get("icon"))}
             for a in areas]
+
+
+def pump_rows(sites: list[dict]) -> list[dict]:
+    """主 MOD gen_pump_data.bake 的加油機處 → json 列（rects＝每台 [x, y, w, h]、box＝整處 [x1, y1, x2, y2]）。"""
+    return [{"rects": [list(r) for r in s["rects"]], "box": list(s["box"])} for s in sites]
 
 
 def dump_resource(doc: dict) -> str:
@@ -214,13 +227,14 @@ def dump_resource(doc: dict) -> str:
         return f'  "{key}": [' + ("\n" + ",\n".join(items) + "\n  ]" if items else "]")
 
     lines.append(rows("entries") + ",")
-    lines.append(rows("parking"))
+    lines.append(rows("parking") + ",")
+    lines.append(rows("pumps"))
     lines.append("}")
     return "\n".join(lines) + "\n"
 
 
 def render_lua(entries: list[dict], resources: dict[str, dict], render_entry,
-               render_parking=None) -> tuple[str, list[str]]:
+               render_parking=None, render_pumps=None) -> tuple[str, list[str]]:
     """註冊條目＋各 zip 的 json → (Lua 文字, 沒有 json 而略過的 zip)。"""
     s = gsi._lua_str
     regs = sorted({(e["zip"], e["mapMod"]): e for e in entries}.values(),
@@ -242,10 +256,11 @@ def render_lua(entries: list[dict], resources: dict[str, dict], render_entry,
         body += ["    },", "    poi = {"]
         body += [f"        {render_entry(x)}," for x in doc["entries"]]
         body += [f"        count = {len(doc['entries'])},", "    },"]
-        if doc.get("parking"):
-            body.append("    parking = {")
-            body += [f"        {render_parking(x)}," for x in doc["parking"]]
-            body += [f"        count = {len(doc['parking'])},", "    },"]
+        for key, render_row in (("parking", render_parking), ("pumps", render_pumps)):
+            if doc.get(key):
+                body.append(f"    {key} = {{")
+                body += [f"        {render_row(x)}," for x in doc[key]]
+                body += [f"        count = {len(doc[key])},", "    },"]
         if doc["aliases"]:
             body.append("    aliases = {")
             body += [f"        [{s(k)}] = {s(v)}," for k, v in sorted(doc["aliases"].items())]
@@ -255,9 +270,11 @@ def render_lua(entries: list[dict], resources: dict[str, dict], render_entry,
         f"-- {LUA_REL.name}（生成檔，勿手編）",
         f"-- 由 scripts/gen_map_resources.py render 從 {RES_DIR_NAME}/*.json＋註冊清單產生；",
         f"-- 資料用 bake 重烘，房名別名改 {ALIASES_NAME}。分類規則在主 MOD scripts/gen_poi_data.py，",
-        "-- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令）。",
+        "-- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令），",
+        "-- 加油機判定在主 MOD scripts/gen_pump_data.py（只重算加油機用 pumps 子命令）。",
         f"-- {count} 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，",
-        "-- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀，舊版主 MOD 不讀）。",
+        "-- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀），",
+        "-- pumps 條目格式同 MinidoracatMiniMapPumpData（5 起才讀；舊版主 MOD 不讀這兩欄，不會出錯）。",
         "",
         "local R = MinidoracatMiniMapResourceAPI",
         "if not (R and type(R.registerMapResources) == \"function\"",
@@ -290,7 +307,8 @@ def load_resources(root: Path) -> dict[str, dict]:
 
 
 def render(root: Path, render_entry) -> tuple[bytes, list[str]]:
-    text, skipped = render_lua(load_registry(root), load_resources(root), render_entry, _parking().render_entry)
+    text, skipped = render_lua(load_registry(root), load_resources(root), render_entry,
+                               _parking().render_entry, _pumps().render_entry)
     return text.encode("utf-8"), skipped
 
 
@@ -381,10 +399,30 @@ def scan(hit: dict, poi) -> dict:
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0:
         raise SystemExit(f"❌ pzmap poi 失敗（{hit['zip']}）：{(r.stderr or r.stdout).strip()[-300:]}")
+    pumps, pump_info = bake_pumps(hit)
     return {**hit, "raw": json.loads(out.read_text(encoding="utf-8")),
             "lua": mod_lua_texts(hit["root"]), "cells300": poi.cells300(hit["path"]),
             # 地圖 MOD 的 worldmap.xml 把停車場也畫成道路，不做貼路排除（見主 MOD gen_parking_data.py 檔頭）
-            "parking": _parking().bake(hit["path"], rp.PZMAP, use_roads=False)[0]}
+            "parking": _parking().bake(hit["path"], rp.PZMAP, use_roads=False)[0],
+            "pumps": pumps, "pumpError": None if pumps is not None else pump_info}
+
+
+def bake_pumps(hit: dict) -> tuple[list[dict] | None, dict | str]:
+    """主 MOD gen_pump_data.bake（原版 tiledef＋這個地圖 MOD 在 mod.info 宣告的 .tiles）→ (json 列, stats)。
+    讀不了（不是 B42 lotheader、.tiles 格式不對：主 MOD 丟 SystemExit）回 (None, 錯誤訊息)，批次每張圖自己接住。"""
+    pumps = _pumps()
+    try:
+        sites, stats = pumps.bake(hit["path"], extra_tiledefs=pumps.mod_tiledefs(hit["root"]))
+    except SystemExit as error:
+        return None, str(error)
+    return pump_rows(sites), stats
+
+
+def _print_pump_errors(errors: list[tuple[str, str]]) -> None:
+    if errors:
+        print(f"⚠️ {len(errors)} 張的加油機讀不了（沿用 json 原有的 pumps）：")
+        for z, msg in errors:
+            print(f"     {z}：{msg}")
 
 
 def _scan_selected(args, poi) -> tuple[list[dict], list[str]]:
@@ -433,13 +471,18 @@ def cmd_bake(args) -> int:
             for name, n_rooms, n_records, files in left:
                 print(f"     {name}（{n_rooms} 間／{n_records} 筆）← {', '.join(files[:MAX_FILES])}")
         return 1
+    old = load_resources(PROJECT_ROOT)
+    pump_errors = [(s["zip"], s["pumpError"]) for s in scans if s["pumpError"]]
+    for zip_name, _ in pump_errors:
+        docs[zip_name]["pumps"] = (old.get(zip_name) or {}).get("pumps", [])
     for zip_name, doc in sorted(docs.items()):
         gsi.write_bytes_atomic(PROJECT_ROOT / RES_DIR_NAME / f"{stem(zip_name)}.json",
                                dump_resource(doc).encode("utf-8"))
         print(f"   {zip_name:48s} {len(doc['entries']):5d} 個資源點／{len(doc['parking']):4d} 區停車場"
-              f"／{len(doc['cells300']):3d} 格")
+              f"／{len(doc['pumps']):3d} 處加油機／{len(doc['cells300']):3d} 格")
+    _print_pump_errors(pump_errors)
     _write_lua(poi)
-    return 1 if missing else 0
+    return 1 if missing or pump_errors else 0
 
 
 def cmd_parking(args) -> int:
@@ -466,6 +509,35 @@ def cmd_parking(args) -> int:
         print(f"⚠️ {len(no_doc)} 張還沒有 {RES_DIR_NAME} 資料，先跑 bake：{', '.join(no_doc)}")
     _write_lua(_poi())
     return 1 if missing or no_doc else 0
+
+
+def cmd_pumps(args) -> int:
+    """只重算加油機：選到的地圖跑主 MOD gen_pump_data.bake，寫回既有 json 的 pumps，資源點與停車場不動。"""
+    hits, missing = locate(load_registry(PROJECT_ROOT), args.only, args.prefer)
+    if not hits and not missing:
+        raise SystemExit(f"❌ 沒有 zip 名含 {args.only!r} 的註冊條目")
+    docs = load_resources(PROJECT_ROOT)
+    no_doc, errors = [], []
+    for i, hit in enumerate(hits, 1):
+        doc = docs.get(hit["zip"])
+        if doc is None:
+            no_doc.append(hit["zip"])
+            continue
+        rows, stats = bake_pumps(hit)
+        if rows is None:
+            errors.append((hit["zip"], stats))
+            continue
+        doc["pumps"] = rows
+        gsi.write_bytes_atomic(PROJECT_ROOT / RES_DIR_NAME / f"{stem(hit['zip'])}.json",
+                               dump_resource(doc).encode("utf-8"))
+        print(f"[{i}/{len(hits)}] {hit['zip']:48s} {stats['sites']:3d} 處加油機／{stats['pumps']:3d} 台"
+              f"（{stats['squares']} 格、{stats['cells']} 個 cell；加油圖塊 {stats['tiles']} 種）", flush=True)
+    _print_missing(missing)
+    if no_doc:
+        print(f"⚠️ {len(no_doc)} 張還沒有 {RES_DIR_NAME} 資料，先跑 bake：{', '.join(no_doc)}")
+    _print_pump_errors(errors)
+    _write_lua(_poi())
+    return 1 if missing or no_doc or errors else 0
 
 
 def lua_context(name: str, files: list[str], lua_texts: dict[str, str]) -> str:
@@ -554,8 +626,10 @@ def cmd_selftest() -> int:
             "rooms": [{"name": "NoLoot", "level": 0, "rects": [[50, 50, 4, 4]]},
                       {"name": "FooRoom", "level": 0, "rects": [[50, 50, 2, 2]]}]}]
     park = [{"rects": [(0, 0, 6, 5)], "box": (0, 0, 5, 4), "cap": 2, "icon": True}]  # gen_parking_data.bake 的一區
+    # gen_pump_data.bake 的一處（兩台）經 pump_rows
+    pumps = pump_rows([{"rects": [(10, 20, 1, 2), (13, 20, 1, 2)], "box": (10, 20, 13, 21)}])
     scans = [{"zip": "A.pyramid.zip", "mapDir": "Town A", "raw": raw, "lua": texts, "cells300": [(1, 2)],
-              "parking": park}]
+              "parking": park, "pumps": pumps}]
     blocked, docs = plan_bake(scans, {}, cat_rooms, frozenset(), poi.build_entries, cats)
     ok("沒審過的 loot 房名擋下整批、不產資料",
        not docs and [x[:3] for x in blocked.get("A.pyramid.zip", [])] == [("FooRoom", 2, 2)], blocked)
@@ -569,6 +643,8 @@ def cmd_selftest() -> int:
     ok("dump 可讀回且確定性", json.loads(dump_resource(doc)) == doc and dump_resource(doc) == dump_resource(doc))
     ok("停車區帶進 json（rects、box、icon）",
        doc.get("parking") == [{"rects": [[0, 0, 6, 5]], "box": [0, 0, 5, 4], "icon": True}], doc.get("parking"))
+    ok("加油機帶進 json（rects＝每台、box＝整處）",
+       doc.get("pumps") == [{"rects": [[10, 20, 1, 2], [13, 20, 1, 2]], "box": [10, 20, 13, 21]}], doc.get("pumps"))
 
     with tempfile.TemporaryDirectory() as td:
         root = Path(td)
@@ -583,7 +659,8 @@ def cmd_selftest() -> int:
         empty, skipped = render(root, poi.render_entry)
         ok("零份資料：只有守門、無註冊", b"registerMapResources(" not in empty and b"resourceApiVersion" in empty
            and len(skipped) == 5, empty)
-        h_doc = {**doc, "zip": "hunter's_base.pyramid.zip", "mapDir": "回音河 base", "aliases": {}, "parking": []}
+        h_doc = {**doc, "zip": "hunter's_base.pyramid.zip", "mapDir": "回音河 base", "aliases": {}, "parking": [],
+                 "pumps": []}
         (root / RES_DIR_NAME / "hunter's_base.json").write_text(dump_resource(h_doc), encoding="utf-8")
         (root / RES_DIR_NAME / "A.json").write_text(dump_resource({**doc, "aliases": {}}), encoding="utf-8")
         first, skipped = render(root, poi.render_entry)
@@ -606,6 +683,10 @@ def cmd_selftest() -> int:
            text.count("    parking = {") == 2 and "{ rn = 1, r = { { x = 0, y = 0, w = 6, h = 5 } }, "
            "b = { x = 0, y = 0, w = 6, h = 5 }, i = 1 }," in text
            and "parking" not in text.split("Hunter'sBase", 1)[1].split("})", 1)[0], text)
+        ok("pumps 照主 MOD 格式輸出、沒有加油機的地圖不輸出",
+           text.count("    pumps = {") == 2 and "{ n = 2, r = { { x = 10, y = 20, w = 1, h = 2 }, "
+           "{ x = 13, y = 20, w = 1, h = 2 } }, b = { x = 10, y = 20, w = 4, h = 2 } }," in text
+           and "pumps" not in text.split("Hunter'sBase", 1)[1].split("})", 1)[0], text)
         ok("LF、無 CR", b"\r" not in first)
         (root / LUA_REL).parent.mkdir(parents=True)
         (root / LUA_REL).write_bytes(first)
@@ -629,6 +710,12 @@ def cmd_selftest() -> int:
                                                     encoding="utf-8")
         errs = check(root, poi)
         ok("check 抓到對不到註冊的 json", any("對不到註冊" in e for e in errs), errs)
+        bad = root / "badmap"
+        bad.mkdir()
+        (bad / "0_0.lotheader").write_bytes(b"\x00\x00\x00\x00" * 4)  # B41 格式：沒有 LOTH 開頭
+        rows, err = bake_pumps({"path": bad, "root": bad})
+        ok("加油機遇到不是 B42 的 lotheader：這張回錯誤訊息、不丟 SystemExit",
+           rows is None and "not a B42 lotheader" in str(err), (rows, err))
 
     print(f"\n{'✅' if n_ok == n_all else '❌'} selftest {n_ok}/{n_all}")
     return 0 if n_ok == n_all else 1
@@ -646,6 +733,7 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("candidates", parents=[pick], help="列出沒審過的 loot 房名給審查（不會因此失敗）")
     c.add_argument("--out", required=True)
     sub.add_parser("parking", parents=[pick], help="只重算選到地圖的停車場，資源點不動，並重產 Lua")
+    sub.add_parser("pumps", parents=[pick], help="只重算選到地圖的加油機，資源點與停車場不動，並重產 Lua")
     sub.add_parser("render", help=f"{RES_DIR_NAME}/*.json → {LUA_REL.name}")
     sub.add_parser("check", help="離線閘門：別名檔、json 與註冊、別名同步、Lua 同步")
     args = parser.parse_args(argv)
@@ -657,6 +745,8 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_candidates(args)
     if args.cmd == "parking":
         return cmd_parking(args)
+    if args.cmd == "pumps":
+        return cmd_pumps(args)
     if args.cmd == "render":
         _write_lua(_poi())
         return 0

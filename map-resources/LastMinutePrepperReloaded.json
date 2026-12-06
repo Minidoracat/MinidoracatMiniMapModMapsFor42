@@ -8,5 +8,6 @@
     {"cat": "farm", "rects": [[13418, 3690, 6, 7]], "bbox": [13418, 3690, 6, 7], "underground": false},
     {"cat": "industry", "rects": [[13361, 3835, 8, 3]], "bbox": [13361, 3835, 8, 3], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": []
 }

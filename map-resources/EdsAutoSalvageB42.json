@@ -14,5 +14,8 @@
     {"cat": "tools", "rects": [[8720, 8526, 1, 2]], "bbox": [8720, 8526, 14, 7], "underground": false},
     {"cat": "tools", "rects": [[8823, 8611, 1, 3]], "bbox": [8823, 8611, 6, 5], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": [
+    {"rects": [[8734, 8530, 1, 2]], "box": [8734, 8530, 8734, 8531]}
+  ]
 }

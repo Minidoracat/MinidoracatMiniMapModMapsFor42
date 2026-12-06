@@ -19,5 +19,6 @@
     {"cat": "military", "rects": [[5802, 5846, 6, 11]], "bbox": [5802, 5846, 6, 11], "underground": false},
     {"cat": "pharmacy", "rects": [[5817, 5847, 13, 4]], "bbox": [5817, 5847, 13, 4], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": []
 }

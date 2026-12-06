@@ -11,5 +11,6 @@
     {"cat": "outdoor", "rects": [[4565, 13995, 3, 4]], "bbox": [4558, 13995, 10, 12], "underground": false},
     {"cat": "storage", "rects": [[4420, 13941, 14, 7]], "bbox": [4420, 13941, 14, 7], "underground": false}
   ],
-  "parking": []
+  "parking": [],
+  "pumps": []
 }
