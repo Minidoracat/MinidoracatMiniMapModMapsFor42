@@ -3,14 +3,14 @@
 
 [b]English summary[/b]
 [list]
-[*] Gas pumps on supported map mods now show on MiniMap's new gas pump layer: 278 sites with 831 pumps across 92 maps. Update MiniMap too; both are released together.
+[*] Gas pumps on supported map mods now show on MiniMap's new gas pump layer: 364 sites, 959 pumps across 95 maps, including tile-pack fuel tanks and barrels. Update MiniMap too; both release together.
 [*] Haven Fall and both Raven Creek versions: the gas station that also sells groceries is now marked as a gas station, not a grocery store.
 [*] Restart the game after updating.
 [/list]
 
 [h3]✨ 新增[/h3]
 [list]
-[*] [b]地圖 MOD 的加油機也標在小地圖上[/b]：主 MOD 新的「加油機」圖層現在涵蓋本包收錄的地圖，92 張圖共 278 處、831 台加油機。地圖蓋掉原版的地方，原版那處照舊藏起來，同一處不會標兩次。
+[*] [b]地圖 MOD 的加油機也標在小地圖上[/b]：主 MOD 新的「加油機」圖層現在涵蓋本包收錄的地圖，95 張圖共 364 處、959 台加油機，也包括地圖用到的材質包裡可以取油的油槽與油桶。地圖蓋掉原版的地方，原版那處照舊藏起來，同一處不會標兩次。
 [/list]
 
 [h3]🔧 修正[/h3]

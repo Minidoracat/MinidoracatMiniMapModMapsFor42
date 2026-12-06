@@ -16,8 +16,9 @@
    沒有 loot 表的自訂房名自動略過、不必審。有沒審過的名字 → bake 整批不寫檔、exit 1。
 3. 套別名 → `gen_poi_data.build_entries`；停車場 → `gen_parking_data.bake(use_roads=False)`（地圖 MOD 的
    worldmap.xml 把停車場也畫成道路，不做貼路排除）；加油機 → `gen_pump_data.bake`（原版 tiledef＋這個地圖 MOD
-   在 mod.info 宣告的 .tiles）→ `map-resources/<zip 主檔名>.json`（進版控的唯一來源：zip、mapDir、rawRecords、
-   cells300、aliases、entries、parking、pumps）。
+   與它 require= 的材質包在 mod.info 宣告的 .tiles；require= 解析同 rebuild_pyramids：一層、本機沒有的略過）
+   → `map-resources/<zip 主檔名>.json`（進版控的唯一來源：zip、mapDir、rawRecords、cells300、aliases、entries、
+   parking、pumps）。
 4. `render` 從全部 json＋註冊清單產生 shared
    `MinidoracatMiniMapModMapsResources.lua`（每個註冊條目 zip＋mapMod 一次註冊；註冊明寫的 mapDir 不是
    烘焙的地圖目錄＝那個目錄沒有這批建築（Dirkerdam Map Fix 只帶街道），不註冊）。
@@ -360,7 +361,7 @@ def map_dir_path(mod_root: Path, name: str) -> Path | None:
 
 
 def locate(entries: list[dict], only: str, prefer: list[str]) -> tuple[list[dict], list[str]]:
-    """選到的 zip → [{zip, entry, root, mapDir, path}]；本機找不到的 zip 另列。"""
+    """選到的 zip → [{zip, entry, root, mapDir, path, requireRoots}]；本機找不到的 zip 另列。"""
     idx, req, alts = rp.index_workshop([Path(p) for p in prefer])
     found, missing = [], []
     for zip_name in dict.fromkeys(e["zip"] for e in entries):
@@ -373,7 +374,10 @@ def locate(entries: list[dict], only: str, prefer: list[str]) -> tuple[list[dict
             root, name = got[:2] if got else (None, None)
             path = map_dir_path(root, name) if name else None
             if path:
-                hit = {"zip": zip_name, "entry": e, "root": root, "mapDir": name, "path": path}
+                # require= 一層、本機沒有的略過：和 rebuild_pyramids 餵給 pzmap 的 --mod、追蹤器的 tile_deps 同一套
+                deps = [idx[r] for r in got[2] if r in idx and idx[r] != root]
+                hit = {"zip": zip_name, "entry": e, "root": root, "mapDir": name, "path": path,
+                       "requireRoots": list(dict.fromkeys(deps))}
                 break
         if hit:
             found.append(hit)
@@ -407,12 +411,23 @@ def scan(hit: dict, poi) -> dict:
             "pumps": pumps, "pumpError": None if pumps is not None else pump_info}
 
 
+def pump_tiledefs(hit: dict) -> list[Path]:
+    """這張圖要算的 .tiles：地圖 MOD 自己宣告的，加上 require= 材質包宣告的（使用者 2026-12-06 裁定：材質包的
+    油料圖塊也算，不設 fuelAmount 門檻）。同名只取第一份，地圖自己的優先。"""
+    pumps, out, names = _pumps(), [], set()
+    for root in (hit["root"], *hit.get("requireRoots", ())):
+        for p in pumps.mod_tiledefs(root):
+            if p.name.lower() not in names:
+                names.add(p.name.lower())
+                out.append(p)
+    return out
+
+
 def bake_pumps(hit: dict) -> tuple[list[dict] | None, dict | str]:
-    """主 MOD gen_pump_data.bake（原版 tiledef＋這個地圖 MOD 在 mod.info 宣告的 .tiles）→ (json 列, stats)。
+    """主 MOD gen_pump_data.bake（原版 tiledef＋pump_tiledefs）→ (json 列, stats)。
     讀不了（不是 B42 lotheader、.tiles 格式不對：主 MOD 丟 SystemExit）回 (None, 錯誤訊息)，批次每張圖自己接住。"""
-    pumps = _pumps()
     try:
-        sites, stats = pumps.bake(hit["path"], extra_tiledefs=pumps.mod_tiledefs(hit["root"]))
+        sites, stats = _pumps().bake(hit["path"], extra_tiledefs=pump_tiledefs(hit))
     except SystemExit as error:
         return None, str(error)
     return pump_rows(sites), stats
@@ -716,6 +731,16 @@ def cmd_selftest() -> int:
         rows, err = bake_pumps({"path": bad, "root": bad})
         ok("加油機遇到不是 B42 的 lotheader：這張回錯誤訊息、不丟 SystemExit",
            rows is None and "not a B42 lotheader" in str(err), (rows, err))
+        own, dep = root / "ownmod", root / "pack"
+        for d, defs in ((own, "tiledef=own 1000"), (dep, "tiledef=pack 1001\ntiledef=own 1002")):
+            (d / "media").mkdir(parents=True)
+            (d / "mod.info").write_text(f"id=x\n{defs}\n", encoding="utf-8")
+            for n in defs.split():
+                if n.startswith("tiledef="):
+                    (d / "media" / f"{n[8:]}.tiles").write_bytes(b"")
+        got = pump_tiledefs({"root": own, "requireRoots": [dep]})
+        ok("加油機 tiledef：地圖自己的加上材質包的，同名只取地圖那份",
+           got == [own / "media" / "own.tiles", dep / "media" / "pack.tiles"], got)
 
     print(f"\n{'✅' if n_ok == n_all else '❌'} selftest {n_ok}/{n_all}")
     return 0 if n_ok == n_all else 1
