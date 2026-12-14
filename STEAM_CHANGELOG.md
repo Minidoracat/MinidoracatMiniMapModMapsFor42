@@ -3,7 +3,8 @@
 
 [b]English summary[/b]
 [list]
-[*] Now requires Project Zomboid 42.23.0 and MiniMap 42.23.0-0.63.0 or later. Map images, street name translations and road data carry over unchanged; no settings to redo.
+[*] This update requires Project Zomboid 42.23.0 and MiniMap 42.23.0-0.63.0 or later.
+[*] Map images, street name translations and road data carry over without any changes to your settings.
 [*] Restart the game after updating.
 [/list]
 
