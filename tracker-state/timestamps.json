@@ -1,9 +1,9 @@
 {
   "game": {
-    "build": "26486631",
-    "detected_at": "2026-11-09T14:22:17Z"
+    "build": "27379912",
+    "detected_at": "2026-12-14T23:29:43Z"
   },
-  "generated_at": "2026-12-05T11:22:38Z",
+  "generated_at": "2026-12-14T23:29:49Z",
   "items": {
     "2384329562": {
       "last_result": 1,
@@ -590,7 +590,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1794500423,
+      "time_updated": 1797266986,
       "title": "[B42]Xixi's Serene Cottage"
     },
     "3691773420": {
@@ -765,7 +765,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1794667016,
+      "time_updated": 1797266272,
       "title": "Clover Lake (Homestead & Cottage)"
     },
     "3761618628": {
@@ -828,7 +828,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1796239002,
+      "time_updated": 1797263748,
       "title": "Snake's ModPack Build 42"
     },
     "3816175183": {
@@ -892,7 +892,7 @@
       "removed": false,
       "removed_at": null,
       "time_updated": 1796414326,
-      "title": "March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.22)"
+      "title": "March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.23)"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:22:38Z",
+  "generated_at": "2026-12-14T23:29:49Z",
   "items": {
     "2384329562": {
       "assets": "64012b95cae93375667707ef603dbf894ead7e8c7fa022aa100a1ac6c6675c4f",
@@ -1537,7 +1537,7 @@
       }
     },
     "3685508479": {
-      "assets": "9f04ed638a0510cd9ddf1c1c6c45b8fa19a93e098b907e4d34ab926cca519bb8",
+      "assets": "11161ef70b249a3a8381f9c1a309313ffdba6523027cf4f3d3bedca5755d9e78",
       "maps": {
         "Xixi's Serene Cottage": {
           "bounds": [
@@ -1546,7 +1546,7 @@
             7936,
             8448
           ],
-          "hash": "dd44c2fe09e422867a0b177e1f87f15ca34f40fb5c7024274dc9ab546cc5c0be"
+          "hash": "44790b7cecbdf6ad2b1ed5f181da944a499c957779292b30322d7c75a09ab102"
         }
       },
       "mods": {
@@ -2022,16 +2022,16 @@
             9984,
             9984
           ],
-          "hash": "5098a3a0a126fe517ae4760d652902b11ee42ccbdff064900d5747719a2b6814"
+          "hash": "3bf5b79c0c54d0b8962b5583702286b97ea2f235ca22233045c1422ab88b2db5"
         },
         "Clover Lake Highway KY-316": {
           "bounds": [
             9472,
             7936,
-            9728,
+            10752,
             9216
           ],
-          "hash": "c5bb11296ee22b84a679aef4d747d8287fd85dc2d5a54addb70e55ae976f70aa"
+          "hash": "344f2cd343bfadd5bb0e4714d0a539bbf83dce647ae52a99f133842e4e25c7e2"
         }
       },
       "mods": {
