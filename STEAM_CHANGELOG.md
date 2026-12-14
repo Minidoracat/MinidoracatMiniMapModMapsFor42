@@ -1,21 +1,15 @@
-[h1]Minidoracat MiniMap - MOD Maps for B42 42.22.2-0.33.0[/h1]
-[i]2026-12-06[/i]
+[h1]Minidoracat MiniMap - MOD Maps for B42 42.23.0-0.33.1[/h1]
+[i]2026-12-15[/i]
 
 [b]English summary[/b]
 [list]
-[*] Gas pumps on supported map mods now show on MiniMap's new gas pump layer: 364 sites, 959 pumps across 95 maps, including tile-pack fuel tanks and barrels. Update MiniMap too; both release together.
-[*] Haven Fall and both Raven Creek versions: the gas station that also sells groceries is now marked as a gas station, not a grocery store.
+[*] Now requires Project Zomboid 42.23.0 and MiniMap 42.23.0-0.63.0 or later. Map images, outlines, names, street name translations and road fixes work as before.
 [*] Restart the game after updating.
 [/list]
 
-[h3]✨ 新增[/h3]
+[h3]• 相容性[/h3]
 [list]
-[*] [b]地圖 MOD 的加油機也標在小地圖上[/b]：主 MOD 新的「加油機」圖層現在涵蓋本包收錄的地圖，95 張圖共 364 處、959 台加油機，也包括地圖用到的材質包裡可以取油的油槽與油桶。地圖蓋掉原版的地方，原版那處照舊藏起來，同一處不會標兩次。
-[/list]
-
-[h3]🔧 修正[/h3]
-[list]
-[*] [b]三張地圖的加油站不再標成超市[/b]：海文弗爾、渡鴉溪、渡鴉溪（Kardinal 移植版）各有一棟加油站兼賣場，現在標成加油站。兩張渡鴉溪路邊的油料儲物棚也不再標成加油站，改標戶外或倉儲，或不標。
+[*] [b]支援 Project Zomboid 42.23.0[/b]：這版起需要遊戲 42.23.0，並搭配主 MOD 42.23.0-0.63.0 以上；還在 42.22.2 的玩家與伺服器請先更新遊戲。地圖圖片、框線、名稱、街名翻譯、道路修正與補充道路都照常運作，不用重新設定。
 [/list]
 
 [h3]📝 備註[/h3]

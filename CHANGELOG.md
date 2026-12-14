@@ -1,5 +1,17 @@
 # Changelog
 
+## [42.23.0-0.33.1] - 2026-12-15
+
+### 相容性
+
+- **支援 Project Zomboid 42.23.0**：這版起需要遊戲 42.23.0，並搭配主 MOD 42.23.0-0.63.0 以上；還在 42.22.2 的玩家與伺服器請先更新遊戲。地圖圖片、框線、名稱、街名翻譯、道路修正與補充道路都照常運作，不用重新設定。
+
+### 備註
+
+- 更新後請重新啟動遊戲。
+
+> 技術要點：本包 Lua 只呼叫主 MOD 的 `registerMaps`／`registerMapResources`，`versionMin` 跟著主 MOD 候選（`versionMin=42.23.0`、`require=MinidoracatUIFor42`）提到 42.23.0。42.22.2→42.23.0 反編譯比對：`LotHeader`、`WorldMapStreets`、`WorldMapData`、`WorldMapStyle`、`WorldMapPyramidStyleLayer` 相同；`ImagePyramid`、`WorldMapRenderer`、`WorldMapStreet` 只刪除無作用的除錯碼；`MapFiles` 只把 `Core.gameMap` 改成存取函式；`Translator` 的嚴格 JSON 只剩原版目錄（MOD 翻譯變寬鬆）；`ChooseGameInfo` 新增 `renamedFromId` 與 mod ID 字元規則，不合規的 ID 只警告、只影響 mod storage（`ModStorage.java:65`），註冊表裡 ID 含空白或括號的地圖照常比對啟用。depot 108604 manifest 比對：材質包只改 `UI2.pack`（42.22 缺的 `floors_exterior_natural_01_*` 沒補回，圖不重渲），Muldraugh 改 880 個 lotheader、0 個 lotpack，lotheader 檔案集合不變，`Map=` 先後表不變；原版 `streets.xml` 只把兩段鐵路的 Doe Valley 改名 Valley Station，幾何與路寬不變，`road-repairs` 兩份的原版 `streets_xml_sha256` 改釘 42.23.0（`fcd2a6ed…`），生成的修正 Lua 位元組不變。Muldraugh 1993 與 LV 國際機場的 `Doe Valley` 鐵路名是地圖作者自帶的街名，照上游原字串保留。
+
 ## [42.22.2-0.33.0] - 2026-12-06
 
 ### 新增
