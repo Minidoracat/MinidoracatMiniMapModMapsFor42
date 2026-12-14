@@ -28085,7 +28085,7 @@
       "hideLabel": true,
       "reference": {
         "index": 1059,
-        "name": "Louisville Railroad (Doe Valley - Louisville)",
+        "name": "Louisville Railroad (Valley Station - Louisville)",
         "width": 3.0,
         "points": [
           12698.0,
@@ -28104,7 +28104,7 @@
           4220.5
         ]
       },
-      "reason": "exact-copy 幾何與 vanilla #1059 'Louisville Railroad (Doe Valley - Louisville)' 逐點相同"
+      "reason": "exact-copy 幾何與 vanilla #1059 'Louisville Railroad (Valley Station - Louisville)' 逐點相同（42.22.2 以前原版名 'Louisville Railroad (Doe Valley - Louisville)'）"
     },
     {
       "index": 1029,
@@ -28155,7 +28155,7 @@
       "hideLabel": true,
       "reference": {
         "index": 1060,
-        "name": "Northern Railroad (Muldraugh - Doe Valley)",
+        "name": "Northern Railroad (Muldraugh - Valley Station)",
         "width": 4.0,
         "points": [
           12664.5,
@@ -28200,7 +28200,7 @@
           9618.5
         ]
       },
-      "reason": "exact-copy 幾何與 vanilla #1060 'Northern Railroad (Muldraugh - Doe Valley)' 逐點相同"
+      "reason": "exact-copy 幾何與 vanilla #1060 'Northern Railroad (Muldraugh - Valley Station)' 逐點相同（42.22.2 以前原版名 'Northern Railroad (Muldraugh - Doe Valley)'）"
     },
     {
       "index": 1030,
