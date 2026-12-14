@@ -78,6 +78,11 @@ Map=AnruisiTown;Taylorsville;Coryerdon B42;RaccoonCity;Camden County B42;pzkNewC
 - 注意：把某圖提前會改變重疊 cell 的擁有權，可能冒出新的肇事對——**改完必重跑偵測器
   迭代至歸零**（本次 AnruisiTown 就是第二輪迭代加進來的）。
 
+## 42.23.0 複查（2026-12-15，只讀碼與檔案清單）
+
+- `LotHeader.java` 兩版相同；`MapFiles.java` 只把 `Core.gameMap` 欄位改成 `Core.gameMap()` 存取函式，`bgHasCell300` 與優先序掃描不變：雷照舊在，排序解法不變。
+- 原版 `Muldraugh, KY` 的 lotheader 改了 880 個內容，沒有新增或刪除，cell 集合不變，先後表不用重算。42.23.0 沒有重跑實機崩服對照。
+
 ## 42.22.2 複查（2026-11-10）
 
 - `LotHeader`、`MapFiles` 兩版反編譯內容相同：雷照舊在，排序解法不變。42.22.2 快照行號：
