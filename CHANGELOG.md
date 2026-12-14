@@ -10,7 +10,7 @@
 
 - 更新後請重新啟動遊戲。
 
-> 技術要點：`versionMin` 跟著主 MOD 42.23.0-0.63.0（`versionMin=42.23.0`，需要 UI 框架）提到 42.23.0；註冊資料、街名鍵與 140 顆地圖圖檔不變。引擎讀 lotheader 與 `Map=` 崩服判定（`LotHeader`、`MapFiles`）兩版邏輯相同，伺服器 `Map=` 先後表照舊。42.23.0 原版把 Muldraugh 兩段鐵路的 Doe Valley 改名 Valley Station（幾何與路寬不變），道路修正的原版基準改釘 42.23.0，修正內容不變；Muldraugh 1993 疊在原版鐵路上的同線複本照舊隱藏標籤，地圖顯示原版新名稱。Muldraugh 1993 與 LV 國際機場自帶的 Doe Valley 鐵路名照作者原字串保留。
+> 技術要點：`versionMin` 跟著主 MOD 42.23.0-0.63.0（`versionMin=42.23.0`，需要 UI 框架）提到 42.23.0；註冊資料、街名鍵與 140 顆地圖圖檔不變。引擎讀 lotheader 與 `Map=` 崩服判定（`LotHeader`、`MapFiles`）兩版邏輯相同，伺服器 `Map=` 先後表照舊。42.23.0 原版把 Muldraugh 兩段鐵路的 Doe Valley 改名 Valley Station（幾何與路寬不變），道路修正的原版基準改釘 42.23.0，修正內容不變。Muldraugh 1993 與 LV 國際機場自帶的 Doe Valley 鐵路名照作者原字串保留。
 
 ## [42.22.2-0.33.0] - 2026-12-06
 
