@@ -228,7 +228,17 @@ pass = check("科里爾登：裝 2026 移植版 → 只掛 " .. CORY_NEW, g[CORY
 g = run({ CORY_ID }, "Coryerdon B42;Muldraugh, KY", { [CORY_ID] = { "Coryerdon B42" } })
 pass = check("科里爾登：裝舊移植 → 只掛 " .. CORY_OLD, g[CORY_OLD] ~= nil and g[CORY_NEW] == nil) and pass
 
--- 5) 全量：所有 mapMod 啟用且所有地圖目錄都載入 → 91 顆 zip 全數掛上（alias 去重後）。
+-- 同一份 MOD 同時提供兩個目錄，只能按世界實際載入的目錄掛圖。
+local IVY_ID, IVY, ROOF = "ARC_LakeIvyTownship_B42", "ARC_li_township", "ARC_li_township Roof Fix"
+local ivyFolders = { [IVY_ID] = { IVY, ROOF } }
+for _, dir in ipairs({ IVY, ROOF, IVY .. ";" .. ROOF }) do
+    g = run({ IVY_ID }, dir .. ";Muldraugh, KY", ivyFolders)
+    pass = check("常春藤湖鎮：" .. dir,
+        (g[IVY .. ".pyramid.zip"] ~= nil) == (dir ~= ROOF)
+        and (g[ROOF .. ".pyramid.zip"] ~= nil) == (dir ~= IVY)) and pass
+end
+
+-- 5) 全量：所有 mapMod 啟用且所有地圖目錄都載入 → 掛上全部 zip（alias 去重後）。
 --    有 mapDir 的條目（SecretZ 據點類）吃「該目錄實際載入」閘門，故 mapStr 要含全部目錄
 local allMods, uniq, dirList, folders = {}, {}, {}, {}
 for _, e in ipairs(entries) do

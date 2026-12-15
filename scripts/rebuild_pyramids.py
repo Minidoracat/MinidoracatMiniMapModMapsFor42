@@ -30,7 +30,24 @@ WORKSHOP = Path(r"D:\SteamLibrary\steamapps\workshop\content\108600")
 # 內容互補的鄰圖：兩張圖的 256 格外框重疊、內容各佔不同的 300 格（重疊 0）。pzmap 在本圖沒有內容的格畫原版，
 # 疊在上面的那顆會用原版影像蓋掉鄰圖。這裡列「本圖沒有內容、鄰圖有內容」的範圍（世界座標，右下排他），
 # 渲完改成透明讓下層（鄰圖或原版底圖）露出來。加一筆前先用 lotpack 確認本圖在範圍內 0 格有內容。
+IVY_TOWN = (8700, 9600, 9600, 10500)
+IVY_NEIGHBORS = [(8448, 9900, 8700, 10200), (8700, 9472, 9600, 9600),
+                 (9600, 9472, 9728, 9900), (9600, 10200, 9728, 10500)]
+KY316_EAST = (9472, 8960, 10752, 9000)
 CLEAR = {
+    # 常春藤湖鎮兩版：只處理互補的邊界，不挖掉與柳溪堡壘、台北路實際重疊的城鎮。
+    "ARC_li_township.pyramid.zip": IVY_NEIGHBORS,
+    "ARC_li_township Roof Fix.pyramid.zip": IVY_NEIGHBORS,
+    "Estate 39.pyramid.zip": [IVY_TOWN],
+    "vilaz.pyramid.zip": [IVY_TOWN],
+    "MMB B42.pyramid.zip": [IVY_TOWN],
+    "Clover Lake.pyramid.zip": [IVY_TOWN, KY316_EAST],
+    "Yanghu Town.pyramid.zip": [IVY_TOWN, KY316_EAST],
+    # KY-316 東段只佔 y 8960–8999；L 形內側的 16 格沒有地圖，北端與雛菊郡交疊。
+    "Clover Lake Highway KY-316.pyramid.zip": [(9728, 7936, 10752, 8960),
+                                              (9472, 9000, 9900, 9216), (10500, 9000, 10752, 9216)],
+    "Muldraugh_FireDept.pyramid.zip": [KY316_EAST],
+    "Muldraugh 1993 B42.pyramid.zip": [KY316_EAST],
     # 路易斯維爾貨運港 × LV 國際機場（共用 49_17、49_18、50_18；港口的外框還含它沒有的 50_17）
     "lvharbor.pyramid.zip": [(12600, 4352, 13056, 4800)],
     "lvinternationalairport.pyramid.zip": [(12544, 4352, 12600, 4864), (12600, 4800, 13056, 4864)],

@@ -23,7 +23,7 @@
 
 [h2]✨ 主要功能[/h2]
 [list]
-[*] [b]支持列表[/b]：107 个地图 MOD、140 张地图，按启用状态自动显示
+[*] [b]支持列表[/b]：108 个地图 MOD、142 张地图，按启用状态自动显示
 [*] [b]框线与地图名称[/b]：地图名称有 12 种语言，框线可开关、可换颜色
 [*] [b]路名翻译[/b]：26 张地图的路名有繁中／简中／日文翻译，原名译名都能搜
 [*] [b]道路数据修正[/b]：补上或修正部分地图的道路，路名与导航更完整
@@ -35,6 +35,7 @@
 
 [h2]🔗 Minidoracat 全系列[/h2]
 其他作品都在[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全系列收藏[/url]，按需自选订阅。
+作者的服务器：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]Minidoracat B42 PVE 服务器 MOD 合集[/url]（台湾主机、纯 PVE）。
 
 [h2]💬 反馈与交流[/h2]
 [list]

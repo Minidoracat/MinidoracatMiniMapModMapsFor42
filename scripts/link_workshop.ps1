@@ -132,7 +132,9 @@ $MapModExclude = @(
     'modid(李诗雅的安全屋)',
     # Louisville Shipping Port：和已在 maptest 的 LV 國際機場共用 49_17、49_18、50_18，要機場排在前面
     # （港口排前時引擎丟掉機場 4 棟建築的房間定義）。掛載、順序與補充道路用 E2E 情境 wheat-rf-lvport-mp 驗。
-    'SimonMDLVHarbor'
+    'SimonMDLVHarbor',
+    # Lake Ivy Township：原目錄與 Roof Fix 不能同開，且與柳溪堡壘、台北路重疊。分開用隔離世界驗。
+    'ARC_LakeIvyTownship_B42'
 )
 
 # 資料夾層排除：個別 mod 內不該上 B42 伺服器的地圖資料夾（加入時過濾＋自癒拔除）

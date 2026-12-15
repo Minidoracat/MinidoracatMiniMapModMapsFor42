@@ -1,0 +1,37 @@
+{
+  "dataset": "vilaz",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3524981481",
+    "map_mod": "VilaZMap",
+    "map_dir": "vilaz",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "7067302462d8522fc7e9be848307f2517a7b49295d91745a4cf73cdd1d7659c8",
+    "captured": "2026-12-15",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "en": "Vila Z",
+    "ch": "Z 村",
+    "cn": "Z 村",
+    "jp": "ヴィラZ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        9500,
+        9789,
+        9900,
+        9789
+      ],
+      "evidence": {
+        "samples": 401,
+        "on_road": 401
+      }
+    }
+  ],
+  "retired": []
+}

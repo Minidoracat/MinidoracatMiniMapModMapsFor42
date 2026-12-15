@@ -23,7 +23,7 @@
 
 [h2]✨ 主要功能[/h2]
 [list]
-[*] [b]支援清單[/b]：107 個地圖 MOD、140 張地圖，依啟用狀態自動顯示
+[*] [b]支援清單[/b]：108 個地圖 MOD、142 張地圖，依啟用狀態自動顯示
 [*] [b]框線與地圖名稱[/b]：地圖名稱有 12 種語言，框線可開關、可換顏色
 [*] [b]路名翻譯[/b]：26 張地圖的路名有繁中／簡中／日文翻譯，原名譯名都能搜
 [*] [b]道路資料修正[/b]：補上或修正部分地圖的道路，路名與導航更完整
@@ -35,6 +35,7 @@
 
 [h2]🔗 Minidoracat 全系列[/h2]
 其他作品都在[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全系列收藏[/url]，依需求自選訂閱。
+作者的伺服器：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]Minidoracat B42 PVE 伺服器 MOD 合集[/url]（台灣主機、純 PVE）。
 
 [h2]💬 回報與交流[/h2]
 [list]

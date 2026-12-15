@@ -330,6 +330,7 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "Trelai_4x4.pyramid.zip", mapMod = "Trelai_B42", mapDir = "Trelai_4x4",
             bounds = { 6400, 6400, 7936, 7936 }, nameKey = "UI_MinidoracatMiniMapModMaps_TrelaiKardinal" },
         { zip = "vilaz.pyramid.zip", mapMod = "VilaZMap",
+            mapDir = "vilaz", streetSupplement = StreetSupplements["vilaz"],
             bounds = { 9472, 9472, 9984, 9984 }, nameKey = "UI_MinidoracatMiniMapModMaps_VilaZ" },
         { zip = "West Point Expansion_B42.pyramid.zip", mapMod = "WestPointExpansionB42",
             mapDir = "West Point Expansion_B42", streetNames = StreetNames["west-point-expansion"],
@@ -355,9 +356,10 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "Clover Lake.pyramid.zip", mapMod = "Clover Lake", streetNames = StreetNames["clover-lake"],
             mapDir = "Clover Lake", streetSupplement = StreetSupplements["clover-lake"],
             bounds = { 9472, 8960, 9984, 9984 }, nameKey = "UI_MinidoracatMiniMapModMaps_CloverLake" },
+        -- L 形公路：37_31–35、38–41_35；外框空白與鄰圖交界由 rebuild_pyramids.CLEAR 透出。
         { zip = "Clover Lake Highway KY-316.pyramid.zip", mapMod = "Clover Lake Highway KY-316",
             mapDir = "Clover Lake Highway KY-316", streetNames = StreetNames["clover-lake-highway"],
-            bounds = { 9472, 7936, 9728, 9216 }, nameKey = "UI_MinidoracatMiniMapModMaps_CloverLakeHighway" },
+            bounds = { 9472, 7936, 10752, 9216 }, nameKey = "UI_MinidoracatMiniMapModMaps_CloverLakeHighway" },
         { zip = "Bunker 42.pyramid.zip", mapMod = "Bunker42",
             bounds = { 11008, 9728, 11520, 10240 }, nameKey = "UI_MinidoracatMiniMapModMaps_Bunker42" },
         { zip = "Greenport, KY.pyramid.zip", mapMod = "GreenportB42", mapDir = "Greenport, KY",
@@ -516,6 +518,13 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         -- 兩種 Map= 順序都 0 危險）。作者沒有 streets.xml、worldmap 也沒有道路；單格佔不滿任何 300 格，不裁原版道路
         { zip = "Sunshine Farm.pyramid.zip", mapMod = "Sunshine Farm",
             bounds = { 4352, 13824, 4608, 14080 }, nameKey = "UI_MinidoracatMiniMapModMaps_SunshineFarm" },
+        -- Lake Ivy Township（3840538897）：兩版房間不同，路網相同；資源點和補充道路都要按世界目錄分開掛載。
+        { zip = "ARC_li_township.pyramid.zip", mapMod = "ARC_LakeIvyTownship_B42",
+            mapDir = "ARC_li_township", streetSupplement = StreetSupplements["lake-ivy"],
+            bounds = { 8448, 9472, 9728, 10752 }, nameKey = "UI_MinidoracatMiniMapModMaps_LakeIvyTownship" },
+        { zip = "ARC_li_township Roof Fix.pyramid.zip", mapMod = "ARC_LakeIvyTownship_B42",
+            mapDir = "ARC_li_township Roof Fix", streetSupplement = StreetSupplements["lake-ivy-roof-fix"],
+            bounds = { 8448, 9472, 9728, 10752 }, nameKey = "UI_MinidoracatMiniMapModMaps_LakeIvyTownshipRoofFix" },
     })
 else
     print("[MinidoracatMiniMapModMaps] main MOD API (MinidoracatMiniMapAPI) not found -- install and enable the Minidoracat MiniMap for B42 main MOD")

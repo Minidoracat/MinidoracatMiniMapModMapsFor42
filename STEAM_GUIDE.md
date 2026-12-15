@@ -2,7 +2,7 @@
 <!-- Steam 指南稿源（繁中）：MOD 的完整說明以本指南為準，簡介只放摘要。格式與同步方式見 pz-family-docs/release.md「完整說明：Steam 指南」 -->
 <!-- 支援地圖表來自 docs/road-data.md（road-scan 產生）；新增／移除地圖或道路資料變動時，同步更新本檔與 STEAM_GUIDE_EN.md -->
 <!-- 標題：📖 小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突 -->
-<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 107 個地圖 MOD（140 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
+<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 108 個地圖 MOD（142 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
 === 🚀 快速上手
 [b]English version:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide[/url]
 
@@ -24,7 +24,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/olist]
 {{img:01-mod-map-outlines-zh.jpg}}
 === 🧰 支援地圖（A–M）
-共 107 個地圖 MOD、140 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
+共 108 個地圖 MOD、142 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
 [*] [b]🛠️[/b]：本包修正或補上了道路資料，見「本包補上的鎮內道路」與兩章「本包修正或補上的道路」。
@@ -90,6 +90,8 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Kentucky Center Manor (Renovation)[/td][td]肯塔基中央莊園（翻新）[/td][td]🛠️[/td][/tr]
 [tr][td]KillMingLake[/td][td]落明湖[/td][td][/td][/tr]
 [tr][td]Kingsmouth North[/td][td]金斯茅斯北區[/td][td][/td][/tr]
+[tr][td]Lake Ivy Township[/td][td]常春藤湖鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Lake Ivy Township (Roof Fix)[/td][td]常春藤湖鎮（屋頂修正版）[/td][td]🛠️[/td][/tr]
 [tr][td]Li Shiya's Safehouse[/td][td]李詩雅的安全屋[/td][td]🛠️[/td][/tr]
 [tr][td]LittleTownship[/td][td]小鎮區[/td][td]✅ 4 條[/td][/tr]
 [tr][td]Louisville Riverboat[/td][td]路易斯維爾河船[/td][td][/td][/tr]
@@ -166,7 +168,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]VaultTec Vault - Louisville[/td][td]VaultTec 避難所－路易斯維爾[/td][td][/td][/tr]
 [tr][td]VaultTec Vault - Muldraugh[/td][td]VaultTec 避難所－馬爾德勞[/td][td][/td][/tr]
 [tr][td]VaultTec Vault - Rosewood[/td][td]VaultTec 避難所－羅斯伍德[/td][td][/td][/tr]
-[tr][td]Vila Z[/td][td]Z 村[/td][td][/td][/tr]
+[tr][td]Vila Z[/td][td]Z 村[/td][td]🛠️[/td][/tr]
 [tr][td]West Point Expansion[/td][td]西點擴張區[/td][td]✅ 18 條[/td][/tr]
 [tr][td]West Point: The Bridge Citadel[/td][td]西點橋城[/td][td]✅ 4 條[/td][/tr]
 [tr][td]Wheatfield Town[/td][td]麥田鎮[/td][td]🛠️[/td][/tr]
@@ -249,10 +251,13 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：這張地圖蓋住監獄旁原版 Tioga Road 與 Magazine Road 各一段，那兩段沒有導航資料，沿 Tioga Road 南北走要繞一大圈（約 950 格變成約 5,300 格），也到不了監獄東門；本包沿原版路線補上，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Wheatfield Town（麥田鎮）[/b]：這張地圖蓋住鎮南原版 Old Logging Road 約 300 格，那段沒有導航資料，沿 Old Logging Road 走要繞一大圈（約 400 格變成約 4,100 格）；本包沿原版路線補上，搜尋名稱是「麥田鎮 01 號路（小地圖補）」。鎮內的道路沒有補。
 [*] [b]Willowbrook Bastion（柳溪堡壘，原版、2026 版與純地圖版）[/b]：這張地圖蓋住鎮南原版 KY-163 約 900 格，以及 Pony Trot Road、Buck Road 接上 KY-163 的南段，那幾段沒有導航資料，沿 KY-163 橫越要繞一大圈（約 1,700 格變成約 5,900 格）；本包沿原版路線補上，搜尋名稱是「柳溪堡壘 01 號路（小地圖補）」這種格式。2026 版的 Buck Road 被原作者往西移，補的路跟著實際路面走。鎮內的道路沒有補。
+[*] [b]Lake Ivy Township（常春藤湖鎮）[/b]：兩版都接回 KY-163、Pony Trot Road 和 Buck Road（01–03 號），另補 95 條鎮內道路（04–98 號）。搜尋「常春藤湖鎮 04 號路（小地圖補）」即可找到從 KY-163 往南進鎮的主路。
+[*] [b]Vila Z（Z 村）[/b]：補回村口 KY-163 東段缺少的 300 格道路，往東不必繞路。單獨載入時可搜尋「Z 村 01 號路（小地圖補）」。
 [*] [b]Muldraugh 1993（馬爾德勞 1993）[/b]：和官方地圖完全相同的 913 個重複路名只隱藏顯示，導航不受影響。
 [/list]
 === ⚠️ 衝突與重疊
 [list]
+[*] [b]Lake Ivy Township[/b]：既有存檔保留 ARC_li_township，新世界可改選 ARC_li_township Roof Fix。兩者不可同開，也請勿與柳溪堡壘各版或台北路混用。
 [*] [b]Atlanta[/b]：與 Atlanta Tower Survival 衝突，請二選一。
 [*] [b]Foxtrot Warehouse[/b]：全部地塊與 Atlanta 重疊，請二選一。
 [*] [b]Raven Creek[/b]：原版與 Kardinal 移植版二選一。

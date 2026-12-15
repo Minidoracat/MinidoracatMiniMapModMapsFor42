@@ -23,7 +23,7 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 
 [h2]✨ Features[/h2]
 [list]
-[*] [b]Supported maps[/b]: 107 map mods (140 maps), shown automatically when enabled
+[*] [b]Supported maps[/b]: 108 map mods (142 maps), shown automatically when enabled
 [*] [b]Outlines & map names[/b]: map names in 12 languages; outlines can be toggled and recoloured
 [*] [b]Street-name translations[/b]: street names on 26 maps in Traditional/Simplified Chinese and Japanese; original and translated names are both searchable
 [*] [b]Road data fixes[/b]: roads added or fixed on some maps for more complete street names and navigation
@@ -35,6 +35,7 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 
 [h2]🔗 More Minidoracat mods[/h2]
 All my mods are in the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat Mods for B42 collection[/url] — pick what you need.
+Author's server: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]Minidoracat B42 PVE Server mod collection[/url] (hosted in Taiwan, pure PVE).
 
 [h2]💬 Feedback & community[/h2]
 [list]

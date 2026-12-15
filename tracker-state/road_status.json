@@ -1,5 +1,13 @@
 {
   "entries": {
+    "ARC_li_township Roof Fix.pyramid.zip": {
+      "map_dir": "ARC_li_township Roof Fix",
+      "workshop_id": "3840538897"
+    },
+    "ARC_li_township.pyramid.zip": {
+      "map_dir": "ARC_li_township",
+      "workshop_id": "3840538897"
+    },
     "AnruisiTown.pyramid.zip": {
       "map_dir": "AnruisiTown",
       "workshop_id": "3659676359"
@@ -561,7 +569,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-14T23:29:49Z",
+  "generated_at": "2026-12-15T12:23:23Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -1845,6 +1853,21 @@
           "street_count": 0,
           "streets_sha256": null,
           "worldmap_sha256": "a7ac986b6e15926edae34eb8364a969b67979690d6c8665c17170d98ea495b43"
+        }
+      }
+    },
+    "3840538897": {
+      "checked": "2026-12-15T12:23:23Z",
+      "maps": {
+        "ARC_li_township": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "5ee76260dbfc38dface34ff9366d811661535e5d13bfaae9e472faf490884365"
+        },
+        "ARC_li_township Roof Fix": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "5ee76260dbfc38dface34ff9366d811661535e5d13bfaae9e472faf490884365"
         }
       }
     },

@@ -25,11 +25,11 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**140** 張
-- 作者附道路資料（Author road data）：**34** 張；沒有 **106** 張
+- 收錄地圖（Maps）：**142** 張
+- 作者附道路資料（Author road data）：**34** 張；沒有 **108** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**6** 張
-- 本包補充道路（Added roads）：**22** 張
+- 本包補充道路（Added roads）：**25** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -68,6 +68,8 @@
 - **渡鴉溪（Raven Creek）**
   - 移除多餘轉折點 1 處：作者的路在路口旁多畫了轉折點或尾巴，導航會把路線拉到隔壁路上或走成 Z 字而偏離路面；拿掉這些點後沿實際路面走
   - 補充道路 1 條：作者沒放進道路資料的路由本包補上，路名 `渡鴉溪 01 號路（小地圖補）`（英文 `Raven Creek Rd 01 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
+- **Z 村（Vila Z）**
+  - 補充道路 1 條：作者沒放進道路資料的路由本包補上，路名 `Z 村 01 號路（小地圖補）`（英文 `Vila Z Rd 01 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
 - **柳溪堡壘（Willowbrook Bastion）**
   - 補充道路 3 條：作者沒放進道路資料的路由本包補上，路名 `柳溪堡壘 01 號路（小地圖補）`～`柳溪堡壘 03 號路（小地圖補）`（英文 `Willowbrook Bastion Rd 01 (MiniMap)`～`Willowbrook Bastion Rd 03 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
 - **柳溪堡壘 2026（Willowbrook Bastion 2026）**
@@ -96,6 +98,10 @@
   - 補充道路 5 條：作者沒放進道路資料的路由本包補上，路名 `路易斯維爾貨運港 01 號路（小地圖補）`～`路易斯維爾貨運港 05 號路（小地圖補）`（英文 `Louisville Shipping Port Rd 01 (MiniMap)`～`Louisville Shipping Port Rd 05 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
 - **三月嶺擴張區（March Ridge Expansion）**
   - 補充道路 6 條：作者沒放進道路資料的路由本包補上，路名 `三月嶺擴張區 01 號路（小地圖補）`～`三月嶺擴張區 06 號路（小地圖補）`（英文 `March Ridge Expansion Rd 01 (MiniMap)`～`March Ridge Expansion Rd 06 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
+- **常春藤湖鎮（Lake Ivy Township）**
+  - 補充道路 98 條：作者沒放進道路資料的路由本包補上，路名 `常春藤湖鎮 01 號路（小地圖補）`～`常春藤湖鎮 98 號路（小地圖補）`（英文 `Lake Ivy Township Rd 01 (MiniMap)`～`Lake Ivy Township Rd 98 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
+- **常春藤湖鎮（屋頂修正版）（Lake Ivy Township (Roof Fix)）**
+  - 補充道路 98 條：作者沒放進道路資料的路由本包補上，路名 `常春藤湖鎮 01 號路（小地圖補）`～`常春藤湖鎮 98 號路（小地圖補）`（英文 `Lake Ivy Township Rd 01 (MiniMap)`～`Lake Ivy Township Rd 98 (MiniMap)`）；作者日後提供道路資料時，遊戲內自動改用作者的
 
 ## 全部地圖（All maps）
 
@@ -192,7 +198,7 @@
 | 提基鎮＆發電廠<br>Tikitown & PowerPlant | [3037854728](https://steamcommunity.com/sharedfiles/filedetails/?id=3037854728) | ✅ 105 條 | ✅ 101 條 | — | — |
 | 特拉帕湖鎮<br>Trapala Lake Town | [3390327877](https://steamcommunity.com/sharedfiles/filedetails/?id=3390327877) | ❌ 無 | — | — | — |
 | 特雷萊 4x4（Kardinal 移植版）<br>Trelai 4x4 (Kardinal port) | [3768876083](https://steamcommunity.com/sharedfiles/filedetails/?id=3768876083) | ❌ 無 | — | — | — |
-| Z 村<br>Vila Z | [3524981481](https://steamcommunity.com/sharedfiles/filedetails/?id=3524981481) | ❌ 無 | — | — | — |
+| Z 村<br>Vila Z | [3524981481](https://steamcommunity.com/sharedfiles/filedetails/?id=3524981481) | ❌ 無 | — | — | ✅ 1 條 |
 | 西點擴張區<br>West Point Expansion | [3475754603](https://steamcommunity.com/sharedfiles/filedetails/?id=3475754603) | ✅ 18 條 | ✅ 18 條 | — | — |
 | 斯皮福堡（WILDSTEEL）<br>WILDSTEEL - Fort Spiffo | [3691773420](https://steamcommunity.com/sharedfiles/filedetails/?id=3691773420) | ✅ 4 條 | ✅ 4 條 | — | — |
 | 柳溪堡壘<br>Willowbrook Bastion | [3479667649](https://steamcommunity.com/sharedfiles/filedetails/?id=3479667649) | ❌ 無 | — | — | ✅ 3 條 |
@@ -241,3 +247,5 @@
 | 三月嶺擴張區<br>March Ridge Expansion | [3846974567](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567) | ❌ 無 | — | — | ✅ 6 條 |
 | C.O.N. 研究測試設施<br>C.O.N. Research & Testing Facility | [3846974567](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567) | ❌ 無 | — | — | — |
 | 陽光農場<br>Sunshine Farm | [3569932518](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518) | ❌ 無 | — | — | — |
+| 常春藤湖鎮<br>Lake Ivy Township | [3840538897](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897) | ❌ 無 | — | — | ✅ 98 條 |
+| 常春藤湖鎮（屋頂修正版）<br>Lake Ivy Township (Roof Fix) | [3840538897](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897) | ❌ 無 | — | — | ✅ 98 條 |

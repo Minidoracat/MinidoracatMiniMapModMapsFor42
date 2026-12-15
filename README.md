@@ -19,7 +19,7 @@
 
 ## 收錄地圖
 
-共 **140 張**（107 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **142 張**（108 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
 **街名翻譯**：下列 **26 組**地圖資料提供繁中／簡中／
@@ -45,11 +45,11 @@
   Main Ave、Cedar Ave、Cypress Lane 不再讓導航穿過 Mauri Ave 的分隔圍籬與樹籬（只影響導航，需主 MOD 新版）；
   大熊湖 KY-38 與德克丹 US Highway 13、Newport Road、Colonial Dr 作者畫的中線偏到路邊，逐點移到實際路面中間並改成實際路寬
   （KY-38 旁 3 條、KY-18 旁 1 條支路路尾延伸到新線上、照樣相接）（路寬需主 MOD 0.47.0 以上）。顯示與導航共用修正；原始點列或路寬改變就略過該筆，避免對新版上游盲套舊補丁。
-- **補充道路**：作者沒放進道路資料的路由本包依作者自己的世界地圖補上（目前康斯鎮 37 條、貝德福德瀑布 74 條、奧克郡 84 條、三月嶺擴張區 6 條）；
+- **補充道路**：作者沒放進道路資料的路由本包依作者自己的世界地圖補上（目前康斯鎮 37 條、貝德福德瀑布 74 條、奧克郡 84 條、三月嶺擴張區 6 條、常春藤湖鎮兩版各 95 條）；
   地圖蓋住原版道路、導航被截斷的路段則沿原版路線補上（渡鴉溪 1 條、陰屍路監獄 2 條、康斯鎮 1 條、
   科里爾登 2 條、科里爾登 2026 移植版 6 條、Snake 工廠 1 條、貝德福德瀑布 1 條、JIB 花生醬工廠 4 條、奧克郡 4 條、摩爾修車廠 1 條、
-  德爾塔溪軍火庫 2 條、最後一刻末日地堡 3 條、肯塔基中央莊園 3 條、柳溪堡壘三個版本各 3 條、四葉草湖畔農莊 1 條、李詩雅的安全屋 1 條、
-  麥田鎮 1 條、路易斯維爾貨運港 5 條）；德克丹 Map Fix 的道路資料漏掉的
+  德爾塔溪軍火庫 2 條、最後一刻末日地堡 3 條、肯塔基中央莊園 3 條、柳溪堡壘三個版本各 3 條、四葉草湖畔農莊與 Z 村各 1 條、李詩雅的安全屋 1 條、
+  麥田鎮 1 條、路易斯維爾貨運港 5 條、常春藤湖鎮兩版各 3 條）；德克丹 Map Fix 的道路資料漏掉的
   Brandenburg 接橋與東南兩處斷點沿實際路面補上 3 條，分隔路拆線的對向車道 5 條；大熊湖 KY-18 的南側車道、
   分隔帶缺口與 Standfield Cutoff 北端接線 6 條。
   路名固定帶「(MiniMap)」／「（小地圖補）」，一看就知道不是作者取的名字；可搜尋、可導航。
@@ -160,7 +160,7 @@
 | 柳溪堡壘 | `Willowbrook Bastion!` | 8448,9472 – 9728,10240 |
 | 柳溪堡壘 2026 | `Willowbrook Bastion! 2`、`Willowbrook Bastion! MO`（與上者互斥，同 Workshop 項目的重製版；MO 為純地圖版，圖像相同） | 8448,9472 – 9728,10240 |
 | 四葉草湖畔農莊 | `Clover Lake` | 9472,8960 – 9984,9984 |
-| 四葉草湖 316 號公路 | `Clover Lake Highway KY-316`（與上者同 Workshop 項目，接四葉草湖與 Riverside Road，兩張共用一個地塊） | 9472,7936 – 9728,9216 |
+| 四葉草湖 316 號公路 | `Clover Lake Highway KY-316`（與上者同 Workshop 項目，接四葉草湖、Sleeper Road 與 Riverside Road，兩張共用兩個地塊） | 9472,7936 – 10752,9216 |
 | 42 號地堡 | `Bunker42` | 11008,9728 – 11520,10240 |
 | 綠港 | `GreenportB42` | 7936,7168 – 8704,7936 |
 | 新艾爾羅伊 | `NewEllroyShadysideB42` | 4864,9728 – 5888,10752 |
@@ -203,6 +203,8 @@
 | 三月嶺擴張區 | `MRE` | 9472,12544 – 9984,13056 |
 | C.O.N. 研究測試設施 | `CONRTF` | 9216,12544 – 9728,13056 |
 | 陽光農場 | `Sunshine Farm` | 4352,13824 – 4608,14080 |
+| 常春藤湖鎮 | `ARC_LakeIvyTownship_B42`（地圖目錄 `ARC_li_township`） | 8448,9472 – 9728,10752 |
+| 常春藤湖鎮（屋頂修正版） | `ARC_LakeIvyTownship_B42`（地圖目錄 `ARC_li_township Roof Fix`，限新世界） | 8448,9472 – 9728,10752 |
 
 ### 新增地圖的限制與衝突
 
@@ -224,6 +226,7 @@
 - [Louisville Shipping Port [B41/B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3149613879)（原作者 Simon MD）：和同作者的路易斯維爾國際機場共用 3 個地塊（x 12544–13056、y 4352–4864 裡的 49_17、49_18、50_18）。兩張的內容照 300 格切開、逐格互不重疊（港口是 x<12600 與 y≥4800，機場是 x≥12600 且 y<4800），遊戲逐格合併，兩張可以一起用；兩顆 zip 在對方有內容的範圍是透明的（`scripts/rebuild_pyramids.py` 的 `CLEAR`），小地圖任何順序都拼得起來。`Map=` 仍要把機場（`lvinternationalairport`）排在港口（`lvharbor`）前面：港口排前面時，遊戲會丟掉機場西側 4 棟建築的房間定義，主 MOD 也會把機場在 300 格 (42,15) 的街道裁掉。作者的 `streets.xml` 是空的，沿原版補回被裁的 Dixie Highway（Route 31W）、Bearcamp Road、Tinsley Road、Oliver Road、Appletree Lane 共 5 條；港區內道路與鐵道不補。不加入全地圖測試組合，掛載、順序與補充道路用 E2E 情境 `wheat-rf-lvport-mp` 驗。
 - [March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.22)](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567)（Zanthyn 移植，原作 Nerd）：一個 Workshop 項目含兩張圖，三月嶺擴張區（`MRE`）與 C.O.N. 研究測試設施（`CONRTF`），可以分開啟用；作者只測過單人。兩張共用 2 個地塊（37_49、37_50），研究設施又和鏽堡鎮（36_49、36_50）、白森嶺（36_49、37_49）同格、擴張區和白森嶺同格（37_49）。四張的內容照 300 格切開、逐格互不重疊（y 12600–12899 由西到東是鏽堡鎮 x 9000–9299、研究設施 x 9300–9599、擴張區 x 9600–9899，白森嶺在 y 12600 以北），四張可以一起用；四顆 zip 在別張有內容的範圍是透明的（`CLEAR`），小地圖任何順序都拼得起來。`Map=` 順序不影響房間與街道（`check_map_conflicts.ps1` 兩種順序都 0 危險），作者建議擴張區排在研究設施前。擴張區作者沒附 `streets.xml`，鎮內 6 條路由本包依作者世界地圖補上，含被裁的原版 Folger St、Yorktown St 西段；研究設施園區內道路不補。不加入全地圖測試組合，掛載與補充道路用 E2E 情境 `march-ridge-mp` 驗。
 - [Sunshine Farm](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518)（原作者 AromiaFlyce）：和已收錄地圖都不重疊；南邊隔一個地塊是渡鴉溪兩版，`Map=` 兩種順序都不會崩服（`check_map_conflicts.ps1` 0 危險）。作者沒附 `streets.xml`，世界地圖也沒有道路；只佔一個地塊，沒有原版道路被裁，農場內車道不補。
+- [Lake Ivy Township \[B42\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897)（Midgar 移植，原作 [D-FENS]）：兩個目錄只能選一個。既有存檔請沿用 `ARC_li_township`；新世界可選 `ARC_li_township Roof Fix`，修正餐廳跨地塊的房間歸屬。兩版俯視圖相同，資源點依目錄分開。請照作者說明選用 Arcadia Atlas 或 Foundations。與柳溪堡壘各版、台北路有實際重疊，請勿混用。與 Estate 39、楊湖鎮、四葉草湖畔農莊、Z 村、馬爾德勞軍事基地則各自共用部分地塊但內容互補，可分別搭配。兩版補路編號相同：01–03 號接回 KY-163、Pony Trot Road、Buck Road，04–98 號為鎮內道路。
 
 ### 已下架地圖（記錄保留、每日追蹤不含）
 
