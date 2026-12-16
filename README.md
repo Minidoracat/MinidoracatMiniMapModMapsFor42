@@ -19,7 +19,7 @@
 
 ## 收錄地圖
 
-共 **142 張**（108 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **141 張**（108 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
 **街名翻譯**：下列 **26 組**地圖資料提供繁中／簡中／
@@ -48,7 +48,7 @@
 - **補充道路**：作者沒放進道路資料的路由本包依作者自己的世界地圖補上（目前康斯鎮 37 條、貝德福德瀑布 74 條、奧克郡 84 條、三月嶺擴張區 6 條、常春藤湖鎮兩版各 95 條）；
   地圖蓋住原版道路、導航被截斷的路段則沿原版路線補上（渡鴉溪 1 條、陰屍路監獄 2 條、康斯鎮 1 條、
   科里爾登 2 條、科里爾登 2026 移植版 6 條、Snake 工廠 1 條、貝德福德瀑布 1 條、JIB 花生醬工廠 4 條、奧克郡 4 條、摩爾修車廠 1 條、
-  德爾塔溪軍火庫 2 條、最後一刻末日地堡 3 條、肯塔基中央莊園 3 條、柳溪堡壘三個版本各 3 條、四葉草湖畔農莊與 Z 村各 1 條、李詩雅的安全屋 1 條、
+  德爾塔溪軍火庫 2 條、最後一刻末日地堡 3 條、肯塔基中央莊園 3 條、柳溪堡壘 2026 完整版與純地圖版各 3 條、四葉草湖畔農莊與 Z 村各 1 條、李詩雅的安全屋 1 條、
   麥田鎮 1 條、路易斯維爾貨運港 5 條、常春藤湖鎮兩版各 3 條）；德克丹 Map Fix 的道路資料漏掉的
   Brandenburg 接橋與東南兩處斷點沿實際路面補上 3 條，分隔路拆線的對向車道 5 條；大熊湖 KY-18 的南側車道、
   分隔帶缺口與 Standfield Cutoff 北端接線 6 條。
@@ -157,8 +157,7 @@
 | Z 村 | `VilaZMap` | 9472,9472 – 9984,9984 |
 | 西點擴張區 | `WestPointExpansionB42` | 11776,6400 – 13312,7680 |
 | 斯皮福堡（WILDSTEEL） | `WILDSTEEL` | 14336,5632 – 14848,6144 |
-| 柳溪堡壘 | `Willowbrook Bastion!` | 8448,9472 – 9728,10240 |
-| 柳溪堡壘 2026 | `Willowbrook Bastion! 2`、`Willowbrook Bastion! MO`（與上者互斥，同 Workshop 項目的重製版；MO 為純地圖版，圖像相同） | 8448,9472 – 9728,10240 |
+| 柳溪堡壘 2026 | `Willowbrook Bastion! 2`（完整版）、`Willowbrook Bastion! MO`（純地圖版），兩者擇一 | 8448,9472 – 9728,10240 |
 | 四葉草湖畔農莊 | `Clover Lake` | 9472,8960 – 9984,9984 |
 | 四葉草湖 316 號公路 | `Clover Lake Highway KY-316`（與上者同 Workshop 項目，接四葉草湖、Sleeper Road 與 Riverside Road，兩張共用兩個地塊） | 9472,7936 – 10752,9216 |
 | 42 號地堡 | `Bunker42` | 11008,9728 – 11520,10240 |
@@ -218,7 +217,7 @@
 - [Delta-Creek-Munitions-B42 Alpha](https://steamcommunity.com/sharedfiles/filedetails/?id=3665994726)：整張落在多多市範圍內，另和大熊湖重疊 2 格，請擇一。作者沒附 `streets.xml`，沿原版補回被裁的 Trinca Road、Jasper Road；園區內道路不補。不加入全地圖測試組合，掛載與補充道路用 E2E 情境 `lv-delta-bunker-mmb-mp` 驗。
 - [Bunker: Last Minute Prepper (B42)](https://steamcommunity.com/sharedfiles/filedetails/?id=3428165477)：和已收錄地圖都不重疊，南緣緊鄰路易斯維爾國際機場。作者沒附 `streets.xml`，沿原版補回被裁的 Louisville Road、Corn Road、Cob Road。
 - [LV International Airport [B41/B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3045726312)（原作者 Simon MD）：和同作者的路易斯維爾貨運港共用 3 個地塊，兩張一起用時 `Map=` 要把機場排在港口前面（見下方貨運港那條）；和其他已收錄地圖都不重疊。作者有附道路資料（22 條，本包翻譯 19 個路名）；原版 Louisville Road 經過機場的一段被作者改成跑道，本包不補。範圍框西北角一格（49_16）不是本圖地塊，小地圖在那裡畫原版影像。
-- [Muldraugh Military Base B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3783856502)（Sector_Jazza 原作、B42 重新上傳）：和浣熊市（3 格）、柳溪堡壘兩版（1 格）重疊，請擇一。作者沒附 `streets.xml`，基地內道路不補。不加入全地圖測試組合。
+- [Muldraugh Military Base B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3783856502)（Sector_Jazza 原作、B42 重新上傳）：和浣熊市（3 格）、柳溪堡壘 2026（1 格）重疊，請擇一。作者沒附 `streets.xml`，基地內道路不補。不加入全地圖測試組合。
 - [Kentucky Center Manor_Renovation_B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3494693499)：和 Estate 39 有 1 個地塊重疊（x 8192–8448、y 9728–9984）、和麥田鎮有 2 個地塊重疊（x 7936–8448、y 9472–9728），請擇一。作者沒附 `streets.xml`，地圖又蓋住原版 KY-163、Old Logging Road 南段與 Angler Road，本包沿原版補回這 3 段。必要項目 Dylan's Tile Pack（2599752664）只有 B41 格式、B42 載不入，要改訂閱 B42 移植版 [B42] Dylan's tiles（3754850359），否則遊戲不載入這張圖。曾在 v0.10.1 因無法公開存取移除，2026-10-28 恢復公開，等到 Dylan's 有 B42 版後重新收錄。不加入全地圖測試組合（maptest 已有 Estate 39），掛載與補充道路用 E2E 情境驗。
 - [Li Shiya's Safehouse & Jefferson Foothills Villa District](https://steamcommunity.com/sharedfiles/filedetails/?id=3761618628)（原作者 走路也要卖萌）：和艾莉卡家具店（2 格）、SecretZ 一號檢查站（2 格）、貓又嶺（1 格）重疊，請擇一；哪張排在 `Map=` 前面，另一張在重疊格的內容就不見。作者沒附 `streets.xml`，沿原版補回被裁的 Tioga Road 一段；安全屋與別墅區內道路不補。42.22 少了部分地面圖磚，第 0 層約 0.2% 像素透明、露出原版底圖（使用者 2026-11-15 同意照現況收錄）。不加入全地圖測試組合，掛載與補充道路用 E2E 單圖情境 `lishiya-mp` 驗。
 - [WheatfieldTown](https://steamcommunity.com/sharedfiles/filedetails/?id=3835967037)（原作者 掉渣饼团）：和肯塔基中央莊園重疊 2 個地塊（x 7936–8448、y 9472–9728，兩邊都有建築），請擇一；哪張排在 `Map=` 前面，另一張在重疊格的內容就不見。作者沒附 `streets.xml`，沿原版補回被裁的 Old Logging Road 一段；鎮內道路不補。作者頁面的必要項目列了 Rocco's Tiles，但 mod.info 沒有 `require=`（作者說明材質已內建），本包照 mod.info 渲染、不追蹤它。掛載與補充道路用 E2E 情境 `wheat-rf-lvport-mp` 驗。
@@ -228,15 +227,16 @@
 - [Sunshine Farm](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518)（原作者 AromiaFlyce）：和已收錄地圖都不重疊；南邊隔一個地塊是渡鴉溪兩版，`Map=` 兩種順序都不會崩服（`check_map_conflicts.ps1` 0 危險）。作者沒附 `streets.xml`，世界地圖也沒有道路；只佔一個地塊，沒有原版道路被裁，農場內車道不補。
 - [Lake Ivy Township \[B42\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897)（Midgar 移植，原作 [D-FENS]）：兩個目錄只能選一個。既有存檔請沿用 `ARC_li_township`；新世界可選 `ARC_li_township Roof Fix`，修正餐廳跨地塊的房間歸屬。兩版俯視圖相同，資源點依目錄分開。請照作者說明選用 Arcadia Atlas 或 Foundations。與柳溪堡壘各版、台北路有實際重疊，請勿混用。與 Estate 39、楊湖鎮、四葉草湖畔農莊、Z 村、馬爾德勞軍事基地則各自共用部分地塊但內容互補，可分別搭配。兩版補路編號相同：01–03 號接回 KY-163、Pony Trot Road、Buck Road，04–98 號為鎮內道路。
 
-### 已下架地圖（記錄保留、每日追蹤不含）
+### 已下架地圖與版本
 
-上游 Workshop 頁已無法存取，已自圖包移除支援（v42.20.0-0.4.1 起，見 CHANGELOG）：
+整個 Workshop 項目下架後會停止每日追蹤；如果只有一個版本被移除，仍追蹤同一項目內的其他版本。
 
 | 地圖 | Workshop ID | 下架時間 | 備註 |
 |------|-------------|----------|------|
 | 美雅鎮（Meiya'sTownB42） | 3478788261 | 2026-07 | v0.4.1 移除支援 |
 | 7號淪陷區（Sector-7 Breach，含 Highway） | 3513107552 | 2026-07-21 | v0.4.1 移除支援；正式伺服器移除（下架項目會讓開服崩潰） |
 | White Wolf Ridge | 3499861271 | 收藏建立前 | 未收錄（無圖） |
+| 柳溪堡壘原版（Willowbrook Bastion!） | 3479667649 | 2026-12-15 | 作者移除原版，仍支援 2026 完整版與純地圖版。城鎮配置不同，請勿在原版存檔直接切換版本。 |
 
 ## 本機地圖測試
 

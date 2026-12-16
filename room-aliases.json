@@ -720,40 +720,6 @@
       "zhadan"
     ]
   },
-  "Willowbrook Bastion!.pyramid.zip": {
-    "aliases": {
-      "dianhan": "toolstore",
-      "fangzhi": "tailoringworkshop",
-      "ganxian": "grocery",
-      "ganxiancangku": "grocery",
-      "hexian": "butcher",
-      "lymm": "grocery",
-      "taoyi": "potteryworkshop",
-      "yanjiu": "tobaccostore",
-      "yanjiucangku": "tobaccostorage"
-    },
-    "ignored": [
-      "Ash",
-      "Maiduo",
-      "all",
-      "anpeiyao",
-      "chaye",
-      "dachui",
-      "dianxin",
-      "jyg",
-      "ketana",
-      "miaozhun",
-      "qbu",
-      "qbup",
-      "qbz",
-      "qsz",
-      "room",
-      "sls",
-      "tangdao",
-      "xiaozhangware",
-      "zhadan"
-    ]
-  },
   "Xixi's Serene Cottage.pyramid.zip": {
     "aliases": {},
     "ignored": [

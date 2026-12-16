@@ -488,10 +488,6 @@
       "map_dir": "Willowbrook Bastion! 2026",
       "workshop_id": "3479667649"
     },
-    "Willowbrook Bastion!.pyramid.zip": {
-      "map_dir": "Willowbrook Bastion!",
-      "workshop_id": "3479667649"
-    },
     "Xixi's Serene Cottage.pyramid.zip": {
       "map_dir": "Xixi's Serene Cottage",
       "workshop_id": "3685508479"
@@ -569,7 +565,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-16T01:35:28Z",
+  "generated_at": "2026-12-16T16:46:32Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",

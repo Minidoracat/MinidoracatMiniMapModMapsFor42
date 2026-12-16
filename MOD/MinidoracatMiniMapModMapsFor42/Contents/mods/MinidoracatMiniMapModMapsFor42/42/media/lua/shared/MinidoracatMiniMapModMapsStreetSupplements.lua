@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 26 個 dataset／460 條補充道路
+-- 25 個 dataset／457 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -641,17 +641,6 @@ Supplements["wheatfield-town"] = {
     file = "media/minimap/streets/wheatfield-town.xml", upstreamStreetCount = 0, roadCount = 1,
     names = {
         ["Wheatfield Town Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_wheatfield-town_01",
-    },
-}
-
--- ==== willowbrook-bastion (Willowbrook Bastion! / Willowbrook Bastion!) ====
-Supplements["willowbrook-bastion"] = {
-    schemaVersion = 1, mapMod = "Willowbrook Bastion!", mapDir = "Willowbrook Bastion!",
-    file = "media/minimap/streets/willowbrook-bastion.xml", upstreamStreetCount = 0, roadCount = 3,
-    names = {
-        ["Willowbrook Bastion Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_willowbrook-bastion_01",
-        ["Willowbrook Bastion Rd 02 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_willowbrook-bastion_02",
-        ["Willowbrook Bastion Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_willowbrook-bastion_03",
     },
 }
 
