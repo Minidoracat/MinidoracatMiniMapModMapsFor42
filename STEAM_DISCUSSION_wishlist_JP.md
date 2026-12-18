@@ -12,6 +12,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392
 
 対応してほしいマップ MOD があれば下にコメントするか、[url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub Issue フォーム[/url]からどうぞ（開発バックログに直行、対応が最速）。
 
+[h2]🛣️ 道路データのないマップ[/h2]
+対応する 141 マップのうち 107 マップは、作者が道路データを同梱していません。そのうち 88 マップに 3,339 本、全マップ合計で 4,547 本の道路を追加しました。道路名は町の物語を知る作者が付けるべきものなので、私たちは「マップ名＋通し番号」で名前を付けるしかありません。リクエストされたマップに道路データがない場合も、対応時に道路を追加します。作者があとから道路データを同梱すると、自動で作者の道路名に切り替わります。統計と詳細はガイド（英語）の「🛣️ How many roads we added」の章をご覧ください。
+
 [h2]📝 リクエストの書き方[/h2]
 [list]
 [*] マップ MOD の Workshop リンク（必須）

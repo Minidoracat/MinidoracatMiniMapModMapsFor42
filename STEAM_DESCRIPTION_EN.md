@@ -26,13 +26,22 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 [*] [b]Supported maps[/b]: 108 map mods (141 maps), shown automatically when enabled
 [*] [b]Outlines & map names[/b]: map names in 12 languages; outlines can be toggled and recoloured
 [*] [b]Street-name translations[/b]: street names on 26 maps in Traditional/Simplified Chinese and Japanese; original and translated names are both searchable
-[*] [b]New roads and fixes[/b]: search by map name and road number, and route around confirmed roadblocks
+[*] [b]New roads and fixes[/b]: 4,547 roads that map authors left out, searchable by map name and road number; routes avoid confirmed roadblocks
 [*] [b]Dirkerdam[/b]: navigate by road number even without Map Fix
 [*] [b]Resource points[/b]: pharmacies, police stations and other buildings on supported maps are marked too, sorted the same way as vanilla
 [*] [b]Parking lots & gas pumps[/b]: parking lots and gas pumps on supported maps are marked too, found the same way as on the vanilla map
 [*] [b]Display only[/b]: terrain, buildings and saves are never changed
 [/list]
 📖 [b]Full supported list (including which maps have road data), conflict notes and map requests:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide: Supported Maps, Road Fixes & Conflicts[/url]
+
+[h2]🛣️ Added roads & numbered road names[/h2]
+107 of the 141 supported maps ship without road data (streets.xml) from their authors. Without it, a map shows no street names and you can't search or navigate there.
+[list]
+[*] We traced 3,339 roads on 88 of those maps from the map itself; the other 19 are underground complexes, bases and similar maps with no public roads
+[*] We added 175 roads that authors left out of their road data, plus 1,033 numbered roads for Dirkerdam when Map Fix isn't loaded
+[*] 4,547 roads in total, about 580,000 tiles long, plus 1,083 fixes to authors' road data
+[/list]
+These roads should have come from the map authors: only they know their town's story, and the street names are theirs to give. We won't make up a story for someone else's town, so all we can do is number the roads, like "Atlanta Rd 01 (MiniMap)". If an author adds road data later, this pack's roads for that map switch off automatically and the author's names take over.
 
 [h2]🔗 More Minidoracat mods[/h2]
 All my mods are in the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat Mods for B42 collection[/url] — pick what you need.

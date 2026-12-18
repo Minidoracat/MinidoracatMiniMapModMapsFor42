@@ -179,6 +179,27 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Xixi's Serene Cottage[/td][td]汐汐的靜謐小屋[/td][td]🛠️[/td][/tr]
 [tr][td]Yanghu Town[/td][td]楊湖鎮[/td][td]🛠️[/td][/tr]
 [/table]
+=== 🛣️ 我們補了多少路
+[table]
+[tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
+[tr][td]作者沒附道路資料[/td][td]88 張（共 107 張）[/td][td]3,339 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者有附、但漏了路[/td][td]17 張[/td][td]175 條[/td][td]約 3.2 萬格[/td][/tr]
+[tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,547 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[/table]
+[list]
+[*] 同一張圖的不同版本只算一次；總長是道路中線的長度。
+[*] 作者沒附道路資料的 107 張裡，另外 19 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
+[*] 另修正 16 張地圖的作者道路共 1,083 處（斷點、路寬、分隔路等），見「本包修正或補上的道路」兩章。
+[/list]
+[h3]為什麼路名是流水號[/h3]
+道路資料（streets.xml）和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，哪條是大街、哪條通往舊工廠，也該由作者來取名。作者沒附時，地圖上沒有路名，也不能搜尋或導航。
+我們不替別人的城鎮編故事，只能照地圖畫面一條條描出道路，用「地圖名 NN 號路（小地圖補）」命名。號碼在每張地圖各自從 01 編起，修線時保留原號。
+[h3]給地圖作者[/h3]
+[list]
+[*] 你的地圖附上道路資料後，本包會自動停用那張圖的補線，改用你的路名，不必另外通知我們。
+[*] 我們描的路線公開在 [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/tree/main/road-supplements]GitHub 的 road-supplements 資料夾[/url]，歡迎拿去參考。
+[/list]
 === 🧰 本包補上的鎮內道路
 [list]
 [*] 搜尋地圖名稱加路號即可找到本包補線，例如「麥田鎮 02 號路（小地圖補）」。每張地圖各自編號，修線時保留原號。
@@ -300,6 +321,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [h3]為什麼有的地圖沒有路名、不能導航？[/h3]
 [list]
 [*] 清單中沒有 ✅ 表示作者沒附道路資料。若有 🛠️，請試搜「小地圖補」或地圖名加號碼。沒有對外公路的島嶼和封閉院落不會接上本島路網。
+[*] 補上的路為什麼是編號：見「🛣️ 我們補了多少路」。
 [*] 多張地圖重疊時，被蓋住的路段也可能搜不到（多人由伺服器的地圖順序決定）。
 [*] 詳細說明：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817841920]小地圖完整說明[/url]
 [/list]

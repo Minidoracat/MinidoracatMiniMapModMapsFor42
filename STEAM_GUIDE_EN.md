@@ -179,6 +179,27 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td]Xixi's Serene Cottage[/td][td]🛠️[/td][/tr]
 [tr][td]Yanghu Town[/td][td]🛠️[/td][/tr]
 [/table]
+=== 🛣️ How many roads we added
+[table]
+[tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
+[tr][td]No road data from the author[/td][td]88 (of 107)[/td][td]3,339[/td][td]about 360,000 tiles[/td][/tr]
+[tr][td]Author road data with gaps[/td][td]17[/td][td]175[/td][td]about 32,000 tiles[/td][/tr]
+[tr][td]Dirkerdam (without Map Fix)[/td][td]1[/td][td]1,033[/td][td]about 187,000 tiles[/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]106[/b][/td][td][b]4,547[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[/table]
+[list]
+[*] Different versions of the same map count once; length is measured along each road's centre line.
+[*] The other 19 maps without road data are underground complexes, bases, farms and similar maps with no public roads, so nothing was added there.
+[*] We also fixed 1,083 spots in the authors' road data on 16 maps (gaps, widths, divided roads and more); see the two "Roads fixed or added by this pack" chapters.
+[/list]
+[h3]Why the roads are numbered[/h3]
+Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, a map shows no street names and you can't search or navigate there.
+We won't make up a story for someone else's town. All we can do is trace each road from the map and name it "<map name> Rd NN (MiniMap)". Numbers start at 01 on each map and stay with a road when we adjust it.
+[h3]For map authors[/h3]
+[list]
+[*] Once your map ships its own road data, this pack switches off its roads for that map and uses your street names. You don't need to tell us.
+[*] The roads we traced are public in the [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/tree/main/road-supplements]road-supplements folder on GitHub[/url]. Feel free to use them as a reference.
+[/list]
 === 🧰 Town roads added by this pack
 [list]
 [*] Search by map name and number, for example "Wheatfield Town Rd 02 (MiniMap)". Numbers are local to each map and stay with a road when its alignment changes.
@@ -300,6 +321,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [h3]Why do some maps have no street names or navigation?[/h3]
 [list]
 [*] No ✅ means the author provides no street data. If you see 🛠️, try the map name and road number or search for "(MiniMap)". Isolated islands and enclosed yards have no through route to the mainland.
+[*] Why added roads are numbered: see "🛣️ How many roads we added".
 [*] Where maps overlap, covered road sections may also be missing from search (in multiplayer, the server's map order decides).
 [*] Details: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817841972]MiniMap Guide[/url]
 [/list]
