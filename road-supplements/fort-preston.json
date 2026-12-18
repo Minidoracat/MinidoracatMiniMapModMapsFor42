@@ -1,0 +1,51 @@
+{
+  "dataset": "fort-preston",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3496507146",
+    "map_mod": "muldraughmilitarybaseas24",
+    "map_dir": "muldraughmilitarybaseas24",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "4ec01fdf6217bfd01b9ce86186e11a23e37537821bc7c2dd36867c509b09a0fc",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "普雷斯頓堡",
+    "cn": "普雷斯顿堡",
+    "en": "Fort Preston",
+    "jp": "フォート・プレストン"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        9145.5,
+        11124.5,
+        9145.5,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 81,
+        "on_road": 81
+      }
+    },
+    {
+      "no": 2,
+      "width": 15,
+      "points": [
+        8600,
+        11204.5,
+        9400,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 801,
+        "on_road": 801
+      }
+    }
+  ],
+  "retired": []
+}

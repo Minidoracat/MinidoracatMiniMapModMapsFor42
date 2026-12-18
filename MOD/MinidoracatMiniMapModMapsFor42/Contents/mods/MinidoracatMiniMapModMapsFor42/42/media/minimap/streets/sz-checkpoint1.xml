@@ -1,0 +1,19 @@
+<streets version="1">
+    <street name="SecretZ Checkpoint 1 Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="11900.0" y="8328.0"/>
+            <point x="12058.0" y="8328.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Checkpoint 1 Rd 02 (MiniMap)" width="7">
+        <points>
+            <point x="12182.0" y="8328.0"/>
+            <point x="12223.0" y="8328.0"/>
+            <point x="12239.0" y="8344.0"/>
+            <point x="12253.0" y="8358.0"/>
+            <point x="12262.0" y="8370.0"/>
+            <point x="12266.0" y="8384.0"/>
+            <point x="12266.5" y="8460.0"/>
+        </points>
+    </street>
+</streets>

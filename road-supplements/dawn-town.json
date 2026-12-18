@@ -1,0 +1,37 @@
+{
+  "dataset": "dawn-town",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3666180085",
+    "map_mod": "dawn_town",
+    "map_dir": "DawnTown",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "7630e9ece1ded33bd1a596b8881a242643fb6f749d7fb6ae40fe40eeaa279323",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "拂曉鎮",
+    "cn": "拂晓镇",
+    "en": "Dawn Town",
+    "jp": "ドーンタウン"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        2900,
+        8394,
+        3325,
+        8394
+      ],
+      "evidence": {
+        "samples": 426,
+        "on_road": 426
+      }
+    }
+  ],
+  "retired": []
+}

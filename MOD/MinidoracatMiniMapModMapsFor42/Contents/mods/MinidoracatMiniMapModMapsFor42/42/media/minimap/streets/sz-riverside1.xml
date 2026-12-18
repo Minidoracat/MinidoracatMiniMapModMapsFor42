@@ -1,0 +1,16 @@
+<streets version="1">
+    <street name="SecretZ Riverside Checkpoint 1 Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="6847.0" y="6541.5"/>
+            <point x="6749.5" y="6639.0"/>
+            <point x="6737.0" y="6663.0"/>
+            <point x="6737.0" y="6714.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Riverside Checkpoint 1 Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="6737.0" y="6888.0"/>
+            <point x="6737.0" y="7000.0"/>
+        </points>
+    </street>
+</streets>

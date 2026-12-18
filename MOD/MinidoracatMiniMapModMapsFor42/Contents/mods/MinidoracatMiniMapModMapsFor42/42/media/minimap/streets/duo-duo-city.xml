@@ -1,0 +1,4980 @@
+<streets version="1">
+    <street name="DuoDuo City Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="5406.5" y="7806.5"/>
+            <point x="5404.5" y="7817.5"/>
+            <point x="5403.5" y="7857.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 02 (MiniMap)" width="12">
+        <points>
+            <point x="5417.5" y="7810.5"/>
+            <point x="5416.0" y="7813.5"/>
+            <point x="5416.0" y="7860.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="5428.5" y="7806.5"/>
+            <point x="5428.5" y="7864.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 04 (MiniMap)" width="13">
+        <points>
+            <point x="5170.5" y="7892.0"/>
+            <point x="5173.5" y="7891.5"/>
+            <point x="5177.5" y="7887.5"/>
+            <point x="5177.5" y="7879.5"/>
+            <point x="5174.5" y="7875.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 05 (MiniMap)" width="4">
+        <points>
+            <point x="5393.0" y="7898.5"/>
+            <point x="5180.5" y="7898.5"/>
+            <point x="5173.5" y="7891.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="5177.5" y="7879.5"/>
+            <point x="5181.5" y="7875.5"/>
+            <point x="5388.5" y="7875.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 07 (MiniMap)" width="12">
+        <points>
+            <point x="5410.5" y="7887.5"/>
+            <point x="5177.5" y="7887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="5388.5" y="7875.5"/>
+            <point x="5398.5" y="7875.5"/>
+            <point x="5409.5" y="7887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 09 (MiniMap)" width="5">
+        <points>
+            <point x="5408.5" y="7887.5"/>
+            <point x="5398.5" y="7898.5"/>
+            <point x="5393.0" y="7898.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 10 (MiniMap)" width="8">
+        <points>
+            <point x="5403.5" y="7857.5"/>
+            <point x="5403.5" y="7864.5"/>
+            <point x="5405.5" y="7866.5"/>
+            <point x="5405.5" y="7869.5"/>
+            <point x="5415.5" y="7879.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 11 (MiniMap)" width="14">
+        <points>
+            <point x="5416.0" y="7860.5"/>
+            <point x="5417.5" y="7881.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 12 (MiniMap)" width="18">
+        <points>
+            <point x="5417.5" y="7881.5"/>
+            <point x="5417.5" y="7903.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 13 (MiniMap)" width="18">
+        <points>
+            <point x="5442.5" y="7887.5"/>
+            <point x="5410.5" y="7887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 14 (MiniMap)" width="5">
+        <points>
+            <point x="5423.5" y="7888.5"/>
+            <point x="5433.5" y="7898.5"/>
+            <point x="5440.5" y="7898.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 15 (MiniMap)" width="6">
+        <points>
+            <point x="5442.5" y="7875.5"/>
+            <point x="5434.5" y="7875.5"/>
+            <point x="5423.5" y="7886.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 16 (MiniMap)" width="7">
+        <points>
+            <point x="5609.0" y="7853.0"/>
+            <point x="5605.0" y="7856.5"/>
+            <point x="5603.5" y="7861.5"/>
+            <point x="5604.5" y="7904.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 17 (MiniMap)" width="6">
+        <points>
+            <point x="5634.0" y="7857.5"/>
+            <point x="5635.0" y="7863.0"/>
+            <point x="5633.0" y="7865.5"/>
+            <point x="5633.5" y="7904.5"/>
+            <point x="5629.5" y="7908.5"/>
+            <point x="5629.5" y="7910.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 18 (MiniMap)" width="12">
+        <points>
+            <point x="5834.5" y="7887.5"/>
+            <point x="5442.5" y="7887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 19 (MiniMap)" width="4">
+        <points>
+            <point x="5440.5" y="7898.5"/>
+            <point x="5865.5" y="7897.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 20 (MiniMap)" width="4">
+        <points>
+            <point x="5868.5" y="7875.5"/>
+            <point x="5442.5" y="7875.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 21 (MiniMap)" width="8">
+        <points>
+            <point x="5835.5" y="7866.5"/>
+            <point x="5836.5" y="7886.5"/>
+            <point x="5834.5" y="7887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 22 (MiniMap)" width="4">
+        <points>
+            <point x="5897.5" y="7898.5"/>
+            <point x="5988.5" y="7898.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 23 (MiniMap)" width="4">
+        <points>
+            <point x="5897.5" y="7876.5"/>
+            <point x="5988.5" y="7876.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 24 (MiniMap)" width="12">
+        <points>
+            <point x="5900.5" y="7887.5"/>
+            <point x="6006.5" y="7887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 25 (MiniMap)" width="5">
+        <points>
+            <point x="5988.5" y="7898.5"/>
+            <point x="5997.5" y="7898.5"/>
+            <point x="6006.5" y="7889.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 26 (MiniMap)" width="5">
+        <points>
+            <point x="5988.5" y="7876.5"/>
+            <point x="5998.5" y="7876.5"/>
+            <point x="6006.5" y="7885.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 27 (MiniMap)" width="18">
+        <points>
+            <point x="6006.5" y="7889.0"/>
+            <point x="6012.5" y="7882.5"/>
+            <point x="6012.5" y="7877.5"/>
+            <point x="6015.5" y="7873.5"/>
+            <point x="6024.5" y="7872.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 28 (MiniMap)" width="18">
+        <points>
+            <point x="6006.5" y="7885.0"/>
+            <point x="6012.5" y="7891.5"/>
+            <point x="6012.5" y="7895.5"/>
+            <point x="6016.5" y="7900.5"/>
+            <point x="6025.5" y="7901.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 29 (MiniMap)" width="17">
+        <points>
+            <point x="5163.5" y="7915.5"/>
+            <point x="5163.5" y="7903.5"/>
+            <point x="5167.5" y="7896.5"/>
+            <point x="5167.5" y="7892.5"/>
+            <point x="5170.5" y="7892.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 30 (MiniMap)" width="5">
+        <points>
+            <point x="5417.5" y="7895.5"/>
+            <point x="5405.5" y="7904.5"/>
+            <point x="5405.5" y="7912.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 31 (MiniMap)" width="5">
+        <points>
+            <point x="5417.5" y="7895.5"/>
+            <point x="5427.5" y="7905.5"/>
+            <point x="5427.5" y="7912.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 32 (MiniMap)" width="4">
+        <points>
+            <point x="6011.5" y="7896.5"/>
+            <point x="6004.5" y="7904.5"/>
+            <point x="6004.5" y="8039.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 33 (MiniMap)" width="12">
+        <points>
+            <point x="6016.5" y="7902.5"/>
+            <point x="6016.5" y="8038.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 34 (MiniMap)" width="4">
+        <points>
+            <point x="6027.5" y="7869.5"/>
+            <point x="6025.0" y="7870.0"/>
+            <point x="6024.5" y="7872.5"/>
+            <point x="6027.5" y="7874.5"/>
+            <point x="6027.5" y="7896.5"/>
+            <point x="6025.5" y="7897.5"/>
+            <point x="6025.5" y="7905.5"/>
+            <point x="6027.5" y="7906.5"/>
+            <point x="6027.5" y="8038.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 35 (MiniMap)" width="18">
+        <points>
+            <point x="5906.5" y="8056.5"/>
+            <point x="5889.5" y="8056.5"/>
+            <point x="5879.5" y="8045.5"/>
+            <point x="5879.5" y="8040.5"/>
+            <point x="5881.5" y="8037.5"/>
+            <point x="5881.5" y="8027.5"/>
+            <point x="5870.5" y="8016.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 36 (MiniMap)" width="16">
+        <points>
+            <point x="6039.5" y="8056.5"/>
+            <point x="5989.5" y="8056.5"/>
+            <point x="5988.0" y="8058.0"/>
+            <point x="5987.5" y="8056.5"/>
+            <point x="5965.5" y="8056.5"/>
+            <point x="5964.5" y="8058.5"/>
+            <point x="5961.5" y="8056.5"/>
+            <point x="5906.5" y="8056.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 37 (MiniMap)" width="5">
+        <points>
+            <point x="5992.5" y="8050.5"/>
+            <point x="5974.0" y="8050.0"/>
+            <point x="5964.5" y="8056.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 38 (MiniMap)" width="6">
+        <points>
+            <point x="6004.5" y="8039.5"/>
+            <point x="6004.5" y="8046.5"/>
+            <point x="6016.0" y="8056.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 39 (MiniMap)" width="16">
+        <points>
+            <point x="6016.5" y="8038.5"/>
+            <point x="6016.5" y="8060.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 40 (MiniMap)" width="5">
+        <points>
+            <point x="6027.5" y="8038.5"/>
+            <point x="6027.5" y="8046.5"/>
+            <point x="6019.5" y="8055.5"/>
+            <point x="6013.5" y="8058.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 41 (MiniMap)" width="12">
+        <points>
+            <point x="6155.5" y="8056.5"/>
+            <point x="6039.5" y="8056.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 42 (MiniMap)" width="9">
+        <points>
+            <point x="6086.5" y="8023.5"/>
+            <point x="6086.5" y="8031.5"/>
+            <point x="6089.5" y="8034.5"/>
+            <point x="6123.5" y="8034.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 43 (MiniMap)" width="12">
+        <points>
+            <point x="6123.5" y="8034.5"/>
+            <point x="6140.5" y="8034.5"/>
+            <point x="6144.0" y="8031.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 44 (MiniMap)" width="18">
+        <points>
+            <point x="6144.0" y="8031.0"/>
+            <point x="6151.5" y="8023.5"/>
+            <point x="6158.5" y="8022.5"/>
+            <point x="6161.5" y="8025.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 45 (MiniMap)" width="14">
+        <points>
+            <point x="6161.5" y="8025.5"/>
+            <point x="6170.5" y="8034.5"/>
+            <point x="6179.5" y="8034.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 46 (MiniMap)" width="9">
+        <points>
+            <point x="6179.5" y="8034.5"/>
+            <point x="6222.5" y="8034.5"/>
+            <point x="6225.5" y="8031.5"/>
+            <point x="6225.5" y="8023.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 47 (MiniMap)" width="5">
+        <points>
+            <point x="6016.0" y="8056.5"/>
+            <point x="6027.5" y="8066.5"/>
+            <point x="6027.5" y="8073.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 48 (MiniMap)" width="4">
+        <points>
+            <point x="5174.5" y="7875.5"/>
+            <point x="5151.5" y="7876.5"/>
+            <point x="5151.5" y="7897.5"/>
+            <point x="5153.0" y="7897.0"/>
+            <point x="5156.0" y="7902.5"/>
+            <point x="5154.5" y="7906.5"/>
+            <point x="5152.5" y="7907.5"/>
+            <point x="5152.5" y="8396.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 49 (MiniMap)" width="6">
+        <points>
+            <point x="6572.5" y="8154.0"/>
+            <point x="6572.5" y="8091.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 50 (MiniMap)" width="12">
+        <points>
+            <point x="5163.5" y="8412.5"/>
+            <point x="5163.5" y="7915.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 51 (MiniMap)" width="4">
+        <points>
+            <point x="5166.5" y="7898.0"/>
+            <point x="5174.5" y="7905.5"/>
+            <point x="5174.5" y="8396.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 52 (MiniMap)" width="4">
+        <points>
+            <point x="5405.5" y="7912.5"/>
+            <point x="5405.5" y="8387.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 53 (MiniMap)" width="12">
+        <points>
+            <point x="5417.5" y="7903.5"/>
+            <point x="5417.5" y="7906.5"/>
+            <point x="5416.0" y="7907.5"/>
+            <point x="5415.5" y="8112.5"/>
+            <point x="5417.0" y="8113.5"/>
+            <point x="5416.5" y="8388.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 54 (MiniMap)" width="4">
+        <points>
+            <point x="5427.5" y="7912.5"/>
+            <point x="5427.5" y="8397.5"/>
+            <point x="5416.5" y="8407.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 55 (MiniMap)" width="9">
+        <points>
+            <point x="6595.5" y="8177.5"/>
+            <point x="6595.5" y="8166.5"/>
+            <point x="6592.5" y="8163.5"/>
+            <point x="6592.5" y="8154.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 56 (MiniMap)" width="12">
+        <points>
+            <point x="6016.5" y="8060.5"/>
+            <point x="6016.5" y="8337.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 57 (MiniMap)" width="4">
+        <points>
+            <point x="6027.5" y="8073.5"/>
+            <point x="6027.5" y="8325.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 58 (MiniMap)" width="4">
+        <points>
+            <point x="6594.5" y="8208.5"/>
+            <point x="6557.5" y="8209.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 59 (MiniMap)" width="4">
+        <points>
+            <point x="6013.5" y="8058.0"/>
+            <point x="6005.5" y="8065.5"/>
+            <point x="6004.5" y="8391.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 60 (MiniMap)" width="9">
+        <points>
+            <point x="5875.5" y="8295.5"/>
+            <point x="5885.5" y="8295.5"/>
+            <point x="5889.5" y="8291.5"/>
+            <point x="5895.5" y="8291.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 61 (MiniMap)" width="15">
+        <points>
+            <point x="5895.5" y="8291.5"/>
+            <point x="5978.5" y="8291.5"/>
+            <point x="5986.5" y="8300.5"/>
+            <point x="5986.5" y="8313.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 62 (MiniMap)" width="4">
+        <points>
+            <point x="5710.5" y="8314.5"/>
+            <point x="5728.5" y="8314.5"/>
+            <point x="5730.5" y="8316.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 63 (MiniMap)" width="18">
+        <points>
+            <point x="5730.5" y="8316.5"/>
+            <point x="5741.5" y="8325.5"/>
+            <point x="5768.5" y="8325.5"/>
+            <point x="5772.5" y="8321.5"/>
+            <point x="5804.5" y="8320.5"/>
+            <point x="5809.5" y="8325.5"/>
+            <point x="5833.5" y="8325.5"/>
+            <point x="5839.5" y="8320.5"/>
+            <point x="5842.5" y="8320.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 64 (MiniMap)" width="9">
+        <points>
+            <point x="5842.5" y="8320.5"/>
+            <point x="5848.5" y="8320.5"/>
+            <point x="5856.5" y="8328.5"/>
+            <point x="5856.5" y="8333.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 65 (MiniMap)" width="14">
+        <points>
+            <point x="5986.5" y="8313.0"/>
+            <point x="5986.5" y="8323.0"/>
+            <point x="5982.5" y="8329.5"/>
+            <point x="5982.5" y="8333.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 66 (MiniMap)" width="10">
+        <points>
+            <point x="6040.5" y="8335.5"/>
+            <point x="6032.5" y="8336.5"/>
+            <point x="6024.5" y="8342.5"/>
+            <point x="6019.5" y="8342.5"/>
+            <point x="6014.5" y="8338.5"/>
+            <point x="5985.5" y="8339.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 67 (MiniMap)" width="9">
+        <points>
+            <point x="6049.5" y="8313.5"/>
+            <point x="6046.5" y="8349.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 68 (MiniMap)" width="18">
+        <points>
+            <point x="6061.5" y="8305.5"/>
+            <point x="6051.5" y="8306.5"/>
+            <point x="6052.5" y="8305.0"/>
+            <point x="6049.5" y="8313.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 69 (MiniMap)" width="7">
+        <points>
+            <point x="6082.5" y="8330.5"/>
+            <point x="6078.5" y="8334.5"/>
+            <point x="6050.5" y="8335.5"/>
+            <point x="6047.0" y="8333.5"/>
+            <point x="6049.0" y="8333.0"/>
+            <point x="6043.5" y="8337.5"/>
+            <point x="6040.5" y="8335.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 70 (MiniMap)" width="13">
+        <points>
+            <point x="6082.5" y="8305.5"/>
+            <point x="6061.5" y="8305.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 71 (MiniMap)" width="9">
+        <points>
+            <point x="6082.5" y="8305.5"/>
+            <point x="6082.0" y="8348.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 72 (MiniMap)" width="5">
+        <points>
+            <point x="6133.5" y="8331.5"/>
+            <point x="6094.5" y="8331.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 73 (MiniMap)" width="5">
+        <points>
+            <point x="6133.5" y="8358.0"/>
+            <point x="6133.0" y="8300.5"/>
+            <point x="6134.5" y="8301.0"/>
+            <point x="6096.0" y="8300.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 74 (MiniMap)" width="8">
+        <points>
+            <point x="6699.0" y="8154.0"/>
+            <point x="6557.0" y="8154.0"/>
+            <point x="6535.0" y="8165.0"/>
+            <point x="6519.0" y="8181.0"/>
+            <point x="6508.0" y="8203.0"/>
+            <point x="6508.0" y="8473.0"/>
+            <point x="6518.5" y="8493.5"/>
+            <point x="6534.0" y="8508.0"/>
+            <point x="6552.0" y="8517.0"/>
+            <point x="6657.0" y="8517.0"/>
+            <point x="6677.0" y="8527.0"/>
+            <point x="6689.0" y="8539.0"/>
+            <point x="6690.5" y="8541.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 75 (MiniMap)" width="6">
+        <points>
+            <point x="6508.0" y="8302.5"/>
+            <point x="6594.5" y="8302.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 76 (MiniMap)" width="6">
+        <points>
+            <point x="5723.5" y="8355.5"/>
+            <point x="5712.5" y="8355.5"/>
+            <point x="5712.5" y="8376.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 77 (MiniMap)" width="15">
+        <points>
+            <point x="5745.5" y="8355.5"/>
+            <point x="5723.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 78 (MiniMap)" width="18">
+        <points>
+            <point x="5767.5" y="8355.5"/>
+            <point x="5745.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 79 (MiniMap)" width="10">
+        <points>
+            <point x="5789.5" y="8355.5"/>
+            <point x="5767.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 80 (MiniMap)" width="6">
+        <points>
+            <point x="5787.5" y="8321.0"/>
+            <point x="5788.5" y="8386.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 81 (MiniMap)" width="13">
+        <points>
+            <point x="5811.5" y="8355.5"/>
+            <point x="5789.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 82 (MiniMap)" width="18">
+        <points>
+            <point x="5833.5" y="8355.5"/>
+            <point x="5811.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 83 (MiniMap)" width="12">
+        <points>
+            <point x="5855.5" y="8355.5"/>
+            <point x="5833.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 84 (MiniMap)" width="6">
+        <points>
+            <point x="5876.5" y="8355.5"/>
+            <point x="5855.5" y="8355.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 85 (MiniMap)" width="6">
+        <points>
+            <point x="5877.5" y="8284.5"/>
+            <point x="5877.5" y="8430.5"/>
+            <point x="5879.5" y="8434.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 86 (MiniMap)" width="8">
+        <points>
+            <point x="5982.5" y="8333.5"/>
+            <point x="5982.5" y="8336.5"/>
+            <point x="5984.5" y="8338.5"/>
+            <point x="5982.5" y="8342.5"/>
+            <point x="5982.5" y="8349.5"/>
+            <point x="5986.0" y="8353.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 87 (MiniMap)" width="12">
+        <points>
+            <point x="6019.5" y="8342.5"/>
+            <point x="6016.5" y="8345.5"/>
+            <point x="6016.0" y="8392.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 88 (MiniMap)" width="4">
+        <points>
+            <point x="6028.5" y="8348.5"/>
+            <point x="6028.5" y="8351.5"/>
+            <point x="6027.0" y="8352.5"/>
+            <point x="6026.5" y="8370.5"/>
+            <point x="6028.0" y="8374.5"/>
+            <point x="6027.5" y="8388.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 89 (MiniMap)" width="10">
+        <points>
+            <point x="6027.5" y="8325.5"/>
+            <point x="6027.5" y="8344.5"/>
+            <point x="6032.5" y="8350.5"/>
+            <point x="6047.0" y="8349.5"/>
+            <point x="6048.5" y="8353.5"/>
+            <point x="6080.0" y="8350.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 90 (MiniMap)" width="5">
+        <points>
+            <point x="6093.5" y="8357.0"/>
+            <point x="6121.5" y="8356.0"/>
+            <point x="6122.5" y="8358.0"/>
+            <point x="6156.5" y="8357.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 91 (MiniMap)" width="12">
+        <points>
+            <point x="6156.5" y="8030.5"/>
+            <point x="6156.5" y="8049.5"/>
+            <point x="6154.5" y="8050.5"/>
+            <point x="6154.5" y="8061.5"/>
+            <point x="6156.5" y="8062.5"/>
+            <point x="6156.5" y="8141.5"/>
+            <point x="6154.5" y="8142.5"/>
+            <point x="6154.5" y="8149.5"/>
+            <point x="6156.5" y="8150.5"/>
+            <point x="6156.5" y="8255.5"/>
+            <point x="6154.5" y="8256.5"/>
+            <point x="6154.5" y="8263.5"/>
+            <point x="6156.5" y="8264.5"/>
+            <point x="6156.5" y="8408.5"/>
+            <point x="6153.5" y="8411.5"/>
+            <point x="6154.5" y="8420.5"/>
+            <point x="6156.5" y="8422.5"/>
+            <point x="6156.5" y="8712.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 92 (MiniMap)" width="5">
+        <points>
+            <point x="6596.5" y="8517.0"/>
+            <point x="6596.0" y="8492.0"/>
+            <point x="6594.0" y="8491.5"/>
+            <point x="6593.0" y="8488.5"/>
+            <point x="6595.5" y="8482.5"/>
+            <point x="6595.5" y="8177.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 93 (MiniMap)" width="5">
+        <points>
+            <point x="5152.5" y="8396.5"/>
+            <point x="5152.5" y="8405.5"/>
+            <point x="5165.5" y="8418.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 94 (MiniMap)" width="5">
+        <points>
+            <point x="5174.5" y="8396.5"/>
+            <point x="5175.5" y="8405.5"/>
+            <point x="5161.5" y="8417.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 95 (MiniMap)" width="18">
+        <points>
+            <point x="5416.5" y="8388.5"/>
+            <point x="5416.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 96 (MiniMap)" width="18">
+        <points>
+            <point x="5423.5" y="8416.5"/>
+            <point x="5410.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 97 (MiniMap)" width="12">
+        <points>
+            <point x="5507.5" y="8415.5"/>
+            <point x="5440.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 98 (MiniMap)" width="13">
+        <points>
+            <point x="5507.5" y="8406.5"/>
+            <point x="5507.5" y="8415.5"/>
+            <point x="5514.5" y="8420.5"/>
+            <point x="5517.5" y="8420.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 99 (MiniMap)" width="13">
+        <points>
+            <point x="5539.5" y="8406.5"/>
+            <point x="5539.5" y="8415.5"/>
+            <point x="5534.5" y="8419.5"/>
+            <point x="5528.5" y="8419.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 100 (MiniMap)" width="4">
+        <points>
+            <point x="5693.5" y="8404.5"/>
+            <point x="5543.5" y="8404.5"/>
+            <point x="5542.5" y="8406.5"/>
+            <point x="5535.5" y="8406.5"/>
+            <point x="5534.5" y="8404.5"/>
+            <point x="5511.5" y="8404.5"/>
+            <point x="5510.5" y="8406.5"/>
+            <point x="5503.5" y="8406.5"/>
+            <point x="5502.5" y="8404.5"/>
+            <point x="5434.5" y="8404.5"/>
+            <point x="5423.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 101 (MiniMap)" width="12">
+        <points>
+            <point x="5540.5" y="8416.5"/>
+            <point x="5691.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 102 (MiniMap)" width="6">
+        <points>
+            <point x="5709.5" y="8415.5"/>
+            <point x="5698.5" y="8404.5"/>
+            <point x="5693.5" y="8404.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 103 (MiniMap)" width="18">
+        <points>
+            <point x="5691.5" y="8416.5"/>
+            <point x="5718.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 104 (MiniMap)" width="12">
+        <points>
+            <point x="5712.5" y="8376.5"/>
+            <point x="5716.5" y="8387.5"/>
+            <point x="5716.5" y="8397.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 105 (MiniMap)" width="18">
+        <points>
+            <point x="5716.5" y="8397.5"/>
+            <point x="5716.5" y="8419.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 106 (MiniMap)" width="10">
+        <points>
+            <point x="5743.5" y="8382.5"/>
+            <point x="5720.5" y="8382.5"/>
+            <point x="5717.5" y="8385.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 107 (MiniMap)" width="18">
+        <points>
+            <point x="5718.5" y="8416.5"/>
+            <point x="5740.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 108 (MiniMap)" width="6">
+        <points>
+            <point x="5742.5" y="8404.5"/>
+            <point x="5734.5" y="8404.5"/>
+            <point x="5723.5" y="8415.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 109 (MiniMap)" width="18">
+        <points>
+            <point x="5783.5" y="8387.5"/>
+            <point x="5743.5" y="8382.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 110 (MiniMap)" width="4">
+        <points>
+            <point x="5787.5" y="8404.5"/>
+            <point x="5742.5" y="8404.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 111 (MiniMap)" width="16">
+        <points>
+            <point x="5808.5" y="8382.5"/>
+            <point x="5783.5" y="8387.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 112 (MiniMap)" width="18">
+        <points>
+            <point x="5835.5" y="8382.5"/>
+            <point x="5808.5" y="8382.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 113 (MiniMap)" width="8">
+        <points>
+            <point x="5857.5" y="8382.5"/>
+            <point x="5835.5" y="8382.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 114 (MiniMap)" width="6">
+        <points>
+            <point x="5856.5" y="8333.5"/>
+            <point x="5856.5" y="8430.5"/>
+            <point x="5853.5" y="8434.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 115 (MiniMap)" width="4">
+        <points>
+            <point x="5931.5" y="8404.5"/>
+            <point x="5800.5" y="8404.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 116 (MiniMap)" width="12">
+        <points>
+            <point x="5740.5" y="8416.5"/>
+            <point x="5992.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 117 (MiniMap)" width="6">
+        <points>
+            <point x="5879.5" y="8382.5"/>
+            <point x="5857.5" y="8382.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 118 (MiniMap)" width="14">
+        <points>
+            <point x="5899.5" y="8386.5"/>
+            <point x="5890.5" y="8387.5"/>
+            <point x="5885.5" y="8382.5"/>
+            <point x="5879.5" y="8382.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 119 (MiniMap)" width="4">
+        <points>
+            <point x="5993.5" y="8404.5"/>
+            <point x="5943.5" y="8404.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 120 (MiniMap)" width="6">
+        <points>
+            <point x="6009.5" y="8415.5"/>
+            <point x="5998.5" y="8404.5"/>
+            <point x="5993.5" y="8404.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 121 (MiniMap)" width="18">
+        <points>
+            <point x="5992.5" y="8416.5"/>
+            <point x="6019.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 122 (MiniMap)" width="18">
+        <points>
+            <point x="6015.5" y="8411.5"/>
+            <point x="6015.5" y="8419.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 123 (MiniMap)" width="5">
+        <points>
+            <point x="6027.5" y="8388.5"/>
+            <point x="6027.5" y="8398.5"/>
+            <point x="6017.5" y="8408.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 124 (MiniMap)" width="6">
+        <points>
+            <point x="6044.5" y="8404.5"/>
+            <point x="6035.5" y="8405.5"/>
+            <point x="6023.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 125 (MiniMap)" width="12">
+        <points>
+            <point x="6019.5" y="8416.5"/>
+            <point x="6152.5" y="8416.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 126 (MiniMap)" width="4">
+        <points>
+            <point x="6153.5" y="8411.5"/>
+            <point x="6145.5" y="8404.5"/>
+            <point x="6044.5" y="8404.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 127 (MiniMap)" width="10">
+        <points>
+            <point x="6140.5" y="8371.5"/>
+            <point x="6140.5" y="8377.5"/>
+            <point x="6138.5" y="8382.5"/>
+            <point x="6133.5" y="8387.5"/>
+            <point x="6128.5" y="8388.5"/>
+            <point x="6124.5" y="8392.5"/>
+            <point x="6124.5" y="8415.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 128 (MiniMap)" width="17">
+        <points>
+            <point x="5163.5" y="8434.5"/>
+            <point x="5163.5" y="8412.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 129 (MiniMap)" width="5">
+        <points>
+            <point x="5423.5" y="8416.5"/>
+            <point x="5433.5" y="8427.5"/>
+            <point x="5438.5" y="8427.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 130 (MiniMap)" width="4">
+        <points>
+            <point x="5440.5" y="8427.5"/>
+            <point x="5505.5" y="8427.5"/>
+            <point x="5513.0" y="8419.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 131 (MiniMap)" width="18">
+        <points>
+            <point x="5528.5" y="8419.5"/>
+            <point x="5520.5" y="8424.5"/>
+            <point x="5512.0" y="8433.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 132 (MiniMap)" width="18">
+        <points>
+            <point x="5517.5" y="8420.5"/>
+            <point x="5519.5" y="8420.5"/>
+            <point x="5534.0" y="8434.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 133 (MiniMap)" width="4">
+        <points>
+            <point x="5691.5" y="8427.5"/>
+            <point x="5541.5" y="8427.5"/>
+            <point x="5534.5" y="8419.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 134 (MiniMap)" width="5">
+        <points>
+            <point x="5708.5" y="8416.5"/>
+            <point x="5698.5" y="8427.5"/>
+            <point x="5691.5" y="8427.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 135 (MiniMap)" width="6">
+        <points>
+            <point x="5716.5" y="8423.5"/>
+            <point x="5704.5" y="8434.5"/>
+            <point x="5704.5" y="8442.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 136 (MiniMap)" width="5">
+        <points>
+            <point x="5716.5" y="8424.5"/>
+            <point x="5727.5" y="8434.5"/>
+            <point x="5727.5" y="8441.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 137 (MiniMap)" width="5">
+        <points>
+            <point x="5724.5" y="8417.5"/>
+            <point x="5734.5" y="8427.5"/>
+            <point x="5741.5" y="8427.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 138 (MiniMap)" width="4">
+        <points>
+            <point x="5741.5" y="8427.5"/>
+            <point x="5843.5" y="8427.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 139 (MiniMap)" width="12">
+        <points>
+            <point x="5843.5" y="8427.5"/>
+            <point x="5849.5" y="8427.5"/>
+            <point x="5853.5" y="8431.5"/>
+            <point x="5873.5" y="8431.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 140 (MiniMap)" width="8">
+        <points>
+            <point x="5828.5" y="8442.5"/>
+            <point x="5839.5" y="8442.5"/>
+            <point x="5841.5" y="8444.5"/>
+            <point x="5875.5" y="8445.5"/>
+            <point x="5882.0" y="8442.5"/>
+            <point x="5888.5" y="8444.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 141 (MiniMap)" width="4">
+        <points>
+            <point x="5873.5" y="8431.5"/>
+            <point x="5881.5" y="8431.5"/>
+            <point x="5885.5" y="8427.5"/>
+            <point x="5998.5" y="8427.5"/>
+            <point x="6008.5" y="8417.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 142 (MiniMap)" width="6">
+        <points>
+            <point x="6015.5" y="8423.5"/>
+            <point x="6004.5" y="8434.5"/>
+            <point x="6004.5" y="8442.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 143 (MiniMap)" width="5">
+        <points>
+            <point x="6015.5" y="8424.5"/>
+            <point x="6027.5" y="8434.5"/>
+            <point x="6027.5" y="8441.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 144 (MiniMap)" width="5">
+        <points>
+            <point x="6024.5" y="8416.5"/>
+            <point x="6034.5" y="8427.5"/>
+            <point x="6043.0" y="8427.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 145 (MiniMap)" width="12">
+        <points>
+            <point x="6087.5" y="8438.5"/>
+            <point x="6087.5" y="8441.5"/>
+            <point x="6084.5" y="8445.5"/>
+            <point x="6065.5" y="8446.0"/>
+            <point x="6064.5" y="8444.5"/>
+            <point x="6045.5" y="8446.5"/>
+            <point x="6045.5" y="8474.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 146 (MiniMap)" width="6">
+        <points>
+            <point x="6087.5" y="8417.5"/>
+            <point x="6087.5" y="8438.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 147 (MiniMap)" width="4">
+        <points>
+            <point x="6043.0" y="8427.5"/>
+            <point x="6144.5" y="8427.5"/>
+            <point x="6154.5" y="8419.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 148 (MiniMap)" width="4">
+        <points>
+            <point x="5512.0" y="8433.5"/>
+            <point x="5511.5" y="8540.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 149 (MiniMap)" width="12">
+        <points>
+            <point x="5523.5" y="8425.5"/>
+            <point x="5523.5" y="8541.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 150 (MiniMap)" width="4">
+        <points>
+            <point x="5534.0" y="8434.0"/>
+            <point x="5534.5" y="8547.5"/>
+            <point x="5524.5" y="8557.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 151 (MiniMap)" width="6">
+        <points>
+            <point x="5524.5" y="8486.5"/>
+            <point x="5549.5" y="8486.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 152 (MiniMap)" width="10">
+        <points>
+            <point x="5551.5" y="8473.5"/>
+            <point x="5596.5" y="8473.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 153 (MiniMap)" width="14">
+        <points>
+            <point x="5598.5" y="8494.5"/>
+            <point x="5646.5" y="8494.5"/>
+            <point x="5650.5" y="8498.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 154 (MiniMap)" width="8">
+        <points>
+            <point x="5663.5" y="8475.5"/>
+            <point x="5663.5" y="8483.5"/>
+            <point x="5658.5" y="8487.5"/>
+            <point x="5658.5" y="8491.5"/>
+            <point x="5655.5" y="8494.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 155 (MiniMap)" width="6">
+        <points>
+            <point x="5663.5" y="8444.5"/>
+            <point x="5663.5" y="8475.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 156 (MiniMap)" width="6">
+        <points>
+            <point x="5661.5" y="8486.5"/>
+            <point x="5692.5" y="8487.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 157 (MiniMap)" width="10">
+        <points>
+            <point x="5692.5" y="8487.0"/>
+            <point x="5715.5" y="8487.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 158 (MiniMap)" width="12">
+        <points>
+            <point x="5716.5" y="8419.5"/>
+            <point x="5716.5" y="8482.5"/>
+            <point x="5714.5" y="8483.5"/>
+            <point x="5714.5" y="8490.5"/>
+            <point x="5716.5" y="8491.5"/>
+            <point x="5716.5" y="8544.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 159 (MiniMap)" width="6">
+        <points>
+            <point x="5815.5" y="8495.5"/>
+            <point x="5811.5" y="8497.5"/>
+            <point x="5795.0" y="8498.0"/>
+            <point x="5784.5" y="8496.5"/>
+            <point x="5767.5" y="8497.5"/>
+            <point x="5765.5" y="8495.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 160 (MiniMap)" width="10">
+        <points>
+            <point x="5855.5" y="8487.5"/>
+            <point x="5855.5" y="8495.5"/>
+            <point x="5853.5" y="8496.5"/>
+            <point x="5853.5" y="8508.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 161 (MiniMap)" width="6">
+        <points>
+            <point x="5853.5" y="8442.5"/>
+            <point x="5853.5" y="8448.5"/>
+            <point x="5855.5" y="8449.5"/>
+            <point x="5855.5" y="8487.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 162 (MiniMap)" width="5">
+        <points>
+            <point x="5880.0" y="8442.5"/>
+            <point x="5880.5" y="8448.5"/>
+            <point x="5878.5" y="8449.5"/>
+            <point x="5878.5" y="8482.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 163 (MiniMap)" width="5">
+        <points>
+            <point x="5878.5" y="8482.5"/>
+            <point x="5878.5" y="8495.5"/>
+            <point x="5880.5" y="8496.5"/>
+            <point x="5880.5" y="8503.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 164 (MiniMap)" width="6">
+        <points>
+            <point x="6017.5" y="8484.5"/>
+            <point x="6041.5" y="8484.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 165 (MiniMap)" width="8">
+        <points>
+            <point x="6045.5" y="8481.5"/>
+            <point x="6048.5" y="8484.5"/>
+            <point x="6055.5" y="8484.5"/>
+            <point x="6058.5" y="8487.5"/>
+            <point x="6070.5" y="8487.5"/>
+            <point x="6073.5" y="8484.5"/>
+            <point x="6080.5" y="8484.5"/>
+            <point x="6083.5" y="8481.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 166 (MiniMap)" width="12">
+        <points>
+            <point x="6084.5" y="8446.5"/>
+            <point x="6084.5" y="8458.5"/>
+            <point x="6088.5" y="8462.5"/>
+            <point x="6084.5" y="8467.5"/>
+            <point x="6084.5" y="8474.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 167 (MiniMap)" width="8">
+        <points>
+            <point x="6084.5" y="8474.5"/>
+            <point x="6084.5" y="8480.5"/>
+            <point x="6087.5" y="8484.5"/>
+            <point x="6098.5" y="8484.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 168 (MiniMap)" width="7">
+        <points>
+            <point x="6087.5" y="8485.5"/>
+            <point x="6087.5" y="8501.5"/>
+            <point x="6090.5" y="8504.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 169 (MiniMap)" width="16">
+        <points>
+            <point x="6098.5" y="8484.5"/>
+            <point x="6115.5" y="8484.5"/>
+            <point x="6119.5" y="8487.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 170 (MiniMap)" width="6">
+        <points>
+            <point x="6088.5" y="8442.5"/>
+            <point x="6101.5" y="8442.5"/>
+            <point x="6104.5" y="8445.5"/>
+            <point x="6118.5" y="8445.5"/>
+            <point x="6122.5" y="8442.5"/>
+            <point x="6137.5" y="8443.5"/>
+            <point x="6137.5" y="8497.5"/>
+            <point x="6134.5" y="8500.5"/>
+            <point x="6134.5" y="8509.5"/>
+            <point x="6137.5" y="8512.5"/>
+            <point x="6137.5" y="8531.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 171 (MiniMap)" width="6">
+        <points>
+            <point x="6119.5" y="8487.5"/>
+            <point x="6121.5" y="8487.5"/>
+            <point x="6124.5" y="8484.5"/>
+            <point x="6155.5" y="8484.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 172 (MiniMap)" width="5">
+        <points>
+            <point x="6537.5" y="8456.5"/>
+            <point x="6537.5" y="8491.5"/>
+            <point x="6543.5" y="8491.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 173 (MiniMap)" width="5">
+        <points>
+            <point x="6595.5" y="8459.5"/>
+            <point x="6557.5" y="8461.0"/>
+            <point x="6508.0" y="8460.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 174 (MiniMap)" width="8">
+        <points>
+            <point x="6543.5" y="8491.5"/>
+            <point x="6551.5" y="8492.0"/>
+            <point x="6552.5" y="8494.0"/>
+            <point x="6559.5" y="8494.5"/>
+            <point x="6564.0" y="8490.5"/>
+            <point x="6564.0" y="8485.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 175 (MiniMap)" width="12">
+        <points>
+            <point x="6593.5" y="8489.5"/>
+            <point x="6577.5" y="8488.5"/>
+            <point x="6575.5" y="8490.5"/>
+            <point x="6563.5" y="8490.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 176 (MiniMap)" width="6">
+        <points>
+            <point x="5551.5" y="8506.5"/>
+            <point x="5596.5" y="8506.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 177 (MiniMap)" width="8">
+        <points>
+            <point x="5598.5" y="8443.5"/>
+            <point x="5683.5" y="8443.5"/>
+            <point x="5688.5" y="8447.5"/>
+            <point x="5688.5" y="8533.0"/>
+            <point x="5684.5" y="8538.5"/>
+            <point x="5555.5" y="8538.5"/>
+            <point x="5550.5" y="8533.5"/>
+            <point x="5550.0" y="8486.5"/>
+            <point x="5551.0" y="8478.5"/>
+            <point x="5553.0" y="8477.5"/>
+            <point x="5552.5" y="8468.5"/>
+            <point x="5550.5" y="8467.5"/>
+            <point x="5550.5" y="8448.5"/>
+            <point x="5555.5" y="8443.5"/>
+            <point x="5596.5" y="8443.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 178 (MiniMap)" width="6">
+        <points>
+            <point x="5644.0" y="8511.0"/>
+            <point x="5642.5" y="8512.5"/>
+            <point x="5642.5" y="8565.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 179 (MiniMap)" width="18">
+        <points>
+            <point x="5655.5" y="8494.5"/>
+            <point x="5651.5" y="8498.5"/>
+            <point x="5651.5" y="8503.5"/>
+            <point x="5644.0" y="8511.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 180 (MiniMap)" width="6">
+        <points>
+            <point x="5668.5" y="8512.5"/>
+            <point x="5669.5" y="8538.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 181 (MiniMap)" width="8">
+        <points>
+            <point x="5651.5" y="8504.5"/>
+            <point x="5658.5" y="8511.5"/>
+            <point x="5688.5" y="8510.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 182 (MiniMap)" width="4">
+        <points>
+            <point x="5704.5" y="8442.0"/>
+            <point x="5704.5" y="8548.5"/>
+            <point x="5712.5" y="8555.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 183 (MiniMap)" width="4">
+        <points>
+            <point x="5727.5" y="8441.5"/>
+            <point x="5727.5" y="8547.5"/>
+            <point x="5722.5" y="8551.5"/>
+            <point x="5716.5" y="8550.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 184 (MiniMap)" width="5">
+        <points>
+            <point x="5742.0" y="8643.5"/>
+            <point x="5743.5" y="8442.5"/>
+            <point x="5828.5" y="8442.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 185 (MiniMap)" width="12">
+        <points>
+            <point x="5829.0" y="8507.0"/>
+            <point x="5822.5" y="8511.5"/>
+            <point x="5758.5" y="8511.5"/>
+            <point x="5755.5" y="8508.5"/>
+            <point x="5751.5" y="8508.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 186 (MiniMap)" width="6">
+        <points>
+            <point x="5853.5" y="8508.5"/>
+            <point x="5853.5" y="8510.5"/>
+            <point x="5855.5" y="8511.5"/>
+            <point x="5855.5" y="8554.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 187 (MiniMap)" width="14">
+        <points>
+            <point x="5854.5" y="8503.5"/>
+            <point x="5879.5" y="8503.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 188 (MiniMap)" width="5">
+        <points>
+            <point x="5880.5" y="8503.5"/>
+            <point x="5880.5" y="8510.5"/>
+            <point x="5878.5" y="8511.5"/>
+            <point x="5878.5" y="8554.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 189 (MiniMap)" width="6">
+        <points>
+            <point x="6045.5" y="8474.5"/>
+            <point x="6045.5" y="8480.5"/>
+            <point x="6042.5" y="8484.5"/>
+            <point x="6042.5" y="8577.5"/>
+            <point x="6045.0" y="8579.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 190 (MiniMap)" width="12">
+        <points>
+            <point x="6090.5" y="8504.5"/>
+            <point x="6090.0" y="8546.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 191 (MiniMap)" width="11">
+        <points>
+            <point x="6555.0" y="8489.0"/>
+            <point x="6557.5" y="8491.5"/>
+            <point x="6559.5" y="8498.5"/>
+            <point x="6564.5" y="8503.5"/>
+            <point x="6584.5" y="8503.5"/>
+            <point x="6585.5" y="8490.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 192 (MiniMap)" width="13">
+        <points>
+            <point x="6582.5" y="8538.5"/>
+            <point x="6594.5" y="8528.5"/>
+            <point x="6594.5" y="8517.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 193 (MiniMap)" width="4">
+        <points>
+            <point x="5161.5" y="8417.5"/>
+            <point x="5151.5" y="8427.5"/>
+            <point x="5151.5" y="8690.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 194 (MiniMap)" width="12">
+        <points>
+            <point x="5162.5" y="8701.5"/>
+            <point x="5163.5" y="8434.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 195 (MiniMap)" width="4">
+        <points>
+            <point x="5165.5" y="8418.0"/>
+            <point x="5174.5" y="8426.5"/>
+            <point x="5174.5" y="8698.5"/>
+            <point x="5166.5" y="8705.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 196 (MiniMap)" width="6">
+        <points>
+            <point x="5511.5" y="8540.5"/>
+            <point x="5511.5" y="8548.5"/>
+            <point x="5522.5" y="8559.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 197 (MiniMap)" width="18">
+        <points>
+            <point x="5523.5" y="8541.5"/>
+            <point x="5523.5" y="8568.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 198 (MiniMap)" width="18">
+        <points>
+            <point x="5523.5" y="8568.5"/>
+            <point x="5523.5" y="8590.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 199 (MiniMap)" width="18">
+        <points>
+            <point x="5523.5" y="8566.5"/>
+            <point x="5544.5" y="8566.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 200 (MiniMap)" width="5">
+        <points>
+            <point x="5550.5" y="8555.5"/>
+            <point x="5541.5" y="8555.5"/>
+            <point x="5531.5" y="8565.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 201 (MiniMap)" width="5">
+        <points>
+            <point x="5551.5" y="8577.5"/>
+            <point x="5541.5" y="8577.5"/>
+            <point x="5531.5" y="8567.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 202 (MiniMap)" width="4">
+        <points>
+            <point x="5693.5" y="8577.5"/>
+            <point x="5551.5" y="8577.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 203 (MiniMap)" width="4">
+        <points>
+            <point x="5701.0" y="8557.5"/>
+            <point x="5698.5" y="8554.5"/>
+            <point x="5550.5" y="8555.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 204 (MiniMap)" width="12">
+        <points>
+            <point x="5544.5" y="8566.5"/>
+            <point x="5707.5" y="8566.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 205 (MiniMap)" width="5">
+        <points>
+            <point x="5710.0" y="8564.5"/>
+            <point x="5698.5" y="8577.5"/>
+            <point x="5693.5" y="8577.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 206 (MiniMap)" width="18">
+        <points>
+            <point x="5712.5" y="8575.5"/>
+            <point x="5712.5" y="8570.5"/>
+            <point x="5701.0" y="8557.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 207 (MiniMap)" width="17">
+        <points>
+            <point x="5716.5" y="8544.5"/>
+            <point x="5716.5" y="8550.5"/>
+            <point x="5712.5" y="8555.5"/>
+            <point x="5712.5" y="8561.5"/>
+            <point x="5710.0" y="8564.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 208 (MiniMap)" width="4">
+        <points>
+            <point x="5724.5" y="8552.5"/>
+            <point x="5727.5" y="8555.5"/>
+            <point x="5727.5" y="8572.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 209 (MiniMap)" width="12">
+        <points>
+            <point x="5829.0" y="8575.0"/>
+            <point x="5822.5" y="8579.5"/>
+            <point x="5758.5" y="8579.5"/>
+            <point x="5755.5" y="8576.5"/>
+            <point x="5751.5" y="8576.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 210 (MiniMap)" width="6">
+        <points>
+            <point x="5815.5" y="8563.5"/>
+            <point x="5811.5" y="8565.5"/>
+            <point x="5795.0" y="8566.0"/>
+            <point x="5784.5" y="8564.5"/>
+            <point x="5767.5" y="8565.5"/>
+            <point x="5765.5" y="8563.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 211 (MiniMap)" width="10">
+        <points>
+            <point x="5855.5" y="8554.5"/>
+            <point x="5855.5" y="8563.5"/>
+            <point x="5853.5" y="8564.5"/>
+            <point x="5853.5" y="8575.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 212 (MiniMap)" width="14">
+        <points>
+            <point x="5854.5" y="8571.5"/>
+            <point x="5879.5" y="8571.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 213 (MiniMap)" width="5">
+        <points>
+            <point x="5878.5" y="8554.5"/>
+            <point x="5878.5" y="8563.5"/>
+            <point x="5880.5" y="8564.5"/>
+            <point x="5880.5" y="8575.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 214 (MiniMap)" width="4">
+        <points>
+            <point x="6004.5" y="8442.0"/>
+            <point x="6004.5" y="8698.5"/>
+            <point x="6016.0" y="8709.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 215 (MiniMap)" width="10">
+        <points>
+            <point x="6015.5" y="8419.5"/>
+            <point x="6016.0" y="8691.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 216 (MiniMap)" width="4">
+        <points>
+            <point x="6027.5" y="8441.5"/>
+            <point x="6027.5" y="8688.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 217 (MiniMap)" width="6">
+        <points>
+            <point x="6017.5" y="8568.5"/>
+            <point x="6048.5" y="8568.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 218 (MiniMap)" width="12">
+        <points>
+            <point x="6048.5" y="8568.5"/>
+            <point x="6054.5" y="8568.5"/>
+            <point x="6059.5" y="8564.5"/>
+            <point x="6069.5" y="8564.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 219 (MiniMap)" width="6">
+        <points>
+            <point x="6069.5" y="8564.5"/>
+            <point x="6074.5" y="8568.5"/>
+            <point x="6089.5" y="8568.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 220 (MiniMap)" width="9">
+        <points>
+            <point x="6089.5" y="8568.5"/>
+            <point x="6099.5" y="8568.5"/>
+            <point x="6104.5" y="8564.5"/>
+            <point x="6120.5" y="8564.5"/>
+            <point x="6124.5" y="8568.5"/>
+            <point x="6129.5" y="8568.5"/>
+            <point x="6132.5" y="8571.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 221 (MiniMap)" width="9">
+        <points>
+            <point x="6137.5" y="8531.5"/>
+            <point x="6137.5" y="8536.5"/>
+            <point x="6134.5" y="8539.5"/>
+            <point x="6135.0" y="8552.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 222 (MiniMap)" width="6">
+        <points>
+            <point x="6135.0" y="8552.0"/>
+            <point x="6137.5" y="8554.5"/>
+            <point x="6137.5" y="8567.5"/>
+            <point x="6134.0" y="8572.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 223 (MiniMap)" width="16">
+        <points>
+            <point x="6582.5" y="8533.0"/>
+            <point x="6596.0" y="8545.0"/>
+            <point x="6596.0" y="8548.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 224 (MiniMap)" width="6">
+        <points>
+            <point x="5523.5" y="8573.5"/>
+            <point x="5511.5" y="8584.5"/>
+            <point x="5511.5" y="8590.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 225 (MiniMap)" width="5">
+        <points>
+            <point x="5523.5" y="8574.5"/>
+            <point x="5534.5" y="8584.5"/>
+            <point x="5534.5" y="8591.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 226 (MiniMap)" width="10">
+        <points>
+            <point x="5553.5" y="8686.5"/>
+            <point x="5551.5" y="8599.5"/>
+            <point x="5555.5" y="8594.5"/>
+            <point x="5638.5" y="8593.5"/>
+            <point x="5643.5" y="8597.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 227 (MiniMap)" width="12">
+        <points>
+            <point x="5597.5" y="8417.5"/>
+            <point x="5597.5" y="8467.5"/>
+            <point x="5595.5" y="8468.5"/>
+            <point x="5595.5" y="8477.5"/>
+            <point x="5597.5" y="8478.5"/>
+            <point x="5597.5" y="8638.5"/>
+            <point x="5595.5" y="8640.5"/>
+            <point x="5595.5" y="8648.5"/>
+            <point x="5597.5" y="8651.5"/>
+            <point x="5597.5" y="8745.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 228 (MiniMap)" width="10">
+        <points>
+            <point x="5688.5" y="8649.5"/>
+            <point x="5688.5" y="8594.5"/>
+            <point x="5647.5" y="8593.5"/>
+            <point x="5643.5" y="8597.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 229 (MiniMap)" width="9">
+        <points>
+            <point x="5727.5" y="8572.5"/>
+            <point x="5727.5" y="8576.5"/>
+            <point x="5722.5" y="8580.5"/>
+            <point x="5717.5" y="8580.5"/>
+            <point x="5712.5" y="8575.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 230 (MiniMap)" width="6">
+        <points>
+            <point x="5853.5" y="8575.5"/>
+            <point x="5853.5" y="8578.5"/>
+            <point x="5855.5" y="8579.5"/>
+            <point x="5855.5" y="8631.5"/>
+            <point x="5853.5" y="8632.5"/>
+            <point x="5853.5" y="8638.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 231 (MiniMap)" width="5">
+        <points>
+            <point x="6132.5" y="8600.5"/>
+            <point x="6128.5" y="8604.5"/>
+            <point x="6088.5" y="8604.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 232 (MiniMap)" width="14">
+        <points>
+            <point x="6134.0" y="8572.5"/>
+            <point x="6133.5" y="8594.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 233 (MiniMap)" width="12">
+        <points>
+            <point x="6512.0" y="8510.0"/>
+            <point x="6518.5" y="8513.5"/>
+            <point x="6518.5" y="8691.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 234 (MiniMap)" width="5">
+        <points>
+            <point x="6546.0" y="8514.0"/>
+            <point x="6538.5" y="8520.5"/>
+            <point x="6538.5" y="8524.5"/>
+            <point x="6530.5" y="8535.5"/>
+            <point x="6531.5" y="8688.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 235 (MiniMap)" width="4">
+        <points>
+            <point x="5511.5" y="8590.5"/>
+            <point x="5511.5" y="8692.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 236 (MiniMap)" width="12">
+        <points>
+            <point x="5523.5" y="8590.5"/>
+            <point x="5523.5" y="8707.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 237 (MiniMap)" width="4">
+        <points>
+            <point x="5534.5" y="8591.5"/>
+            <point x="5534.5" y="8690.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 238 (MiniMap)" width="6">
+        <points>
+            <point x="5524.5" y="8636.5"/>
+            <point x="5585.5" y="8636.5"/>
+            <point x="5588.5" y="8639.5"/>
+            <point x="5594.5" y="8640.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 239 (MiniMap)" width="12">
+        <points>
+            <point x="5641.5" y="8647.5"/>
+            <point x="5639.5" y="8649.5"/>
+            <point x="5598.5" y="8649.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 240 (MiniMap)" width="18">
+        <points>
+            <point x="5642.5" y="8598.5"/>
+            <point x="5642.5" y="8646.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 241 (MiniMap)" width="5">
+        <points>
+            <point x="5643.5" y="8647.5"/>
+            <point x="5649.5" y="8653.5"/>
+            <point x="5683.5" y="8653.5"/>
+            <point x="5685.5" y="8650.0"/>
+            <point x="5688.5" y="8649.5"/>
+            <point x="5690.5" y="8652.5"/>
+            <point x="5715.5" y="8652.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 242 (MiniMap)" width="4">
+        <points>
+            <point x="5711.5" y="8576.5"/>
+            <point x="5704.5" y="8584.5"/>
+            <point x="5704.5" y="8689.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 243 (MiniMap)" width="12">
+        <points>
+            <point x="5716.5" y="8581.5"/>
+            <point x="5716.5" y="8692.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 244 (MiniMap)" width="4">
+        <points>
+            <point x="5724.5" y="8581.5"/>
+            <point x="5727.5" y="8584.5"/>
+            <point x="5727.5" y="8698.5"/>
+            <point x="5717.5" y="8708.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 245 (MiniMap)" width="9">
+        <points>
+            <point x="5769.5" y="8647.5"/>
+            <point x="5758.5" y="8647.5"/>
+            <point x="5755.5" y="8644.5"/>
+            <point x="5743.5" y="8644.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 246 (MiniMap)" width="6">
+        <points>
+            <point x="5815.5" y="8631.5"/>
+            <point x="5811.5" y="8633.5"/>
+            <point x="5795.0" y="8634.0"/>
+            <point x="5784.5" y="8632.5"/>
+            <point x="5767.5" y="8633.5"/>
+            <point x="5765.5" y="8631.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 247 (MiniMap)" width="12">
+        <points>
+            <point x="5852.5" y="8639.5"/>
+            <point x="5844.5" y="8639.5"/>
+            <point x="5838.5" y="8644.5"/>
+            <point x="5826.5" y="8644.5"/>
+            <point x="5822.5" y="8647.5"/>
+            <point x="5769.5" y="8647.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 248 (MiniMap)" width="7">
+        <points>
+            <point x="5879.0" y="8666.0"/>
+            <point x="5878.0" y="8660.0"/>
+            <point x="5874.5" y="8656.5"/>
+            <point x="5875.5" y="8654.5"/>
+            <point x="5870.5" y="8649.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 249 (MiniMap)" width="6">
+        <points>
+            <point x="6045.0" y="8583.5"/>
+            <point x="6042.5" y="8585.5"/>
+            <point x="6042.5" y="8679.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 250 (MiniMap)" width="6">
+        <points>
+            <point x="6090.0" y="8546.0"/>
+            <point x="6087.5" y="8548.5"/>
+            <point x="6087.5" y="8703.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 251 (MiniMap)" width="6">
+        <points>
+            <point x="6155.5" y="8649.5"/>
+            <point x="6123.5" y="8649.5"/>
+            <point x="6124.0" y="8647.5"/>
+            <point x="6120.5" y="8645.5"/>
+            <point x="6117.5" y="8647.0"/>
+            <point x="6117.5" y="8649.5"/>
+            <point x="6017.5" y="8649.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 252 (MiniMap)" width="9">
+        <points>
+            <point x="6136.5" y="8625.5"/>
+            <point x="6123.5" y="8625.5"/>
+            <point x="6120.5" y="8628.5"/>
+            <point x="6120.5" y="8646.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 253 (MiniMap)" width="6">
+        <points>
+            <point x="6133.5" y="8594.5"/>
+            <point x="6133.5" y="8599.5"/>
+            <point x="6137.5" y="8604.5"/>
+            <point x="6137.5" y="8625.5"/>
+            <point x="6135.5" y="8626.5"/>
+            <point x="6136.0" y="8641.5"/>
+            <point x="6137.5" y="8642.5"/>
+            <point x="6137.5" y="8680.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 254 (MiniMap)" width="7">
+        <points>
+            <point x="6500.0" y="8576.0"/>
+            <point x="6505.5" y="8581.5"/>
+            <point x="6505.5" y="8693.5"/>
+            <point x="6506.5" y="8699.5"/>
+            <point x="6513.5" y="8706.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 255 (MiniMap)" width="5">
+        <points>
+            <point x="5534.5" y="8690.0"/>
+            <point x="5534.5" y="8698.5"/>
+            <point x="5525.5" y="8706.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 256 (MiniMap)" width="14">
+        <points>
+            <point x="5552.5" y="8685.5"/>
+            <point x="5625.5" y="8684.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 257 (MiniMap)" width="8">
+        <points>
+            <point x="5628.5" y="8650.5"/>
+            <point x="5628.5" y="8681.5"/>
+            <point x="5625.5" y="8684.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 258 (MiniMap)" width="5">
+        <points>
+            <point x="5717.5" y="8680.5"/>
+            <point x="5738.5" y="8680.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 259 (MiniMap)" width="14">
+        <points>
+            <point x="5738.5" y="8680.5"/>
+            <point x="5742.5" y="8680.5"/>
+            <point x="5747.5" y="8685.5"/>
+            <point x="5798.5" y="8685.0"/>
+            <point x="5800.5" y="8686.5"/>
+            <point x="5847.5" y="8686.0"/>
+            <point x="5848.5" y="8684.5"/>
+            <point x="5851.5" y="8684.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 260 (MiniMap)" width="10">
+        <points>
+            <point x="5863.5" y="8649.5"/>
+            <point x="5857.5" y="8656.0"/>
+            <point x="5858.5" y="8658.0"/>
+            <point x="5855.5" y="8660.5"/>
+            <point x="5856.0" y="8671.5"/>
+            <point x="5854.0" y="8673.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 261 (MiniMap)" width="12">
+        <points>
+            <point x="5854.5" y="8681.5"/>
+            <point x="5852.5" y="8683.5"/>
+            <point x="5855.5" y="8688.5"/>
+            <point x="5855.5" y="8696.5"/>
+            <point x="5858.5" y="8699.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 262 (MiniMap)" width="14">
+        <points>
+            <point x="5868.0" y="8705.5"/>
+            <point x="5878.5" y="8689.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 263 (MiniMap)" width="14">
+        <points>
+            <point x="5881.5" y="8684.5"/>
+            <point x="5932.5" y="8686.5"/>
+            <point x="5981.5" y="8685.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 264 (MiniMap)" width="5">
+        <points>
+            <point x="5981.5" y="8685.5"/>
+            <point x="5984.5" y="8685.5"/>
+            <point x="5990.5" y="8680.5"/>
+            <point x="6041.5" y="8680.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 265 (MiniMap)" width="5">
+        <points>
+            <point x="6027.5" y="8688.5"/>
+            <point x="6027.5" y="8698.5"/>
+            <point x="6017.5" y="8708.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 266 (MiniMap)" width="14">
+        <points>
+            <point x="6135.5" y="8683.5"/>
+            <point x="6132.5" y="8685.5"/>
+            <point x="6047.5" y="8686.0"/>
+            <point x="6042.5" y="8681.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 267 (MiniMap)" width="5">
+        <points>
+            <point x="6155.5" y="8680.5"/>
+            <point x="6139.5" y="8680.5"/>
+            <point x="6135.5" y="8683.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 268 (MiniMap)" width="6">
+        <points>
+            <point x="5151.5" y="8690.5"/>
+            <point x="5151.5" y="8698.5"/>
+            <point x="5154.5" y="8701.5"/>
+            <point x="5162.5" y="8701.5"/>
+            <point x="5164.0" y="8703.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 269 (MiniMap)" width="18">
+        <points>
+            <point x="5164.0" y="8703.0"/>
+            <point x="5166.5" y="8705.5"/>
+            <point x="5167.5" y="8711.5"/>
+            <point x="5173.5" y="8712.5"/>
+            <point x="5177.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 270 (MiniMap)" width="4">
+        <points>
+            <point x="5154.5" y="8701.5"/>
+            <point x="5151.5" y="8705.5"/>
+            <point x="5152.5" y="8727.5"/>
+            <point x="5173.5" y="8727.5"/>
+            <point x="5173.0" y="8726.0"/>
+            <point x="5177.5" y="8723.5"/>
+            <point x="5182.5" y="8725.5"/>
+            <point x="5183.5" y="8727.5"/>
+            <point x="5398.5" y="8727.5"/>
+            <point x="5408.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 271 (MiniMap)" width="4">
+        <points>
+            <point x="5173.5" y="8712.5"/>
+            <point x="5181.5" y="8704.5"/>
+            <point x="5389.5" y="8704.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 272 (MiniMap)" width="12">
+        <points>
+            <point x="5177.5" y="8716.5"/>
+            <point x="5389.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 273 (MiniMap)" width="6">
+        <points>
+            <point x="5391.5" y="8704.5"/>
+            <point x="5398.5" y="8704.5"/>
+            <point x="5409.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 274 (MiniMap)" width="14">
+        <points>
+            <point x="5399.0" y="8716.5"/>
+            <point x="5411.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 275 (MiniMap)" width="6">
+        <points>
+            <point x="5415.5" y="8723.5"/>
+            <point x="5404.5" y="8734.5"/>
+            <point x="5404.5" y="8742.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 276 (MiniMap)" width="18">
+        <points>
+            <point x="5415.5" y="8716.5"/>
+            <point x="5415.5" y="8728.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 277 (MiniMap)" width="18">
+        <points>
+            <point x="5411.5" y="8716.5"/>
+            <point x="5433.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 278 (MiniMap)" width="5">
+        <points>
+            <point x="5415.5" y="8724.5"/>
+            <point x="5427.5" y="8734.5"/>
+            <point x="5427.5" y="8741.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 279 (MiniMap)" width="6">
+        <points>
+            <point x="5443.5" y="8704.5"/>
+            <point x="5434.5" y="8704.5"/>
+            <point x="5423.5" y="8715.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 280 (MiniMap)" width="5">
+        <points>
+            <point x="5443.5" y="8727.5"/>
+            <point x="5434.5" y="8727.5"/>
+            <point x="5424.5" y="8717.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 281 (MiniMap)" width="12">
+        <points>
+            <point x="5433.5" y="8716.5"/>
+            <point x="5507.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 282 (MiniMap)" width="4">
+        <points>
+            <point x="5511.5" y="8711.5"/>
+            <point x="5504.5" y="8704.5"/>
+            <point x="5443.5" y="8704.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 283 (MiniMap)" width="4">
+        <points>
+            <point x="5508.5" y="8717.5"/>
+            <point x="5508.5" y="8722.5"/>
+            <point x="5503.5" y="8727.5"/>
+            <point x="5443.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 284 (MiniMap)" width="6">
+        <points>
+            <point x="5494.5" y="8717.5"/>
+            <point x="5494.5" y="8738.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 285 (MiniMap)" width="6">
+        <points>
+            <point x="5511.5" y="8692.5"/>
+            <point x="5511.5" y="8698.5"/>
+            <point x="5523.0" y="8709.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 286 (MiniMap)" width="18">
+        <points>
+            <point x="5525.5" y="8706.5"/>
+            <point x="5508.5" y="8717.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 287 (MiniMap)" width="5">
+        <points>
+            <point x="5537.5" y="8717.5"/>
+            <point x="5537.5" y="8723.5"/>
+            <point x="5533.5" y="8727.5"/>
+            <point x="5512.5" y="8727.5"/>
+            <point x="5508.5" y="8723.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 288 (MiniMap)" width="18">
+        <points>
+            <point x="5523.0" y="8709.5"/>
+            <point x="5527.5" y="8712.5"/>
+            <point x="5533.5" y="8712.5"/>
+            <point x="5537.5" y="8716.5"/>
+            <point x="5542.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 289 (MiniMap)" width="4">
+        <points>
+            <point x="5693.5" y="8704.5"/>
+            <point x="5541.5" y="8704.5"/>
+            <point x="5533.5" y="8712.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 290 (MiniMap)" width="4">
+        <points>
+            <point x="5691.5" y="8727.5"/>
+            <point x="5541.5" y="8727.5"/>
+            <point x="5537.5" y="8723.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 291 (MiniMap)" width="12">
+        <points>
+            <point x="5542.5" y="8716.5"/>
+            <point x="5689.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 292 (MiniMap)" width="5">
+        <points>
+            <point x="5708.5" y="8716.5"/>
+            <point x="5698.5" y="8727.5"/>
+            <point x="5691.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 293 (MiniMap)" width="6">
+        <points>
+            <point x="5709.5" y="8716.5"/>
+            <point x="5698.5" y="8704.5"/>
+            <point x="5693.5" y="8704.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 294 (MiniMap)" width="14">
+        <points>
+            <point x="5701.0" y="8716.5"/>
+            <point x="5711.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 295 (MiniMap)" width="6">
+        <points>
+            <point x="5704.5" y="8689.5"/>
+            <point x="5704.5" y="8698.5"/>
+            <point x="5715.5" y="8709.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 296 (MiniMap)" width="6">
+        <points>
+            <point x="5716.5" y="8723.5"/>
+            <point x="5704.5" y="8734.5"/>
+            <point x="5704.5" y="8742.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 297 (MiniMap)" width="18">
+        <points>
+            <point x="5716.5" y="8692.5"/>
+            <point x="5716.5" y="8719.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 298 (MiniMap)" width="18">
+        <points>
+            <point x="5711.5" y="8716.5"/>
+            <point x="5733.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 299 (MiniMap)" width="5">
+        <points>
+            <point x="5716.5" y="8724.5"/>
+            <point x="5727.5" y="8734.5"/>
+            <point x="5727.5" y="8741.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 300 (MiniMap)" width="5">
+        <points>
+            <point x="5724.5" y="8717.5"/>
+            <point x="5734.5" y="8727.5"/>
+            <point x="5741.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 301 (MiniMap)" width="4">
+        <points>
+            <point x="5861.5" y="8704.5"/>
+            <point x="5734.5" y="8704.5"/>
+            <point x="5723.5" y="8715.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 302 (MiniMap)" width="12">
+        <points>
+            <point x="5733.5" y="8716.5"/>
+            <point x="5850.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 303 (MiniMap)" width="18">
+        <points>
+            <point x="5850.5" y="8716.5"/>
+            <point x="5856.5" y="8716.5"/>
+            <point x="5868.0" y="8705.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 304 (MiniMap)" width="4">
+        <points>
+            <point x="5741.5" y="8727.5"/>
+            <point x="5988.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 305 (MiniMap)" width="18">
+        <points>
+            <point x="5858.5" y="8699.5"/>
+            <point x="5874.0" y="8715.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 306 (MiniMap)" width="6">
+        <points>
+            <point x="5874.0" y="8715.0"/>
+            <point x="5877.5" y="8718.5"/>
+            <point x="5877.5" y="8740.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 307 (MiniMap)" width="6">
+        <points>
+            <point x="5920.5" y="8717.5"/>
+            <point x="5920.5" y="8738.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 308 (MiniMap)" width="4">
+        <points>
+            <point x="5872.5" y="8704.5"/>
+            <point x="5988.5" y="8704.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 309 (MiniMap)" width="12">
+        <points>
+            <point x="5878.5" y="8716.5"/>
+            <point x="5989.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 310 (MiniMap)" width="5">
+        <points>
+            <point x="5988.5" y="8727.5"/>
+            <point x="5998.5" y="8727.5"/>
+            <point x="6008.5" y="8717.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 311 (MiniMap)" width="14">
+        <points>
+            <point x="5989.5" y="8716.5"/>
+            <point x="6011.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 312 (MiniMap)" width="6">
+        <points>
+            <point x="5988.5" y="8704.5"/>
+            <point x="5998.5" y="8704.5"/>
+            <point x="6009.5" y="8715.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 313 (MiniMap)" width="18">
+        <points>
+            <point x="6016.0" y="8691.5"/>
+            <point x="6016.0" y="8718.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 314 (MiniMap)" width="17">
+        <points>
+            <point x="6016.0" y="8718.5"/>
+            <point x="6016.0" y="8740.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 315 (MiniMap)" width="18">
+        <points>
+            <point x="6011.5" y="8716.5"/>
+            <point x="6033.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 316 (MiniMap)" width="5">
+        <points>
+            <point x="6017.5" y="8724.5"/>
+            <point x="6027.5" y="8734.5"/>
+            <point x="6027.5" y="8741.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 317 (MiniMap)" width="6">
+        <points>
+            <point x="6041.5" y="8704.5"/>
+            <point x="6034.5" y="8704.5"/>
+            <point x="6023.5" y="8715.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 318 (MiniMap)" width="4">
+        <points>
+            <point x="6143.5" y="8727.5"/>
+            <point x="6034.5" y="8727.5"/>
+            <point x="6024.5" y="8717.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 319 (MiniMap)" width="12">
+        <points>
+            <point x="6033.5" y="8716.5"/>
+            <point x="6135.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 320 (MiniMap)" width="4">
+        <points>
+            <point x="6143.5" y="8704.5"/>
+            <point x="6041.5" y="8704.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 321 (MiniMap)" width="13">
+        <points>
+            <point x="6135.5" y="8716.5"/>
+            <point x="6157.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 322 (MiniMap)" width="16">
+        <points>
+            <point x="6159.0" y="8713.0"/>
+            <point x="6143.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 323 (MiniMap)" width="16">
+        <points>
+            <point x="6159.0" y="8719.0"/>
+            <point x="6145.5" y="8704.5"/>
+            <point x="6143.5" y="8704.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 324 (MiniMap)" width="5">
+        <points>
+            <point x="6177.5" y="8727.5"/>
+            <point x="6167.5" y="8727.5"/>
+            <point x="6159.0" y="8719.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 325 (MiniMap)" width="6">
+        <points>
+            <point x="6177.5" y="8704.5"/>
+            <point x="6167.5" y="8704.5"/>
+            <point x="6159.0" y="8713.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 326 (MiniMap)" width="12">
+        <points>
+            <point x="6157.5" y="8716.5"/>
+            <point x="6258.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 327 (MiniMap)" width="4">
+        <points>
+            <point x="6258.5" y="8727.5"/>
+            <point x="6177.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 328 (MiniMap)" width="12">
+        <points>
+            <point x="6508.5" y="8712.5"/>
+            <point x="6502.5" y="8716.5"/>
+            <point x="6440.5" y="8716.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 329 (MiniMap)" width="4">
+        <points>
+            <point x="6507.5" y="8713.0"/>
+            <point x="6499.5" y="8704.5"/>
+            <point x="6440.5" y="8705.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 330 (MiniMap)" width="4">
+        <points>
+            <point x="6531.5" y="8688.5"/>
+            <point x="6531.5" y="8693.5"/>
+            <point x="6527.5" y="8700.5"/>
+            <point x="6527.5" y="8706.5"/>
+            <point x="6530.0" y="8707.5"/>
+            <point x="6530.5" y="8726.5"/>
+            <point x="6506.5" y="8728.0"/>
+            <point x="6507.0" y="8726.0"/>
+            <point x="6502.5" y="8723.5"/>
+            <point x="6497.5" y="8725.5"/>
+            <point x="6496.5" y="8727.5"/>
+            <point x="6440.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 331 (MiniMap)" width="17">
+        <points>
+            <point x="6518.5" y="8691.5"/>
+            <point x="6518.5" y="8700.5"/>
+            <point x="6513.5" y="8706.5"/>
+            <point x="6513.5" y="8711.5"/>
+            <point x="6508.5" y="8712.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 332 (MiniMap)" width="6">
+        <points>
+            <point x="5496.5" y="8759.5"/>
+            <point x="5494.5" y="8761.5"/>
+            <point x="5494.5" y="8779.5"/>
+            <point x="5496.5" y="8781.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 333 (MiniMap)" width="10">
+        <points>
+            <point x="5494.5" y="8738.5"/>
+            <point x="5494.5" y="8743.5"/>
+            <point x="5496.5" y="8746.5"/>
+            <point x="5496.5" y="8759.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 334 (MiniMap)" width="10">
+        <points>
+            <point x="5446.5" y="8744.5"/>
+            <point x="5565.5" y="8744.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 335 (MiniMap)" width="10">
+        <points>
+            <point x="5529.5" y="8745.5"/>
+            <point x="5529.5" y="8753.5"/>
+            <point x="5531.5" y="8756.5"/>
+            <point x="5531.5" y="8768.5"/>
+            <point x="5529.5" y="8779.0"/>
+            <point x="5527.5" y="8781.5"/>
+            <point x="5504.5" y="8781.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 336 (MiniMap)" width="5">
+        <points>
+            <point x="5530.5" y="8777.5"/>
+            <point x="5562.5" y="8777.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 337 (MiniMap)" width="10">
+        <points>
+            <point x="5636.5" y="8744.5"/>
+            <point x="5609.5" y="8744.5"/>
+            <point x="5608.0" y="8746.0"/>
+            <point x="5607.5" y="8744.5"/>
+            <point x="5596.5" y="8744.5"/>
+            <point x="5595.5" y="8746.5"/>
+            <point x="5591.5" y="8746.5"/>
+            <point x="5590.0" y="8748.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 338 (MiniMap)" width="6">
+        <points>
+            <point x="5638.5" y="8717.5"/>
+            <point x="5638.5" y="8738.5"/>
+            <point x="5636.5" y="8739.5"/>
+            <point x="5636.5" y="8749.5"/>
+            <point x="5638.5" y="8750.5"/>
+            <point x="5638.5" y="8811.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 339 (MiniMap)" width="8">
+        <points>
+            <point x="5877.5" y="8740.5"/>
+            <point x="5877.5" y="8753.5"/>
+            <point x="5880.5" y="8757.5"/>
+            <point x="5880.5" y="8761.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 340 (MiniMap)" width="10">
+        <points>
+            <point x="5818.5" y="8744.5"/>
+            <point x="5986.5" y="8744.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 341 (MiniMap)" width="10">
+        <points>
+            <point x="5920.5" y="8738.5"/>
+            <point x="5920.5" y="8752.5"/>
+            <point x="5916.5" y="8758.5"/>
+            <point x="5916.5" y="8764.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 342 (MiniMap)" width="6">
+        <points>
+            <point x="5953.5" y="8745.5"/>
+            <point x="5953.5" y="8776.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 343 (MiniMap)" width="10">
+        <points>
+            <point x="6046.5" y="8745.5"/>
+            <point x="6045.0" y="8777.0"/>
+            <point x="6048.0" y="8778.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 344 (MiniMap)" width="5">
+        <points>
+            <point x="6133.5" y="8716.5"/>
+            <point x="6133.5" y="8824.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 345 (MiniMap)" width="3">
+        <points>
+            <point x="6251.5" y="8745.5"/>
+            <point x="6250.5" y="8746.5"/>
+            <point x="6243.5" y="8746.5"/>
+            <point x="6240.5" y="8749.5"/>
+            <point x="6185.5" y="8749.5"/>
+            <point x="6184.5" y="8750.5"/>
+            <point x="6184.5" y="8755.5"/>
+            <point x="6195.5" y="8766.5"/>
+            <point x="6209.5" y="8766.5"/>
+            <point x="6210.5" y="8767.5"/>
+            <point x="6210.5" y="8812.5"/>
+            <point x="6211.5" y="8813.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 346 (MiniMap)" width="12">
+        <points>
+            <point x="6045.5" y="8746.5"/>
+            <point x="6251.5" y="8745.5"/>
+            <point x="6253.0" y="8799.5"/>
+            <point x="6253.5" y="8855.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 347 (MiniMap)" width="5">
+        <points>
+            <point x="6596.0" y="8548.0"/>
+            <point x="6594.0" y="8618.5"/>
+            <point x="6596.0" y="8655.5"/>
+            <point x="6595.5" y="8784.5"/>
+            <point x="6594.0" y="8786.5"/>
+            <point x="6596.0" y="8796.5"/>
+            <point x="6595.5" y="8948.0"/>
+            <point x="6597.5" y="8949.0"/>
+            <point x="6597.5" y="8952.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 348 (MiniMap)" width="10">
+        <points>
+            <point x="5415.5" y="8738.5"/>
+            <point x="5415.5" y="8870.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 349 (MiniMap)" width="4">
+        <points>
+            <point x="5427.5" y="8741.5"/>
+            <point x="5427.5" y="8877.5"/>
+            <point x="5415.5" y="8887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 350 (MiniMap)" width="10">
+        <points>
+            <point x="5445.5" y="8745.5"/>
+            <point x="5444.0" y="8805.5"/>
+            <point x="5444.5" y="8866.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 351 (MiniMap)" width="5">
+        <points>
+            <point x="5504.5" y="8781.5"/>
+            <point x="5496.5" y="8781.5"/>
+            <point x="5493.5" y="8784.5"/>
+            <point x="5417.5" y="8783.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 352 (MiniMap)" width="5">
+        <points>
+            <point x="5483.5" y="8785.5"/>
+            <point x="5483.5" y="8841.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 353 (MiniMap)" width="6">
+        <points>
+            <point x="5513.5" y="8807.5"/>
+            <point x="5490.5" y="8809.5"/>
+            <point x="5484.5" y="8807.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 354 (MiniMap)" width="6">
+        <points>
+            <point x="5527.5" y="8782.5"/>
+            <point x="5529.5" y="8784.5"/>
+            <point x="5529.5" y="8841.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 355 (MiniMap)" width="4">
+        <points>
+            <point x="5562.5" y="8808.0"/>
+            <point x="5513.5" y="8808.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 356 (MiniMap)" width="14">
+        <points>
+            <point x="5563.5" y="8778.5"/>
+            <point x="5563.5" y="8803.5"/>
+            <point x="5566.5" y="8807.5"/>
+            <point x="5566.5" y="8819.5"/>
+            <point x="5571.5" y="8824.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 357 (MiniMap)" width="6">
+        <points>
+            <point x="5611.0" y="8773.5"/>
+            <point x="5611.5" y="8824.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 358 (MiniMap)" width="7">
+        <points>
+            <point x="5639.5" y="8796.5"/>
+            <point x="5680.5" y="8797.5"/>
+            <point x="5685.5" y="8801.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 359 (MiniMap)" width="7">
+        <points>
+            <point x="5715.5" y="8797.5"/>
+            <point x="5690.5" y="8797.5"/>
+            <point x="5686.5" y="8801.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 360 (MiniMap)" width="4">
+        <points>
+            <point x="5704.5" y="8742.0"/>
+            <point x="5704.5" y="8878.5"/>
+            <point x="5712.5" y="8885.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 361 (MiniMap)" width="12">
+        <points>
+            <point x="5716.5" y="8719.5"/>
+            <point x="5716.5" y="8876.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 362 (MiniMap)" width="4">
+        <points>
+            <point x="5727.5" y="8741.5"/>
+            <point x="5727.5" y="8877.5"/>
+            <point x="5722.5" y="8881.5"/>
+            <point x="5716.5" y="8880.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 363 (MiniMap)" width="6">
+        <points>
+            <point x="5880.5" y="8761.5"/>
+            <point x="5880.5" y="8767.5"/>
+            <point x="5877.5" y="8770.5"/>
+            <point x="5877.5" y="8787.5"/>
+            <point x="5879.5" y="8788.5"/>
+            <point x="5879.5" y="8795.5"/>
+            <point x="5877.5" y="8796.5"/>
+            <point x="5877.5" y="8808.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 364 (MiniMap)" width="6">
+        <points>
+            <point x="5878.5" y="8809.5"/>
+            <point x="5891.5" y="8809.5"/>
+            <point x="5895.5" y="8805.5"/>
+            <point x="5900.5" y="8805.5"/>
+            <point x="5904.5" y="8809.5"/>
+            <point x="5920.5" y="8809.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 365 (MiniMap)" width="6">
+        <points>
+            <point x="5916.5" y="8764.5"/>
+            <point x="5916.5" y="8771.5"/>
+            <point x="5920.5" y="8775.5"/>
+            <point x="5920.0" y="8786.5"/>
+            <point x="5917.5" y="8787.5"/>
+            <point x="5921.5" y="8808.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 366 (MiniMap)" width="10">
+        <points>
+            <point x="5920.5" y="8809.5"/>
+            <point x="5927.5" y="8809.5"/>
+            <point x="5930.5" y="8806.5"/>
+            <point x="5941.5" y="8806.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 367 (MiniMap)" width="5">
+        <points>
+            <point x="5921.5" y="8782.5"/>
+            <point x="5952.5" y="8782.5"/>
+            <point x="5962.5" y="8777.5"/>
+            <point x="5969.5" y="8777.5"/>
+            <point x="5971.5" y="8779.5"/>
+            <point x="5987.5" y="8779.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 368 (MiniMap)" width="8">
+        <points>
+            <point x="5953.5" y="8776.5"/>
+            <point x="5953.5" y="8785.5"/>
+            <point x="5956.5" y="8790.5"/>
+            <point x="5956.5" y="8798.5"/>
+            <point x="5953.5" y="8803.5"/>
+            <point x="5953.5" y="8808.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 369 (MiniMap)" width="6">
+        <points>
+            <point x="5941.5" y="8806.5"/>
+            <point x="5947.5" y="8809.5"/>
+            <point x="5987.5" y="8809.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 370 (MiniMap)" width="10">
+        <points>
+            <point x="6048.0" y="8778.5"/>
+            <point x="6044.5" y="8785.5"/>
+            <point x="6044.5" y="8816.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 371 (MiniMap)" width="3">
+        <points>
+            <point x="6060.5" y="8792.5"/>
+            <point x="6058.5" y="8792.5"/>
+            <point x="6054.5" y="8788.5"/>
+            <point x="6052.5" y="8788.5"/>
+            <point x="6051.5" y="8787.5"/>
+            <point x="6049.5" y="8787.5"/>
+            <point x="6044.5" y="8792.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 372 (MiniMap)" width="11">
+        <points>
+            <point x="6077.0" y="8810.5"/>
+            <point x="6072.0" y="8814.5"/>
+            <point x="6060.5" y="8814.5"/>
+            <point x="6060.5" y="8792.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 373 (MiniMap)" width="18">
+        <points>
+            <point x="6096.0" y="8806.0"/>
+            <point x="6077.0" y="8810.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 374 (MiniMap)" width="18">
+        <points>
+            <point x="6113.0" y="8805.0"/>
+            <point x="6102.5" y="8808.5"/>
+            <point x="6091.0" y="8804.0"/>
+            <point x="6091.5" y="8798.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 375 (MiniMap)" width="9">
+        <points>
+            <point x="6167.5" y="8813.5"/>
+            <point x="6146.5" y="8810.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 376 (MiniMap)" width="5">
+        <points>
+            <point x="6204.5" y="8761.5"/>
+            <point x="6208.5" y="8761.5"/>
+            <point x="6212.5" y="8765.5"/>
+            <point x="6211.5" y="8813.5"/>
+            <point x="6171.5" y="8813.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 377 (MiniMap)" width="5">
+        <points>
+            <point x="6222.5" y="8717.5"/>
+            <point x="6222.5" y="8856.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 378 (MiniMap)" width="6">
+        <points>
+            <point x="5417.5" y="8842.5"/>
+            <point x="5565.5" y="8842.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 379 (MiniMap)" width="6">
+        <points>
+            <point x="5484.5" y="8823.5"/>
+            <point x="5488.5" y="8823.5"/>
+            <point x="5492.5" y="8820.5"/>
+            <point x="5500.5" y="8820.5"/>
+            <point x="5505.5" y="8823.5"/>
+            <point x="5508.5" y="8823.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 380 (MiniMap)" width="5">
+        <points>
+            <point x="5510.5" y="8808.5"/>
+            <point x="5509.5" y="8841.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 381 (MiniMap)" width="18">
+        <points>
+            <point x="5626.5" y="8825.5"/>
+            <point x="5620.5" y="8828.5"/>
+            <point x="5604.5" y="8824.5"/>
+            <point x="5571.5" y="8824.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 382 (MiniMap)" width="6">
+        <points>
+            <point x="5605.5" y="8825.5"/>
+            <point x="5598.5" y="8832.5"/>
+            <point x="5598.5" y="8866.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 383 (MiniMap)" width="12">
+        <points>
+            <point x="5638.5" y="8811.5"/>
+            <point x="5638.5" y="8818.5"/>
+            <point x="5631.5" y="8825.5"/>
+            <point x="5626.5" y="8825.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 384 (MiniMap)" width="11">
+        <points>
+            <point x="5631.5" y="8826.5"/>
+            <point x="5636.5" y="8831.5"/>
+            <point x="5650.5" y="8831.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 385 (MiniMap)" width="5">
+        <points>
+            <point x="5663.5" y="8798.5"/>
+            <point x="5662.5" y="8866.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 386 (MiniMap)" width="14">
+        <points>
+            <point x="5685.5" y="8802.5"/>
+            <point x="5685.5" y="8862.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 387 (MiniMap)" width="6">
+        <points>
+            <point x="5650.5" y="8831.5"/>
+            <point x="5715.5" y="8831.5"/>
+            <point x="5718.5" y="8833.5"/>
+            <point x="5742.5" y="8833.5"/>
+            <point x="5745.0" y="8836.5"/>
+            <point x="5747.5" y="8833.5"/>
+            <point x="5843.5" y="8833.5"/>
+            <point x="5850.5" y="8826.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 388 (MiniMap)" width="5">
+        <points>
+            <point x="5788.5" y="8834.5"/>
+            <point x="5789.0" y="8856.0"/>
+            <point x="5782.5" y="8862.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 389 (MiniMap)" width="6">
+        <points>
+            <point x="5816.5" y="8717.5"/>
+            <point x="5816.5" y="8742.5"/>
+            <point x="5818.5" y="8744.5"/>
+            <point x="5816.5" y="8746.5"/>
+            <point x="5816.5" y="8960.5"/>
+            <point x="5813.5" y="8963.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 390 (MiniMap)" width="6">
+        <points>
+            <point x="5851.5" y="8826.5"/>
+            <point x="5858.5" y="8833.5"/>
+            <point x="5905.5" y="8833.5"/>
+            <point x="5906.5" y="8835.5"/>
+            <point x="5908.5" y="8835.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 391 (MiniMap)" width="10">
+        <points>
+            <point x="5908.5" y="8835.5"/>
+            <point x="5912.5" y="8835.5"/>
+            <point x="5913.5" y="8833.5"/>
+            <point x="5915.5" y="8833.5"/>
+            <point x="5919.5" y="8837.5"/>
+            <point x="5927.5" y="8837.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 392 (MiniMap)" width="6">
+        <points>
+            <point x="5927.5" y="8837.5"/>
+            <point x="5932.5" y="8837.5"/>
+            <point x="5937.5" y="8833.5"/>
+            <point x="5973.5" y="8833.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 393 (MiniMap)" width="11">
+        <points>
+            <point x="5953.5" y="8834.5"/>
+            <point x="5953.5" y="8839.5"/>
+            <point x="5957.5" y="8845.5"/>
+            <point x="5957.5" y="8851.5"/>
+            <point x="5955.5" y="8853.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 394 (MiniMap)" width="12">
+        <points>
+            <point x="5973.5" y="8833.5"/>
+            <point x="6044.5" y="8829.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 395 (MiniMap)" width="12">
+        <points>
+            <point x="6044.5" y="8816.5"/>
+            <point x="6044.5" y="8829.5"/>
+            <point x="6050.5" y="8836.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 396 (MiniMap)" width="18">
+        <points>
+            <point x="6050.5" y="8836.5"/>
+            <point x="6050.5" y="8871.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 397 (MiniMap)" width="11">
+        <points>
+            <point x="6110.5" y="8827.5"/>
+            <point x="6107.5" y="8830.5"/>
+            <point x="6055.5" y="8830.5"/>
+            <point x="6050.0" y="8836.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 398 (MiniMap)" width="12">
+        <points>
+            <point x="6107.5" y="8831.5"/>
+            <point x="6107.0" y="8869.5"/>
+            <point x="6110.5" y="8873.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 399 (MiniMap)" width="12">
+        <points>
+            <point x="6178.0" y="8827.5"/>
+            <point x="6178.5" y="8855.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 400 (MiniMap)" width="5">
+        <points>
+            <point x="6222.5" y="8823.5"/>
+            <point x="6180.5" y="8823.5"/>
+            <point x="6181.0" y="8825.5"/>
+            <point x="6177.5" y="8827.5"/>
+            <point x="6171.5" y="8825.5"/>
+            <point x="6171.0" y="8825.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 401 (MiniMap)" width="6">
+        <points>
+            <point x="6178.5" y="8855.5"/>
+            <point x="6209.5" y="8855.5"/>
+            <point x="6211.5" y="8857.5"/>
+            <point x="6212.5" y="8855.5"/>
+            <point x="6225.0" y="8856.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 402 (MiniMap)" width="6">
+        <points>
+            <point x="6253.5" y="8855.5"/>
+            <point x="6299.5" y="8854.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 403 (MiniMap)" width="6">
+        <points>
+            <point x="6440.5" y="8854.5"/>
+            <point x="6318.5" y="8854.5"/>
+            <point x="6314.5" y="8858.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 404 (MiniMap)" width="5">
+        <points>
+            <point x="6440.5" y="8705.0"/>
+            <point x="6440.0" y="9000.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 405 (MiniMap)" width="6">
+        <points>
+            <point x="6595.5" y="8854.5"/>
+            <point x="6440.5" y="8854.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 406 (MiniMap)" width="18">
+        <points>
+            <point x="5415.5" y="8890.5"/>
+            <point x="5415.5" y="8902.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 407 (MiniMap)" width="18">
+        <points>
+            <point x="5406.5" y="8896.5"/>
+            <point x="5428.5" y="8896.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 408 (MiniMap)" width="4">
+        <points>
+            <point x="5701.0" y="8887.5"/>
+            <point x="5698.5" y="8884.5"/>
+            <point x="5434.5" y="8885.5"/>
+            <point x="5424.5" y="8895.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 409 (MiniMap)" width="10">
+        <points>
+            <point x="5683.5" y="8866.5"/>
+            <point x="5667.5" y="8868.0"/>
+            <point x="5445.5" y="8867.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 410 (MiniMap)" width="8">
+        <points>
+            <point x="5571.5" y="8824.5"/>
+            <point x="5566.5" y="8829.5"/>
+            <point x="5566.5" y="8923.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 411 (MiniMap)" width="12">
+        <points>
+            <point x="5428.5" y="8896.5"/>
+            <point x="5707.5" y="8896.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 412 (MiniMap)" width="6">
+        <points>
+            <point x="5638.5" y="8832.5"/>
+            <point x="5638.5" y="8948.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 413 (MiniMap)" width="18">
+        <points>
+            <point x="5712.5" y="8905.5"/>
+            <point x="5712.5" y="8900.5"/>
+            <point x="5701.0" y="8887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 414 (MiniMap)" width="18">
+        <points>
+            <point x="5716.5" y="8876.5"/>
+            <point x="5716.5" y="8880.5"/>
+            <point x="5712.5" y="8885.5"/>
+            <point x="5712.5" y="8891.5"/>
+            <point x="5709.0" y="8896.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 415 (MiniMap)" width="4">
+        <points>
+            <point x="5724.5" y="8882.5"/>
+            <point x="5727.5" y="8885.5"/>
+            <point x="5727.5" y="8902.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 416 (MiniMap)" width="8">
+        <points>
+            <point x="5777.5" y="8864.0"/>
+            <point x="5775.5" y="8864.5"/>
+            <point x="5769.5" y="8870.5"/>
+            <point x="5764.5" y="8870.5"/>
+            <point x="5760.5" y="8867.5"/>
+            <point x="5757.5" y="8867.5"/>
+            <point x="5754.5" y="8870.5"/>
+            <point x="5749.5" y="8870.5"/>
+            <point x="5746.5" y="8867.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 417 (MiniMap)" width="9">
+        <points>
+            <point x="5780.5" y="8890.5"/>
+            <point x="5780.5" y="8895.5"/>
+            <point x="5775.5" y="8900.5"/>
+            <point x="5775.5" y="8905.5"/>
+            <point x="5778.5" y="8909.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 418 (MiniMap)" width="6">
+        <points>
+            <point x="5780.5" y="8864.5"/>
+            <point x="5780.5" y="8890.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 419 (MiniMap)" width="11">
+        <points>
+            <point x="5796.5" y="8870.0"/>
+            <point x="5790.5" y="8870.5"/>
+            <point x="5782.5" y="8863.5"/>
+            <point x="5777.5" y="8864.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 420 (MiniMap)" width="6">
+        <points>
+            <point x="5876.5" y="8870.5"/>
+            <point x="5865.5" y="8870.5"/>
+            <point x="5862.5" y="8867.5"/>
+            <point x="5858.5" y="8867.5"/>
+            <point x="5853.5" y="8871.5"/>
+            <point x="5850.5" y="8871.5"/>
+            <point x="5849.5" y="8870.0"/>
+            <point x="5834.5" y="8869.5"/>
+            <point x="5833.5" y="8871.0"/>
+            <point x="5810.5" y="8870.5"/>
+            <point x="5805.5" y="8867.5"/>
+            <point x="5799.5" y="8867.5"/>
+            <point x="5796.5" y="8870.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 421 (MiniMap)" width="6">
+        <points>
+            <point x="5877.5" y="8834.5"/>
+            <point x="5877.5" y="8910.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 422 (MiniMap)" width="6">
+        <points>
+            <point x="5878.5" y="8887.5"/>
+            <point x="5904.5" y="8887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 423 (MiniMap)" width="9">
+        <points>
+            <point x="5908.5" y="8834.5"/>
+            <point x="5903.0" y="8845.0"/>
+            <point x="5903.5" y="8849.5"/>
+            <point x="5907.5" y="8853.5"/>
+            <point x="5907.5" y="8863.5"/>
+            <point x="5903.5" y="8867.5"/>
+            <point x="5903.5" y="8874.5"/>
+            <point x="5907.5" y="8878.5"/>
+            <point x="5907.5" y="8886.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 424 (MiniMap)" width="10">
+        <points>
+            <point x="5904.5" y="8887.5"/>
+            <point x="5914.0" y="8886.5"/>
+            <point x="5918.5" y="8883.5"/>
+            <point x="5926.5" y="8883.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 425 (MiniMap)" width="6">
+        <points>
+            <point x="5926.5" y="8883.5"/>
+            <point x="5933.5" y="8883.5"/>
+            <point x="5937.5" y="8887.5"/>
+            <point x="5952.5" y="8887.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 426 (MiniMap)" width="6">
+        <points>
+            <point x="5955.5" y="8853.5"/>
+            <point x="5953.5" y="8855.5"/>
+            <point x="5953.5" y="8865.5"/>
+            <point x="5957.5" y="8869.5"/>
+            <point x="5957.5" y="8877.5"/>
+            <point x="5953.5" y="8881.5"/>
+            <point x="5953.5" y="8886.5"/>
+            <point x="5955.5" y="8887.5"/>
+            <point x="5955.5" y="8897.5"/>
+            <point x="5953.5" y="8898.5"/>
+            <point x="5953.5" y="8930.5"/>
+            <point x="5955.5" y="8932.5"/>
+            <point x="5953.5" y="8948.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 427 (MiniMap)" width="10">
+        <points>
+            <point x="5988.5" y="8745.5"/>
+            <point x="5987.5" y="9042.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 428 (MiniMap)" width="10">
+        <points>
+            <point x="6050.5" y="8871.5"/>
+            <point x="6044.5" y="8878.5"/>
+            <point x="6044.5" y="8895.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 429 (MiniMap)" width="18">
+        <points>
+            <point x="6145.5" y="8892.5"/>
+            <point x="6150.0" y="8896.5"/>
+            <point x="6155.5" y="8896.5"/>
+            <point x="6162.0" y="8903.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 430 (MiniMap)" width="12">
+        <points>
+            <point x="6299.5" y="8854.5"/>
+            <point x="6309.5" y="8854.5"/>
+            <point x="6313.5" y="8858.5"/>
+            <point x="6312.5" y="8934.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 431 (MiniMap)" width="10">
+        <points>
+            <point x="6343.5" y="8872.5"/>
+            <point x="6345.5" y="8876.5"/>
+            <point x="6345.5" y="8905.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 432 (MiniMap)" width="9">
+        <points>
+            <point x="6314.5" y="8866.5"/>
+            <point x="6317.5" y="8869.5"/>
+            <point x="6340.5" y="8869.5"/>
+            <point x="6342.5" y="8871.5"/>
+            <point x="6361.5" y="8869.5"/>
+            <point x="6362.5" y="8871.0"/>
+            <point x="6381.5" y="8870.5"/>
+            <point x="6381.5" y="8872.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 433 (MiniMap)" width="4">
+        <points>
+            <point x="6574.5" y="8864.5"/>
+            <point x="6557.5" y="8864.5"/>
+            <point x="6557.5" y="8881.5"/>
+            <point x="6576.5" y="8881.5"/>
+            <point x="6576.5" y="8877.5"/>
+            <point x="6595.5" y="8877.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 434 (MiniMap)" width="5">
+        <points>
+            <point x="5414.5" y="8905.5"/>
+            <point x="5405.5" y="8913.5"/>
+            <point x="5405.5" y="8922.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 435 (MiniMap)" width="5">
+        <points>
+            <point x="5416.5" y="8903.5"/>
+            <point x="5427.5" y="8914.5"/>
+            <point x="5427.5" y="8919.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 436 (MiniMap)" width="5">
+        <points>
+            <point x="5444.5" y="8907.5"/>
+            <point x="5434.5" y="8907.5"/>
+            <point x="5424.5" y="8897.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 437 (MiniMap)" width="6">
+        <points>
+            <point x="5506.5" y="8868.5"/>
+            <point x="5506.5" y="8923.5"/>
+            <point x="5508.5" y="8926.5"/>
+            <point x="5508.5" y="8931.5"/>
+            <point x="5507.0" y="8933.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 438 (MiniMap)" width="10">
+        <points>
+            <point x="5446.5" y="8924.5"/>
+            <point x="5687.5" y="8924.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 439 (MiniMap)" width="4">
+        <points>
+            <point x="5692.5" y="8907.5"/>
+            <point x="5669.5" y="8908.0"/>
+            <point x="5668.5" y="8906.5"/>
+            <point x="5570.5" y="8906.5"/>
+            <point x="5569.5" y="8908.0"/>
+            <point x="5562.5" y="8908.0"/>
+            <point x="5561.5" y="8906.5"/>
+            <point x="5537.5" y="8906.5"/>
+            <point x="5536.5" y="8908.0"/>
+            <point x="5444.5" y="8907.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 440 (MiniMap)" width="5">
+        <points>
+            <point x="5709.0" y="8896.0"/>
+            <point x="5698.5" y="8907.5"/>
+            <point x="5692.5" y="8907.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 441 (MiniMap)" width="9">
+        <points>
+            <point x="5727.5" y="8902.5"/>
+            <point x="5727.5" y="8906.5"/>
+            <point x="5722.5" y="8910.5"/>
+            <point x="5717.5" y="8910.5"/>
+            <point x="5712.5" y="8905.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 442 (MiniMap)" width="10">
+        <points>
+            <point x="5745.0" y="8836.5"/>
+            <point x="5744.5" y="9013.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 443 (MiniMap)" width="6">
+        <points>
+            <point x="5774.5" y="8906.5"/>
+            <point x="5769.5" y="8911.5"/>
+            <point x="5745.5" y="8911.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 444 (MiniMap)" width="6">
+        <points>
+            <point x="5780.5" y="8912.5"/>
+            <point x="5780.5" y="8916.5"/>
+            <point x="5777.5" y="8921.5"/>
+            <point x="5777.5" y="8928.5"/>
+            <point x="5780.5" y="8931.5"/>
+            <point x="5780.5" y="8959.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 445 (MiniMap)" width="6">
+        <points>
+            <point x="5778.5" y="8909.0"/>
+            <point x="5780.5" y="8911.5"/>
+            <point x="5825.5" y="8911.5"/>
+            <point x="5826.5" y="8909.5"/>
+            <point x="5833.5" y="8909.5"/>
+            <point x="5834.5" y="8911.5"/>
+            <point x="5849.5" y="8911.5"/>
+            <point x="5850.5" y="8909.5"/>
+            <point x="5857.5" y="8909.5"/>
+            <point x="5858.5" y="8911.5"/>
+            <point x="6014.5" y="8911.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 446 (MiniMap)" width="6">
+        <points>
+            <point x="5917.5" y="8912.5"/>
+            <point x="5917.5" y="8949.5"/>
+            <point x="5920.0" y="8952.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 447 (MiniMap)" width="4">
+        <points>
+            <point x="6004.5" y="8740.5"/>
+            <point x="6004.5" y="9067.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 448 (MiniMap)" width="12">
+        <points>
+            <point x="6016.0" y="8740.5"/>
+            <point x="6016.5" y="9067.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 449 (MiniMap)" width="4">
+        <points>
+            <point x="6027.5" y="8741.5"/>
+            <point x="6027.5" y="9074.5"/>
+            <point x="6017.5" y="9084.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 450 (MiniMap)" width="16">
+        <points>
+            <point x="6044.5" y="8895.5"/>
+            <point x="6044.5" y="8902.5"/>
+            <point x="6049.5" y="8908.5"/>
+            <point x="6049.0" y="8915.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 451 (MiniMap)" width="6">
+        <points>
+            <point x="6091.0" y="8905.0"/>
+            <point x="6086.5" y="8900.5"/>
+            <point x="6056.5" y="8900.5"/>
+            <point x="6049.0" y="8908.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 452 (MiniMap)" width="16">
+        <points>
+            <point x="6107.5" y="8906.5"/>
+            <point x="6091.0" y="8905.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 453 (MiniMap)" width="10">
+        <points>
+            <point x="6131.5" y="8923.5"/>
+            <point x="6124.5" y="8925.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 454 (MiniMap)" width="13">
+        <points>
+            <point x="6150.5" y="8896.5"/>
+            <point x="6139.5" y="8904.5"/>
+            <point x="6127.0" y="8903.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 455 (MiniMap)" width="12">
+        <points>
+            <point x="6198.5" y="8936.5"/>
+            <point x="6195.5" y="8924.5"/>
+            <point x="6131.5" y="8923.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 456 (MiniMap)" width="6">
+        <points>
+            <point x="6162.0" y="8903.0"/>
+            <point x="6164.0" y="8902.0"/>
+            <point x="6170.5" y="8910.5"/>
+            <point x="6178.5" y="8909.0"/>
+            <point x="6209.5" y="8911.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 457 (MiniMap)" width="8">
+        <points>
+            <point x="6225.5" y="8910.5"/>
+            <point x="6228.5" y="8920.5"/>
+            <point x="6225.5" y="8947.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 458 (MiniMap)" width="10">
+        <points>
+            <point x="6250.5" y="8878.5"/>
+            <point x="6252.5" y="8880.5"/>
+            <point x="6252.5" y="8995.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 459 (MiniMap)" width="6">
+        <points>
+            <point x="6232.5" y="8910.5"/>
+            <point x="6280.5" y="8910.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 460 (MiniMap)" width="4">
+        <points>
+            <point x="6270.5" y="8739.0"/>
+            <point x="6270.5" y="9068.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 461 (MiniMap)" width="12">
+        <points>
+            <point x="6281.5" y="8738.5"/>
+            <point x="6282.5" y="9084.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 462 (MiniMap)" width="4">
+        <points>
+            <point x="6292.5" y="9070.0"/>
+            <point x="6292.5" y="8737.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 463 (MiniMap)" width="8">
+        <points>
+            <point x="6313.5" y="8906.5"/>
+            <point x="6339.5" y="8906.5"/>
+            <point x="6340.5" y="8904.5"/>
+            <point x="6348.5" y="8904.5"/>
+            <point x="6349.5" y="8906.5"/>
+            <point x="6352.5" y="8906.5"/>
+            <point x="6354.5" y="8908.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 464 (MiniMap)" width="5">
+        <points>
+            <point x="6507.5" y="8951.5"/>
+            <point x="6507.5" y="8937.5"/>
+            <point x="6502.5" y="8926.5"/>
+            <point x="6502.5" y="8919.5"/>
+            <point x="6503.5" y="8917.5"/>
+            <point x="6519.5" y="8917.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 465 (MiniMap)" width="6">
+        <points>
+            <point x="6684.0" y="8917.0"/>
+            <point x="6649.0" y="8917.0"/>
+            <point x="6616.0" y="8952.0"/>
+            <point x="6585.0" y="8952.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 466 (MiniMap)" width="8">
+        <points>
+            <point x="5472.5" y="8963.5"/>
+            <point x="5472.5" y="8993.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 467 (MiniMap)" width="6">
+        <points>
+            <point x="5445.5" y="8961.5"/>
+            <point x="5467.5" y="8961.5"/>
+            <point x="5468.5" y="8963.5"/>
+            <point x="5476.5" y="8963.5"/>
+            <point x="5477.5" y="8961.5"/>
+            <point x="5507.5" y="8961.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 468 (MiniMap)" width="6">
+        <points>
+            <point x="5508.5" y="8953.5"/>
+            <point x="5508.5" y="8960.5"/>
+            <point x="5506.5" y="8964.5"/>
+            <point x="5506.5" y="8994.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 469 (MiniMap)" width="8">
+        <points>
+            <point x="5507.0" y="8933.0"/>
+            <point x="5506.5" y="8942.5"/>
+            <point x="5508.5" y="8944.5"/>
+            <point x="5508.5" y="8953.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 470 (MiniMap)" width="14">
+        <points>
+            <point x="5566.5" y="8923.5"/>
+            <point x="5566.5" y="8933.5"/>
+            <point x="5563.5" y="8938.5"/>
+            <point x="5563.5" y="8980.5"/>
+            <point x="5566.5" y="8984.5"/>
+            <point x="5566.5" y="8993.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 471 (MiniMap)" width="8">
+        <points>
+            <point x="5597.5" y="8956.5"/>
+            <point x="5597.5" y="8962.5"/>
+            <point x="5594.5" y="8965.5"/>
+            <point x="5594.5" y="8980.5"/>
+            <point x="5597.5" y="8983.5"/>
+            <point x="5597.5" y="8993.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 472 (MiniMap)" width="6">
+        <points>
+            <point x="5597.5" y="8925.5"/>
+            <point x="5597.5" y="8956.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 473 (MiniMap)" width="12">
+        <points>
+            <point x="5619.5" y="8953.5"/>
+            <point x="5622.5" y="8960.5"/>
+            <point x="5622.5" y="8980.5"/>
+            <point x="5619.5" y="8985.5"/>
+            <point x="5619.5" y="8994.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 474 (MiniMap)" width="6">
+        <points>
+            <point x="5637.5" y="8949.5"/>
+            <point x="5621.5" y="8949.5"/>
+            <point x="5619.5" y="8950.5"/>
+            <point x="5619.5" y="8953.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 475 (MiniMap)" width="12">
+        <points>
+            <point x="5638.5" y="8948.5"/>
+            <point x="5638.5" y="8954.5"/>
+            <point x="5635.5" y="8959.5"/>
+            <point x="5635.5" y="8979.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 476 (MiniMap)" width="6">
+        <points>
+            <point x="5791.5" y="8964.5"/>
+            <point x="5787.5" y="8960.5"/>
+            <point x="5739.5" y="8961.0"/>
+            <point x="5738.5" y="8959.5"/>
+            <point x="5717.5" y="8961.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 477 (MiniMap)" width="12">
+        <points>
+            <point x="5812.5" y="8964.5"/>
+            <point x="5791.5" y="8964.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 478 (MiniMap)" width="14">
+        <points>
+            <point x="5920.0" y="8952.5"/>
+            <point x="5918.0" y="8955.5"/>
+            <point x="5918.5" y="8959.5"/>
+            <point x="5922.5" y="8963.5"/>
+            <point x="5922.5" y="8986.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 479 (MiniMap)" width="6">
+        <points>
+            <point x="5986.5" y="8949.5"/>
+            <point x="5973.5" y="8949.5"/>
+            <point x="5971.5" y="8946.5"/>
+            <point x="5967.0" y="8947.0"/>
+            <point x="5964.5" y="8949.5"/>
+            <point x="5956.5" y="8947.5"/>
+            <point x="5955.5" y="8949.5"/>
+            <point x="5921.5" y="8949.0"/>
+            <point x="5918.5" y="8950.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 480 (MiniMap)" width="6">
+        <points>
+            <point x="6107.5" y="8946.5"/>
+            <point x="6050.5" y="8945.5"/>
+            <point x="6016.5" y="8947.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 481 (MiniMap)" width="16">
+        <points>
+            <point x="6107.5" y="8962.5"/>
+            <point x="6104.5" y="8981.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 482 (MiniMap)" width="12">
+        <points>
+            <point x="6107.5" y="8939.0"/>
+            <point x="6107.5" y="8962.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 483 (MiniMap)" width="13">
+        <points>
+            <point x="6145.5" y="8981.0"/>
+            <point x="6154.5" y="8980.5"/>
+            <point x="6160.5" y="8974.5"/>
+            <point x="6161.5" y="8969.5"/>
+            <point x="6167.5" y="8963.5"/>
+            <point x="6168.5" y="8958.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 484 (MiniMap)" width="8">
+        <points>
+            <point x="6163.5" y="8925.5"/>
+            <point x="6162.5" y="8944.5"/>
+            <point x="6164.5" y="8946.5"/>
+            <point x="6164.5" y="8954.5"/>
+            <point x="6167.5" y="8957.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 485 (MiniMap)" width="13">
+        <points>
+            <point x="6164.5" y="8979.5"/>
+            <point x="6184.5" y="8976.5"/>
+            <point x="6187.0" y="8980.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 486 (MiniMap)" width="10">
+        <points>
+            <point x="6168.5" y="8958.5"/>
+            <point x="6197.0" y="8957.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 487 (MiniMap)" width="8">
+        <points>
+            <point x="6187.0" y="8980.5"/>
+            <point x="6195.5" y="8981.5"/>
+            <point x="6196.5" y="8978.5"/>
+            <point x="6196.5" y="8952.5"/>
+            <point x="6197.5" y="8943.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 488 (MiniMap)" width="5">
+        <points>
+            <point x="6208.5" y="8910.5"/>
+            <point x="6209.5" y="8950.5"/>
+            <point x="6211.5" y="8951.5"/>
+            <point x="6211.5" y="8954.5"/>
+            <point x="6209.5" y="8955.5"/>
+            <point x="6208.0" y="9025.0"/>
+            <point x="6207.5" y="9027.5"/>
+            <point x="6207.5" y="9035.5"/>
+            <point x="6209.5" y="9036.5"/>
+            <point x="6209.5" y="9048.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 489 (MiniMap)" width="6">
+        <points>
+            <point x="6209.5" y="8947.5"/>
+            <point x="6252.5" y="8947.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 490 (MiniMap)" width="14">
+        <points>
+            <point x="6312.5" y="8934.5"/>
+            <point x="6312.5" y="8944.5"/>
+            <point x="6315.5" y="8947.5"/>
+            <point x="6315.5" y="8955.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 491 (MiniMap)" width="8">
+        <points>
+            <point x="6361.0" y="8940.5"/>
+            <point x="6360.5" y="8944.5"/>
+            <point x="6351.5" y="8954.5"/>
+            <point x="6351.5" y="8980.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 492 (MiniMap)" width="7">
+        <points>
+            <point x="6387.5" y="8955.5"/>
+            <point x="6387.5" y="8959.5"/>
+            <point x="6381.5" y="8965.5"/>
+            <point x="6381.5" y="8976.5"/>
+            <point x="6384.5" y="8980.5"/>
+            <point x="6384.5" y="8994.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 493 (MiniMap)" width="7">
+        <points>
+            <point x="6459.5" y="8985.5"/>
+            <point x="6456.5" y="8979.5"/>
+            <point x="6457.5" y="8968.5"/>
+            <point x="6466.5" y="8969.0"/>
+            <point x="6469.5" y="8967.5"/>
+            <point x="6477.5" y="8969.5"/>
+            <point x="6477.5" y="8982.5"/>
+            <point x="6474.5" y="8987.5"/>
+            <point x="6440.5" y="8986.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 494 (MiniMap)" width="6">
+        <points>
+            <point x="6440.5" y="8952.5"/>
+            <point x="6585.0" y="8952.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 495 (MiniMap)" width="5">
+        <points>
+            <point x="6540.5" y="8953.5"/>
+            <point x="6540.5" y="8989.5"/>
+            <point x="6539.5" y="8992.5"/>
+            <point x="6537.5" y="8992.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 496 (MiniMap)" width="11">
+        <points>
+            <point x="5379.5" y="9022.5"/>
+            <point x="5379.5" y="9016.5"/>
+            <point x="5375.0" y="9012.0"/>
+            <point x="5364.5" y="9012.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 497 (MiniMap)" width="4">
+        <points>
+            <point x="5405.5" y="8922.5"/>
+            <point x="5405.5" y="9064.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 498 (MiniMap)" width="12">
+        <points>
+            <point x="5415.5" y="8902.5"/>
+            <point x="5415.5" y="8987.5"/>
+            <point x="5417.5" y="8988.5"/>
+            <point x="5417.5" y="8999.5"/>
+            <point x="5415.5" y="9000.5"/>
+            <point x="5415.5" y="9067.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 499 (MiniMap)" width="4">
+        <points>
+            <point x="5427.5" y="8919.5"/>
+            <point x="5427.5" y="9074.5"/>
+            <point x="5417.5" y="9084.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 500 (MiniMap)" width="11">
+        <points>
+            <point x="5445.5" y="8925.5"/>
+            <point x="5444.0" y="8987.5"/>
+            <point x="5445.0" y="9025.5"/>
+            <point x="5447.0" y="9026.5"/>
+            <point x="5446.5" y="9033.5"/>
+            <point x="5444.5" y="9034.5"/>
+            <point x="5444.5" y="9062.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 501 (MiniMap)" width="10">
+        <points>
+            <point x="5481.5" y="8995.5"/>
+            <point x="5479.5" y="8998.5"/>
+            <point x="5479.5" y="9018.5"/>
+            <point x="5477.5" y="9020.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 502 (MiniMap)" width="12">
+        <points>
+            <point x="5715.5" y="8994.5"/>
+            <point x="5567.5" y="8994.5"/>
+            <point x="5545.5" y="8996.0"/>
+            <point x="5518.5" y="8995.5"/>
+            <point x="5515.5" y="8998.5"/>
+            <point x="5510.5" y="8995.5"/>
+            <point x="5489.5" y="8996.0"/>
+            <point x="5480.5" y="8994.5"/>
+            <point x="5439.5" y="8995.0"/>
+            <point x="5438.5" y="8993.5"/>
+            <point x="5416.5" y="8995.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 503 (MiniMap)" width="7">
+        <points>
+            <point x="5605.5" y="8996.5"/>
+            <point x="5604.5" y="9013.5"/>
+            <point x="5602.5" y="9015.5"/>
+            <point x="5604.5" y="9018.5"/>
+            <point x="5604.5" y="9033.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 504 (MiniMap)" width="5">
+        <points>
+            <point x="5666.5" y="8995.5"/>
+            <point x="5666.5" y="9030.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 505 (MiniMap)" width="10">
+        <points>
+            <point x="5688.5" y="8925.5"/>
+            <point x="5688.5" y="9062.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 506 (MiniMap)" width="4">
+        <points>
+            <point x="5711.5" y="8906.5"/>
+            <point x="5704.5" y="8914.5"/>
+            <point x="5705.5" y="9075.5"/>
+            <point x="5714.5" y="9084.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 507 (MiniMap)" width="12">
+        <points>
+            <point x="5716.5" y="8911.5"/>
+            <point x="5716.5" y="8987.5"/>
+            <point x="5714.5" y="8988.5"/>
+            <point x="5714.5" y="8999.5"/>
+            <point x="5716.5" y="9000.5"/>
+            <point x="5716.5" y="9065.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 508 (MiniMap)" width="4">
+        <points>
+            <point x="5724.5" y="8911.5"/>
+            <point x="5727.5" y="8914.5"/>
+            <point x="5727.5" y="9066.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 509 (MiniMap)" width="8">
+        <points>
+            <point x="5790.5" y="8964.5"/>
+            <point x="5788.5" y="8985.5"/>
+            <point x="5790.0" y="8986.5"/>
+            <point x="5789.5" y="9007.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 510 (MiniMap)" width="6">
+        <points>
+            <point x="5926.5" y="9012.5"/>
+            <point x="5921.5" y="9012.5"/>
+            <point x="5918.5" y="9009.5"/>
+            <point x="5793.5" y="9009.5"/>
+            <point x="5792.5" y="9007.5"/>
+            <point x="5785.5" y="9007.5"/>
+            <point x="5784.5" y="9009.5"/>
+            <point x="5717.5" y="9009.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 511 (MiniMap)" width="8">
+        <points>
+            <point x="5922.5" y="8986.5"/>
+            <point x="5922.5" y="8991.5"/>
+            <point x="5918.5" y="8995.5"/>
+            <point x="5918.5" y="9008.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 512 (MiniMap)" width="12">
+        <points>
+            <point x="6002.5" y="9010.0"/>
+            <point x="5988.5" y="9010.5"/>
+            <point x="5985.5" y="9012.5"/>
+            <point x="5926.5" y="9012.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 513 (MiniMap)" width="7">
+        <points>
+            <point x="6043.5" y="9009.5"/>
+            <point x="6002.5" y="9010.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 514 (MiniMap)" width="10">
+        <points>
+            <point x="6049.0" y="8915.0"/>
+            <point x="6044.5" y="8920.5"/>
+            <point x="6044.5" y="8991.5"/>
+            <point x="6046.5" y="8992.5"/>
+            <point x="6046.5" y="9004.5"/>
+            <point x="6044.5" y="9005.5"/>
+            <point x="6044.5" y="9063.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 515 (MiniMap)" width="12">
+        <points>
+            <point x="6082.5" y="8998.5"/>
+            <point x="6045.5" y="8998.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 516 (MiniMap)" width="18">
+        <points>
+            <point x="6099.0" y="8991.0"/>
+            <point x="6105.5" y="8997.5"/>
+            <point x="6116.5" y="8996.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 517 (MiniMap)" width="4">
+        <points>
+            <point x="6136.5" y="8996.5"/>
+            <point x="6136.5" y="9025.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 518 (MiniMap)" width="7">
+        <points>
+            <point x="6118.5" y="8996.5"/>
+            <point x="6162.5" y="8996.5"/>
+            <point x="6166.0" y="8999.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 519 (MiniMap)" width="8">
+        <points>
+            <point x="6179.5" y="8995.5"/>
+            <point x="6168.5" y="8996.5"/>
+            <point x="6165.5" y="9000.5"/>
+            <point x="6165.5" y="9006.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 520 (MiniMap)" width="3">
+        <points>
+            <point x="6186.5" y="8980.5"/>
+            <point x="6185.5" y="8981.5"/>
+            <point x="6178.5" y="8981.5"/>
+            <point x="6177.5" y="8982.5"/>
+            <point x="6171.5" y="8982.5"/>
+            <point x="6170.5" y="8983.5"/>
+            <point x="6170.5" y="8993.5"/>
+            <point x="6171.5" y="8994.5"/>
+            <point x="6185.5" y="8994.5"/>
+            <point x="6186.5" y="8995.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 521 (MiniMap)" width="6">
+        <points>
+            <point x="6276.5" y="8997.0"/>
+            <point x="6260.5" y="8995.5"/>
+            <point x="6254.5" y="8997.5"/>
+            <point x="6248.5" y="8995.5"/>
+            <point x="6179.5" y="8995.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 522 (MiniMap)" width="13">
+        <points>
+            <point x="6314.5" y="9012.5"/>
+            <point x="6335.5" y="9013.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 523 (MiniMap)" width="6">
+        <points>
+            <point x="6380.5" y="8977.5"/>
+            <point x="6375.5" y="8982.5"/>
+            <point x="6356.5" y="8982.5"/>
+            <point x="6355.5" y="8980.5"/>
+            <point x="6347.5" y="8980.5"/>
+            <point x="6346.5" y="8982.5"/>
+            <point x="6318.5" y="8982.5"/>
+            <point x="6314.5" y="8986.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 524 (MiniMap)" width="18">
+        <points>
+            <point x="6335.5" y="9013.5"/>
+            <point x="6344.5" y="9013.5"/>
+            <point x="6347.5" y="9016.5"/>
+            <point x="6347.5" y="9035.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 525 (MiniMap)" width="8">
+        <points>
+            <point x="6440.5" y="8995.5"/>
+            <point x="6389.5" y="8996.0"/>
+            <point x="6388.5" y="8994.0"/>
+            <point x="6321.5" y="8995.0"/>
+            <point x="6320.5" y="8996.5"/>
+            <point x="6301.5" y="8994.5"/>
+            <point x="6283.5" y="8997.5"/>
+            <point x="6276.5" y="8997.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 526 (MiniMap)" width="7">
+        <points>
+            <point x="5364.5" y="9010.5"/>
+            <point x="5363.0" y="9013.0"/>
+            <point x="5364.5" y="9035.5"/>
+            <point x="5362.5" y="9036.5"/>
+            <point x="5362.5" y="9038.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 527 (MiniMap)" width="18">
+        <points>
+            <point x="5368.5" y="9040.5"/>
+            <point x="5369.0" y="9061.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 528 (MiniMap)" width="18">
+        <points>
+            <point x="5363.5" y="9039.5"/>
+            <point x="5369.5" y="9038.5"/>
+            <point x="5379.5" y="9028.5"/>
+            <point x="5379.5" y="9022.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 529 (MiniMap)" width="8">
+        <points>
+            <point x="5476.5" y="9021.5"/>
+            <point x="5472.5" y="9021.5"/>
+            <point x="5469.5" y="9024.5"/>
+            <point x="5468.5" y="9029.5"/>
+            <point x="5445.5" y="9029.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 530 (MiniMap)" width="8">
+        <points>
+            <point x="5477.5" y="9021.5"/>
+            <point x="5481.5" y="9025.5"/>
+            <point x="5504.5" y="9025.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 531 (MiniMap)" width="6">
+        <points>
+            <point x="5505.5" y="9025.5"/>
+            <point x="5506.5" y="9092.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 532 (MiniMap)" width="6">
+        <points>
+            <point x="5539.5" y="9026.5"/>
+            <point x="5539.5" y="9040.5"/>
+            <point x="5532.5" y="9043.5"/>
+            <point x="5534.5" y="9046.5"/>
+            <point x="5534.5" y="9063.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 533 (MiniMap)" width="5">
+        <points>
+            <point x="5514.5" y="9014.5"/>
+            <point x="5523.5" y="9023.5"/>
+            <point x="5538.5" y="9023.5"/>
+            <point x="5541.5" y="9025.5"/>
+            <point x="5552.5" y="9025.5"/>
+            <point x="5555.5" y="9022.5"/>
+            <point x="5563.5" y="9022.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 534 (MiniMap)" width="8">
+        <points>
+            <point x="5566.5" y="8993.5"/>
+            <point x="5566.5" y="9016.5"/>
+            <point x="5563.0" y="9022.5"/>
+            <point x="5566.5" y="9027.5"/>
+            <point x="5566.5" y="9060.5"/>
+            <point x="5564.5" y="9062.5"/>
+            <point x="5566.5" y="9066.5"/>
+            <point x="5566.5" y="9081.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 535 (MiniMap)" width="12">
+        <points>
+            <point x="5643.0" y="9033.0"/>
+            <point x="5632.5" y="9032.5"/>
+            <point x="5627.5" y="9035.5"/>
+            <point x="5577.5" y="9034.5"/>
+            <point x="5575.5" y="9032.5"/>
+            <point x="5567.5" y="9032.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 536 (MiniMap)" width="6">
+        <points>
+            <point x="5635.5" y="8979.5"/>
+            <point x="5638.5" y="8985.5"/>
+            <point x="5638.5" y="9080.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 537 (MiniMap)" width="7">
+        <points>
+            <point x="5686.5" y="9031.5"/>
+            <point x="5661.5" y="9031.5"/>
+            <point x="5656.5" y="9035.5"/>
+            <point x="5648.5" y="9035.5"/>
+            <point x="5647.5" y="9034.0"/>
+            <point x="5643.0" y="9033.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 538 (MiniMap)" width="6">
+        <points>
+            <point x="5813.5" y="8964.5"/>
+            <point x="5816.5" y="8967.5"/>
+            <point x="5816.5" y="9092.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 539 (MiniMap)" width="6">
+        <points>
+            <point x="5871.5" y="9011.5"/>
+            <point x="5871.0" y="9036.5"/>
+            <point x="5872.5" y="9038.5"/>
+            <point x="5872.0" y="9059.5"/>
+            <point x="5870.5" y="9060.5"/>
+            <point x="5870.5" y="9063.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 540 (MiniMap)" width="6">
+        <points>
+            <point x="5914.5" y="9052.5"/>
+            <point x="5872.5" y="9052.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 541 (MiniMap)" width="6">
+        <points>
+            <point x="5921.5" y="9012.5"/>
+            <point x="5918.5" y="9015.5"/>
+            <point x="5918.5" y="9025.5"/>
+            <point x="5909.5" y="9036.5"/>
+            <point x="5909.5" y="9063.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 542 (MiniMap)" width="6">
+        <points>
+            <point x="5910.5" y="9026.5"/>
+            <point x="5918.5" y="9035.5"/>
+            <point x="5918.5" y="9051.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 543 (MiniMap)" width="16">
+        <points>
+            <point x="5933.5" y="9060.5"/>
+            <point x="5926.5" y="9060.5"/>
+            <point x="5918.5" y="9052.5"/>
+            <point x="5914.5" y="9052.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 544 (MiniMap)" width="12">
+        <points>
+            <point x="5987.5" y="9042.0"/>
+            <point x="5987.5" y="9055.0"/>
+            <point x="5980.5" y="9060.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 545 (MiniMap)" width="18">
+        <points>
+            <point x="6115.5" y="9064.0"/>
+            <point x="6108.5" y="9064.5"/>
+            <point x="6099.5" y="9055.5"/>
+            <point x="6092.5" y="9055.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 546 (MiniMap)" width="11">
+        <points>
+            <point x="6108.5" y="9025.5"/>
+            <point x="6149.5" y="9025.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 547 (MiniMap)" width="18">
+        <points>
+            <point x="6156.0" y="9061.0"/>
+            <point x="6150.5" y="9056.5"/>
+            <point x="6141.5" y="9056.5"/>
+            <point x="6136.5" y="9060.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 548 (MiniMap)" width="14">
+        <points>
+            <point x="6149.5" y="9025.5"/>
+            <point x="6165.5" y="9025.5"/>
+            <point x="6167.5" y="9023.5"/>
+            <point x="6175.5" y="9023.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 549 (MiniMap)" width="14">
+        <points>
+            <point x="6165.5" y="9006.5"/>
+            <point x="6166.5" y="9039.5"/>
+            <point x="6152.5" y="9055.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 550 (MiniMap)" width="6">
+        <points>
+            <point x="6175.5" y="9023.5"/>
+            <point x="6180.5" y="9023.5"/>
+            <point x="6184.5" y="9027.5"/>
+            <point x="6205.5" y="9027.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 551 (MiniMap)" width="15">
+        <points>
+            <point x="6232.5" y="9049.5"/>
+            <point x="6220.5" y="9061.5"/>
+            <point x="6209.5" y="9060.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 552 (MiniMap)" width="16">
+        <points>
+            <point x="6229.5" y="9043.0"/>
+            <point x="6236.5" y="9050.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 553 (MiniMap)" width="18">
+        <points>
+            <point x="6229.5" y="9055.0"/>
+            <point x="6251.0" y="9042.0"/>
+            <point x="6254.5" y="9032.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 554 (MiniMap)" width="13">
+        <points>
+            <point x="6315.5" y="8955.5"/>
+            <point x="6315.5" y="8958.5"/>
+            <point x="6312.5" y="8962.5"/>
+            <point x="6312.5" y="9069.5"/>
+            <point x="6349.5" y="9069.5"/>
+            <point x="6353.5" y="9068.5"/>
+            <point x="6356.0" y="9066.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 555 (MiniMap)" width="4">
+        <points>
+            <point x="6440.0" y="9000.0"/>
+            <point x="6440.0" y="9102.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 556 (MiniMap)" width="5">
+        <points>
+            <point x="6596.5" y="8952.0"/>
+            <point x="6595.0" y="8993.5"/>
+            <point x="6595.5" y="9101.5"/>
+            <point x="6597.5" y="9102.5"/>
+            <point x="6597.5" y="9104.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 557 (MiniMap)" width="17">
+        <points>
+            <point x="5369.0" y="9061.5"/>
+            <point x="5369.0" y="9066.5"/>
+            <point x="5367.5" y="9067.5"/>
+            <point x="5369.5" y="9093.5"/>
+            <point x="5397.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 558 (MiniMap)" width="5">
+        <points>
+            <point x="5405.5" y="9064.5"/>
+            <point x="5405.5" y="9075.5"/>
+            <point x="5415.5" y="9085.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 559 (MiniMap)" width="18">
+        <points>
+            <point x="5397.5" y="9093.5"/>
+            <point x="5419.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 560 (MiniMap)" width="17">
+        <points>
+            <point x="5415.5" y="9067.5"/>
+            <point x="5415.5" y="9089.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 561 (MiniMap)" width="6">
+        <points>
+            <point x="5441.5" y="9081.5"/>
+            <point x="5434.5" y="9081.5"/>
+            <point x="5423.5" y="9092.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 562 (MiniMap)" width="12">
+        <points>
+            <point x="5419.5" y="9093.5"/>
+            <point x="5561.5" y="9093.5"/>
+            <point x="5562.5" y="9091.5"/>
+            <point x="5569.5" y="9091.5"/>
+            <point x="5570.5" y="9093.5"/>
+            <point x="5694.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 563 (MiniMap)" width="10">
+        <points>
+            <point x="5685.5" y="9065.5"/>
+            <point x="5655.5" y="9064.0"/>
+            <point x="5592.5" y="9065.0"/>
+            <point x="5562.5" y="9063.5"/>
+            <point x="5537.5" y="9065.0"/>
+            <point x="5473.5" y="9064.0"/>
+            <point x="5446.5" y="9065.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 564 (MiniMap)" width="4">
+        <points>
+            <point x="5693.5" y="9081.5"/>
+            <point x="5441.5" y="9081.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 565 (MiniMap)" width="6">
+        <points>
+            <point x="5709.5" y="9092.5"/>
+            <point x="5698.5" y="9081.5"/>
+            <point x="5693.5" y="9081.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 566 (MiniMap)" width="18">
+        <points>
+            <point x="5694.5" y="9093.5"/>
+            <point x="5721.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 567 (MiniMap)" width="13">
+        <points>
+            <point x="5716.5" y="9065.5"/>
+            <point x="5716.5" y="9087.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 568 (MiniMap)" width="18">
+        <points>
+            <point x="5716.5" y="9087.5"/>
+            <point x="5716.5" y="9109.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 569 (MiniMap)" width="5">
+        <points>
+            <point x="5727.5" y="9066.5"/>
+            <point x="5727.5" y="9074.5"/>
+            <point x="5716.5" y="9085.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 570 (MiniMap)" width="5">
+        <points>
+            <point x="5724.5" y="9093.5"/>
+            <point x="5734.5" y="9082.5"/>
+            <point x="5741.5" y="9082.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 571 (MiniMap)" width="10">
+        <points>
+            <point x="5840.5" y="9061.5"/>
+            <point x="5836.5" y="9064.5"/>
+            <point x="5798.5" y="9065.5"/>
+            <point x="5770.5" y="9063.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 572 (MiniMap)" width="12">
+        <points>
+            <point x="5721.5" y="9093.5"/>
+            <point x="5993.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 573 (MiniMap)" width="4">
+        <points>
+            <point x="5741.5" y="9082.5"/>
+            <point x="5988.5" y="9081.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 574 (MiniMap)" width="10">
+        <points>
+            <point x="5926.0" y="9060.0"/>
+            <point x="5921.5" y="9064.5"/>
+            <point x="5874.5" y="9062.5"/>
+            <point x="5847.0" y="9064.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 575 (MiniMap)" width="6">
+        <points>
+            <point x="5988.5" y="9081.5"/>
+            <point x="5998.5" y="9081.5"/>
+            <point x="6009.5" y="9092.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 576 (MiniMap)" width="6">
+        <points>
+            <point x="6004.5" y="9067.5"/>
+            <point x="6004.5" y="9075.5"/>
+            <point x="6015.5" y="9086.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 577 (MiniMap)" width="18">
+        <points>
+            <point x="5993.5" y="9093.5"/>
+            <point x="6020.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 578 (MiniMap)" width="18">
+        <points>
+            <point x="6016.5" y="9067.5"/>
+            <point x="6016.5" y="9099.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 579 (MiniMap)" width="10">
+        <points>
+            <point x="6074.5" y="9064.5"/>
+            <point x="6045.5" y="9064.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 580 (MiniMap)" width="15">
+        <points>
+            <point x="6092.5" y="9055.5"/>
+            <point x="6082.5" y="9064.5"/>
+            <point x="6074.5" y="9064.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 581 (MiniMap)" width="4">
+        <points>
+            <point x="6208.5" y="9082.5"/>
+            <point x="6034.5" y="9082.5"/>
+            <point x="6024.5" y="9092.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 582 (MiniMap)" width="12">
+        <points>
+            <point x="6020.5" y="9093.5"/>
+            <point x="6212.0" y="9093.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 583 (MiniMap)" width="11">
+        <points>
+            <point x="6136.5" y="9060.5"/>
+            <point x="6132.5" y="9063.5"/>
+            <point x="6115.5" y="9064.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 584 (MiniMap)" width="11">
+        <points>
+            <point x="6176.5" y="9064.5"/>
+            <point x="6159.5" y="9064.5"/>
+            <point x="6156.0" y="9061.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 585 (MiniMap)" width="9">
+        <points>
+            <point x="6209.5" y="9048.5"/>
+            <point x="6209.5" y="9060.5"/>
+            <point x="6206.5" y="9064.5"/>
+            <point x="6176.5" y="9064.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 586 (MiniMap)" width="6">
+        <points>
+            <point x="6206.5" y="9064.5"/>
+            <point x="6209.5" y="9067.5"/>
+            <point x="6210.5" y="9084.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 587 (MiniMap)" width="8">
+        <points>
+            <point x="6212.0" y="9093.0"/>
+            <point x="6221.5" y="9082.5"/>
+            <point x="6221.5" y="9074.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 588 (MiniMap)" width="12">
+        <points>
+            <point x="6221.5" y="9074.5"/>
+            <point x="6221.5" y="9065.5"/>
+            <point x="6229.5" y="9055.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 589 (MiniMap)" width="12">
+        <points>
+            <point x="6210.5" y="9084.5"/>
+            <point x="6218.5" y="9093.5"/>
+            <point x="6258.5" y="9093.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 590 (MiniMap)" width="4">
+        <points>
+            <point x="6222.5" y="9082.5"/>
+            <point x="6263.5" y="9082.5"/>
+            <point x="6270.5" y="9089.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 591 (MiniMap)" width="16">
+        <points>
+            <point x="6258.5" y="9093.5"/>
+            <point x="6279.0" y="9088.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 592 (MiniMap)" width="5">
+        <points>
+            <point x="6270.5" y="9068.5"/>
+            <point x="6270.5" y="9075.5"/>
+            <point x="6281.0" y="9085.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 593 (MiniMap)" width="7">
+        <points>
+            <point x="6279.0" y="9088.0"/>
+            <point x="6292.5" y="9074.5"/>
+            <point x="6292.5" y="9070.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 594 (MiniMap)" width="18">
+        <points>
+            <point x="6281.0" y="9085.5"/>
+            <point x="6298.5" y="9090.5"/>
+            <point x="6300.5" y="9104.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 595 (MiniMap)" width="13">
+        <points>
+            <point x="6347.5" y="9035.5"/>
+            <point x="6347.5" y="9042.5"/>
+            <point x="6350.5" y="9045.5"/>
+            <point x="6350.5" y="9068.5"/>
+            <point x="6354.5" y="9071.5"/>
+            <point x="6353.0" y="9073.5"/>
+            <point x="6353.5" y="9078.5"/>
+            <point x="6356.0" y="9079.0"/>
+            <point x="6366.5" y="9089.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 596 (MiniMap)" width="12">
+        <points>
+            <point x="6389.5" y="9090.5"/>
+            <point x="6422.5" y="9090.5"/>
+            <point x="6427.5" y="9088.5"/>
+            <point x="6440.0" y="9088.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 597 (MiniMap)" width="11">
+        <points>
+            <point x="6440.0" y="9056.5"/>
+            <point x="6433.5" y="9056.5"/>
+            <point x="6426.5" y="9060.5"/>
+            <point x="6392.5" y="9059.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 598 (MiniMap)" width="13">
+        <points>
+            <point x="6425.5" y="9059.5"/>
+            <point x="6425.5" y="9087.5"/>
+            <point x="6423.5" y="9104.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 599 (MiniMap)" width="6">
+        <points>
+            <point x="6595.5" y="9088.5"/>
+            <point x="6588.5" y="9089.5"/>
+            <point x="6588.0" y="9091.5"/>
+            <point x="6576.5" y="9092.5"/>
+            <point x="6571.5" y="9094.5"/>
+            <point x="6571.5" y="9104.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 600 (MiniMap)" width="16">
+        <points>
+            <point x="5415.5" y="9089.5"/>
+            <point x="5416.5" y="9166.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 601 (MiniMap)" width="5">
+        <points>
+            <point x="5596.5" y="9094.5"/>
+            <point x="5596.5" y="9159.0"/>
+            <point x="5595.5" y="9165.5"/>
+            <point x="5591.5" y="9167.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 602 (MiniMap)" width="6">
+        <points>
+            <point x="5704.5" y="9121.5"/>
+            <point x="5704.5" y="9112.5"/>
+            <point x="5715.5" y="9101.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 603 (MiniMap)" width="5">
+        <points>
+            <point x="5716.5" y="9101.5"/>
+            <point x="5727.5" y="9111.5"/>
+            <point x="5727.5" y="9118.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 604 (MiniMap)" width="7">
+        <points>
+            <point x="5722.5" y="9093.5"/>
+            <point x="5733.0" y="9105.0"/>
+            <point x="5740.5" y="9105.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 605 (MiniMap)" width="6">
+        <points>
+            <point x="6016.5" y="9101.5"/>
+            <point x="6004.5" y="9112.5"/>
+            <point x="6004.5" y="9120.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 606 (MiniMap)" width="5">
+        <points>
+            <point x="6016.5" y="9102.5"/>
+            <point x="6027.5" y="9112.5"/>
+            <point x="6027.5" y="9119.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 607 (MiniMap)" width="12">
+        <points>
+            <point x="6107.5" y="9065.5"/>
+            <point x="6107.5" y="9136.5"/>
+            <point x="6103.0" y="9140.5"/>
+            <point x="6103.0" y="9143.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 608 (MiniMap)" width="6">
+        <points>
+            <point x="6161.5" y="9120.5"/>
+            <point x="6122.5" y="9120.5"/>
+            <point x="6103.5" y="9124.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 609 (MiniMap)" width="5">
+        <points>
+            <point x="6103.0" y="9375.0"/>
+            <point x="6161.5" y="9316.5"/>
+            <point x="6161.5" y="9104.5"/>
+            <point x="6700.0" y="9104.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 610 (MiniMap)" width="5">
+        <points>
+            <point x="6336.5" y="9127.5"/>
+            <point x="6327.5" y="9129.0"/>
+            <point x="6305.5" y="9128.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 611 (MiniMap)" width="5">
+        <points>
+            <point x="6336.5" y="9104.5"/>
+            <point x="6337.5" y="9132.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 612 (MiniMap)" width="12">
+        <points>
+            <point x="5374.0" y="9167.5"/>
+            <point x="5379.5" y="9164.5"/>
+            <point x="5384.5" y="9166.5"/>
+            <point x="5393.5" y="9166.5"/>
+            <point x="5394.5" y="9164.5"/>
+            <point x="5404.5" y="9169.0"/>
+            <point x="5406.5" y="9171.5"/>
+            <point x="5415.5" y="9172.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 613 (MiniMap)" width="12">
+        <points>
+            <point x="5416.5" y="9166.5"/>
+            <point x="5418.5" y="9177.5"/>
+            <point x="5418.5" y="9188.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 614 (MiniMap)" width="10">
+        <points>
+            <point x="5641.5" y="9151.5"/>
+            <point x="5643.0" y="9154.5"/>
+            <point x="5644.0" y="9179.5"/>
+            <point x="5642.0" y="9180.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 615 (MiniMap)" width="10">
+        <points>
+            <point x="5640.5" y="9178.0"/>
+            <point x="5680.5" y="9177.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 616 (MiniMap)" width="11">
+        <points>
+            <point x="5682.0" y="9160.5"/>
+            <point x="5680.5" y="9150.5"/>
+            <point x="5642.5" y="9150.5"/>
+            <point x="5640.0" y="9148.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 617 (MiniMap)" width="8">
+        <points>
+            <point x="5682.5" y="9180.0"/>
+            <point x="5680.0" y="9178.5"/>
+            <point x="5682.0" y="9160.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 618 (MiniMap)" width="7">
+        <points>
+            <point x="5684.5" y="9164.5"/>
+            <point x="5715.5" y="9164.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 619 (MiniMap)" width="12">
+        <points>
+            <point x="6016.5" y="9099.5"/>
+            <point x="6016.5" y="9256.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 620 (MiniMap)" width="6">
+        <points>
+            <point x="6044.0" y="9141.0"/>
+            <point x="6042.0" y="9145.5"/>
+            <point x="6042.5" y="9156.5"/>
+            <point x="6044.5" y="9158.5"/>
+            <point x="6042.5" y="9161.5"/>
+            <point x="6042.5" y="9185.5"/>
+            <point x="6046.5" y="9189.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 621 (MiniMap)" width="10">
+        <points>
+            <point x="6108.5" y="9170.5"/>
+            <point x="6126.5" y="9171.5"/>
+            <point x="6129.0" y="9174.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 622 (MiniMap)" width="12">
+        <points>
+            <point x="6129.0" y="9174.0"/>
+            <point x="6142.5" y="9174.5"/>
+            <point x="6147.5" y="9171.5"/>
+            <point x="6161.5" y="9171.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 623 (MiniMap)" width="6">
+        <points>
+            <point x="6151.5" y="9121.5"/>
+            <point x="6151.5" y="9170.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 624 (MiniMap)" width="4">
+        <points>
+            <point x="5704.5" y="9258.5"/>
+            <point x="5704.5" y="9121.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 625 (MiniMap)" width="12">
+        <points>
+            <point x="5716.5" y="9109.5"/>
+            <point x="5716.5" y="9262.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 626 (MiniMap)" width="4">
+        <points>
+            <point x="5727.5" y="9118.5"/>
+            <point x="5727.5" y="9260.5"/>
+            <point x="5719.5" y="9268.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 627 (MiniMap)" width="4">
+        <points>
+            <point x="6004.5" y="9120.0"/>
+            <point x="6004.5" y="9260.5"/>
+            <point x="6012.5" y="9267.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 628 (MiniMap)" width="6">
+        <points>
+            <point x="6033.5" y="9187.5"/>
+            <point x="6005.5" y="9186.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 629 (MiniMap)" width="14">
+        <points>
+            <point x="6053.5" y="9191.0"/>
+            <point x="6041.5" y="9191.5"/>
+            <point x="6037.5" y="9187.5"/>
+            <point x="6033.5" y="9187.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 630 (MiniMap)" width="15">
+        <points>
+            <point x="6102.5" y="9147.0"/>
+            <point x="6107.5" y="9153.5"/>
+            <point x="6107.0" y="9171.5"/>
+            <point x="6108.5" y="9172.5"/>
+            <point x="6106.5" y="9190.5"/>
+            <point x="6053.5" y="9191.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 631 (MiniMap)" width="5">
+        <points>
+            <point x="6300.5" y="9130.5"/>
+            <point x="6302.5" y="9132.5"/>
+            <point x="6301.5" y="9285.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 632 (MiniMap)" width="6">
+        <points>
+            <point x="5418.5" y="9188.5"/>
+            <point x="5418.0" y="9214.5"/>
+            <point x="5416.0" y="9216.5"/>
+            <point x="5416.0" y="9235.5"/>
+            <point x="5418.0" y="9236.5"/>
+            <point x="5417.5" y="9286.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 633 (MiniMap)" width="8">
+        <points>
+            <point x="5715.5" y="9230.5"/>
+            <point x="5682.5" y="9231.5"/>
+            <point x="5678.0" y="9228.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 634 (MiniMap)" width="5">
+        <points>
+            <point x="6530.5" y="9107.0"/>
+            <point x="6530.5" y="9305.5"/>
+            <point x="6555.0" y="9332.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 635 (MiniMap)" width="11">
+        <points>
+            <point x="5720.5" y="9269.5"/>
+            <point x="5716.5" y="9264.5"/>
+            <point x="5707.5" y="9263.5"/>
+            <point x="5704.5" y="9260.5"/>
+            <point x="5704.5" y="9258.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 636 (MiniMap)" width="16">
+        <points>
+            <point x="5742.5" y="9278.5"/>
+            <point x="5731.5" y="9278.5"/>
+            <point x="5726.5" y="9274.5"/>
+            <point x="5721.5" y="9274.5"/>
+            <point x="5720.5" y="9269.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 637 (MiniMap)" width="4">
+        <points>
+            <point x="6005.5" y="9273.5"/>
+            <point x="5998.5" y="9266.5"/>
+            <point x="5734.5" y="9266.5"/>
+            <point x="5726.5" y="9274.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 638 (MiniMap)" width="12">
+        <points>
+            <point x="6008.5" y="9274.0"/>
+            <point x="6001.5" y="9278.5"/>
+            <point x="5742.5" y="9278.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 639 (MiniMap)" width="4">
+        <points>
+            <point x="6027.5" y="9119.5"/>
+            <point x="6027.5" y="9259.5"/>
+            <point x="6026.0" y="9259.0"/>
+            <point x="6023.5" y="9263.5"/>
+            <point x="6026.0" y="9266.5"/>
+            <point x="6026.5" y="9272.5"/>
+            <point x="6028.5" y="9273.5"/>
+            <point x="6026.5" y="9289.5"/>
+            <point x="6005.5" y="9289.5"/>
+            <point x="6006.0" y="9288.0"/>
+            <point x="6001.5" y="9285.5"/>
+            <point x="5996.5" y="9287.5"/>
+            <point x="5995.5" y="9289.5"/>
+            <point x="5734.5" y="9289.5"/>
+            <point x="5735.0" y="9288.0"/>
+            <point x="5730.5" y="9285.5"/>
+            <point x="5725.5" y="9287.5"/>
+            <point x="5724.5" y="9289.5"/>
+            <point x="5705.5" y="9289.5"/>
+            <point x="5704.5" y="9267.5"/>
+            <point x="5707.5" y="9263.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 640 (MiniMap)" width="17">
+        <points>
+            <point x="6016.5" y="9256.5"/>
+            <point x="6016.5" y="9262.5"/>
+            <point x="6012.5" y="9267.5"/>
+            <point x="6012.5" y="9273.5"/>
+            <point x="6008.5" y="9274.0"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 641 (MiniMap)" width="5">
+        <points>
+            <point x="6118.5" y="9265.5"/>
+            <point x="6125.5" y="9266.5"/>
+            <point x="6126.5" y="9285.5"/>
+            <point x="6161.5" y="9285.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 642 (MiniMap)" width="6">
+        <points>
+            <point x="6233.5" y="9249.5"/>
+            <point x="6238.5" y="9249.5"/>
+            <point x="6240.5" y="9251.5"/>
+            <point x="6241.0" y="9268.5"/>
+            <point x="6239.5" y="9283.5"/>
+        </points>
+    </street>
+    <street name="DuoDuo City Rd 643 (MiniMap)" width="5">
+        <points>
+            <point x="6161.5" y="9285.5"/>
+            <point x="6206.5" y="9286.0"/>
+            <point x="6241.5" y="9284.5"/>
+            <point x="6256.5" y="9286.0"/>
+            <point x="6287.5" y="9285.0"/>
+            <point x="6530.5" y="9286.5"/>
+        </points>
+    </street>
+</streets>

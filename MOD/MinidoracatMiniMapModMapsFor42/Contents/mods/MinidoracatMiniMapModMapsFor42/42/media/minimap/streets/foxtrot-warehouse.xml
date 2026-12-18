@@ -1,0 +1,8 @@
+<streets version="1">
+    <street name="Foxtrot Warehouse Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="13200.0"/>
+            <point x="10592.0" y="13500.0"/>
+        </points>
+    </street>
+</streets>

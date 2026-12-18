@@ -1,0 +1,18 @@
+<streets version="1">
+    <street name="Nellis Air Force Base Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="10400.0" y="14116.0"/>
+            <point x="10592.0" y="14116.0"/>
+        </points>
+    </street>
+    <street name="Nellis Air Force Base Rd 02 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="14000.0"/>
+            <point x="10592.0" y="14107.5"/>
+            <point x="10593.0" y="14110.0"/>
+            <point x="10593.0" y="14113.0"/>
+            <point x="10592.0" y="14115.5"/>
+            <point x="10592.0" y="14472.0"/>
+        </points>
+    </street>
+</streets>

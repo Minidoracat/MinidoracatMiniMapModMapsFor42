@@ -1,0 +1,13 @@
+<streets version="1">
+    <street name="LV International Airport Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="13424.0" y="4196.0"/>
+            <point x="13424.0" y="4202.0"/>
+            <point x="13427.5" y="4205.5"/>
+            <point x="13468.0" y="4205.5"/>
+            <point x="13471.5" y="4209.0"/>
+            <point x="13471.5" y="4475.0"/>
+            <point x="13503.0" y="4538.0"/>
+        </points>
+    </street>
+</streets>

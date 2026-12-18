@@ -1,0 +1,43 @@
+<streets version="1">
+    <street name="SafeWayHamlet Rd 01 (MiniMap)" width="4">
+        <points>
+            <point x="12746.0" y="10931.5"/>
+            <point x="12887.5" y="10931.5"/>
+        </points>
+    </street>
+    <street name="SafeWayHamlet Rd 02 (MiniMap)" width="14">
+        <points>
+            <point x="12888.0" y="10808.0"/>
+            <point x="12887.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="SafeWayHamlet Rd 03 (MiniMap)" width="15">
+        <points>
+            <point x="12548.0" y="11204.5"/>
+            <point x="12888.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="SafeWayHamlet Rd 04 (MiniMap)" width="10">
+        <points>
+            <point x="12630.5" y="11204.5"/>
+            <point x="12631.5" y="11298.5"/>
+            <point x="12716.5" y="11298.5"/>
+        </points>
+    </street>
+    <street name="SafeWayHamlet Rd 05 (MiniMap)" width="3">
+        <points>
+            <point x="12716.5" y="11298.0"/>
+            <point x="12770.5" y="11298.0"/>
+            <point x="12771.5" y="11346.5"/>
+        </points>
+    </street>
+    <street name="SafeWayHamlet Rd 06 (MiniMap)" width="10">
+        <points>
+            <point x="12716.5" y="11204.5"/>
+            <point x="12717.5" y="11346.5"/>
+            <point x="12826.5" y="11346.5"/>
+            <point x="12828.5" y="11344.5"/>
+            <point x="12828.5" y="11204.5"/>
+        </points>
+    </street>
+</streets>

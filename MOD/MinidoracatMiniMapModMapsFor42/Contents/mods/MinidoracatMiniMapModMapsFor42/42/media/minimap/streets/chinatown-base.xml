@@ -1,0 +1,443 @@
+<streets version="1">
+    <street name="Chinatown Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="11001.0" y="8764.0"/>
+            <point x="11499.5" y="8764.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="11120.5" y="8822.5"/>
+            <point x="11120.5" y="8808.5"/>
+            <point x="11127.5" y="8805.5"/>
+            <point x="11141.5" y="8804.5"/>
+            <point x="11144.5" y="8806.5"/>
+            <point x="11144.5" y="8807.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 03 (MiniMap)" width="18">
+        <points>
+            <point x="11179.5" y="8782.5"/>
+            <point x="11174.0" y="8790.5"/>
+            <point x="11172.0" y="8793.0"/>
+            <point x="11169.5" y="8793.5"/>
+            <point x="11169.5" y="8799.5"/>
+            <point x="11172.0" y="8803.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 04 (MiniMap)" width="18">
+        <points>
+            <point x="11172.0" y="8803.0"/>
+            <point x="11175.5" y="8806.5"/>
+            <point x="11176.5" y="8809.0"/>
+            <point x="11179.0" y="8811.5"/>
+            <point x="11181.5" y="8812.5"/>
+            <point x="11183.5" y="8814.5"/>
+            <point x="11189.5" y="8814.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="11242.5" y="8764.0"/>
+            <point x="11242.5" y="8809.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="11189.5" y="8814.5"/>
+            <point x="11200.5" y="8815.0"/>
+            <point x="11202.5" y="8813.5"/>
+            <point x="11224.5" y="8813.5"/>
+            <point x="11225.5" y="8815.0"/>
+            <point x="11245.5" y="8813.5"/>
+            <point x="11247.5" y="8815.0"/>
+            <point x="11319.5" y="8814.5"/>
+            <point x="11333.5" y="8815.0"/>
+            <point x="11334.5" y="8816.5"/>
+            <point x="11339.5" y="8816.5"/>
+            <point x="11342.5" y="8818.5"/>
+            <point x="11355.5" y="8812.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 07 (MiniMap)" width="11">
+        <points>
+            <point x="11243.5" y="8784.5"/>
+            <point x="11251.5" y="8784.5"/>
+            <point x="11255.5" y="8780.5"/>
+            <point x="11316.5" y="8780.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="11290.5" y="8781.5"/>
+            <point x="11291.5" y="8805.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 09 (MiniMap)" width="3">
+        <points>
+            <point x="11140.5" y="8862.5"/>
+            <point x="11147.5" y="8855.5"/>
+            <point x="11147.5" y="8822.5"/>
+            <point x="11144.5" y="8819.5"/>
+            <point x="11144.5" y="8806.5"/>
+            <point x="11143.5" y="8805.5"/>
+            <point x="11136.5" y="8805.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 10 (MiniMap)" width="18">
+        <points>
+            <point x="11152.0" y="8831.5"/>
+            <point x="11150.5" y="8852.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 11 (MiniMap)" width="5">
+        <points>
+            <point x="11279.5" y="8815.5"/>
+            <point x="11280.5" y="8881.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 12 (MiniMap)" width="4">
+        <points>
+            <point x="11282.5" y="8848.5"/>
+            <point x="11303.5" y="8848.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 13 (MiniMap)" width="4">
+        <points>
+            <point x="11295.5" y="8837.5"/>
+            <point x="11295.5" y="8880.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 14 (MiniMap)" width="10">
+        <points>
+            <point x="11125.5" y="8862.5"/>
+            <point x="11140.5" y="8862.5"/>
+            <point x="11149.0" y="8869.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 15 (MiniMap)" width="18">
+        <points>
+            <point x="11150.5" y="8858.5"/>
+            <point x="11147.5" y="8878.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 16 (MiniMap)" width="16">
+        <points>
+            <point x="11147.5" y="8878.5"/>
+            <point x="11155.5" y="8897.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 17 (MiniMap)" width="5">
+        <points>
+            <point x="11332.0" y="8852.5"/>
+            <point x="11332.5" y="8871.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 18 (MiniMap)" width="12">
+        <points>
+            <point x="11344.5" y="8908.5"/>
+            <point x="11343.0" y="8903.5"/>
+            <point x="11344.5" y="8900.5"/>
+            <point x="11343.5" y="8819.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 19 (MiniMap)" width="10">
+        <points>
+            <point x="11124.5" y="8932.0"/>
+            <point x="11138.5" y="8932.0"/>
+            <point x="11146.5" y="8921.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 20 (MiniMap)" width="16">
+        <points>
+            <point x="11155.5" y="8897.5"/>
+            <point x="11155.5" y="8905.5"/>
+            <point x="11147.5" y="8913.5"/>
+            <point x="11147.5" y="8916.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 21 (MiniMap)" width="6">
+        <points>
+            <point x="11344.5" y="8929.5"/>
+            <point x="11343.0" y="8923.0"/>
+            <point x="11344.5" y="8918.5"/>
+            <point x="11344.5" y="8908.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 22 (MiniMap)" width="5">
+        <points>
+            <point x="11344.0" y="8901.5"/>
+            <point x="11349.5" y="8908.5"/>
+            <point x="11358.5" y="8907.0"/>
+            <point x="11360.5" y="8893.0"/>
+            <point x="11358.5" y="8893.5"/>
+            <point x="11368.5" y="8893.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 23 (MiniMap)" width="14">
+        <points>
+            <point x="11147.5" y="8916.5"/>
+            <point x="11147.5" y="8920.5"/>
+            <point x="11154.5" y="8928.5"/>
+            <point x="11154.5" y="8940.5"/>
+            <point x="11156.5" y="8942.5"/>
+            <point x="11213.5" y="8942.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 24 (MiniMap)" width="12">
+        <points>
+            <point x="11213.5" y="8942.5"/>
+            <point x="11218.5" y="8942.5"/>
+            <point x="11220.5" y="8944.5"/>
+            <point x="11259.5" y="8943.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 25 (MiniMap)" width="14">
+        <points>
+            <point x="11259.5" y="8943.5"/>
+            <point x="11273.5" y="8944.0"/>
+            <point x="11286.5" y="8942.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 26 (MiniMap)" width="10">
+        <points>
+            <point x="11279.5" y="8944.5"/>
+            <point x="11279.5" y="8990.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 27 (MiniMap)" width="8">
+        <points>
+            <point x="11286.5" y="8942.5"/>
+            <point x="11291.0" y="8944.5"/>
+            <point x="11322.5" y="8944.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 28 (MiniMap)" width="12">
+        <points>
+            <point x="11322.5" y="8944.0"/>
+            <point x="11338.5" y="8945.5"/>
+            <point x="11342.5" y="8943.5"/>
+            <point x="11343.0" y="8939.5"/>
+            <point x="11344.5" y="8938.5"/>
+            <point x="11344.5" y="8929.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 29 (MiniMap)" width="5">
+        <points>
+            <point x="11387.5" y="8921.5"/>
+            <point x="11387.5" y="8944.5"/>
+            <point x="11388.5" y="8944.5"/>
+            <point x="11359.5" y="8945.5"/>
+            <point x="11359.5" y="8946.5"/>
+            <point x="11358.5" y="8921.5"/>
+            <point x="11357.5" y="8916.5"/>
+            <point x="11346.5" y="8916.5"/>
+            <point x="11345.5" y="8924.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 30 (MiniMap)" width="6">
+        <points>
+            <point x="11279.5" y="8990.5"/>
+            <point x="11279.5" y="9057.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 31 (MiniMap)" width="10">
+        <points>
+            <point x="11280.5" y="9092.5"/>
+            <point x="11315.5" y="9091.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 32 (MiniMap)" width="10">
+        <points>
+            <point x="11279.5" y="9057.5"/>
+            <point x="11291.0" y="9058.5"/>
+            <point x="11298.5" y="9063.5"/>
+            <point x="11310.5" y="9063.5"/>
+            <point x="11315.5" y="9058.5"/>
+            <point x="11322.5" y="9058.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 33 (MiniMap)" width="10">
+        <points>
+            <point x="11157.5" y="9084.5"/>
+            <point x="11153.5" y="9116.5"/>
+            <point x="11156.5" y="9178.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 34 (MiniMap)" width="6">
+        <points>
+            <point x="11280.5" y="9092.5"/>
+            <point x="11280.5" y="9095.5"/>
+            <point x="11278.5" y="9096.5"/>
+            <point x="11278.5" y="9135.5"/>
+            <point x="11279.0" y="9138.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 35 (MiniMap)" width="18">
+        <points>
+            <point x="11297.5" y="9092.5"/>
+            <point x="11297.5" y="9118.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 36 (MiniMap)" width="16">
+        <points>
+            <point x="11315.5" y="9091.5"/>
+            <point x="11316.5" y="9093.5"/>
+            <point x="11318.5" y="9093.5"/>
+            <point x="11318.5" y="9101.5"/>
+            <point x="11320.0" y="9103.5"/>
+            <point x="11317.5" y="9107.5"/>
+            <point x="11317.0" y="9132.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 37 (MiniMap)" width="3">
+        <points>
+            <point x="11155.5" y="9177.5"/>
+            <point x="11154.5" y="9178.5"/>
+            <point x="11144.5" y="9178.5"/>
+            <point x="11143.5" y="9179.5"/>
+            <point x="11137.5" y="9179.5"/>
+            <point x="11136.5" y="9180.5"/>
+            <point x="11136.5" y="9185.5"/>
+            <point x="11137.5" y="9186.5"/>
+            <point x="11137.5" y="9187.5"/>
+            <point x="11138.5" y="9188.5"/>
+            <point x="11138.5" y="9189.5"/>
+            <point x="11139.5" y="9190.5"/>
+            <point x="11139.5" y="9192.5"/>
+            <point x="11140.5" y="9193.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 38 (MiniMap)" width="10">
+        <points>
+            <point x="11202.5" y="9172.5"/>
+            <point x="11195.5" y="9177.5"/>
+            <point x="11155.5" y="9178.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 39 (MiniMap)" width="12">
+        <points>
+            <point x="11200.5" y="9172.5"/>
+            <point x="11218.5" y="9176.5"/>
+            <point x="11226.0" y="9170.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 40 (MiniMap)" width="14">
+        <points>
+            <point x="11256.0" y="9173.5"/>
+            <point x="11229.5" y="9177.5"/>
+            <point x="11229.0" y="9176.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 41 (MiniMap)" width="17">
+        <points>
+            <point x="11281.5" y="9174.0"/>
+            <point x="11256.0" y="9173.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 42 (MiniMap)" width="13">
+        <points>
+            <point x="11279.5" y="9193.5"/>
+            <point x="11279.5" y="9172.5"/>
+            <point x="11279.0" y="9144.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 43 (MiniMap)" width="3">
+        <points>
+            <point x="11278.5" y="9160.5"/>
+            <point x="11278.5" y="9153.5"/>
+            <point x="11279.5" y="9152.5"/>
+            <point x="11279.5" y="9151.5"/>
+            <point x="11280.5" y="9150.5"/>
+            <point x="11280.5" y="9149.5"/>
+            <point x="11281.5" y="9148.5"/>
+            <point x="11281.5" y="9147.5"/>
+            <point x="11282.5" y="9146.5"/>
+            <point x="11282.5" y="9144.5"/>
+            <point x="11283.5" y="9143.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 44 (MiniMap)" width="12">
+        <points>
+            <point x="11295.5" y="9142.5"/>
+            <point x="11279.0" y="9142.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 45 (MiniMap)" width="7">
+        <points>
+            <point x="11119.0" y="9192.0"/>
+            <point x="11126.5" y="9198.5"/>
+            <point x="11136.5" y="9198.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 46 (MiniMap)" width="12">
+        <points>
+            <point x="11140.5" y="9193.5"/>
+            <point x="11140.5" y="9197.5"/>
+            <point x="11136.5" y="9198.5"/>
+            <point x="11133.5" y="9232.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 47 (MiniMap)" width="8">
+        <points>
+            <point x="11271.0" y="9233.0"/>
+            <point x="11279.5" y="9223.5"/>
+            <point x="11279.5" y="9193.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 48 (MiniMap)" width="15">
+        <points>
+            <point x="11292.5" y="9203.5"/>
+            <point x="11292.5" y="9229.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 49 (MiniMap)" width="8">
+        <points>
+            <point x="11271.5" y="9231.5"/>
+            <point x="11278.5" y="9239.5"/>
+            <point x="11278.5" y="9265.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 50 (MiniMap)" width="5">
+        <points>
+            <point x="11133.5" y="9243.5"/>
+            <point x="11135.5" y="9245.5"/>
+            <point x="11134.5" y="9275.5"/>
+            <point x="11132.5" y="9276.5"/>
+            <point x="11132.5" y="9283.5"/>
+            <point x="11134.5" y="9284.5"/>
+            <point x="11134.5" y="9286.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 51 (MiniMap)" width="14">
+        <points>
+            <point x="11278.5" y="9265.5"/>
+            <point x="11278.5" y="9273.5"/>
+            <point x="11282.0" y="9277.0"/>
+            <point x="11281.0" y="9279.0"/>
+            <point x="11283.5" y="9285.5"/>
+            <point x="11293.5" y="9286.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 52 (MiniMap)" width="18">
+        <points>
+            <point x="11293.5" y="9286.5"/>
+            <point x="11324.5" y="9282.5"/>
+            <point x="11331.0" y="9290.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 53 (MiniMap)" width="4">
+        <points>
+            <point x="11312.0" y="9313.0"/>
+            <point x="11318.5" y="9300.0"/>
+            <point x="11321.5" y="9295.0"/>
+            <point x="11333.0" y="9289.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Rd 54 (MiniMap)" width="4">
+        <points>
+            <point x="11333.0" y="9289.0"/>
+            <point x="11499.0" y="9289.0"/>
+        </points>
+    </street>
+</streets>

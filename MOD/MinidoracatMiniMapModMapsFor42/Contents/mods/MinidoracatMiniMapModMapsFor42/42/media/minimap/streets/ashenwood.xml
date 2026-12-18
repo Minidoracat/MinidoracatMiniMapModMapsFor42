@@ -1,0 +1,266 @@
+<streets version="1">
+    <street name="Ashenwood Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="11513.0" y="11000.0"/>
+            <point x="11513.0" y="11197.0"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 02 (MiniMap)" width="15">
+        <points>
+            <point x="11300.0" y="11204.5"/>
+            <point x="11799.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="11496.5" y="11204.5"/>
+            <point x="11496.5" y="11217.5"/>
+            <point x="11494.5" y="11218.0"/>
+            <point x="11492.0" y="11227.0"/>
+            <point x="11478.5" y="11235.5"/>
+            <point x="11465.5" y="11235.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 04 (MiniMap)" width="9">
+        <points>
+            <point x="11545.5" y="11330.5"/>
+            <point x="11540.0" y="11336.0"/>
+            <point x="11534.5" y="11338.5"/>
+            <point x="11528.5" y="11338.5"/>
+            <point x="11526.5" y="11337.0"/>
+            <point x="11519.5" y="11337.0"/>
+            <point x="11517.5" y="11338.5"/>
+            <point x="11465.5" y="11338.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 05 (MiniMap)" width="4">
+        <points>
+            <point x="11614.5" y="11336.5"/>
+            <point x="11603.5" y="11337.5"/>
+            <point x="11589.5" y="11325.5"/>
+            <point x="11552.5" y="11324.5"/>
+            <point x="11545.5" y="11330.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 06 (MiniMap)" width="5">
+        <points>
+            <point x="11492.5" y="11339.5"/>
+            <point x="11492.5" y="11342.5"/>
+            <point x="11490.5" y="11343.5"/>
+            <point x="11490.5" y="11356.5"/>
+            <point x="11492.0" y="11355.5"/>
+            <point x="11487.0" y="11356.5"/>
+            <point x="11486.5" y="11359.0"/>
+            <point x="11483.5" y="11359.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 07 (MiniMap)" width="10">
+        <points>
+            <point x="11534.0" y="11369.5"/>
+            <point x="11534.5" y="11374.5"/>
+            <point x="11532.5" y="11377.0"/>
+            <point x="11514.5" y="11379.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 08 (MiniMap)" width="8">
+        <points>
+            <point x="11534.5" y="11338.5"/>
+            <point x="11536.0" y="11354.5"/>
+            <point x="11535.5" y="11366.5"/>
+            <point x="11534.0" y="11369.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 09 (MiniMap)" width="7">
+        <points>
+            <point x="11536.5" y="11359.5"/>
+            <point x="11555.5" y="11359.0"/>
+            <point x="11556.5" y="11360.5"/>
+            <point x="11559.5" y="11360.5"/>
+            <point x="11559.5" y="11366.5"/>
+            <point x="11557.5" y="11371.5"/>
+            <point x="11558.5" y="11375.5"/>
+            <point x="11552.5" y="11379.0"/>
+            <point x="11547.5" y="11379.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 10 (MiniMap)" width="10">
+        <points>
+            <point x="11464.5" y="11204.5"/>
+            <point x="11464.5" y="11215.5"/>
+            <point x="11465.5" y="11218.0"/>
+            <point x="11465.5" y="11221.0"/>
+            <point x="11464.5" y="11223.5"/>
+            <point x="11463.5" y="11308.5"/>
+            <point x="11464.5" y="11396.5"/>
+            <point x="11466.5" y="11399.5"/>
+            <point x="11466.5" y="11404.5"/>
+            <point x="11464.5" y="11406.5"/>
+            <point x="11463.5" y="11423.5"/>
+            <point x="11464.5" y="11474.5"/>
+            <point x="11466.5" y="11475.5"/>
+            <point x="11466.5" y="11478.5"/>
+            <point x="11464.5" y="11477.5"/>
+            <point x="11471.5" y="11477.5"/>
+            <point x="11472.5" y="11479.5"/>
+            <point x="11500.5" y="11480.0"/>
+            <point x="11501.5" y="11478.0"/>
+            <point x="11513.5" y="11480.0"/>
+            <point x="11518.5" y="11479.0"/>
+            <point x="11527.5" y="11480.5"/>
+            <point x="11531.5" y="11478.5"/>
+            <point x="11533.5" y="11480.5"/>
+            <point x="11541.5" y="11480.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 11 (MiniMap)" width="8">
+        <points>
+            <point x="11465.5" y="11404.5"/>
+            <point x="11470.5" y="11404.5"/>
+            <point x="11473.5" y="11402.5"/>
+            <point x="11499.5" y="11403.5"/>
+            <point x="11501.5" y="11405.5"/>
+            <point x="11504.5" y="11405.5"/>
+            <point x="11505.0" y="11410.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 12 (MiniMap)" width="8">
+        <points>
+            <point x="11505.0" y="11410.5"/>
+            <point x="11505.5" y="11420.5"/>
+            <point x="11507.5" y="11422.5"/>
+            <point x="11503.5" y="11430.5"/>
+            <point x="11502.5" y="11437.5"/>
+            <point x="11504.5" y="11439.5"/>
+            <point x="11505.0" y="11448.5"/>
+            <point x="11503.0" y="11450.5"/>
+            <point x="11503.0" y="11461.5"/>
+            <point x="11505.0" y="11462.5"/>
+            <point x="11505.5" y="11479.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 13 (MiniMap)" width="6">
+        <points>
+            <point x="11524.5" y="11427.5"/>
+            <point x="11523.5" y="11439.5"/>
+            <point x="11525.0" y="11458.5"/>
+            <point x="11523.5" y="11460.5"/>
+            <point x="11525.5" y="11479.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 14 (MiniMap)" width="12">
+        <points>
+            <point x="11549.5" y="11426.5"/>
+            <point x="11543.5" y="11426.5"/>
+            <point x="11542.5" y="11423.5"/>
+            <point x="11539.5" y="11421.5"/>
+            <point x="11532.5" y="11421.5"/>
+            <point x="11527.5" y="11426.5"/>
+            <point x="11525.5" y="11426.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 15 (MiniMap)" width="9">
+        <points>
+            <point x="11546.5" y="11454.5"/>
+            <point x="11546.5" y="11449.5"/>
+            <point x="11549.0" y="11447.0"/>
+            <point x="11548.5" y="11428.5"/>
+            <point x="11550.5" y="11426.0"/>
+            <point x="11553.0" y="11426.0"/>
+            <point x="11554.5" y="11420.0"/>
+            <point x="11571.5" y="11420.5"/>
+            <point x="11573.5" y="11434.5"/>
+            <point x="11572.5" y="11438.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 16 (MiniMap)" width="5">
+        <points>
+            <point x="11595.5" y="11448.5"/>
+            <point x="11587.5" y="11459.5"/>
+            <point x="11553.5" y="11459.5"/>
+            <point x="11551.5" y="11461.5"/>
+            <point x="11546.5" y="11456.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 17 (MiniMap)" width="7">
+        <points>
+            <point x="11570.5" y="11484.5"/>
+            <point x="11546.5" y="11485.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 18 (MiniMap)" width="11">
+        <points>
+            <point x="11530.5" y="11504.5"/>
+            <point x="11528.5" y="11514.5"/>
+            <point x="11516.5" y="11517.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 19 (MiniMap)" width="9">
+        <points>
+            <point x="11572.5" y="11485.5"/>
+            <point x="11572.0" y="11507.0"/>
+            <point x="11567.5" y="11511.5"/>
+            <point x="11546.5" y="11511.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 20 (MiniMap)" width="4">
+        <points>
+            <point x="11586.5" y="11568.5"/>
+            <point x="11583.5" y="11567.0"/>
+            <point x="11562.5" y="11566.5"/>
+            <point x="11561.5" y="11582.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 21 (MiniMap)" width="6">
+        <points>
+            <point x="11619.5" y="11581.5"/>
+            <point x="11618.5" y="11573.5"/>
+            <point x="11620.5" y="11569.5"/>
+            <point x="11643.5" y="11570.0"/>
+            <point x="11647.5" y="11572.5"/>
+            <point x="11647.5" y="11582.5"/>
+            <point x="11644.5" y="11585.5"/>
+            <point x="11644.5" y="11591.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 22 (MiniMap)" width="11">
+        <points>
+            <point x="11671.5" y="11583.5"/>
+            <point x="11623.5" y="11583.0"/>
+            <point x="11621.5" y="11581.5"/>
+            <point x="11613.5" y="11581.0"/>
+            <point x="11608.5" y="11583.0"/>
+            <point x="11582.5" y="11584.0"/>
+            <point x="11545.5" y="11582.5"/>
+            <point x="11545.5" y="11543.5"/>
+            <point x="11544.0" y="11541.5"/>
+            <point x="11545.5" y="11536.5"/>
+            <point x="11545.5" y="11481.5"/>
+            <point x="11542.5" y="11478.5"/>
+            <point x="11542.5" y="11459.5"/>
+            <point x="11546.5" y="11454.5"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 23 (MiniMap)" width="8">
+        <points>
+            <point x="11633.0" y="11610.0"/>
+            <point x="11627.5" y="11604.5"/>
+            <point x="11627.5" y="11583.0"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 24 (MiniMap)" width="9">
+        <points>
+            <point x="11644.5" y="11591.5"/>
+            <point x="11644.5" y="11603.5"/>
+            <point x="11637.5" y="11610.5"/>
+            <point x="11633.0" y="11610.0"/>
+        </points>
+    </street>
+    <street name="Ashenwood Rd 25 (MiniMap)" width="15">
+        <points>
+            <point x="11648.5" y="11776.5"/>
+            <point x="11671.5" y="11776.5"/>
+            <point x="11671.5" y="11496.5"/>
+            <point x="11799.5" y="11496.5"/>
+        </points>
+    </street>
+</streets>

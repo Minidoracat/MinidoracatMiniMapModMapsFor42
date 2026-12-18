@@ -1,0 +1,117 @@
+{
+  "dataset": "safe-way-hamlet",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3533315055",
+    "map_mod": "SafeWayHamlet",
+    "map_dir": "SafeWayHamlet",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "c89ffe9c04453eb72dfa0a5bcdb6d03656aa663a82c9bf1f0ae7e76853c4b73e",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "途安里",
+    "cn": "途安里",
+    "en": "SafeWayHamlet",
+    "jp": "途安里"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        12746,
+        10931.5,
+        12887.5,
+        10931.5
+      ],
+      "evidence": {
+        "samples": 142,
+        "on_road": 142
+      }
+    },
+    {
+      "no": 2,
+      "width": 14,
+      "points": [
+        12888,
+        10808,
+        12887.5,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 397,
+        "on_road": 397
+      }
+    },
+    {
+      "no": 3,
+      "width": 15,
+      "points": [
+        12548,
+        11204.5,
+        12888,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 341,
+        "on_road": 341
+      }
+    },
+    {
+      "no": 4,
+      "width": 10,
+      "points": [
+        12630.5,
+        11204.5,
+        12631.5,
+        11298.5,
+        12716.5,
+        11298.5
+      ],
+      "evidence": {
+        "samples": 180,
+        "on_road": 180
+      }
+    },
+    {
+      "no": 5,
+      "width": 3,
+      "points": [
+        12716.5,
+        11298,
+        12770.5,
+        11298,
+        12771.5,
+        11346.5
+      ],
+      "evidence": {
+        "samples": 103,
+        "on_road": 103
+      }
+    },
+    {
+      "no": 6,
+      "width": 10,
+      "points": [
+        12716.5,
+        11204.5,
+        12717.5,
+        11346.5,
+        12826.5,
+        11346.5,
+        12828.5,
+        11344.5,
+        12828.5,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 394,
+        "on_road": 394
+      }
+    }
+  ],
+  "retired": []
+}

@@ -6,7 +6,51 @@
             <point x="8285.5" y="9516.0"/>
             <point x="8293.0" y="9523.0"/>
             <point x="8299.5" y="9536.0"/>
-            <point x="8299.5" y="9700.0"/>
+            <point x="8299.5" y="9586.0"/>
+        </points>
+    </street>
+    <street name="Wheatfield Town Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="8165.0" y="9360.0"/>
+            <point x="8299.0" y="9360.0"/>
+        </points>
+    </street>
+    <street name="Wheatfield Town Rd 03 (MiniMap)" width="7">
+        <points>
+            <point x="8199.0" y="9508.5"/>
+            <point x="8199.0" y="9402.0"/>
+            <point x="8203.0" y="9398.0"/>
+            <point x="8225.0" y="9398.0"/>
+            <point x="8228.0" y="9399.5"/>
+            <point x="8299.0" y="9399.5"/>
+        </points>
+    </street>
+    <street name="Wheatfield Town Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="8165.0" y="9350.0"/>
+            <point x="8165.0" y="9463.0"/>
+            <point x="8199.0" y="9463.0"/>
+        </points>
+    </street>
+    <street name="Wheatfield Town Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="8299.0" y="9325.0"/>
+            <point x="8299.0" y="9517.0"/>
+            <point x="8299.5" y="9536.0"/>
+        </points>
+    </street>
+    <street name="Wheatfield Town Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="8199.0" y="9474.0"/>
+            <point x="8299.0" y="9474.0"/>
+        </points>
+    </street>
+    <street name="Wheatfield Town Rd 07 (MiniMap)" width="4">
+        <points>
+            <point x="8299.5" y="9586.0"/>
+            <point x="8299.0" y="9592.0"/>
+            <point x="8299.0" y="9598.0"/>
+            <point x="8299.5" y="9605.0"/>
         </points>
     </street>
 </streets>

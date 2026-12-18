@@ -1,0 +1,110 @@
+<streets version="1">
+    <street name="Chinatown Expansion Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="10800.0" y="8764.0"/>
+            <point x="11100.0" y="8764.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 02 (MiniMap)" width="14">
+        <points>
+            <point x="10989.0" y="8829.5"/>
+            <point x="10963.0" y="8829.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="10963.0" y="8848.5"/>
+            <point x="10957.5" y="8848.5"/>
+            <point x="10957.5" y="8863.0"/>
+            <point x="10953.5" y="8873.5"/>
+            <point x="10954.5" y="8884.5"/>
+            <point x="10952.5" y="8885.5"/>
+            <point x="10952.5" y="8887.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="10963.0" y="8771.0"/>
+            <point x="10963.0" y="8972.0"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="11016.5" y="8845.5"/>
+            <point x="11016.5" y="8850.5"/>
+            <point x="11018.5" y="8853.0"/>
+            <point x="11018.5" y="8856.0"/>
+            <point x="11016.5" y="8858.5"/>
+            <point x="11016.5" y="8897.5"/>
+            <point x="11020.5" y="8901.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 06 (MiniMap)" width="12">
+        <points>
+            <point x="10925.5" y="8909.5"/>
+            <point x="10947.5" y="8910.0"/>
+            <point x="10952.5" y="8915.5"/>
+            <point x="10963.0" y="8915.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 07 (MiniMap)" width="14">
+        <points>
+            <point x="10994.5" y="8903.5"/>
+            <point x="10999.0" y="8907.5"/>
+            <point x="10996.5" y="8942.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="11020.5" y="8902.5"/>
+            <point x="11013.0" y="8908.5"/>
+            <point x="11014.5" y="8931.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 09 (MiniMap)" width="3">
+        <points>
+            <point x="10986.5" y="8940.5"/>
+            <point x="10988.5" y="8940.5"/>
+            <point x="10992.5" y="8944.5"/>
+            <point x="10992.5" y="8945.5"/>
+            <point x="10993.5" y="8946.5"/>
+            <point x="10993.5" y="8950.5"/>
+            <point x="10992.5" y="8951.5"/>
+            <point x="10982.5" y="8951.5"/>
+            <point x="10981.5" y="8952.5"/>
+            <point x="10979.5" y="8952.5"/>
+            <point x="10978.5" y="8951.5"/>
+            <point x="10976.5" y="8951.5"/>
+            <point x="10967.5" y="8942.5"/>
+            <point x="10966.5" y="8942.5"/>
+            <point x="10965.5" y="8941.5"/>
+            <point x="10963.5" y="8941.5"/>
+            <point x="10962.5" y="8940.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 10 (MiniMap)" width="8">
+        <points>
+            <point x="11003.5" y="8946.5"/>
+            <point x="11000.5" y="8946.5"/>
+            <point x="10996.5" y="8942.5"/>
+            <point x="10986.5" y="8940.5"/>
+            <point x="10982.5" y="8941.5"/>
+            <point x="10980.5" y="8945.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 11 (MiniMap)" width="9">
+        <points>
+            <point x="11014.5" y="8931.5"/>
+            <point x="11014.5" y="8940.5"/>
+            <point x="11007.5" y="8946.5"/>
+            <point x="11003.5" y="8946.5"/>
+        </points>
+    </street>
+    <street name="Chinatown Expansion Rd 12 (MiniMap)" width="6">
+        <points>
+            <point x="11009.5" y="8946.5"/>
+            <point x="11014.5" y="8951.5"/>
+            <point x="11015.0" y="8979.0"/>
+        </points>
+    </street>
+</streets>

@@ -565,7 +565,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-16T16:46:32Z",
+  "generated_at": "2026-12-17T22:16:50Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -883,7 +883,7 @@
       }
     },
     "3494374578": {
-      "checked": "2026-10-06T15:48:00Z",
+      "checked": "2026-12-17T22:16:50Z",
       "maps": {
         "ArmyGroup_Spawn": {
           "street_count": 0,
@@ -918,7 +918,7 @@
         "SZ_Checkpoint6": {
           "street_count": 4,
           "streets_sha256": "09cf3fa84efc22d1f63834a1a9978476bb3c06da3518d1804b2616cec54ca32c",
-          "worldmap_sha256": "a2025d22ef8af84aba336e867ccbf834670db9bb4b1621d03be594fb518170b8"
+          "worldmap_sha256": "c91c06828826040217c2fb61836b45f7b67b39c5ddbcb44a65e4b083051f19f6"
         },
         "SZ_Checkpoint8": {
           "street_count": 2,
@@ -958,7 +958,7 @@
         "SZ_North_Checkpoint": {
           "street_count": 0,
           "streets_sha256": null,
-          "worldmap_sha256": "3daa4c5c641b6d8295dccdcb6f0d16721e857ab609f092b57e5a10f7785a0b0e"
+          "worldmap_sha256": null
         },
         "SZ_Riverside_Checkpoint_1": {
           "street_count": 2,

@@ -8,8 +8,8 @@
     "streets_xml_sha256": null,
     "upstream_street_count": 0,
     "worldmap_xml_sha256": "7067302462d8522fc7e9be848307f2517a7b49295d91745a4cf73cdd1d7659c8",
-    "captured": "2026-12-15",
-    "method": "vanilla-continuation-v1"
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
   },
   "label": {
     "en": "Vila Z",
@@ -30,6 +30,114 @@
       "evidence": {
         "samples": 401,
         "on_road": 401
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        9612,
+        9789,
+        9612,
+        9636.5,
+        9802,
+        9636.5,
+        9802,
+        9789
+      ],
+      "evidence": {
+        "samples": 495,
+        "on_road": 495
+      }
+    },
+    {
+      "no": 3,
+      "width": 4,
+      "points": [
+        9725.5,
+        9687.5,
+        9801.5,
+        9688.5
+      ],
+      "evidence": {
+        "samples": 77,
+        "on_road": 77
+      }
+    },
+    {
+      "no": 4,
+      "width": 4,
+      "points": [
+        9767.5,
+        9637.5,
+        9767.5,
+        9687.5
+      ],
+      "evidence": {
+        "samples": 51,
+        "on_road": 51
+      }
+    },
+    {
+      "no": 5,
+      "width": 4,
+      "points": [
+        9803.5,
+        9681.5,
+        9847.5,
+        9681.5
+      ],
+      "evidence": {
+        "samples": 45,
+        "on_road": 45
+      }
+    },
+    {
+      "no": 6,
+      "width": 3,
+      "points": [
+        9724.5,
+        9637.5,
+        9724.5,
+        9739.5,
+        9746.5,
+        9738.5,
+        9745.5,
+        9704.5,
+        9747.5,
+        9688.5
+      ],
+      "evidence": {
+        "samples": 175,
+        "on_road": 175
+      }
+    },
+    {
+      "no": 7,
+      "width": 4,
+      "points": [
+        9848.5,
+        9620,
+        9848.5,
+        9789
+      ],
+      "evidence": {
+        "samples": 170,
+        "on_road": 170
+      }
+    },
+    {
+      "no": 8,
+      "width": 3,
+      "points": [
+        9803.5,
+        9749.5,
+        9847.5,
+        9749.5
+      ],
+      "evidence": {
+        "samples": 45,
+        "on_road": 45
       }
     }
   ],

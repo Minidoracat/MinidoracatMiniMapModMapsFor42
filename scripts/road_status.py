@@ -39,13 +39,11 @@ _ENTRY_RE = re.compile(r'\{\s*zip\s*=\s*"')
 # ============================================================
 # 掃描（作者道路資料現況）
 # ============================================================
-def scan_roads(bases: list[Path]) -> dict[str, dict]:
-    """B42 有效內容基底（map_tracker._mod_content_bases 的輸出，順序即優先序）→
-    {地圖目錄: {streets_sha256, street_count, worldmap_sha256}}。同名地圖目錄出現在
-    多個基底時首見為準（版本資料夾先於 common，同 gen_streets_i18n.find_streets_xml）。"""
+def scan_roads(item: Path) -> dict[str, dict]:
+    """取最新相容版本的街道與世界圖，缺檔時只回查 common。"""
     # ponytail: 同 item 內多個 mod 有同名地圖目錄時取排序首見；互斥變體道路不同才需要分開記
     maps: dict[str, dict] = {}
-    for base in bases:
+    for base in gsi.road_bases(item):
         maps_dir = base / "media" / "maps"
         if not maps_dir.is_dir():
             continue
@@ -139,11 +137,13 @@ def load_road_data(root: Path) -> tuple[dict, list[str]]:
 
 def pin_index(data: dict) -> dict[tuple[str, str], dict[str, list]]:
     """→ {(workshop_id, map_dir): {"names": [(ds, sha)], "repairs": [(ds, sha)],
-    "supplements": [(ds, streets_sha, upstream_count, worldmap_sha)]}}。"""
+    "supplements": [(ds, streets_sha, upstream_count, worldmap_sha)], "alternates": [ds]}}。
+    替代補線和預設共用 source，漂移照 supplements 判；另外釘在追蹤 absent_map_dir 的 pin 上：
+    那個目錄改名或消失時，載了作者新目錄的世界也會被當成沒載而改用完整檔。"""
     idx: dict[tuple[str, str], dict[str, list]] = {}
 
     def slot(wid: str, map_dir: str) -> dict[str, list]:
-        return idx.setdefault((wid, map_dir), {"names": [], "repairs": [], "supplements": []})
+        return idx.setdefault((wid, map_dir), {"names": [], "repairs": [], "supplements": [], "alternates": []})
 
     for ds, n in sorted(data["names"].items()):
         slot(n["workshop_id"], n["map_dir"])["names"].append((ds, n["sha"]))
@@ -152,6 +152,11 @@ def pin_index(data: dict) -> dict[tuple[str, str], dict[str, list]]:
     for ds, s in sorted(data["supplements"].items()):
         slot(s.workshop_id, s.map_dir)["supplements"].append(
             (ds, s.streets_sha, s.upstream_count, s.worldmap_sha))
+    for ds, s in sorted(data["supplements"].items()):
+        if s.alternate:
+            for (_w, d), pins in idx.items():
+                if d == s.alternate.absent_map_dir:
+                    pins["alternates"].append(ds)
     return idx
 
 
@@ -190,6 +195,9 @@ def judge(wid: str, old_maps: dict | None, new_maps: dict, pins: dict,
                             "pin_had_streets": pin is not None, "upstream_count": upstream})
             if pin_wm and pin_wm != wm:
                 out.append({**base, "level": ACTION, "kind": "supplement_worldmap", "dataset": ds})
+        for ds in p.get("alternates", []):
+            if d not in new_maps:
+                out.append({**base, "level": ACTION, "kind": "supplement_alternate", "dataset": ds})
         if any(p.values()) or d not in registered or old_maps is None:
             continue
         old = old_maps.get(d) or {}
@@ -228,8 +236,12 @@ def describe(f: dict, quote) -> str:
     if kind == "supplement_worldmap":
         return (f"🛣️ **補充道路推導來源已變**：{d}（`road-supplements/{ds}.json`）worldmap.xml 已變 → "
                 f"重跑 `uv run scripts/derive_road_supplements.py {ds} --preview output/{ds}-roads.png`"
-                " 看疊圖，確認後加 `--write`（沿用號碼），再 "
+                " 只看疊圖，逐條比對現有點列與路號；不要直接覆寫，以免手繪路段退役。人工更新後執行 "
                 "`uv run scripts/gen_road_supplements.py gen` 與 `verify`")
+    if kind == "supplement_alternate":
+        return (f"🛣️ **替代補線的判斷目錄消失**：{d} 已不在作者項目裡（`road-supplements/{ds}.json` 的 "
+                "`alternate.absent_map_dir`）。世界改載作者的新目錄時，遊戲會當成沒載它，改用獨立完整補線而和"
+                "作者道路重疊 → 確認作者新目錄名，更新 `absent_map_dir` 後 `uv run scripts/gen_road_supplements.py gen`")
     if kind == "author_removed":
         return (f"ℹ️ 作者移除道路資料（原 {f['old_count']} 條）：{d}"
                 "（本包沒有此圖的道路資料；公開清單已自動更新）")
@@ -251,7 +263,7 @@ def _ref(chunk: str, key: str) -> str | None:
 
 def registry_maps(root: Path) -> list[dict]:
     """註冊清單 → 依 zip 去重（互斥變體 alias 合併）的地圖列，順序同註冊清單：
-    {zip, name_key, names, repairs, supplement}（後三者＝引用的 dataset 或 None）。"""
+    同一張圖的互斥版本可能共用街名，但有不同的路障和補線。"""
     text = re.sub(r"--[^\n]*", "", (root / gsi.REGISTRY_REL).read_text(encoding="utf-8"))
     starts = [m.start() for m in _ENTRY_RE.finditer(text)]
     rows: dict[str, dict] = {}
@@ -260,10 +272,12 @@ def registry_maps(root: Path) -> list[dict]:
         zip_name = re.search(r'zip\s*=\s*"([^"]+)"', chunk)[1]
         key = re.search(r'nameKey\s*=\s*"([^"]+)"', chunk)
         row = rows.setdefault(zip_name, {"zip": zip_name, "name_key": key[1] if key else None,
-                                         "names": None, "repairs": None, "supplement": None})
-        for field, lua_key in (("names", "streetNames"), ("repairs", "streetRepairs"),
-                               ("supplement", "streetSupplement")):
-            row[field] = row[field] or _ref(chunk, lua_key)
+                                         "names": None, "repairs": None, "supplements": []})
+        row["names"] = row["names"] or _ref(chunk, "streetNames")
+        row["repairs"] = row["repairs"] or _ref(chunk, "streetRepairs")
+        ds = _ref(chunk, "streetSupplement")
+        if ds and ds not in row["supplements"]:
+            row["supplements"].append(ds)
     return list(rows.values())
 
 
@@ -284,6 +298,8 @@ _KIND_TEXT = {
     gsr.KIND_DETACH: ("穿過圍籬的路口斷開 {n} 處", "作者的路尾穿過圍籬接到隔壁路，導航以為相通、實際過不去；把路尾退回圍籬前，導航改走真正的路口"),
     gsr.KIND_CUT: ("穿過分隔圍籬的路段從導航拿掉 {n} 處", "作者的路直直穿過另一條路的中央分隔圍籬，導航把它當成可以穿越的路口；地圖照原樣畫，導航不再從圍籬穿過去（需要主 MOD 新版）"),
     gsr.KIND_NOJ: ("隔著圍籬／分隔帶的兩條路不連 {n} 條", "兩條路在地圖上交叉或碰在一起，中間其實隔著圍籬或種樹的分隔帶；地圖照原樣畫，導航不再把它們當成路口（需要主 MOD 新版）"),
+    gsr.KIND_BLOCK: ("封路或錯位路段 {n} 條", "導航略過有固定障礙、穿水或離開路面的路段，地圖仍保留作者的街名；請從可通行的一側進入"),
+    gsr.KIND_APPROACH: ("檢查站路線調整 {n} 條", "依照入口和可行車的車道改線；封鎖處不作為穿越路線"),
     gsr.KIND_HIDE: ("重複路名隱藏 {n} 筆", "與官方地圖逐點相同的複本，只藏玩家地圖上重疊的路名，導航不受影響"),
 }
 
@@ -347,27 +363,39 @@ def render_doc(root: Path, status: dict) -> str:
         counts = _repair_counts(pins) if pins else []
         if counts:
             n_repairs += 1
-        sup = data["supplements"].get(m["supplement"] or "")
-        sup_cell = "—"
+        sup_cells = []
         bullets = [_KIND_TEXT[k][0].format(n=n) + f"：{_KIND_TEXT[k][1]}" for k, n in counts]
-        if sup:
-            n_sup += 1
+        for ds in m["supplements"]:
+            sup = data["supplements"].get(ds)
+            if not sup:
+                continue
             # 補充道路照自己 pin 的目錄判（德克丹掛本體，作者道路欄卻是 Map Fix 的）
             note = _supplement_note(sup, ((items.get(sup.workshop_id) or {}).get("maps") or {}).get(sup.map_dir))
-            sup_cell = f"✅ {len(sup.roads)} 條" + (f"（{note}）" if note else "")
-            first, last = sup.roads[0].no, sup.roads[-1].no
+            variant = f"`{sup.map_mod}`：" if len(m["supplements"]) > 1 else ""
+            alt = sup.alternate
+            sup_cells.append(f"✅ {variant}{len(sup.roads)} 條" + (f"（{note}）" if note else "")
+                             + (f"；未載 `{alt.absent_map_dir}` 時 {len(alt.roads)} 條" if alt else ""))
 
-            def span(lang: str) -> str:
+            def span(roads, lang: str) -> str:
+                first, last = roads[0].no, roads[-1].no
+                if last - first + 1 != len(roads):
+                    return "、".join(f"`{grs.road_name(sup.label, road.no, lang)}`" for road in roads)
                 if first == last:
                     return f"`{grs.road_name(sup.label, first, lang)}`"
                 return (f"`{grs.road_name(sup.label, first, lang)}`～"
                         f"`{grs.road_name(sup.label, last, lang)}`")
 
-            bullets.append(f"補充道路 {len(sup.roads)} 條：作者沒放進道路資料的路由本包補上，"
-                           f"路名 {span('ch')}（英文 {span('en')}）；作者日後提供道路資料時，"
-                           "遊戲內自動改用作者的")
+            bullets.append(f"{variant}補充道路 {len(sup.roads)} 條，可搜尋 {span(sup.roads, 'ch')}"
+                           f"（英文 {span(sup.roads, 'en')}）")
+            if alt:
+                bullets.append(f"{variant}世界沒有載入 `{alt.absent_map_dir}` 時，改用獨立的完整補線 {len(alt.roads)} 條"
+                               f"（上一行的 {len(sup.roads)} 條之外再補 {len(alt.roads) - len(sup.roads)} 條），"
+                               f"可搜尋 {span(alt.roads, 'ch')}（英文 {span(alt.roads, 'en')}）")
             if note:
                 bullets.append(f"⚠️ {note}")
+        if sup_cells:
+            n_sup += 1
+        sup_cell = "<br>".join(sup_cells) or "—"
         if bullets:
             fixed.append((f"{ch}（{en}）" if ch != en else ch, bullets))
         names_cell = f"✅ {names['count']} 條" if names else "—"
@@ -385,8 +413,8 @@ def render_doc(root: Path, status: dict) -> str:
         "- **路名搜尋**",
         "- **導航**與**自動駕駛**的路網",
         "",
-        "作者沒附道路資料的地圖，圖像照常顯示，但該區域沒有路名、搜不到路，也無法導航。"
-        "這不是本包漏做翻譯；本包會視情況補上道路資料（見下方「本包補過道路資料的地圖」）。",
+        "作者沒有附道路資料時，仍可搜尋本包補上的編號道路並導航。"
+        "同圖不同版本分開列出補線，統計只算一張；園區、基地與私人院落只補到入口。",
         "",
         "## 圖例（Legend）",
         "",
@@ -400,7 +428,7 @@ def render_doc(root: Path, status: dict) -> str:
         "- **路名翻譯**：作者原本的英文路名，本包提供繁中／簡中／日文翻譯（英文與其他語言維持原名）。",
         "- **本包修正**：作者道路資料有問題的地方，本包另外修正；作者改版後對不上的修正會自動略過。",
         "- **本包補充道路**：作者沒放進道路資料的路，本包補上並標明「小地圖補」；"
-        "作者日後提供道路資料時自動停用。",
+        "作者街道數改變時，該圖的補充道路自動停用。",
         "",
         "## 統計（Summary）",
         "",
@@ -455,8 +483,12 @@ def verify(root: Path) -> list[str]:
     if untracked:
         problems.append(f"tracker-state/timestamps.json 缺 {len(untracked)} 個註冊項目：" + "、".join(untracked)
                         + " → 逐一跑 `uv run scripts/map_tracker.py accept <id> --steamcmd <steamcmd.exe>`")
-    _data, errors = load_road_data(root)
+    data, errors = load_road_data(root)
     problems += errors
+    alternates = {ds for pins in pin_index(data).values() for ds in pins["alternates"]}
+    problems += [f"road-supplements/{ds}.json 的 alternate.absent_map_dir `{s.alternate.absent_map_dir}` 沒有"
+                 "街名翻譯、道路修正或補充道路 pin 追蹤：作者改目錄名時追蹤器不會提醒"
+                 for ds, s in sorted(data["supplements"].items()) if s.alternate and ds not in alternates]
     doc = root / DOC_REL
     want = render_doc(root, status).encode("utf-8")
     if not doc.is_file() or doc.read_bytes() != want:

@@ -1,0 +1,26 @@
+<streets version="1">
+    <street name="SecretZ Crossroads Checkpoint Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="10525.0" y="11040.0"/>
+            <point x="10525.0" y="11113.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Crossroads Checkpoint Rd 02 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="11040.0"/>
+            <point x="10592.0" y="11109.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Crossroads Checkpoint Rd 03 (MiniMap)" width="15">
+        <points>
+            <point x="10775.0" y="11204.5"/>
+            <point x="10850.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="SecretZ Crossroads Checkpoint Rd 04 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="11346.0"/>
+            <point x="10592.0" y="11460.0"/>
+        </points>
+    </street>
+</streets>

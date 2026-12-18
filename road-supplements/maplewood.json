@@ -1,0 +1,37 @@
+{
+  "dataset": "maplewood",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3644794945",
+    "map_mod": "Maplewood",
+    "map_dir": "Maplewood",
+    "streets_xml_sha256": "0ebff3373123040378149d78b795a99014af29a2cdb28de7bcca8eb6d2137a54",
+    "upstream_street_count": 12,
+    "worldmap_xml_sha256": "ef312cf5c55cdb90339fec5e9966abd21ae6eaaff1ab9c8163f03476d8a473d0",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Maplewood",
+    "ch": "楓木林鎮",
+    "cn": "枫木林镇",
+    "jp": "メープルウッド"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        8176,
+        8597,
+        8275,
+        8597
+      ],
+      "evidence": {
+        "samples": 100,
+        "on_road": 100
+      }
+    }
+  ],
+  "retired": []
+}

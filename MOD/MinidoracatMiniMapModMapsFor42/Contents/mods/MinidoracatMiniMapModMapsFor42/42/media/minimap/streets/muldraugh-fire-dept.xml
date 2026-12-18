@@ -1,0 +1,33 @@
+<streets version="1">
+    <street name="Muldraugh Fire Dept Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="8900.0"/>
+            <point x="10592.0" y="9400.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Fire Dept Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="10503.5" y="9087.0"/>
+            <point x="10503.5" y="9255.5"/>
+            <point x="10514.5" y="9259.5"/>
+            <point x="10521.5" y="9266.5"/>
+            <point x="10525.0" y="9274.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Fire Dept Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="10599.0" y="9200.0"/>
+            <point x="10625.0" y="9200.0"/>
+            <point x="10632.0" y="9203.0"/>
+            <point x="10639.5" y="9210.5"/>
+            <point x="10643.0" y="9218.5"/>
+            <point x="10643.0" y="9321.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Fire Dept Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="10525.0" y="9274.0"/>
+            <point x="10525.0" y="9350.0"/>
+        </points>
+    </street>
+</streets>

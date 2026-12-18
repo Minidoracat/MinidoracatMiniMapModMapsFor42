@@ -52,6 +52,10 @@ local function kahluaLex(code)
     end
     return table.concat(out)
 end
+local SHARED = PACK_ROOT .. "media/lua/shared/MinidoracatMiniMapModMaps"
+dofile(SHARED .. "StreetNames.lua")
+dofile(SHARED .. "StreetRepairs.lua")
+dofile(SHARED .. "StreetSupplements.lua")
 local entries, owner
 MinidoracatMiniMapAPI = { registerMaps = function(o, list) owner, entries = o, list end }
 do
@@ -164,9 +168,9 @@ local function run(active, dirs, extraFolders)
     for _, id in ipairs(active) do mods[#mods + 1] = id end
     mod.setup({ owner = PACK_ID, packs = entries, activeMods = mods, knownMods = known,
         zipFiles = zipFiles, mapFolders = folders, mapStr = dirs })
-    local got = {}
-    for _, p in ipairs(mod.collectPyramids()) do got[p.zip] = p.path end
-    return got
+    local got, order = {}, {}
+    for i, p in ipairs(mod.collectPyramids()) do got[p.zip], order[p.zip] = p.path, i end
+    return got, order
 end
 
 local function check(label, cond) print((cond and "  OK   " or "  FAIL ") .. label); return cond end
@@ -204,9 +208,70 @@ g = run({ CT_BASE, CT_EXP }, CT_EXP .. ";Muldraugh, KY", CT_FOLDERS)
 pass = check("唐人街：兩 MOD 都啟用但伺服器只載拓展 → 只掛拓展（mapDir 閘門）",
     g[CT_EXP_ZIP] ~= nil and g[CT_BASE_ZIP] == nil) and pass
 
-g = run({ CT_BASE, CT_EXP }, CT_BASE .. ";" .. CT_EXP .. ";Muldraugh, KY", CT_FOLDERS)
-pass = check("唐人街：兩張都啟用且都載入 → 兩張都掛（重疊區靠疊層優先序）",
-    g[CT_BASE_ZIP] ~= nil and g[CT_EXP_ZIP] ~= nil) and pass
+for _, pair in ipairs({ { CT_BASE, CT_EXP }, { CT_EXP, CT_BASE } }) do
+    local _, order = run({ CT_BASE, CT_EXP }, table.concat(pair, ";") .. ";Muldraugh, KY", CT_FOLDERS)
+    local top, below = order[pair[1] .. ".pyramid.zip"], order[pair[2] .. ".pyramid.zip"]
+    pass = check("唐人街：兩圖都掛，最先載入的在上層：" .. pair[1], top and below and top > below) and pass
+end
+
+-- 用主 MOD 解析每一版的街道來源；共用圖片不代表共用補線。
+do
+    local file = assert(io.open(HOST:gsub("MinidoracatMiniMap%.lua$", "MinidoracatMiniMap_StreetData.lua"), "rb"))
+    local data = file:read("*a"):gsub("\r\n", "\n")
+    file:close()
+    local code = assert(data:match("%-%- test:street%-i18n:start\n(.-)\n%-%- test:street%-i18n:end"))
+    local build, resolve, valid = assert(load(code .. "\nreturn buildStreetSourceIndex, resolveStreetSource, validSupplement"))()
+    local index = build({ { owner = owner, entries = entries } }, error)
+    local checked = 0
+    for _, e in ipairs(entries) do
+        if e.mapDir then
+            local item = resolve(index[e.mapDir:lower()], { [e.mapMod] = true })
+            local sup = item and item.supplement
+            assert(sup == e.streetSupplement and (not sup or valid(sup, e.mapMod, e.mapDir)), e.mapMod .. " 補線來源錯誤")
+            assert((item and item.repairs) == e.streetRepairs, e.mapMod .. " 修正來源錯誤")
+            if sup then checked = checked + 1 end
+        end
+    end
+    for _, sup in pairs(MinidoracatMiniMapModMapsStreetSupplements) do
+        local item = resolve(index[sup.mapDir:lower()], { [sup.mapMod] = true })
+        assert(item and item.supplement == sup, sup.file .. " 未註冊到正確版本")
+    end
+    print(("  OK   地圖版本與補線來源逐一核對：%d 份"):format(checked))
+
+    -- 替代補線（世界沒載 absentMapDir 時整份改用）：本身要是主 MOD 認得的完整補線描述、不巢狀、和預設同圖同街數 pin，
+    -- 名稱沿用預設的鍵；absentMapDir 必須是本包註冊過的另一個目錄（打錯字＝載了也照樣改用，和作者道路重疊）
+    local registeredDir = {}
+    for _, e in ipairs(entries) do
+        if e.mapDir then registeredDir[e.mapDir:lower()] = true end
+    end
+    local function streetCount(sup)
+        local f = io.open(PACK_ROOT .. sup.file, "rb")
+        if not f then return nil end
+        local n = select(2, f:read("*a"):gsub("<street ", ""))
+        f:close()
+        return n
+    end
+    local alts = 0
+    for ds, sup in pairs(MinidoracatMiniMapModMapsStreetSupplements) do
+        assert(streetCount(sup) == sup.roadCount, sup.file .. " 缺檔或街道數不等於 roadCount")
+        local alt = sup.alternate
+        if alt ~= nil then
+            assert(type(alt) == "table" and valid(alt, sup.mapMod, sup.mapDir) and alt.alternate == nil
+                and alt.upstreamStreetCount == sup.upstreamStreetCount, ds .. " alternate 不是同圖的完整補線描述")
+            assert(type(alt.absentMapDir) == "string" and alt.absentMapDir:lower() ~= sup.mapDir:lower()
+                and registeredDir[alt.absentMapDir:lower()], ds .. " absentMapDir 不是本包註冊的另一個地圖目錄")
+            assert(alt.file ~= sup.file and streetCount(alt) == alt.roadCount, alt.file .. " 缺檔或街道數不等於 roadCount")
+            local n = 0
+            for _ in pairs(alt.names) do n = n + 1 end
+            assert(n == alt.roadCount and alt.roadCount > sup.roadCount, ds .. " alternate 的 names 不是完整一套")
+            for name, key in pairs(sup.names) do
+                assert(alt.names[name] == key, ds .. " alternate 沒沿用預設的 " .. name)
+            end
+            alts = alts + 1
+        end
+    end
+    print(("  OK   補線檔街道數逐一核對；替代補線 %d 份"):format(alts))
+end
 
 -- 4c) 案例：mod ID 含非 ASCII 字元（Workshop 3580819781 的 id= 與地圖目錄都有 U+2019 ’）。
 --     實機 getActivatedMods 給的是正確 Unicode（這裡以 UTF-8 位元組表示）；註冊表直接寫 ’ 的話，

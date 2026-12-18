@@ -1,0 +1,18 @@
+<streets version="1">
+    <street name="SecretZ Louisville Military Complex Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="13864.0" y="2039.0"/>
+            <point x="13864.0" y="2041.0"/>
+            <point x="13879.0" y="2071.0"/>
+            <point x="13892.0" y="2084.0"/>
+            <point x="13923.0" y="2100.0"/>
+            <point x="13980.0" y="2100.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Louisville Military Complex Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="14491.5" y="2905.0"/>
+            <point x="14491.5" y="3000.0"/>
+        </points>
+    </street>
+</streets>

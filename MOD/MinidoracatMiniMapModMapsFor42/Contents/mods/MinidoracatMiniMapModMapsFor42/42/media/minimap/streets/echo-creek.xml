@@ -1,0 +1,8 @@
+<streets version="1">
+    <street name="EchoCreek Military Base Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="3056.0" y="10200.0"/>
+            <point x="3056.0" y="10800.0"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,57 @@
+{
+  "dataset": "community-center",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3774052732",
+    "map_mod": "sd_cc_test",
+    "map_dir": "sd_cc",
+    "streets_xml_sha256": "7c5ae315ef298f15fb77e2e208531a5d0e69c2103b020d0ff55e028fe29d1a1e",
+    "upstream_street_count": 10,
+    "worldmap_xml_sha256": "8fea2b7d687a6c7ee39409365809e20800221892b28ea7145a77b716259d1629",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Community Center",
+    "ch": "社區中心",
+    "cn": "社区中心",
+    "jp": "コミュニティセンター"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 5,
+      "points": [
+        11016.5,
+        8903,
+        11099,
+        8903
+      ],
+      "evidence": {
+        "samples": 83,
+        "on_road": 83
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        11312,
+        9313,
+        11319,
+        9299,
+        11325,
+        9293,
+        11333,
+        9289,
+        11500,
+        9289
+      ],
+      "evidence": {
+        "samples": 199,
+        "on_road": 199
+      }
+    }
+  ],
+  "retired": []
+}

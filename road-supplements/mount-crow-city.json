@@ -1,0 +1,127 @@
+{
+  "dataset": "mount-crow-city",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3500846812",
+    "map_mod": "MountCrowCityVanilla",
+    "map_dir": "Mount Crow City",
+    "streets_xml_sha256": "85f7d75aa37189996c1903ee9e569db9124a1ebd51dd4bd09f8e2ecea9830530",
+    "upstream_street_count": 87,
+    "worldmap_xml_sha256": "ab5c78f0697cba7f4e8a0700d2c9fe281beec14d4d1a855e5a5d2f91feee4bdb",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Mount Crow City",
+    "ch": "烏鴉山市",
+    "cn": "乌鸦山市",
+    "jp": "マウントクロウ・シティ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        13576,
+        9686,
+        13526,
+        9741,
+        13520,
+        9758
+      ],
+      "evidence": {
+        "samples": 93,
+        "on_road": 93
+      }
+    },
+    {
+      "no": 2,
+      "width": 5,
+      "points": [
+        13503,
+        10499,
+        13503.5,
+        10505,
+        13503.5,
+        10601,
+        13508,
+        10605.5,
+        13538.5,
+        10605.5
+      ],
+      "evidence": {
+        "samples": 139,
+        "on_road": 139
+      }
+    },
+    {
+      "no": 3,
+      "width": 5,
+      "points": [
+        13422,
+        10648.5,
+        13422,
+        10712,
+        13420.5,
+        10716,
+        13420.5,
+        10729
+      ],
+      "evidence": {
+        "samples": 81,
+        "on_road": 81
+      }
+    },
+    {
+      "no": 4,
+      "width": 5,
+      "points": [
+        13376,
+        10648.5,
+        13376,
+        10794
+      ],
+      "evidence": {
+        "samples": 146,
+        "on_road": 146
+      }
+    },
+    {
+      "no": 5,
+      "width": 6,
+      "points": [
+        13502,
+        10730,
+        13495,
+        10729,
+        13376,
+        10729
+      ],
+      "evidence": {
+        "samples": 127,
+        "on_road": 127
+      }
+    },
+    {
+      "no": 6,
+      "width": 4,
+      "points": [
+        14102,
+        10284,
+        14243,
+        10423,
+        14244.5,
+        10430,
+        14244,
+        10638.5,
+        14247,
+        10646
+      ],
+      "evidence": {
+        "samples": 421,
+        "on_road": 421
+      }
+    }
+  ],
+  "retired": []
+}

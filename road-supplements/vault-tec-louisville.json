@@ -1,0 +1,105 @@
+{
+  "dataset": "vault-tec-louisville",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3697082724",
+    "map_mod": "VaultTec B42 version",
+    "map_dir": "VaultTec_Louisville",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "f55286f7f4b05a73b06878924b81856033099080ed61b68ae54db4a8b70044bd",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "VaultTec 避難所－路易斯維爾",
+    "cn": "VaultTec 避难所－路易斯维尔",
+    "en": "VaultTec Vault - Louisville",
+    "jp": "VaultTec 避難所（ルイビル）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        14606.5,
+        2712.5,
+        14483,
+        2712.5,
+        14451.5,
+        2744,
+        14451.5,
+        2835,
+        14486,
+        2869.5,
+        14491.5,
+        2870
+      ],
+      "evidence": {
+        "samples": 312,
+        "on_road": 312
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        14491.5,
+        2770,
+        14606.5,
+        2770,
+        14606.5,
+        2712.5
+      ],
+      "evidence": {
+        "samples": 173,
+        "on_road": 173
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        14461,
+        2738,
+        14491.5,
+        2768.5,
+        14491.5,
+        2895,
+        14533.5,
+        2937,
+        14533.5,
+        2999.5
+      ],
+      "evidence": {
+        "samples": 291,
+        "on_road": 291
+      }
+    },
+    {
+      "no": 4,
+      "width": 6,
+      "points": [
+        14606.5,
+        2770,
+        14608.5,
+        2770,
+        14644.5,
+        2806,
+        14644.5,
+        2928.5,
+        14612.5,
+        2928.5,
+        14600.5,
+        2940.5,
+        14533.5,
+        2940.5
+      ],
+      "evidence": {
+        "samples": 290,
+        "on_road": 290
+      }
+    }
+  ],
+  "retired": []
+}

@@ -1,8 +1,14 @@
 <streets version="1">
     <street name="Moores Mechanic Rd 01 (MiniMap)" width="8">
         <points>
-            <point x="11000.0" y="8328.0"/>
+            <point x="11138.0" y="8328.0"/>
             <point x="11500.0" y="8328.0"/>
+        </points>
+    </street>
+    <street name="Moores Mechanic Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="11000.0" y="8328.0"/>
+            <point x="11107.0" y="8328.0"/>
         </points>
     </street>
 </streets>

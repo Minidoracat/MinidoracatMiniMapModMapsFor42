@@ -1,0 +1,37 @@
+{
+  "dataset": "hazelnut-manor",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3495993590",
+    "map_mod": "HazelnutManor",
+    "map_dir": "Hazelnut Manor",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "65b1500240aff6573a5d04a4b6696fe7c8c8adf7c574ef6557afe30a6d067c74",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "榛果莊園",
+    "cn": "榛果庄园",
+    "en": "Hazelnut Manor",
+    "jp": "ヘーゼルナッツ・マナー"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        12635,
+        5950,
+        12635,
+        6350
+      ],
+      "evidence": {
+        "samples": 401,
+        "on_road": 401
+      }
+    }
+  ],
+  "retired": []
+}

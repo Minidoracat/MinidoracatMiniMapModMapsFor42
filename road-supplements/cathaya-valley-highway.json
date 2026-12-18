@@ -1,0 +1,83 @@
+{
+  "dataset": "cathaya-valley-highway",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3576150391",
+    "map_mod": "Cathaya Valley 2.0 B42 version highway",
+    "map_dir": "Cathaya Valley2.0 highway",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "751cafb625c52c2e76294bcf92f1682872e8d79a8b23d71ad2160c5247581a9a",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "銀杉谷 2.0－公路",
+    "cn": "银杉谷 2.0－公路",
+    "en": "Cathaya Valley 2.0 Highway",
+    "jp": "カタヤ渓谷2.0 ハイウェイ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        7500,
+        12325,
+        7800,
+        12325
+      ],
+      "evidence": {
+        "samples": 301,
+        "on_road": 301
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        7533,
+        12366,
+        7579.5,
+        12366
+      ],
+      "evidence": {
+        "samples": 47,
+        "on_road": 47
+      }
+    },
+    {
+      "no": 3,
+      "width": 14,
+      "points": [
+        7579.5,
+        12325,
+        7579.5,
+        13099.5,
+        7571.5,
+        13108,
+        7520,
+        13108
+      ],
+      "evidence": {
+        "samples": 837,
+        "on_road": 837
+      }
+    },
+    {
+      "no": 4,
+      "width": 6,
+      "points": [
+        7500,
+        12793.5,
+        7579.5,
+        12793.5
+      ],
+      "evidence": {
+        "samples": 80,
+        "on_road": 80
+      }
+    }
+  ],
+  "retired": []
+}

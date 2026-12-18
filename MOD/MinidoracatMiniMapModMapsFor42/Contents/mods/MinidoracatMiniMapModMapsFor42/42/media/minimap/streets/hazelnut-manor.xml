@@ -1,0 +1,8 @@
+<streets version="1">
+    <street name="Hazelnut Manor Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="12635.0" y="5950.0"/>
+            <point x="12635.0" y="6350.0"/>
+        </points>
+    </street>
+</streets>

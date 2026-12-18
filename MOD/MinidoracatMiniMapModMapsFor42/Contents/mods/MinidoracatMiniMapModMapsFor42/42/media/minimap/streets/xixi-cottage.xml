@@ -1,0 +1,19 @@
+<streets version="1">
+    <street name="Xixi's Serene Cottage Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="7521.0" y="8040.0"/>
+            <point x="7521.0" y="8154.0"/>
+        </points>
+    </street>
+    <street name="Xixi's Serene Cottage Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="7440.0" y="8154.0"/>
+            <point x="7684.0" y="8154.0"/>
+            <point x="7698.0" y="8147.0"/>
+            <point x="7709.0" y="8136.0"/>
+            <point x="7715.0" y="8122.0"/>
+            <point x="7715.0" y="8093.0"/>
+            <point x="7733.0" y="8058.0"/>
+        </points>
+    </street>
+</streets>

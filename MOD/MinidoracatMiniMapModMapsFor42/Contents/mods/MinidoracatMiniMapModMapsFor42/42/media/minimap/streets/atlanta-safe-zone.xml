@@ -1,0 +1,45 @@
+<streets version="1">
+    <street name="Atlanta Safe Zone Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="8831.5" y="7900.5"/>
+            <point x="8735.5" y="7900.5"/>
+            <point x="8707.5" y="7902.0"/>
+            <point x="8704.5" y="7901.0"/>
+            <point x="8701.0" y="7902.5"/>
+            <point x="8700.0" y="8055.0"/>
+            <point x="8701.5" y="8056.0"/>
+            <point x="8701.5" y="8059.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Safe Zone Rd 02 (MiniMap)" width="7">
+        <points>
+            <point x="8820.0" y="8039.0"/>
+            <point x="8807.5" y="8042.5"/>
+            <point x="8801.0" y="8046.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Safe Zone Rd 03 (MiniMap)" width="7">
+        <points>
+            <point x="8825.0" y="8038.0"/>
+            <point x="8814.5" y="8046.5"/>
+            <point x="8812.5" y="8050.5"/>
+            <point x="8812.5" y="8059.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Safe Zone Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="8646.0" y="8124.0"/>
+            <point x="8646.0" y="8095.0"/>
+            <point x="8655.0" y="8077.0"/>
+            <point x="8664.0" y="8068.0"/>
+            <point x="8682.0" y="8059.0"/>
+            <point x="9099.0" y="8059.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Safe Zone Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="8849.5" y="8059.0"/>
+            <point x="8849.5" y="8165.0"/>
+        </points>
+    </street>
+</streets>

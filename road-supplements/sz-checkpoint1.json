@@ -1,0 +1,61 @@
+{
+  "dataset": "sz-checkpoint1",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_Checkpoint1",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": null,
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "SecretZ 一號檢查站",
+    "cn": "SecretZ 一号检查站",
+    "en": "SecretZ Checkpoint 1",
+    "jp": "SecretZ 検問所1"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        11900,
+        8328,
+        12058,
+        8328
+      ],
+      "evidence": {
+        "samples": 159,
+        "on_road": 159
+      }
+    },
+    {
+      "no": 2,
+      "width": 7,
+      "points": [
+        12182,
+        8328,
+        12223,
+        8328,
+        12239,
+        8344,
+        12253,
+        8358,
+        12262,
+        8370,
+        12266,
+        8384,
+        12266.5,
+        8460
+      ],
+      "evidence": {
+        "samples": 188,
+        "on_road": 188
+      }
+    }
+  ],
+  "retired": []
+}

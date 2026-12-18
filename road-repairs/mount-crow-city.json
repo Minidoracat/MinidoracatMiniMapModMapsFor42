@@ -1,0 +1,395 @@
+{
+  "dataset": "mount-crow-city",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3500846812",
+    "map_mod": "MountCrowCityVanilla",
+    "map_dir": "Mount Crow City",
+    "streets_xml_sha256": "85f7d75aa37189996c1903ee9e569db9124a1ebd51dd4bd09f8e2ecea9830530",
+    "captured": "2026-12-18"
+  },
+  "operations": [
+    {
+      "index": 4,
+      "name": "Timberline Way",
+      "expectedWidth": 22.0,
+      "expectedPoints": [
+        14039.0,
+        10278.5,
+        14099.0,
+        10278.5,
+        14251.0,
+        10426.0,
+        14251.0,
+        10641.5
+      ],
+      "noJunction": [
+        5,
+        51
+      ],
+      "noJunctionEvidence": {
+        "blockers": [
+          {
+            "x": 14039,
+            "y": 10275,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14039,
+            "y": 10279,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14039,
+            "y": 10283,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14041,
+            "y": 10275,
+            "object": "fencing_01_90"
+          },
+          {
+            "x": 14041,
+            "y": 10279,
+            "object": "fencing_01_91"
+          },
+          {
+            "x": 14041,
+            "y": 10284,
+            "object": "fencing_01_90"
+          }
+        ]
+      },
+      "replacementPoints": [
+        14043,
+        10277,
+        14104,
+        10277,
+        14209.5,
+        10381.5,
+        14224.5,
+        10397.5,
+        14237.5,
+        10410.5,
+        14250.5,
+        10422.5,
+        14255.5,
+        10428,
+        14255.5,
+        10640,
+        14252,
+        10646
+      ],
+      "replacementWidth": 4,
+      "medianSplit": {
+        "onCarriageway": true,
+        "pair": {
+          "supplement": "mount-crow-city",
+          "no": 6
+        },
+        "medianEvidence": {
+          "samples": 525,
+          "offCarriageway": 203,
+          "sections": [
+            {
+              "near": {
+                "from": [
+                  14252,
+                  10447
+                ],
+                "to": [
+                  14258,
+                  10447
+                ]
+              },
+              "far": {
+                "from": [
+                  14241,
+                  10447
+                ],
+                "to": [
+                  14247,
+                  10447
+                ]
+              }
+            },
+            {
+              "near": {
+                "from": [
+                  14252,
+                  10462
+                ],
+                "to": [
+                  14258,
+                  10462
+                ]
+              },
+              "far": {
+                "from": [
+                  14241,
+                  10462
+                ],
+                "to": [
+                  14247,
+                  10462
+                ]
+              }
+            },
+            {
+              "near": {
+                "from": [
+                  14252,
+                  10477
+                ],
+                "to": [
+                  14258,
+                  10477
+                ]
+              },
+              "far": {
+                "from": [
+                  14241,
+                  10477
+                ],
+                "to": [
+                  14247,
+                  10477
+                ]
+              }
+            },
+            {
+              "near": {
+                "from": [
+                  14252,
+                  10492
+                ],
+                "to": [
+                  14258,
+                  10492
+                ]
+              },
+              "far": {
+                "from": [
+                  14241,
+                  10492
+                ],
+                "to": [
+                  14247,
+                  10492
+                ]
+              }
+            },
+            {
+              "near": {
+                "from": [
+                  14253,
+                  10560
+                ],
+                "to": [
+                  14258,
+                  10560
+                ]
+              },
+              "far": {
+                "from": [
+                  14241,
+                  10560
+                ],
+                "to": [
+                  14246,
+                  10560
+                ]
+              }
+            },
+            {
+              "near": {
+                "from": [
+                  14253,
+                  10600
+                ],
+                "to": [
+                  14258,
+                  10600
+                ]
+              },
+              "far": {
+                "from": [
+                  14241,
+                  10600
+                ],
+                "to": [
+                  14246,
+                  10600
+                ]
+              }
+            }
+          ]
+        },
+        "lanes": {
+          "before": {
+            "samples": 1050,
+            "onRoad": 646
+          },
+          "after": {
+            "samples": 1046,
+            "onRoad": 1044
+          }
+        }
+      },
+      "reason": "median-split（線在一側車道上）：Timberline Way 實測是兩條 4–7 格車道夾 1–4 格分隔帶（斜段 1 格土、南段 x 14248–14251 4 格土），作者畫一條寬 22 的線（原線 203/525 取樣不在車道鋪面），照線＋路寬 22 算靠右（±5.5）車身只有 646/1050 在可通行路面。新線改走東／東北車道中心、寬 4（491/491 取樣在路面、路幅內 0 障礙），靠右車身 1044/1046；西／西南車道由補充道路 mount-crow-city 06 號提供（只蓋分隔段，421/421、0 障礙）；兩端仍在原端點 11 格內、南端兩線都收進 Murder Lane 路面；no-junction：西端 x 14039 一排 carpentry_02_12（y 10275–10283）、x 14041 一排 fencing_01_90/91（y 10274–10284）把 Timberline 和 #5 South Waterside Drive（x 14033）、#51 Timberlane Way（端點 (14038,10279.5)）隔開，兩排圍籬整段封住、x 14041 沒有空格，原線起點穿過兩排圍籬接到 #5／#51，改成不建路口"
+    },
+    {
+      "index": 5,
+      "name": "South Waterside Drive",
+      "expectedWidth": 6.0,
+      "expectedPoints": [
+        14031.5,
+        10647.5,
+        14031.5,
+        10577.5,
+        14043.5,
+        10562.5,
+        14043.5,
+        10520.0,
+        14038.0,
+        10514.5,
+        14038.0,
+        10390.5,
+        14033.0,
+        10381.0,
+        14033.0,
+        10217.0
+      ],
+      "noJunction": [
+        4
+      ],
+      "noJunctionEvidence": {
+        "blockers": [
+          {
+            "x": 14039,
+            "y": 10275,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14039,
+            "y": 10279,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14039,
+            "y": 10283,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14041,
+            "y": 10275,
+            "object": "fencing_01_90"
+          },
+          {
+            "x": 14041,
+            "y": 10279,
+            "object": "fencing_01_91"
+          },
+          {
+            "x": 14041,
+            "y": 10284,
+            "object": "fencing_01_90"
+          }
+        ]
+      },
+      "reason": "no-junction：西端 x 14039 一排 carpentry_02_12（y 10275–10283）、x 14041 一排 fencing_01_90/91（y 10274–10284）把 Timberline 和 #5 South Waterside Drive（x 14033）、#51 Timberlane Way（端點 (14038,10279.5)）隔開，兩排圍籬整段封住、x 14041 沒有空格，不和 #4 建路口"
+    },
+    {
+      "name": "Municipal Drive",
+      "index": 18,
+      "expectedWidth": 6,
+      "expectedPoints": [
+        13245.5,
+        10210.5,
+        13245.5,
+        10061.5,
+        13245.5,
+        10052.5
+      ],
+      "survey": "blocked",
+      "navCut": [
+        0
+      ],
+      "reason": "廣場中線位於牆內分隔島，至 y=10061.5 都有護柱、座椅與樹木阻隔。只保留 y=10052.5–10061.5 的鋪面接 Commerce，進出改經廣場旁道路。"
+    },
+    {
+      "index": 51,
+      "name": "Timberlane Way",
+      "expectedWidth": 11.0,
+      "expectedPoints": [
+        14038.0,
+        10279.5,
+        13954.5,
+        10279.5
+      ],
+      "noJunction": [
+        4
+      ],
+      "noJunctionEvidence": {
+        "blockers": [
+          {
+            "x": 14039,
+            "y": 10275,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14039,
+            "y": 10279,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14039,
+            "y": 10283,
+            "object": "carpentry_02_12"
+          },
+          {
+            "x": 14041,
+            "y": 10275,
+            "object": "fencing_01_90"
+          },
+          {
+            "x": 14041,
+            "y": 10279,
+            "object": "fencing_01_91"
+          },
+          {
+            "x": 14041,
+            "y": 10284,
+            "object": "fencing_01_90"
+          }
+        ]
+      },
+      "reason": "no-junction：西端 x 14039 一排 carpentry_02_12（y 10275–10283）、x 14041 一排 fencing_01_90/91（y 10274–10284）把 Timberline 和 #5 South Waterside Drive（x 14033）、#51 Timberlane Way（端點 (14038,10279.5)）隔開，兩排圍籬整段封住、x 14041 沒有空格，不和 #4 建路口"
+    },
+    {
+      "name": "Independence Avenue",
+      "index": 52,
+      "expectedWidth": 6,
+      "expectedPoints": [
+        13569.5,
+        10399.5,
+        13569.5,
+        10648
+      ],
+      "survey": "blocked",
+      "navCut": [
+        1
+      ],
+      "reason": "自 y=10508 往南進入樹帶、圍籬與非道路區，北段仍有公共道路。",
+      "replacementPoints": [
+        13569.5,
+        10399.5,
+        13569.5,
+        10510,
+        13569.5,
+        10648
+      ]
+    }
+  ]
+}

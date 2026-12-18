@@ -27,160 +27,165 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 108 map mods, 141 maps. To subscribe to them all at once, use the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]supported maps collection[/url].
 [list]
 [*] [b]✅[/b]: the author ships road data: street names, search and navigation work (number = street count).
-[*] [b]🛠️[/b]: road data fixed or added by this pack; see "Town roads added by this pack" and the two "Roads fixed or added by this pack" chapters.
-[*] [b]No mark[/b]: map image only, no street names, search or navigation.
+[*] [b]🛠️[/b]: This pack repairs or adds roads. Examples below cover town streets, closures and detours.
+[*] [b]No mark[/b]: No added roads. Vanilla roads outside the replaced sections still work.
 [/list]
 [table]
 [tr][th]Map[/th][th]Road data[/th][/tr]
-[tr][td]AnruisiTown (Military Bastion)[/td][td]✅ 59 streets[/td][/tr]
-[tr][td]Asakusa Lake Town[/td][td][/td][/tr]
-[tr][td]Ashenwood[/td][td][/td][/tr]
-[tr][td]Atlanta[/td][td][/td][/tr]
-[tr][td]Atlanta Safe Zone[/td][td][/td][/tr]
-[tr][td]Atlanta Tower Survival[/td][td][/td][/tr]
+[tr][td]AnruisiTown (Military Bastion)[/td][td]✅ 59 streets 🛠️[/td][/tr]
+[tr][td]Asakusa Lake Town[/td][td]🛠️[/td][/tr]
+[tr][td]Ashenwood[/td][td]🛠️[/td][/tr]
+[tr][td]Atlanta[/td][td]🛠️[/td][/tr]
+[tr][td]Atlanta Safe Zone[/td][td]🛠️[/td][/tr]
+[tr][td]Atlanta Tower Survival[/td][td]🛠️[/td][/tr]
 [tr][td]Atlas Underground Complex (Surface)[/td][td][/td][/tr]
 [tr][td]Basement 06[/td][td][/td][/tr]
 [tr][td]Bedford Falls[/td][td]🛠️[/td][/tr]
-[tr][td]Begonia Town[/td][td][/td][/tr]
+[tr][td]Begonia Town[/td][td]🛠️[/td][/tr]
 [tr][td]Big Bear Lake[/td][td]✅ 87 streets 🛠️[/td][/tr]
 [tr][td]BlackMaze[/td][td]✅ 4 streets[/td][/tr]
-[tr][td]Blackpine County[/td][td][/td][/tr]
-[tr][td]Bunker 42[/td][td][/td][/tr]
+[tr][td]Blackpine County[/td][td]🛠️[/td][/tr]
+[tr][td]Bunker 42[/td][td]🛠️[/td][/tr]
 [tr][td]Bunker: Last Minute Prepper[/td][td]🛠️[/td][/tr]
 [tr][td]C.O.N. Research & Testing Facility[/td][td][/td][/tr]
 [tr][td]Camden County[/td][td]✅ 40 streets 🛠️[/td][/tr]
-[tr][td]Cathaya Valley 2.0[/td][td][/td][/tr]
-[tr][td]Cathaya Valley 2.0 Highway[/td][td][/td][/tr]
-[tr][td]Chinatown[/td][td][/td][/tr]
-[tr][td]Chinatown Expansion[/td][td][/td][/tr]
+[tr][td]Cathaya Valley 2.0[/td][td]🛠️[/td][/tr]
+[tr][td]Cathaya Valley 2.0 Highway[/td][td]🛠️[/td][/tr]
+[tr][td]Chinatown[/td][td]🛠️[/td][/tr]
+[tr][td]Chinatown Expansion[/td][td]🛠️[/td][/tr]
 [tr][td]Clover Lake Farmhouse[/td][td]✅ 1 street 🛠️[/td][/tr]
 [tr][td]Clover Lake Highway KY-316[/td][td]✅ 1 street[/td][/tr]
-[tr][td]Community Center[/td][td]✅ 10 streets[/td][/tr]
+[tr][td]Community Center[/td][td]✅ 10 streets 🛠️[/td][/tr]
 [tr][td]Constown, KY[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon (2026 port)[/td][td]🛠️[/td][/tr]
 [tr][td]Daisy County[/td][td]✅ 44 streets 🛠️[/td][/tr]
-[tr][td]Dawn Town[/td][td][/td][/tr]
+[tr][td]Dawn Town[/td][td]🛠️[/td][/tr]
 [tr][td]Delta Creek Munitions[/td][td]🛠️[/td][/tr]
 [tr][td]Dirkerdam[/td][td]✅ 696 streets (street names come from Dirkerdam Map Fix) 🛠️[/td][/tr]
-[tr][td]DuoDuo City[/td][td][/td][/tr]
-[tr][td]EchoCreek Military Base[/td][td][/td][/tr]
+[tr][td]DuoDuo City[/td][td]🛠️[/td][/tr]
+[tr][td]EchoCreek Military Base[/td][td]🛠️[/td][/tr]
 [tr][td]Ed's Auto Salvage[/td][td]✅ 3 streets[/td][/tr]
-[tr][td]Erika's Furniture Store[/td][td][/td][/tr]
-[tr][td]Estate 39[/td][td][/td][/tr]
+[tr][td]Erika's Furniture Store[/td][td]🛠️[/td][/tr]
+[tr][td]Estate 39[/td][td]🛠️[/td][/tr]
 [tr][td]Floatopia[/td][td][/td][/tr]
 [tr][td]Fort Benning[/td][td][/td][/tr]
-[tr][td]Fort Boonesborough[/td][td][/td][/tr]
-[tr][td]Fort JadeLake[/td][td][/td][/tr]
-[tr][td]Fort Preston[/td][td][/td][/tr]
-[tr][td]Fort Waterfront[/td][td][/td][/tr]
-[tr][td]Foxtrot Warehouse[/td][td][/td][/tr]
-[tr][td]Frogtown[/td][td][/td][/tr]
-[tr][td]Grapeseed[/td][td][/td][/tr]
-[tr][td]Greenleaf[/td][td][/td][/tr]
+[tr][td]Fort Boonesborough[/td][td]🛠️[/td][/tr]
+[tr][td]Fort JadeLake[/td][td]🛠️[/td][/tr]
+[tr][td]Fort Preston[/td][td]🛠️[/td][/tr]
+[tr][td]Fort Waterfront[/td][td]🛠️[/td][/tr]
+[tr][td]Foxtrot Warehouse[/td][td]🛠️[/td][/tr]
+[tr][td]Frogtown[/td][td]🛠️[/td][/tr]
+[tr][td]Grapeseed[/td][td]🛠️[/td][/tr]
+[tr][td]Greenleaf[/td][td]🛠️[/td][/tr]
 [tr][td]Greenport, KY[/td][td]✅ 15 streets[/td][/tr]
-[tr][td]Hartburg, KY[/td][td][/td][/tr]
-[tr][td]Haven Fall[/td][td][/td][/tr]
-[tr][td]Hazelnut Manor[/td][td][/td][/tr]
-[tr][td]Hazelnut Manor (Poor)[/td][td][/td][/tr]
-[tr][td]Hunter's Base[/td][td][/td][/tr]
-[tr][td]Hunter's Base (Small)[/td][td][/td][/tr]
-[tr][td]Iris Eyot[/td][td][/td][/tr]
+[tr][td]Hartburg, KY[/td][td]🛠️[/td][/tr]
+[tr][td]Haven Fall[/td][td]🛠️[/td][/tr]
+[tr][td]Hazelnut Manor[/td][td]🛠️[/td][/tr]
+[tr][td]Hazelnut Manor (Poor)[/td][td]🛠️[/td][/tr]
+[tr][td]Hunter's Base[/td][td]🛠️[/td][/tr]
+[tr][td]Hunter's Base (Small)[/td][td]🛠️[/td][/tr]
+[tr][td]Iris Eyot[/td][td]🛠️[/td][/tr]
 [tr][td]JIB Peanut Butter Factory[/td][td]🛠️[/td][/tr]
 [tr][td]Kentucky Center Manor (Renovation)[/td][td]🛠️[/td][/tr]
-[tr][td]KillMingLake[/td][td][/td][/tr]
-[tr][td]Kingsmouth North[/td][td][/td][/tr]
+[tr][td]KillMingLake[/td][td]🛠️[/td][/tr]
+[tr][td]Kingsmouth North[/td][td]🛠️[/td][/tr]
 [tr][td]Lake Ivy Township[/td][td]🛠️[/td][/tr]
 [tr][td]Lake Ivy Township (Roof Fix)[/td][td]🛠️[/td][/tr]
 [tr][td]Li Shiya's Safehouse[/td][td]🛠️[/td][/tr]
 [tr][td]LittleTownship[/td][td]✅ 4 streets[/td][/tr]
 [tr][td]Louisville Riverboat[/td][td][/td][/tr]
 [tr][td]Louisville Shipping Port[/td][td]🛠️[/td][/tr]
-[tr][td]LV International Airport[/td][td]✅ 22 streets[/td][/tr]
-[tr][td]Macon (TWD)[/td][td][/td][/tr]
-[tr][td]Maplewood[/td][td]✅ 12 streets[/td][/tr]
+[tr][td]LV International Airport[/td][td]✅ 22 streets 🛠️[/td][/tr]
+[tr][td]Macon (TWD)[/td][td]🛠️[/td][/tr]
+[tr][td]Maplewood[/td][td]✅ 12 streets 🛠️[/td][/tr]
 [tr][td]March Ridge Expansion[/td][td]🛠️[/td][/tr]
-[tr][td]Megurigaoka, Kanagawa[/td][td]✅ 2 streets[/td][/tr]
+[tr][td]Megurigaoka, Kanagawa[/td][td]✅ 2 streets 🛠️[/td][/tr]
 [tr][td]Moores Mechanic[/td][td]🛠️[/td][/tr]
-[tr][td]Mount Crow City[/td][td]✅ 87 streets[/td][/tr]
+[tr][td]Mount Crow City[/td][td]✅ 87 streets 🛠️[/td][/tr]
 [tr][td]Muldraugh 1993[/td][td]✅ 1092 streets 🛠️[/td][/tr]
-[tr][td]Muldraugh Checkpoint - Overpass[/td][td][/td][/tr]
-[tr][td]Muldraugh Fire Dept[/td][td][/td][/tr]
+[tr][td]Muldraugh Checkpoint - Overpass[/td][td]🛠️[/td][/tr]
+[tr][td]Muldraugh Fire Dept[/td][td]🛠️[/td][/tr]
 [tr][td]Muldraugh Military Base[/td][td][/td][/tr]
 [/table]
 === 🧰 Supported maps (N–Z)
 For what the marks mean, see "Supported maps (A–M)".
 [table]
 [tr][th]Map[/th][th]Road data[/th][/tr]
-[tr][td]Nekomata Ridge[/td][td][/td][/tr]
-[tr][td]Nellis Air Force Base[/td][td][/td][/tr]
-[tr][td]Nettle Township[/td][td][/td][/tr]
-[tr][td]New Coalfield[/td][td][/td][/tr]
-[tr][td]New Ellroy[/td][td][/td][/tr]
+[tr][td]Nekomata Ridge[/td][td]🛠️[/td][/tr]
+[tr][td]Nellis Air Force Base[/td][td]🛠️[/td][/tr]
+[tr][td]Nettle Township[/td][td]🛠️[/td][/tr]
+[tr][td]New Coalfield[/td][td]🛠️[/td][/tr]
+[tr][td]New Ellroy[/td][td]🛠️[/td][/tr]
 [tr][td]New Hartburg, KY[/td][td]✅ 13 streets[/td][/tr]
 [tr][td]Oakshire[/td][td]🛠️[/td][/tr]
 [tr][td]Path of Zenith[/td][td][/td][/tr]
-[tr][td]Raccoon City[/td][td][/td][/tr]
+[tr][td]Raccoon City[/td][td]🛠️[/td][/tr]
 [tr][td]Raven Creek[/td][td]✅ 45 streets 🛠️[/td][/tr]
-[tr][td]Raven Creek (Kardinal port)[/td][td]✅ 45 streets[/td][/tr]
+[tr][td]Raven Creek (Kardinal port)[/td][td]✅ 45 streets 🛠️[/td][/tr]
 [tr][td]Research Facility[/td][td][/td][/tr]
 [tr][td]Riverside Mansion (Unofficial)[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td][/td][/tr]
-[tr][td]RustBury[/td][td][/td][/tr]
-[tr][td]Safeharbor Garrison[/td][td][/td][/tr]
-[tr][td]SafeWayHamlet[/td][td][/td][/tr]
+[tr][td]RustBury[/td][td]🛠️[/td][/tr]
+[tr][td]Safeharbor Garrison[/td][td]🛠️[/td][/tr]
+[tr][td]SafeWayHamlet[/td][td]🛠️[/td][/tr]
 [tr][td]SecretZ Bunker 3[/td][td][/td][/tr]
-[tr][td]SecretZ Checkpoint 1[/td][td][/td][/tr]
-[tr][td]SecretZ Checkpoint 5[/td][td]✅ 1 street[/td][/tr]
-[tr][td]SecretZ Checkpoint 6[/td][td]✅ 4 streets[/td][/tr]
-[tr][td]SecretZ Checkpoint 8[/td][td]✅ 2 streets[/td][/tr]
-[tr][td]SecretZ Crossroads Checkpoint[/td][td][/td][/tr]
+[tr][td]SecretZ Checkpoint 1[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ Checkpoint 5[/td][td]✅ 1 street 🛠️[/td][/tr]
+[tr][td]SecretZ Checkpoint 6[/td][td]✅ 4 streets 🛠️[/td][/tr]
+[tr][td]SecretZ Checkpoint 8[/td][td]✅ 2 streets 🛠️[/td][/tr]
+[tr][td]SecretZ Crossroads Checkpoint[/td][td]🛠️[/td][/tr]
 [tr][td]SecretZ Deerhead Lake Base[/td][td][/td][/tr]
-[tr][td]SecretZ Louisville Military Complex[/td][td][/td][/tr]
-[tr][td]SecretZ March Ridge Research Facility[/td][td]✅ 2 streets[/td][/tr]
-[tr][td]SecretZ North Checkpoint[/td][td][/td][/tr]
-[tr][td]SecretZ Riverside Checkpoint 1[/td][td]✅ 2 streets[/td][/tr]
-[tr][td]SecretZ Riverside Checkpoint 2[/td][td]✅ 4 streets[/td][/tr]
-[tr][td]SecretZ The Mall[/td][td][/td][/tr]
-[tr][td]SecretZ Train Depot Refugee Camp[/td][td][/td][/tr]
-[tr][td]SecretZ West Point Bridge Checkpoint[/td][td]✅ 4 streets[/td][/tr]
-[tr][td]Shadyside[/td][td][/td][/tr]
+[tr][td]SecretZ Louisville Military Complex[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ March Ridge Research Facility[/td][td]✅ 2 streets 🛠️[/td][/tr]
+[tr][td]SecretZ North Checkpoint[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ Riverside Checkpoint 1[/td][td]✅ 2 streets 🛠️[/td][/tr]
+[tr][td]SecretZ Riverside Checkpoint 2[/td][td]✅ 4 streets 🛠️[/td][/tr]
+[tr][td]SecretZ The Mall[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ Train Depot Refugee Camp[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ West Point Bridge Checkpoint[/td][td]✅ 4 streets 🛠️[/td][/tr]
+[tr][td]Shadyside[/td][td]🛠️[/td][/tr]
 [tr][td]Snake Mansion[/td][td]✅ 1 street[/td][/tr]
 [tr][td]Snake's Auto Shop - Louisville[/td][td][/td][/tr]
 [tr][td]Snake's Auto Shop - March Ridge[/td][td][/td][/tr]
 [tr][td]Snake's Auto Shop - Valley Station[/td][td][/td][/tr]
 [tr][td]Snake's Barco Abandonado[/td][td][/td][/tr]
 [tr][td]Snake's Factory[/td][td]🛠️[/td][/tr]
-[tr][td]Snake's Military Complex[/td][td][/td][/tr]
+[tr][td]Snake's Military Complex[/td][td]🛠️[/td][/tr]
 [tr][td]Snake's Numark Complex[/td][td][/td][/tr]
 [tr][td]SnakeVille (Site 0)[/td][td]✅ 12 streets[/td][/tr]
 [tr][td]SnakeVille (Site 1)[/td][td]✅ 7 streets[/td][/tr]
-[tr][td]Sunset Lake Town[/td][td][/td][/tr]
-[tr][td]Sunset Tower[/td][td][/td][/tr]
+[tr][td]Sunset Lake Town[/td][td]🛠️[/td][/tr]
+[tr][td]Sunset Tower[/td][td]🛠️[/td][/tr]
 [tr][td]Sunshine Farm[/td][td][/td][/tr]
-[tr][td]Taibei Road[/td][td][/td][/tr]
-[tr][td]Taylorsville[/td][td][/td][/tr]
+[tr][td]Taibei Road[/td][td]🛠️[/td][/tr]
+[tr][td]Taylorsville[/td][td]🛠️[/td][/tr]
 [tr][td]The Walking Dead Prison[/td][td]🛠️[/td][/tr]
-[tr][td]Tikitown & PowerPlant[/td][td]✅ 105 streets[/td][/tr]
-[tr][td]Trapala Lake Town[/td][td][/td][/tr]
-[tr][td]Trelai 4x4 (Kardinal port)[/td][td][/td][/tr]
-[tr][td]VaultTec Road[/td][td][/td][/tr]
-[tr][td]VaultTec Vault - Louisville[/td][td][/td][/tr]
-[tr][td]VaultTec Vault - Muldraugh[/td][td][/td][/tr]
-[tr][td]VaultTec Vault - Rosewood[/td][td][/td][/tr]
+[tr][td]Tikitown & PowerPlant[/td][td]✅ 105 streets 🛠️[/td][/tr]
+[tr][td]Trapala Lake Town[/td][td]🛠️[/td][/tr]
+[tr][td]Trelai 4x4 (Kardinal port)[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Road[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Vault - Louisville[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Vault - Muldraugh[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Vault - Rosewood[/td][td]🛠️[/td][/tr]
 [tr][td]Vila Z[/td][td]🛠️[/td][/tr]
-[tr][td]West Point Expansion[/td][td]✅ 18 streets[/td][/tr]
+[tr][td]West Point Expansion[/td][td]✅ 18 streets 🛠️[/td][/tr]
 [tr][td]West Point: The Bridge Citadel[/td][td]✅ 4 streets[/td][/tr]
 [tr][td]Wheatfield Town[/td][td]🛠️[/td][/tr]
-[tr][td]White Forest[/td][td][/td][/tr]
-[tr][td]White Forest Ridge[/td][td][/td][/tr]
+[tr][td]White Forest[/td][td]🛠️[/td][/tr]
+[tr][td]White Forest Ridge[/td][td]🛠️[/td][/tr]
 [tr][td]WILDSTEEL - Fort Spiffo[/td][td]✅ 4 streets[/td][/tr]
 [tr][td]Willowbrook Bastion 2026[/td][td]🛠️[/td][/tr]
-[tr][td]Xixi's Serene Cottage[/td][td][/td][/tr]
-[tr][td]Yanghu Town[/td][td][/td][/tr]
+[tr][td]Xixi's Serene Cottage[/td][td]🛠️[/td][/tr]
+[tr][td]Yanghu Town[/td][td]🛠️[/td][/tr]
 [/table]
 === 🧰 Town roads added by this pack
 [list]
+[*] Search by map name and number, for example "Wheatfield Town Rd 02 (MiniMap)". Numbers are local to each map and stay with a road when its alignment changes.
+[*] Public routes stop at the entrances to bases, compounds and private yards. Gates and fixed barricades can block what looks like a through road. Approach from the open side.
+[*] For VaultTec Vault - Muldraugh, also include VaultTec_road in Map= (same mod) to connect to Tioga Road.
+[*] The Dixie Highway link in Chinatown Expansion is available only in the Less Traffic Jam variant. The regular variant has barricades at the entrances.
+[*] At LV International Airport, Rd 01 follows the outside of the east fence. It does not cross runways or the freight yard.
 [*] [b]Constown, KY[/b]: the author ships no road data, so this pack adds 38 roads; they are searchable and routable.
 [list]
 [*] They are named like "Constown Rd 01 (MiniMap)".
@@ -209,29 +214,31 @@ For what the marks mean, see "Supported maps (A–M)".
 [/list]
 === 🧰 Roads fixed or added by this pack (A–J)
 [list]
-[*] [b]Big Bear Lake[/b]: the author marked Lakeview Dr and Deerhead Road wider than the actual road surface, so AutoDrive keeping right ran its wheels into the roadside bushes; they now have their real width. KY-38's line was drawn off to the side of the road (one stretch entirely off the road) and marked too wide, so AutoDrive keeping right often drove off the road; the line now runs down the middle with the real width, and the ends of Standfield Cutoff, Steinbach Rd and Green Valley Lake Dr are extended onto it so they still connect (needs MiniMap 0.47.0 or later). The west part of KY-18 has a median, but the author drew one very wide line, mostly on the north carriageway, so AutoDrive keeping right ran onto the median on one side and into oncoming traffic on the other; it now has one line on the north carriageway, the south carriageway is searchable as "Big Bear Lake Rd 01 (MiniMap)", short links cross the median openings and join the north end of Standfield Cutoff (02–06), and the end of Tofu Rd is extended onto the new line.
-[*] [b]Bunker: Last Minute Prepper[/b]: the map covers a stretch each of the vanilla Louisville Road, Corn Road and Cob Road beside the bunker, which therefore had no navigation data, so routes along Louisville Road took a detour (about 700 tiles became about 1,600); this pack adds them along the vanilla routes, searchable as names like "Last Minute Prepper Rd 01 (MiniMap)".
-[*] [b]Camden County[/b]:
+[*] [b]Big Bear Lake[/b]: The pack corrects the widths of Lakeview Dr and Deerhead Road and the centerline of KY-38. Rd 01–06 keep their numbers. New streets start at Rd 07. On the KY-18 bend, directions may cut across the median. Turn only at an opening.
+[*] [b]Bunker: Last Minute Prepper[/b]: Barricades split Louisville Road. Rd 01 approaches from the north and Rd 04 from the south. Through traffic takes a detour. Roads 02 and 03 reconnect Corn Road and Cob Road.
+[*] [b]Camden County[/b]: The pack adds missing streets and adjusts these junctions and road widths.
 [list]
 [*] 3 author roads stopped short of junctions; they now connect, so navigation can reach them.
 [*] Brooklawn Blvd is a two-way boulevard with a planted median, but the author marked it one lane wide; it now has its real width, so AutoDrive no longer runs onto the median planters (needs MiniMap 0.47.0 or later).
 [/list]
 [*] [b]Clover Lake Farmhouse[/b]: the map covers the east end of the vanilla KY-163 (about 300 tiles), so routes east from the lake took a long detour (about 600 tiles became about 9,800); added as "Clover Lake Rd 01 (MiniMap)".
-[*] [b]Coryerdon[/b]: the author ships no road data, and the map covers a few stretches of vanilla road, which therefore had no navigation data and needed long detours (e.g. a trip of about 600 tiles along Rock Ridge Road took about 2,300); this pack adds them along the vanilla route, searchable as names like "Coryerdon Rd 01 (MiniMap)".
+[*] [b]Coryerdon[/b]: Both ports keep the existing highway numbers and add streets on the island. Routes work within town, but barricades block the west bridge.
 [list]
 [*] Older port: Rock Ridge Road (01) and Crowbar Road (02).
-[*] 2026 port: the same two, plus River Walk Road (03), Prewitt Dr (04), Kiss Road (05) and Lipstick Road (06).
+[*] 2026 port: the same two roads plus River Walk Road (03), Prewitt Dr (04), Kiss Road (05) and Lipstick Road (06). Rd 05 stops before the forest. There is no through road to the east.
 [/list]
-[*] [b]Daisy County[/b]: 44 roads drawn as outlines are converted to centre lines, so names no longer appear twice.
+[*] [b]Daisy County[/b]: Names on 44 streets no longer appear twice. Take No. 04 to reach Weinifan Street. For Orchid Court, choose a junction south of the barricades.
+[*] [b]Mount Crow City[/b]: Navigation follows the separate carriageways of Timberline Way instead of crossing the fence at the west end.
 [*] [b]Delta Creek Munitions[/b]: the map covers a stretch each of the vanilla Trinca Road and Jasper Road east of the complex, which therefore had no navigation data, so routes along Trinca Road took a detour (about 600 tiles became about 1,400) and routes north from Jasper Road an even longer one (about 700 became about 2,800); this pack adds both along the vanilla routes as "Delta Creek Munitions Rd 01 (MiniMap)" and "Delta Creek Munitions Rd 02 (MiniMap)". The roads inside the complex are not added.
-[*] [b]Dirkerdam[/b]: street names and road data come from Dirkerdam Map Fix; this pack adds and fixes:
+[*] [b]Dirkerdam[/b]: Update both MiniMap and this pack. Both modes include Rd 01–33. Without Dirkerdam Map Fix loaded in the world, you also get Rd 34–1033. Search by road number, e.g. "Dirkerdam Rd 34". Routes stop at the entrances to compounds, bases and private yards. With Map Fix loaded, you get its street names and roads instead of Rd 34–1033. Selected changes:
 [list]
 [*] The bridge north of Brandenburg: Map Fix's road stops at its north end, so the roughly 290 tiles to the vanilla stretch of the bridge had no navigation data; this pack adds them along the actual road surface ("Dirkerdam Rd 01 (MiniMap)").
 [*] About 55 streets in the south-east (around Lincoln Ave, Beachway Ave and Garfield Ave) were cut off from the main road network at two gaps; this pack adds River Road to Lincoln Ave (Rd 02; the junction is full of junk and leaves only a narrow lane) and Garfield Ave to Mack Dr (Rd 03; about 30 tiles in the middle are bare ground).
 [*] Highway 11 (west), Bristol Pike, Beachway Road, Montgomery Ave and the east part of Louise Ave have a tree-lined median, but the author drew a single centre line on the median; they now have one line per carriageway, and the opposite carriageways are searchable as "Dirkerdam Rd 04–08 (MiniMap)".
+[*] Both carriageways of Bristol Pike end west of the fence. The western section keeps Rd 07.
 [*] Two places where the author drew a line doubling back (Stephen Ave, west end of River Road) are cleaned up, so AutoDrive no longer turns around on the spot; Euclid Ave no longer connects to Prospect Ave through the fence at its north end, and the east end of Cedar Ave, a narrow walkway between two fences, no longer connects to Church St; the 5th Ave link to Old Turnpike now passes between the two posts in the junction.
-[*] Mauri Ave has a continuous median fence that Main Ave and Cedar Ave are drawn straight through, and Cypress Lane's west end sits on Mauri Ave's tree-lined median; navigation no longer routes through them (the map is drawn as before). Requires the next MiniMap main mod version; older versions behave as before.
-[*] 66 roads the author marked wider than the actual road surface now have their real width, so AutoDrive keeping right stays on the road; on US Highway 13, Newport Road and Colonial Dr the author's line was drawn off to one side of the road, and now runs down the middle with the real width (needs MiniMap 0.47.0 or later).
+[*] The median fence on Mauri Ave blocks through traffic at Main Ave and Cedar Ave. There is also a median at the west end of Cypress Lane. Routes avoid those false junctions (requires an updated MiniMap). Watch for checkpoints when travelling north or south on Mauri Ave.
+[*] The pack adjusts 66 road widths and realigns US Highway 13, Newport Road and Colonial Dr (MiniMap 0.47.0 or later). Check your clearance on bends and narrow roads.
 [/list]
 [*] [b]JIB Peanut Butter Factory[/b]: the map covers about 300 tiles of the vanilla KY-841 (both carriageways) and One Horse Road in front of the factory, which therefore had no navigation data, so routes along KY-841 took a detour (about 600 tiles became about 1,500); this pack adds them along the vanilla routes, searchable as names like "JIB Peanut Butter Factory Rd 01 (MiniMap)".
 [/list]
@@ -239,19 +246,20 @@ For what the marks mean, see "Supported maps (A–M)".
 [list]
 [*] [b]Kentucky Center Manor[/b]: the map covers about 300 tiles of the vanilla KY-163 in front of the manor, plus the south end of Old Logging Road and Angler Road, which therefore had no navigation data, so routes along KY-163 took a long detour (about 700 tiles became about 4,700); this pack adds them along the vanilla routes, searchable as names like "Kentucky Center Manor Rd 01 (MiniMap)".
 [*] [b]Li Shiya's Safehouse[/b]: the map covers about 300 tiles of the vanilla Tioga Road, which therefore had no navigation data, so routes along Tioga Road took a long detour (about 500 tiles became about 4,100); this pack adds it along the vanilla route as "Li Shiya's Safehouse Rd 01 (MiniMap)". The roads inside the safehouse and villa compound are not added.
-[*] [b]Louisville Shipping Port[/b]: the map covers about 700 tiles of the vanilla Dixie Highway (Route 31W) plus a stretch each of Bearcamp Road, Tinsley Road, Oliver Road and Appletree Lane, which therefore had no navigation data, so north–south routes along Dixie Highway took a long detour (about 1,100 tiles became about 6,400); this pack adds them along the vanilla routes, searchable as names like "Louisville Shipping Port Rd 01 (MiniMap)". Roads inside the port and the railroad are not added.
-[*] [b]Moores Mechanic[/b]: the map covers about 300 tiles of the vanilla Riverside Road in front of the compound, which therefore had no navigation data, so routes along Riverside Road took a long detour (about 700 tiles became about 5,800); this pack adds it along the vanilla route as "Moores Mechanic Rd 01 (MiniMap)". The driveways inside the compound are not added.
+[*] [b]Louisville Shipping Port[/b]: Dixie Highway retains Rd 01 in the south. Rd 06 covers the north and Rd 07 follows the bend around the posts. Roads 02–05 reconnect Bearcamp, Tinsley, Oliver and Appletree.
+[*] [b]Moores Mechanic[/b]: Concrete barriers split Riverside Road. Use Rd 01 from the east or Rd 02 from the west. Both sides are reachable, but there is no through route.
 [*] [b]Raven Creek[/b]:
 [list]
-[*] The KY-79 bend where the vanilla highway enters Raven Creek had no navigation data, so routes took a long detour; this pack adds it as "Raven Creek Rd 01 (MiniMap)".
-[*] Westbound routes from the east entrance no longer cut through the median trees.
+[*] Use only one version. Both include the KY-79 bend as Rd 01. Town streets in the original version start at Rd 02. The Kardinal port also has Rds 11, 85 and 86 in the east and south, but no new routes inside the sealed town.
+[*] In the original version, westbound routes from the east entrance avoid the median. Neither version routes through the broken bridges or the military compound. The northern highway in the Kardinal port does not lead into town. Do not follow the north leg of Main Street into the woods. Check both ends of the route near the Pearl Street barricade.
 [/list]
+[*] [b]SecretZ[/b]: Use the east side at the West Point bridge checkpoint. At checkpoints 6 and 8, both Riverside checkpoints and the March Ridge research facility, roads may still have labels on both sides of a barricade. Routes stop at the barrier or go around it (MiniMap 0.52.0 or later). Overlapping roads from other maps such as Hunter’s Base, Atlanta or Muldraugh 1993 may still route you through a barricade.
 [*] [b]Snake's Factory[/b]: the map covers the last roughly 300 tiles of the vanilla KY-60 at its east end, the stretch that leads to the factory, which had no navigation data, so routes stopped about 300 tiles short of the factory; this pack adds it along the vanilla route, searchable as "Snake's Factory Rd 01 (MiniMap)".
 [*] [b]The Walking Dead Prison[/b]: the map covers a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, which had no navigation data, so routes along Tioga Road took a long detour (about 950 tiles became about 5,300) and could not reach the prison's east gate; this pack adds both along the vanilla route, searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
-[*] [b]Wheatfield Town[/b]: the map covers about 300 tiles of the vanilla Old Logging Road south of the town, which therefore had no navigation data, so routes along Old Logging Road took a long detour (about 400 tiles became about 4,100); this pack adds it along the vanilla route as "Wheatfield Town Rd 01 (MiniMap)". Roads inside the town are not added.
-[*] [b]Willowbrook Bastion 2026 (Full and Map Only)[/b]: the pack reconnects KY-163 south of town and the stretches of Pony Trot Road and Buck Road that join it. Crossing on KY-163 takes about 1,700 tiles instead of 5,900. Search for "Willowbrook Bastion 2026 Rd 01 (MiniMap)" through Rd 03. Rd 03 follows the relocated stretch of Buck Road to the west. Roads inside town are not included.
+[*] [b]Wheatfield Town[/b]: Rd 01 remains Old Logging Road. Streets numbered from 02 take you into town. The northern approach stops before the barrier. Rd 07 uses the four-tile opening at the southern entrance.
+[*] [b]Willowbrook Bastion 2026 (Full and Map Only)[/b]: Both versions keep roads 01–03 for KY-163, Pony Trot Road and Buck Road. Roads 04–54 cover town streets without crossing the gates.
 [*] [b]Lake Ivy Township[/b]: both versions restore the missing sections of KY-163, Pony Trot Road and Buck Road (01–03) and add 95 local roads (04–98). Search for "Lake Ivy Township Rd 04 (MiniMap)" to find the main road south from KY-163 into town.
-[*] [b]Vila Z[/b]: restores 300 missing tiles of KY-163 at the village entrance so eastbound routes stay on the highway. With Vila Z alone, search for "Vila Z Rd 01 (MiniMap)".
+[*] [b]Vila Z[/b]: Rd 01 restores 300 missing tiles of KY-163 at the entrance. Use roads numbered from 02 to reach the village.
 [*] [b]Muldraugh 1993[/b]: 913 street labels that exactly duplicate the vanilla map are hidden on display only; navigation is unaffected.
 [/list]
 === ⚠️ Conflicts and overlaps
@@ -270,7 +278,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [*] [b]Community Center[/b]: partly overlaps Chinatown, Chinatown Expansion, Fort JadeLake, Muldraugh 1993 and Muldraugh Fire Dept; choose one.
 [*] [b]Rosewood Compound[/b]: shares one cell with Fort Preston and Taibei Road; choose one.
 [*] [b]The Walking Dead Prison[/b]: partly overlaps VaultTec Road (including the north side of the prison), SecretZ Train Depot Refugee Camp and VaultTec Vault - Muldraugh; choose one.
-[*] [b]Dirkerdam[/b]: overlaps two cells of Riverside Mansion (Unofficial); choose one. A few cells of Floatopia and Riverside Mansion also lie inside Dirkerdam's bounds; when used together, the minimap image of those cells comes from whichever map is listed first in the server map order (Map=). Street names, search and navigation come from Dirkerdam Map Fix; without it you only get the map image, plus the 7 roads this pack adds.
+[*] [b]Dirkerdam[/b]: overlaps two cells of Riverside Mansion (Unofficial); choose one. A few cells of Floatopia and Riverside Mansion also lie inside Dirkerdam's bounds; when used together, the minimap image of those cells comes from whichever map is listed first in the server map order (Map=). If the server enables Map Fix but omits it from Map=, navigation uses numbered roads.
 [*] [b]Snake's ModPack Build 42[/b]: the author currently supports single player only. Military Complex lies entirely inside DuoDuo City; SnakeVille fully overlaps both versions of Hunter's Base and partly overlaps Tikitown, SecretZ Checkpoint 6 and SecretZ Riverside Checkpoint 2; Factory fully overlaps SafeWayHamlet and partly overlaps AnruisiTown, Camden County and Safeharbor Garrison; Numark Complex partly overlaps Blackmaze, Snake Mansion partly overlaps Ashenwood, Muldraugh 1993 and SecretZ Checkpoint 5, Barco Abandonado partly overlaps West Point Expansion, the Louisville auto shop shares a cell with SecretZ Louisville Military Complex and VaultTec Vault - Louisville, and the March Ridge auto shop shares a cell with Atlas Underground Complex and SecretZ March Ridge Research Facility; choose one. The two SnakeVille sites overlap each other by two cells; whichever is listed first in the map order wins.
 [*] [b]Bedford Falls[/b]: most of its cells overlap Camden County, and it partly overlaps Mount Crow City, Nekomata Ridge, AnruisiTown, Atlanta, SafeWayHamlet, Safeharbor Garrison, Snake's Factory, West Point Expansion, SecretZ Checkpoint 1 and VaultTec Vault - Muldraugh; choose one. The two western columns of its bounds (x 12032–12544) are mostly not part of the map, and the minimap shows vanilla imagery there: when using it with The Walking Dead Prison, Begonia Town or VaultTec Road, list Bedford Falls after them in the server map order (Map=) so those cells show their images.
 [*] [b]Oakshire[/b]: partly overlaps Atlanta Safe Zone, Greenport, Ed's Auto Salvage, LittleTownship and Maplewood; choose one.
@@ -291,7 +299,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [/list]
 [h3]Why do some maps have no street names or navigation?[/h3]
 [list]
-[*] Maps without ✅ have no road data from the author.
+[*] No ✅ means the author provides no street data. If you see 🛠️, try the map name and road number or search for "(MiniMap)". Isolated islands and enclosed yards have no through route to the mainland.
 [*] Where maps overlap, covered road sections may also be missing from search (in multiplayer, the server's map order decides).
 [*] Details: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817841972]MiniMap Guide[/url]
 [/list]

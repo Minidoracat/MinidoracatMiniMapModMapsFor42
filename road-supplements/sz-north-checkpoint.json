@@ -1,0 +1,51 @@
+{
+  "dataset": "sz-north-checkpoint",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_North_Checkpoint",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": null,
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "SecretZ 北方檢查站",
+    "cn": "SecretZ 北方检查站",
+    "en": "SecretZ North Checkpoint",
+    "jp": "SecretZ 北検問所"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 16,
+      "points": [
+        3754,
+        6500,
+        3754,
+        6662
+      ],
+      "evidence": {
+        "samples": 163,
+        "on_road": 163
+      }
+    },
+    {
+      "no": 2,
+      "width": 16,
+      "points": [
+        3754,
+        6837,
+        3754,
+        7000
+      ],
+      "evidence": {
+        "samples": 164,
+        "on_road": 164
+      }
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,37 @@
+{
+  "dataset": "sz-the-mall",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_The_Mall",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "c577a1603d02d963cb43f8f6d2157c1ce0f10913167697450bc970bf0b60ce93",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "SecretZ 購物中心",
+    "cn": "SecretZ 购物中心",
+    "en": "SecretZ The Mall",
+    "jp": "SecretZ ザ・モール"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 7,
+      "points": [
+        13700,
+        5985.5,
+        14150,
+        5986
+      ],
+      "evidence": {
+        "samples": 451,
+        "on_road": 451
+      }
+    }
+  ],
+  "retired": []
+}

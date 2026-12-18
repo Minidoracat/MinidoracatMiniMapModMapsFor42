@@ -1,0 +1,65 @@
+{
+  "dataset": "sz-checkpoint5",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_Checkpoint5",
+    "streets_xml_sha256": "a532758c5c0cfaeeeafd957a9bb70d0159367e42bdf570316e0fc3165a371388",
+    "upstream_street_count": 1,
+    "worldmap_xml_sha256": null,
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "SecretZ Checkpoint 5",
+    "ch": "SecretZ 五號檢查站",
+    "cn": "SecretZ 五号检查站",
+    "jp": "SecretZ 検問所5"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 15,
+      "points": [
+        10700,
+        11204.5,
+        10855,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 156,
+        "on_road": 156
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        10855,
+        11204,
+        11083,
+        11204
+      ],
+      "evidence": {
+        "samples": 229,
+        "on_road": 229
+      }
+    },
+    {
+      "no": 3,
+      "width": 15,
+      "points": [
+        11083,
+        11204.5,
+        11200,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 118,
+        "on_road": 118
+      }
+    }
+  ],
+  "retired": []
+}

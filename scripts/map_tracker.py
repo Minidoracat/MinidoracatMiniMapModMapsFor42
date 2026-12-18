@@ -357,11 +357,6 @@ def _b42_mods(root: Path) -> list[tuple[Path, list[Path]]]:
     return [(mod, bases_for(mod)) for mod in (mods_dirs or [root])]
 
 
-def _mod_content_bases(root: Path) -> list[Path]:
-    """B42 有效內容基底（全部 mod 資料夾攤平，規則見 _b42_mods）。"""
-    return [base for _mod, bases in _b42_mods(root) for base in bases]
-
-
 def _b42_mod_id(mod: Path) -> str | None:
     """引擎採用的 mod.info 的 id=：版本資料夾（新→舊）、common、mod 根，取第一份存在的
     （ChooseGameInfo.readModInfoAux）。common／根層的 id 可以和版本資料夾不同
@@ -1499,7 +1494,7 @@ def cmd_diff(args) -> int:
         print(f"    判定：{verdicts[wid]['status']}"
               + (f"（{ '、'.join(verdicts[wid]['changed_maps']) }）" if verdicts[wid]["changed_maps"] else ""))
         try:  # 道路掃描與圖資判定分開隔離：道路讀檔失敗不該讓圖資判定變 unknown
-            new_roads[wid] = {"maps": rs.scan_roads(_mod_content_bases(root))}
+            new_roads[wid] = {"maps": rs.scan_roads(root)}
         except OSError as exc:
             warn(f"{wid} 道路資料掃描例外（本輪該項道路狀態不更新）：{exc}")
     data["verdicts"] = verdicts
@@ -1773,7 +1768,7 @@ def cmd_road_scan(args) -> int:
     if err:
         print(f"❌ {err}", file=sys.stderr)
         return 1
-    scanned = {wid: rs.scan_roads(_mod_content_bases(root)) for wid, root in sorted(item_roots.items())}
+    scanned = {wid: rs.scan_roads(root) for wid, root in sorted(item_roots.items())}
     if only and (unknown := sorted(only - set(scanned))):
         print(f"❌ --only {', '.join(unknown)} 不是註冊地圖或道路資料 pin 的 Workshop 項目"
               "（或本機沒有副本）。", file=sys.stderr)
@@ -1867,7 +1862,7 @@ def accept_item(wid: str, root: Path, detail: dict, local_ts: int | None, state_
             f"本機副本（acf timeupdated {fmt_ts(local_ts)}）比 Steam（{fmt_ts(tu)}）舊：先 "
             f"`<steamcmd.exe> +login anonymous +workshop_download_item {GAME_APPID} {wid} +quit` 再 accept")
     new_hash = hash_mod_mapdata(root)
-    maps = rs.scan_roads(_mod_content_bases(root))
+    maps = rs.scan_roads(root)
     registered = rs.registered_dirs(road_state).get(wid, set())
     prev = road_state["items"].get(wid)
     found = rs.judge(wid, prev.get("maps") if isinstance(prev, dict) else None, maps, pins, registered)
@@ -2393,9 +2388,33 @@ def cmd_self_test() -> int:
         old41 = root / "mods" / "M" / "media" / "maps" / "Old41"
         old41.mkdir(parents=True)
         (old41 / "streets.xml").write_bytes(b"<street/>")
-        scan = rs.scan_roads(_mod_content_bases(root))
+        scan = rs.scan_roads(root)
         assert set(scan) == {"Town"} and scan["Town"]["street_count"] == 2
         assert scan["Town"]["streets_sha256"] and scan["Town"]["worldmap_sha256"]
+
+        # SecretZ 目前版本刪了舊檔；榛果莊園的方括號不是 glob。
+        mod = root / "mods" / "M"
+        for ver in ("42.9", "42.20", "42.999", "common"):
+            folder = mod / ver / "media/maps/Town[Poor Version]"
+            folder.mkdir(parents=True)
+            (folder / "worldmap.xml").write_text(ver, encoding="ascii")
+        (mod / "42.9/media/maps/Town[Poor Version]/streets.xml").write_bytes(b"<street/>")
+        active = mod / "42.20/media/maps/Town[Poor Version]/worldmap.xml"
+        scan = rs.scan_roads(root)
+        assert set(scan) == {"Town[Poor Version]"}
+        assert scan["Town[Poor Version]"]["worldmap_sha256"] == gsi.file_sha256(active)
+        assert scan["Town[Poor Version]"]["streets_sha256"] is None
+        assert gsi.find_map_file([root.parent], root.name, "Town[Poor Version]", "worldmap.xml", None) == active
+        active.unlink()
+        assert rs.scan_roads(root)["Town[Poor Version]"]["worldmap_sha256"] == hashlib.sha256(b"common").hexdigest()
+        (mod / "42.20/mod.info").write_text("id=MapOnly", encoding="ascii")
+        (mod / "common/mod.info").write_text("id=Full", encoding="ascii")
+        full = root / "mods/A/42/media/maps/Town[Poor Version]"
+        full.mkdir(parents=True)
+        (full.parents[2] / "mod.info").write_text("id=Full", encoding="ascii")
+        (full / "worldmap.xml").write_bytes(b"full")
+        assert gsi.find_map_file([root.parent], root.name, full.name, "worldmap.xml", "MapOnly").read_bytes() == b"common"
+        assert gsi.find_map_file([root.parent], root.name, full.name, "worldmap.xml", "Full").read_bytes() == b"full"
 
     sa, sb, wm = "a" * 64, "b" * 64, "c" * 64
 
@@ -2431,6 +2450,17 @@ def cmd_self_test() -> int:
     assert [(f["level"], f["kind"]) for f in f_info] == [(rs.INFO, "author_removed")]
     assert rs.judge("52", None, {"Plain": roads(sa, 7)}, pins_r, {"Plain"}) == []
     assert rs.judge("52", {"Plain": roads(None, 0)}, {"Plain": roads(sa, 7)}, pins_r, set()) == []
+    # 替代補線釘在追蹤 absent_map_dir 的 pin 上；那個目錄從作者項目消失 → 🛣️（載了改名後目錄的世界也會改用完整檔）
+    sup_alt = rs.grs.Supplement("sup", "50", "SupMod", "Sup Town", None, 0, wm, {}, [], [],
+                                rs.grs.Alternate("Fix Town", []))
+    idx_alt = rs.pin_index({"names": {"fix": {"workshop_id": "51", "map_dir": "Fix Town", "sha": sa, "count": 3}},
+                            "repairs": {}, "supplements": {"sup": sup_alt}})
+    assert idx_alt[("51", "Fix Town")]["alternates"] == ["sup"] and idx_alt[("50", "Sup Town")]["alternates"] == []
+    f_alt = rs.judge("51", {"Fix Town": roads(sa, 3)}, {"Fix Town 2": roads(sa, 3)}, idx_alt, {"Fix Town"})
+    alt_found = [f for f in f_alt if f["kind"] == "supplement_alternate"]
+    assert [f["map_dir"] for f in alt_found] == ["Fix Town"] and alt_found[0]["level"] == rs.ACTION
+    assert "absent_map_dir" in rs.describe(alt_found[0], _code)
+    assert rs.judge("51", {"Fix Town": roads(sa, 3)}, {"Fix Town": roads(sa, 3)}, idx_alt, {"Fix Town"}) == []
 
     # 16) 🛣️ 進 issue：段落＋不可直接關閉、進 hash、關閉前累積保留；ℹ️ 不累積
     road_todo = f"- {rs.describe(f_fix[0], _code)}"
@@ -2511,7 +2541,7 @@ def cmd_self_test() -> int:
             "71", root, fresh, 200, st, md, rst, {}, "t1")
         assert got_st["71"]["time_updated"] == 200 and got_st["71"]["last_result"] == RESULT_OK
         assert got_md["71"] == hash_mod_mapdata(root)
-        assert got_rd["71"] == {"checked": "t1", "maps": rs.scan_roads(_mod_content_bases(root))}
+        assert got_rd["71"] == {"checked": "t1", "maps": rs.scan_roads(root)}
         assert got_st["72"] == st["72"] and got_md["72"] == md["72"] and got_rd["72"] == rst["items"]["72"]
         assert st["71"]["time_updated"] == 100 and rst["items"]["71"]["checked"] == "t0"  # 輸入不被改
         assert [f["kind"] for f in found_a] == ["author_added"]  # 沒 pin 的作者新增道路：列出、不擋
@@ -2535,7 +2565,7 @@ def cmd_self_test() -> int:
             "71", root, fresh, 200, st_n, md_n, rst_n, {}, "t1")
         assert got_st_n["71"]["time_updated"] == 200 and got_st_n["71"]["last_result"] == RESULT_OK
         assert got_md_n["71"] == hash_mod_mapdata(root) and verdict_n["status"] == "no_baseline"
-        assert got_rd_n["71"] == {"checked": "t1", "maps": rs.scan_roads(_mod_content_bases(root))}
+        assert got_rd_n["71"] == {"checked": "t1", "maps": rs.scan_roads(root)}
         for local_ts in (150, None):
             try:
                 accept_item("71", root, fresh, local_ts, st_n, md_n, rst_n, {}, "t1")

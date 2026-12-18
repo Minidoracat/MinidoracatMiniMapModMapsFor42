@@ -4,7 +4,6 @@
             <point x="13272.0" y="3458.0"/>
             <point x="13272.0" y="3608.0"/>
             <point x="13424.0" y="3760.0"/>
-            <point x="13424.0" y="4000.0"/>
         </points>
     </street>
     <street name="Last Minute Prepper Rd 02 (MiniMap)" width="7">
@@ -15,10 +14,16 @@
     </street>
     <street name="Last Minute Prepper Rd 03 (MiniMap)" width="4">
         <points>
-            <point x="13466.0" y="3681.0"/>
+            <point x="13466.0" y="3686.0"/>
             <point x="13466.0" y="3699.0"/>
             <point x="13481.0" y="3714.0"/>
             <point x="13562.0" y="3714.0"/>
+        </points>
+    </street>
+    <street name="Last Minute Prepper Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="13424.0" y="3775.0"/>
+            <point x="13424.0" y="4000.0"/>
         </points>
     </street>
 </streets>

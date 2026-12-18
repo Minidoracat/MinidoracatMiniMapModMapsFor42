@@ -1,0 +1,55 @@
+<streets version="1">
+    <street name="SecretZ Train Depot Refugee Camp Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="12050.0" y="9608.5"/>
+            <point x="11977.0" y="9608.5"/>
+            <point x="11954.0" y="9620.0"/>
+            <point x="11940.0" y="9634.0"/>
+            <point x="11927.5" y="9659.0"/>
+            <point x="11927.5" y="9708.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Train Depot Refugee Camp Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="11340.0" y="9746.0"/>
+            <point x="11533.0" y="9746.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Train Depot Refugee Camp Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="11890.5" y="9894.0"/>
+            <point x="11890.5" y="10059.0"/>
+            <point x="11913.5" y="10105.0"/>
+            <point x="11945.5" y="10137.0"/>
+            <point x="11968.5" y="10183.0"/>
+            <point x="11968.5" y="10299.5"/>
+            <point x="11958.0" y="10320.5"/>
+            <point x="11952.0" y="10326.5"/>
+            <point x="11931.5" y="10337.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Train Depot Refugee Camp Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="11357.0" y="9992.0"/>
+            <point x="11416.0" y="10051.0"/>
+            <point x="11437.0" y="10093.0"/>
+            <point x="11437.0" y="10300.0"/>
+            <point x="11444.5" y="10315.0"/>
+            <point x="11459.5" y="10329.5"/>
+            <point x="11474.0" y="10337.0"/>
+            <point x="11601.0" y="10337.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Train Depot Refugee Camp Rd 05 (MiniMap)" width="4">
+        <points>
+            <point x="11609.0" y="10337.0"/>
+            <point x="11931.5" y="10337.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Train Depot Refugee Camp Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="11605.0" y="10207.0"/>
+            <point x="11605.0" y="10519.0"/>
+        </points>
+    </street>
+</streets>

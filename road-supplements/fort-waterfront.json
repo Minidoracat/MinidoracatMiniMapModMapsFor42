@@ -1,0 +1,37 @@
+{
+  "dataset": "fort-waterfront",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3486814612",
+    "map_mod": "Fort Waterfront B42",
+    "map_dir": "Fort Waterfront B42",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "f3f3de451390119125d3e19105241bdaaeae40b2867eeaf5ecf6a9bcafd96487",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "濱水堡壘",
+    "cn": "滨水堡垒",
+    "en": "Fort Waterfront",
+    "jp": "フォート・ウォーターフロント"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        10137,
+        10991.5,
+        10202,
+        10991.5
+      ],
+      "evidence": {
+        "samples": 66,
+        "on_road": 66
+      }
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,51 @@
+{
+  "dataset": "begonia-town",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3736155379",
+    "map_mod": "Begonia_Town",
+    "map_dir": "Begonia_Town",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "48ab50d307d2ee8161c6a270683a28448ed472912eee0d52276001c41294dd5f",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "海棠鎮",
+    "cn": "海棠镇",
+    "en": "Begonia Town",
+    "jp": "ベゴニアタウン"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        11644.5,
+        7899,
+        11644.5,
+        7400
+      ],
+      "evidence": {
+        "samples": 500,
+        "on_road": 500
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        11644.5,
+        7795.5,
+        11692.5,
+        7795.5
+      ],
+      "evidence": {
+        "samples": 49,
+        "on_road": 49
+      }
+    }
+  ],
+  "retired": []
+}

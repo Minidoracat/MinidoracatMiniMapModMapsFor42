@@ -1,0 +1,163 @@
+{
+  "dataset": "atlanta-tower",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3525104670",
+    "map_mod": "Atlanta Tower Survival",
+    "map_dir": "Atlanta Tower Survival",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "0ada557a13f244e9e90b6804911e12920d0d6975729b7a577c1632c5ad93e24b",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "亞特蘭大大廈生存",
+    "cn": "亚特兰大大厦生存",
+    "en": "Atlanta Tower Survival",
+    "jp": "アトランタタワーサバイバル"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        11113.5,
+        12619.5,
+        11389.5,
+        12619.5
+      ],
+      "evidence": {
+        "samples": 277,
+        "on_road": 277
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        11113.5,
+        12687.5,
+        11389.5,
+        12687.5
+      ],
+      "evidence": {
+        "samples": 277,
+        "on_road": 277
+      }
+    },
+    {
+      "no": 3,
+      "width": 8,
+      "points": [
+        11321.5,
+        12602,
+        11321.5,
+        12823.5
+      ],
+      "evidence": {
+        "samples": 222,
+        "on_road": 222
+      }
+    },
+    {
+      "no": 4,
+      "width": 16,
+      "points": [
+        11113.5,
+        12612,
+        11113.5,
+        12887
+      ],
+      "evidence": {
+        "samples": 276,
+        "on_road": 276
+      }
+    },
+    {
+      "no": 5,
+      "width": 8,
+      "points": [
+        11185.5,
+        12602,
+        11185.5,
+        12896
+      ],
+      "evidence": {
+        "samples": 295,
+        "on_road": 295
+      }
+    },
+    {
+      "no": 6,
+      "width": 8,
+      "points": [
+        11113.5,
+        12755.5,
+        11389.5,
+        12755.5
+      ],
+      "evidence": {
+        "samples": 277,
+        "on_road": 277
+      }
+    },
+    {
+      "no": 7,
+      "width": 8,
+      "points": [
+        11253.5,
+        12602,
+        11253.5,
+        12896
+      ],
+      "evidence": {
+        "samples": 295,
+        "on_road": 295
+      }
+    },
+    {
+      "no": 8,
+      "width": 8,
+      "points": [
+        11389.5,
+        12602,
+        11389.5,
+        12896
+      ],
+      "evidence": {
+        "samples": 295,
+        "on_road": 295
+      }
+    },
+    {
+      "no": 9,
+      "width": 8,
+      "points": [
+        11113.5,
+        12823.5,
+        11389.5,
+        12823.5
+      ],
+      "evidence": {
+        "samples": 277,
+        "on_road": 277
+      }
+    },
+    {
+      "no": 10,
+      "width": 5,
+      "points": [
+        11185.5,
+        12896,
+        11185.5,
+        13054
+      ],
+      "evidence": {
+        "samples": 159,
+        "on_road": 159
+      }
+    }
+  ],
+  "retired": []
+}

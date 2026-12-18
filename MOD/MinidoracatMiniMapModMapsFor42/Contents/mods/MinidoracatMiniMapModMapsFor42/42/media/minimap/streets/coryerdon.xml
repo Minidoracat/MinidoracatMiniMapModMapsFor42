@@ -21,4 +21,630 @@
             <point x="7418.0" y="5936.5"/>
         </points>
     </street>
+    <street name="Coryerdon Rd 03 (MiniMap)" width="7">
+        <points>
+            <point x="7412.0" y="5736.5"/>
+            <point x="7496.0" y="5736.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 04 (MiniMap)" width="7">
+        <points>
+            <point x="7514.0" y="5736.5"/>
+            <point x="9294.5" y="5736.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 05 (MiniMap)" width="10">
+        <points>
+            <point x="9295.5" y="5813.5"/>
+            <point x="9400.5" y="5813.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 06 (MiniMap)" width="10">
+        <points>
+            <point x="9401.5" y="5993.5"/>
+            <point x="9401.5" y="5740.5"/>
+            <point x="9338.5" y="5740.5"/>
+            <point x="9338.5" y="5813.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 07 (MiniMap)" width="10">
+        <points>
+            <point x="9402.5" y="5809.5"/>
+            <point x="9550.5" y="5809.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 08 (MiniMap)" width="10">
+        <points>
+            <point x="9402.5" y="5764.5"/>
+            <point x="9551.5" y="5765.5"/>
+            <point x="9551.5" y="5993.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="7875.0" y="5736.5"/>
+            <point x="7875.0" y="5762.0"/>
+            <point x="7874.0" y="5769.0"/>
+            <point x="7874.0" y="5965.0"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 10 (MiniMap)" width="8">
+        <points>
+            <point x="7924.5" y="5737.5"/>
+            <point x="7924.5" y="5964.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 11 (MiniMap)" width="10">
+        <points>
+            <point x="8053.5" y="5737.5"/>
+            <point x="8053.5" y="5964.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 12 (MiniMap)" width="4">
+        <points>
+            <point x="9338.5" y="5813.5"/>
+            <point x="9336.0" y="5816.5"/>
+            <point x="9336.0" y="5843.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 13 (MiniMap)" width="4">
+        <points>
+            <point x="9343.5" y="5880.5"/>
+            <point x="9355.5" y="5879.5"/>
+            <point x="9355.5" y="5845.5"/>
+            <point x="9328.5" y="5844.5"/>
+            <point x="9327.5" y="5879.5"/>
+            <point x="9341.5" y="5880.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 14 (MiniMap)" width="10">
+        <points>
+            <point x="9402.5" y="5851.5"/>
+            <point x="9550.5" y="5851.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 15 (MiniMap)" width="6">
+        <points>
+            <point x="7925.5" y="5843.5"/>
+            <point x="7985.5" y="5843.5"/>
+            <point x="7988.5" y="5846.5"/>
+            <point x="7988.5" y="5875.5"/>
+            <point x="7991.5" y="5877.5"/>
+            <point x="8052.5" y="5877.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 16 (MiniMap)" width="10">
+        <points>
+            <point x="9473.5" y="5765.5"/>
+            <point x="9473.5" y="5993.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 17 (MiniMap)" width="10">
+        <points>
+            <point x="9295.5" y="5918.5"/>
+            <point x="9400.5" y="5918.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 18 (MiniMap)" width="6">
+        <points>
+            <point x="9771.5" y="5824.5"/>
+            <point x="9771.5" y="5993.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 19 (MiniMap)" width="7">
+        <points>
+            <point x="7829.0" y="5965.0"/>
+            <point x="8103.0" y="5965.0"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 20 (MiniMap)" width="6">
+        <points>
+            <point x="8397.5" y="6038.5"/>
+            <point x="8396.5" y="6002.5"/>
+            <point x="8188.5" y="6002.5"/>
+            <point x="8186.5" y="6004.5"/>
+            <point x="8186.5" y="6038.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 21 (MiniMap)" width="10">
+        <points>
+            <point x="9294.5" y="5994.5"/>
+            <point x="10495.0" y="5994.5"/>
+            <point x="10495.0" y="5707.5"/>
+            <point x="10433.5" y="5707.5"/>
+            <point x="10433.5" y="5729.0"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 22 (MiniMap)" width="6">
+        <points>
+            <point x="8103.5" y="6035.5"/>
+            <point x="7827.5" y="6036.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 23 (MiniMap)" width="4">
+        <points>
+            <point x="8232.5" y="6003.5"/>
+            <point x="8232.5" y="6038.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 24 (MiniMap)" width="4">
+        <points>
+            <point x="8279.5" y="6003.5"/>
+            <point x="8279.5" y="6038.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 25 (MiniMap)" width="8">
+        <points>
+            <point x="8105.5" y="6039.5"/>
+            <point x="8618.5" y="6039.5"/>
+            <point x="8619.5" y="6204.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 26 (MiniMap)" width="10">
+        <points>
+            <point x="9647.5" y="5995.5"/>
+            <point x="9646.5" y="6117.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 27 (MiniMap)" width="10">
+        <points>
+            <point x="9861.5" y="5995.5"/>
+            <point x="9860.5" y="6117.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 28 (MiniMap)" width="7">
+        <points>
+            <point x="7845.5" y="5704.0"/>
+            <point x="7845.5" y="6211.5"/>
+            <point x="8103.5" y="6211.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 29 (MiniMap)" width="6">
+        <points>
+            <point x="7846.5" y="6098.5"/>
+            <point x="8103.5" y="6098.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 30 (MiniMap)" width="12">
+        <points>
+            <point x="8248.5" y="6039.5"/>
+            <point x="8248.5" y="6113.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 31 (MiniMap)" width="8">
+        <points>
+            <point x="9294.5" y="5736.5"/>
+            <point x="9294.5" y="6205.5"/>
+            <point x="9079.0" y="6205.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 32 (MiniMap)" width="10">
+        <points>
+            <point x="9368.5" y="5995.5"/>
+            <point x="9368.5" y="6193.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 33 (MiniMap)" width="10">
+        <points>
+            <point x="9369.5" y="6090.5"/>
+            <point x="9857.0" y="6090.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 34 (MiniMap)" width="12">
+        <points>
+            <point x="8104.5" y="6113.5"/>
+            <point x="8248.5" y="6113.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 35 (MiniMap)" width="14">
+        <points>
+            <point x="8248.5" y="6113.5"/>
+            <point x="8248.5" y="6129.5"/>
+            <point x="8259.5" y="6139.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 36 (MiniMap)" width="8">
+        <points>
+            <point x="8394.5" y="6204.5"/>
+            <point x="8393.5" y="6138.5"/>
+            <point x="8259.5" y="6139.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 37 (MiniMap)" width="10">
+        <points>
+            <point x="9444.5" y="5995.5"/>
+            <point x="9445.5" y="6136.5"/>
+            <point x="9527.5" y="6135.5"/>
+            <point x="9527.5" y="5995.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 38 (MiniMap)" width="10">
+        <points>
+            <point x="9711.5" y="5995.5"/>
+            <point x="9712.5" y="6127.5"/>
+            <point x="9776.5" y="6126.5"/>
+            <point x="9775.5" y="5995.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 39 (MiniMap)" width="6">
+        <points>
+            <point x="7945.5" y="6099.5"/>
+            <point x="7945.5" y="6210.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 40 (MiniMap)" width="6">
+        <points>
+            <point x="8029.5" y="6099.5"/>
+            <point x="8028.5" y="6156.5"/>
+            <point x="7946.5" y="6156.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 41 (MiniMap)" width="6">
+        <points>
+            <point x="8160.5" y="6216.5"/>
+            <point x="8180.5" y="6216.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 42 (MiniMap)" width="10">
+        <points>
+            <point x="8181.5" y="6114.5"/>
+            <point x="8181.5" y="6294.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 43 (MiniMap)" width="12">
+        <points>
+            <point x="8259.5" y="6139.5"/>
+            <point x="8259.5" y="6296.0"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 44 (MiniMap)" width="6">
+        <points>
+            <point x="8360.5" y="6139.5"/>
+            <point x="8360.5" y="6204.5"/>
+            <point x="8357.5" y="6207.5"/>
+            <point x="8357.5" y="6243.5"/>
+            <point x="8313.5" y="6244.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 45 (MiniMap)" width="10">
+        <points>
+            <point x="9046.0" y="6205.5"/>
+            <point x="8313.5" y="6205.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 46 (MiniMap)" width="10">
+        <points>
+            <point x="9405.5" y="6194.5"/>
+            <point x="9295.5" y="6195.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 47 (MiniMap)" width="6">
+        <points>
+            <point x="8696.5" y="6254.5"/>
+            <point x="8773.5" y="6254.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 48 (MiniMap)" width="4">
+        <points>
+            <point x="8775.5" y="6205.5"/>
+            <point x="8775.5" y="6304.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 49 (MiniMap)" width="7">
+        <points>
+            <point x="7898.5" y="6211.5"/>
+            <point x="7898.5" y="6330.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 50 (MiniMap)" width="6">
+        <points>
+            <point x="8162.5" y="6271.5"/>
+            <point x="8180.5" y="6271.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 51 (MiniMap)" width="8">
+        <points>
+            <point x="8259.5" y="6296.0"/>
+            <point x="8104.5" y="6296.0"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 52 (MiniMap)" width="8">
+        <points>
+            <point x="8259.5" y="6294.5"/>
+            <point x="8261.5" y="6296.5"/>
+            <point x="8311.5" y="6296.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 53 (MiniMap)" width="8">
+        <points>
+            <point x="8479.5" y="6206.5"/>
+            <point x="8479.5" y="6336.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 54 (MiniMap)" width="7">
+        <points>
+            <point x="8028.5" y="6211.5"/>
+            <point x="8028.5" y="6403.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 55 (MiniMap)" width="8">
+        <points>
+            <point x="8070.5" y="6212.5"/>
+            <point x="8070.5" y="6402.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 56 (MiniMap)" width="8">
+        <points>
+            <point x="8256.5" y="6338.5"/>
+            <point x="8311.5" y="6338.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 57 (MiniMap)" width="8">
+        <points>
+            <point x="8255.5" y="6297.5"/>
+            <point x="8255.5" y="6402.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 58 (MiniMap)" width="10">
+        <points>
+            <point x="8312.5" y="6140.5"/>
+            <point x="8312.5" y="6563.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 59 (MiniMap)" width="8">
+        <points>
+            <point x="8750.5" y="6376.5"/>
+            <point x="8837.5" y="6376.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 60 (MiniMap)" width="8">
+        <points>
+            <point x="8697.5" y="6304.5"/>
+            <point x="8838.5" y="6305.5"/>
+            <point x="8837.5" y="6550.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 61 (MiniMap)" width="12">
+        <points>
+            <point x="8028.5" y="6403.5"/>
+            <point x="8031.5" y="6403.5"/>
+            <point x="8311.5" y="6403.5"/>
+            <point x="8314.5" y="6406.5"/>
+            <point x="8365.5" y="6406.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 62 (MiniMap)" width="8">
+        <points>
+            <point x="8695.5" y="6206.5"/>
+            <point x="8695.5" y="6337.5"/>
+            <point x="8405.5" y="6337.5"/>
+            <point x="8404.5" y="6463.5"/>
+            <point x="8837.5" y="6464.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 63 (MiniMap)" width="6">
+        <points>
+            <point x="8405.5" y="6387.5"/>
+            <point x="8514.5" y="6387.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 64 (MiniMap)" width="6">
+        <points>
+            <point x="8515.5" y="6338.5"/>
+            <point x="8515.5" y="6463.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 65 (MiniMap)" width="6">
+        <points>
+            <point x="8516.5" y="6405.5"/>
+            <point x="8618.5" y="6405.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 66 (MiniMap)" width="8">
+        <points>
+            <point x="8659.5" y="6338.5"/>
+            <point x="8659.5" y="6463.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 67 (MiniMap)" width="4">
+        <points>
+            <point x="8748.5" y="6305.5"/>
+            <point x="8748.5" y="6374.5"/>
+            <point x="8750.5" y="6376.5"/>
+            <point x="8748.5" y="6379.5"/>
+            <point x="8748.5" y="6463.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 68 (MiniMap)" width="8">
+        <points>
+            <point x="8145.5" y="6297.5"/>
+            <point x="8145.5" y="6563.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 69 (MiniMap)" width="8">
+        <points>
+            <point x="8214.5" y="6297.5"/>
+            <point x="8214.5" y="6402.5"/>
+            <point x="8216.5" y="6405.5"/>
+            <point x="8216.5" y="6563.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 70 (MiniMap)" width="8">
+        <points>
+            <point x="8403.5" y="6349.5"/>
+            <point x="8366.5" y="6350.5"/>
+            <point x="8366.5" y="6563.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 71 (MiniMap)" width="4">
+        <points>
+            <point x="8564.5" y="6406.5"/>
+            <point x="8564.5" y="6463.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 72 (MiniMap)" width="8">
+        <points>
+            <point x="8619.5" y="6338.5"/>
+            <point x="8619.5" y="6563.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 73 (MiniMap)" width="10">
+        <points>
+            <point x="9034.5" y="6206.5"/>
+            <point x="9034.5" y="6593.5"/>
+            <point x="8915.5" y="6594.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 74 (MiniMap)" width="10">
+        <points>
+            <point x="8105.5" y="6476.5"/>
+            <point x="8311.5" y="6476.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 75 (MiniMap)" width="9">
+        <points>
+            <point x="7898.5" y="6330.5"/>
+            <point x="7900.5" y="6330.5"/>
+            <point x="7951.5" y="6331.5"/>
+            <point x="7951.5" y="6505.5"/>
+            <point x="8017.5" y="6507.5"/>
+            <point x="8017.5" y="6713.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 76 (MiniMap)" width="4">
+        <points>
+            <point x="8443.5" y="6465.5"/>
+            <point x="8443.5" y="6539.5"/>
+            <point x="8445.5" y="6541.5"/>
+            <point x="8508.0" y="6541.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 77 (MiniMap)" width="7">
+        <points>
+            <point x="8104.5" y="5737.5"/>
+            <point x="8104.5" y="6564.5"/>
+            <point x="8708.5" y="6564.5"/>
+            <point x="8708.5" y="6587.5"/>
+            <point x="8913.5" y="6587.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 78 (MiniMap)" width="4">
+        <points>
+            <point x="8685.5" y="6544.5"/>
+            <point x="8684.5" y="6563.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 79 (MiniMap)" width="10">
+        <points>
+            <point x="8510.5" y="6566.5"/>
+            <point x="8510.5" y="6713.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 80 (MiniMap)" width="6">
+        <points>
+            <point x="8721.5" y="6588.5"/>
+            <point x="8720.5" y="6653.5"/>
+            <point x="8511.5" y="6653.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 81 (MiniMap)" width="8">
+        <points>
+            <point x="8610.5" y="6654.5"/>
+            <point x="8610.5" y="6807.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 82 (MiniMap)" width="8">
+        <points>
+            <point x="8685.5" y="6654.5"/>
+            <point x="8685.5" y="6807.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 83 (MiniMap)" width="10">
+        <points>
+            <point x="8914.5" y="6206.5"/>
+            <point x="8913.5" y="6808.5"/>
+            <point x="8536.5" y="6808.5"/>
+            <point x="8534.5" y="6714.5"/>
+            <point x="8010.5" y="6714.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 84 (MiniMap)" width="6">
+        <points>
+            <point x="8703.5" y="6809.5"/>
+            <point x="8703.5" y="6873.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 85 (MiniMap)" width="6">
+        <points>
+            <point x="8823.5" y="6845.5"/>
+            <point x="8604.5" y="6846.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 86 (MiniMap)" width="6">
+        <points>
+            <point x="8825.5" y="6859.5"/>
+            <point x="8945.5" y="6859.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 87 (MiniMap)" width="6">
+        <points>
+            <point x="8823.5" y="6876.5"/>
+            <point x="8731.5" y="6876.5"/>
+            <point x="8728.5" y="6874.5"/>
+            <point x="8703.5" y="6873.5"/>
+            <point x="8604.5" y="6874.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 88 (MiniMap)" width="10">
+        <points>
+            <point x="8603.5" y="6809.5"/>
+            <point x="8603.5" y="7006.5"/>
+            <point x="8572.5" y="7008.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 89 (MiniMap)" width="6">
+        <points>
+            <point x="8824.5" y="6809.5"/>
+            <point x="8824.5" y="7101.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 90 (MiniMap)" width="6">
+        <points>
+            <point x="8731.5" y="6945.5"/>
+            <point x="8945.5" y="6945.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 91 (MiniMap)" width="6">
+        <points>
+            <point x="8603.5" y="7000.0"/>
+            <point x="8945.5" y="7000.0"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 92 (MiniMap)" width="6">
+        <points>
+            <point x="8730.5" y="6847.5"/>
+            <point x="8729.5" y="7197.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 93 (MiniMap)" width="4">
+        <points>
+            <point x="8695.5" y="7106.5"/>
+            <point x="8572.5" y="7107.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 94 (MiniMap)" width="6">
+        <points>
+            <point x="8946.5" y="6860.5"/>
+            <point x="8945.5" y="7102.5"/>
+            <point x="8697.5" y="7101.5"/>
+        </points>
+    </street>
+    <street name="Coryerdon Rd 95 (MiniMap)" width="4">
+        <points>
+            <point x="8696.5" y="7001.5"/>
+            <point x="8696.5" y="7160.5"/>
+            <point x="8613.5" y="7161.5"/>
+            <point x="8612.5" y="7107.5"/>
+        </points>
+    </street>
 </streets>

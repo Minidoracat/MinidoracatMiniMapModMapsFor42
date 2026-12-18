@@ -1,0 +1,41 @@
+{
+  "dataset": "hunters-base-small",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3664225685",
+    "map_mod": "Hunter'sBaseB42Small",
+    "map_dir": "hunter's_base_small",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "45baaeec8cbeea984fa1c18b2ab0d10c773ba7ed447fddffac0735c104bd26b0",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "獵人基地（小型版）",
+    "cn": "猎人基地（小型版）",
+    "en": "Hunter's Base (Small)",
+    "jp": "ハンターズベース（小型版）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        5940,
+        5836,
+        6152.5,
+        5835.5,
+        6244.5,
+        5789.5,
+        6295,
+        5738
+      ],
+      "evidence": {
+        "samples": 387,
+        "on_road": 387
+      }
+    }
+  ],
+  "retired": []
+}

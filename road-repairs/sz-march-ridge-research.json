@@ -1,0 +1,80 @@
+{
+  "dataset": "sz-march-ridge-research",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_MarchRidge_ResearchFacility",
+    "streets_xml_sha256": "8c918416d75243ef43e60c371a3809e2d57f9ec34069f9ec64c707064459235b",
+    "captured": "2026-12-18"
+  },
+  "operations": [
+    {
+      "name": "Fiddler's Trail",
+      "index": 0,
+      "expectedWidth": 15,
+      "expectedPoints": [
+        8343,
+        12323.5,
+        10585,
+        12324.5
+      ],
+      "survey": "blocked",
+      "navCut": [
+        1,
+        3
+      ],
+      "reason": "研究設施西側 x=10277 和東側 x=10460 的金屬路障與崗哨設施都沒有兩格車道。插點沿作者原始斜線，四捨五入至 float32。",
+      "replacementPoints": [
+        8343,
+        12323.5,
+        10276,
+        12324.3623046875,
+        10280,
+        12324.3642578125,
+        10459.5,
+        12324.4443359375,
+        10462,
+        12324.4453125,
+        10585,
+        12324.5
+      ]
+    },
+    {
+      "name": "Patton St",
+      "index": 1,
+      "expectedWidth": 8,
+      "expectedPoints": [
+        10364,
+        12332,
+        10364,
+        12829
+      ],
+      "survey": "blocked",
+      "navCut": [
+        1,
+        3,
+        5
+      ],
+      "reason": "由北到南先是警衛室與 y=12399 外牆，接著 y=12457–12460 木箱與內門，南口 y=12542 再遇封鎖。各段均無連續兩格車道。",
+      "replacementPoints": [
+        10364,
+        12332,
+        10364,
+        12373,
+        10364,
+        12400.5,
+        10364,
+        12456,
+        10364,
+        12470.5,
+        10364,
+        12541.5,
+        10364,
+        12551.5,
+        10364,
+        12829
+      ]
+    }
+  ]
+}

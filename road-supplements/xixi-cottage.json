@@ -1,0 +1,61 @@
+{
+  "dataset": "xixi-cottage",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3685508479",
+    "map_mod": "Xixi's Serene Cottage",
+    "map_dir": "Xixi's Serene Cottage",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "7989e98a0b671e04670e7372b3d3a0720df0b5257c3b9007e8c4cddbe2a5d11d",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "汐汐的靜謐小屋",
+    "cn": "汐汐的静谧小屋",
+    "en": "Xixi's Serene Cottage",
+    "jp": "汐汐の静かなコテージ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        7521,
+        8040,
+        7521,
+        8154
+      ],
+      "evidence": {
+        "samples": 115,
+        "on_road": 115
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        7440,
+        8154,
+        7684,
+        8154,
+        7698,
+        8147,
+        7709,
+        8136,
+        7715,
+        8122,
+        7715,
+        8093,
+        7733,
+        8058
+      ],
+      "evidence": {
+        "samples": 358,
+        "on_road": 358
+      }
+    }
+  ],
+  "retired": []
+}

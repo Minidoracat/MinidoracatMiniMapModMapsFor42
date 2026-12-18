@@ -1,0 +1,115 @@
+<streets version="1">
+    <street name="Greenleaf Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="6795.0" y="10205.5"/>
+            <point x="6900.0" y="10205.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="6558.0" y="10251.5"/>
+            <point x="6664.0" y="10251.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="6605.5" y="10251.5"/>
+            <point x="6605.5" y="10371.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="6605.5" y="10285.5"/>
+            <point x="6681.5" y="10284.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 05 (MiniMap)" width="5">
+        <points>
+            <point x="6558.5" y="10200.0"/>
+            <point x="6558.0" y="10494.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="6558.0" y="10371.5"/>
+            <point x="6719.5" y="10372.5"/>
+            <point x="6756.5" y="10409.5"/>
+            <point x="6795.0" y="10409.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 07 (MiniMap)" width="6">
+        <points>
+            <point x="6795.0" y="10200.0"/>
+            <point x="6795.0" y="10494.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 08 (MiniMap)" width="5">
+        <points>
+            <point x="6300.0" y="10589.5"/>
+            <point x="6394.5" y="10494.5"/>
+            <point x="6900.0" y="10494.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 09 (MiniMap)" width="3">
+        <points>
+            <point x="6739.5" y="10551.5"/>
+            <point x="6826.5" y="10551.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 10 (MiniMap)" width="4">
+        <points>
+            <point x="6595.5" y="10494.5"/>
+            <point x="6595.5" y="10664.0"/>
+            <point x="6618.5" y="10682.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="6728.5" y="10601.5"/>
+            <point x="6737.5" y="10610.5"/>
+            <point x="6826.5" y="10609.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 12 (MiniMap)" width="4">
+        <points>
+            <point x="6826.5" y="10494.5"/>
+            <point x="6827.5" y="10627.5"/>
+            <point x="6826.5" y="10666.5"/>
+            <point x="6823.5" y="10672.5"/>
+            <point x="6825.5" y="10677.5"/>
+            <point x="6830.5" y="10679.5"/>
+            <point x="6837.5" y="10686.5"/>
+            <point x="6843.5" y="10688.5"/>
+            <point x="6845.5" y="10693.5"/>
+            <point x="6879.5" y="10728.5"/>
+            <point x="6879.5" y="10738.5"/>
+            <point x="6868.5" y="10749.5"/>
+            <point x="6854.0" y="10749.5"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 13 (MiniMap)" width="4">
+        <points>
+            <point x="6315.5" y="10574.0"/>
+            <point x="6315.5" y="10580.0"/>
+            <point x="6350.0" y="10580.0"/>
+            <point x="6370.5" y="10600.5"/>
+            <point x="6370.5" y="10752.0"/>
+            <point x="6394.5" y="10776.0"/>
+            <point x="6419.5" y="10776.0"/>
+        </points>
+    </street>
+    <street name="Greenleaf Rd 14 (MiniMap)" width="4">
+        <points>
+            <point x="6825.5" y="10674.0"/>
+            <point x="6818.5" y="10674.5"/>
+            <point x="6793.5" y="10699.5"/>
+            <point x="6756.5" y="10699.5"/>
+            <point x="6745.5" y="10688.5"/>
+            <point x="6743.5" y="10688.5"/>
+            <point x="6732.5" y="10699.5"/>
+            <point x="6631.5" y="10699.5"/>
+            <point x="6620.5" y="10688.5"/>
+            <point x="6618.5" y="10682.5"/>
+        </points>
+    </street>
+</streets>

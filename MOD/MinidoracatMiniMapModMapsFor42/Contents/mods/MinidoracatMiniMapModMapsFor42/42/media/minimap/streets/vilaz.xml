@@ -5,4 +5,51 @@
             <point x="9900.0" y="9789.0"/>
         </points>
     </street>
+    <street name="Vila Z Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="9612.0" y="9789.0"/>
+            <point x="9612.0" y="9636.5"/>
+            <point x="9802.0" y="9636.5"/>
+            <point x="9802.0" y="9789.0"/>
+        </points>
+    </street>
+    <street name="Vila Z Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="9725.5" y="9687.5"/>
+            <point x="9801.5" y="9688.5"/>
+        </points>
+    </street>
+    <street name="Vila Z Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="9767.5" y="9637.5"/>
+            <point x="9767.5" y="9687.5"/>
+        </points>
+    </street>
+    <street name="Vila Z Rd 05 (MiniMap)" width="4">
+        <points>
+            <point x="9803.5" y="9681.5"/>
+            <point x="9847.5" y="9681.5"/>
+        </points>
+    </street>
+    <street name="Vila Z Rd 06 (MiniMap)" width="3">
+        <points>
+            <point x="9724.5" y="9637.5"/>
+            <point x="9724.5" y="9739.5"/>
+            <point x="9746.5" y="9738.5"/>
+            <point x="9745.5" y="9704.5"/>
+            <point x="9747.5" y="9688.5"/>
+        </points>
+    </street>
+    <street name="Vila Z Rd 07 (MiniMap)" width="4">
+        <points>
+            <point x="9848.5" y="9620.0"/>
+            <point x="9848.5" y="9789.0"/>
+        </points>
+    </street>
+    <street name="Vila Z Rd 08 (MiniMap)" width="3">
+        <points>
+            <point x="9803.5" y="9749.5"/>
+            <point x="9847.5" y="9749.5"/>
+        </points>
+    </street>
 </streets>

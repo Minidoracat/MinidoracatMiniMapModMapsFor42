@@ -1,0 +1,14 @@
+<streets version="1">
+    <street name="Trapala Lake Town Rd 01 (MiniMap)" width="4">
+        <points>
+            <point x="8273.0" y="11882.0"/>
+            <point x="8388.0" y="11882.0"/>
+        </points>
+    </street>
+    <street name="Trapala Lake Town Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="8989.0" y="11867.5"/>
+            <point x="9000.0" y="11867.5"/>
+        </points>
+    </street>
+</streets>

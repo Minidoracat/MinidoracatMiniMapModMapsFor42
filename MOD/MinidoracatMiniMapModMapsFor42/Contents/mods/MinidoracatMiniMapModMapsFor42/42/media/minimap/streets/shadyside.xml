@@ -1,0 +1,32 @@
+<streets version="1">
+    <street name="Shadyside Rd 01 (MiniMap)" width="3">
+        <points>
+            <point x="5701.5" y="9942.0"/>
+            <point x="5701.5" y="10308.5"/>
+        </points>
+    </street>
+    <street name="Shadyside Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="5701.5" y="10308.5"/>
+            <point x="6093.0" y="10308.5"/>
+            <point x="6111.0" y="10299.0"/>
+            <point x="6204.0" y="10206.0"/>
+            <point x="6214.5" y="10184.0"/>
+            <point x="6214.5" y="10136.0"/>
+        </points>
+    </street>
+    <street name="Shadyside Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="5750.5" y="10308.5"/>
+            <point x="5751.5" y="10410.5"/>
+            <point x="5754.5" y="10416.5"/>
+            <point x="5767.5" y="10429.5"/>
+            <point x="5783.5" y="10436.5"/>
+            <point x="5966.5" y="10436.5"/>
+            <point x="5979.5" y="10431.5"/>
+            <point x="5993.5" y="10417.5"/>
+            <point x="5998.5" y="10404.5"/>
+            <point x="5998.5" y="10308.5"/>
+        </points>
+    </street>
+</streets>

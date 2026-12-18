@@ -1,0 +1,39 @@
+<streets version="1">
+    <street name="VaultTec Vault - Louisville Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="14606.5" y="2712.5"/>
+            <point x="14483.0" y="2712.5"/>
+            <point x="14451.5" y="2744.0"/>
+            <point x="14451.5" y="2835.0"/>
+            <point x="14486.0" y="2869.5"/>
+            <point x="14491.5" y="2870.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Louisville Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="14491.5" y="2770.0"/>
+            <point x="14606.5" y="2770.0"/>
+            <point x="14606.5" y="2712.5"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Louisville Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="14461.0" y="2738.0"/>
+            <point x="14491.5" y="2768.5"/>
+            <point x="14491.5" y="2895.0"/>
+            <point x="14533.5" y="2937.0"/>
+            <point x="14533.5" y="2999.5"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Louisville Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="14606.5" y="2770.0"/>
+            <point x="14608.5" y="2770.0"/>
+            <point x="14644.5" y="2806.0"/>
+            <point x="14644.5" y="2928.5"/>
+            <point x="14612.5" y="2928.5"/>
+            <point x="14600.5" y="2940.5"/>
+            <point x="14533.5" y="2940.5"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,51 @@
+{
+  "dataset": "trapalaketown",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3390327877",
+    "map_mod": "TrapalaketownB42",
+    "map_dir": "Trapalaketown",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "f578d58e31baed6c4384149a2c5c23faad32f983a16c184b3b742826a437bcda",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "特拉帕湖鎮",
+    "cn": "特拉帕湖镇",
+    "en": "Trapala Lake Town",
+    "jp": "トラパラ湖の町"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        8273,
+        11882,
+        8388,
+        11882
+      ],
+      "evidence": {
+        "samples": 116,
+        "on_road": 112
+      }
+    },
+    {
+      "no": 2,
+      "width": 5,
+      "points": [
+        8989,
+        11867.5,
+        9000,
+        11867.5
+      ],
+      "evidence": {
+        "samples": 12,
+        "on_road": 12
+      }
+    }
+  ],
+  "retired": []
+}

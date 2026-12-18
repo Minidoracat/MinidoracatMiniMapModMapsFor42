@@ -1,0 +1,67 @@
+{
+  "dataset": "tikitown",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3037854728",
+    "map_mod": "tikitown",
+    "map_dir": "Tikitown",
+    "streets_xml_sha256": "d2437fbdc2ad319ce9728d2f49d0c754c5bc3f0f68121a9415283d639026c39d",
+    "upstream_street_count": 105,
+    "worldmap_xml_sha256": "37763f0e6a92ee70bdc26a23ced2755c2984f562f3ec0243d38ce11b9489c470",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Tikitown & PowerPlant",
+    "ch": "提基鎮＆發電廠",
+    "cn": "提基镇＆发电厂",
+    "jp": "ティキタウン＆発電所"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        7066,
+        7365,
+        7081,
+        7365,
+        7088,
+        7372,
+        7088,
+        7383,
+        7081,
+        7390,
+        7066,
+        7390,
+        7059,
+        7383,
+        7059,
+        7372,
+        7066,
+        7365
+      ],
+      "evidence": {
+        "samples": 89,
+        "on_road": 89
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        7609,
+        7707,
+        7614,
+        7712.5,
+        7647,
+        7712.5
+      ],
+      "evidence": {
+        "samples": 41,
+        "on_road": 41
+      }
+    }
+  ],
+  "retired": []
+}

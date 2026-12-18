@@ -1,0 +1,137 @@
+{
+  "dataset": "vault-tec-rosewood",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3697082724",
+    "map_mod": "VaultTec B42 version",
+    "map_dir": "VaultTec_Rosewood",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "a923bd39772ca0d0fdebbc650335af7491043f73ae054266dced311ddfc6912d",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "VaultTec 避難所－羅斯伍德",
+    "cn": "VaultTec 避难所－罗斯伍德",
+    "en": "VaultTec Vault - Rosewood",
+    "jp": "VaultTec 避難所（ローズウッド）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        6117.5,
+        10563.5,
+        6295.5,
+        10563.5,
+        6295.5,
+        10594,
+        6296.5,
+        10593
+      ],
+      "evidence": {
+        "samples": 210,
+        "on_road": 210
+      }
+    },
+    {
+      "no": 2,
+      "width": 5,
+      "points": [
+        6232,
+        10563.5,
+        6232,
+        10682,
+        6270.5,
+        10682,
+        6279.5,
+        10674.5,
+        6288.5,
+        10682,
+        6295.5,
+        10682
+      ],
+      "evidence": {
+        "samples": 186,
+        "on_road": 186
+      }
+    },
+    {
+      "no": 3,
+      "width": 5,
+      "points": [
+        6295.5,
+        10594,
+        6295.5,
+        10715
+      ],
+      "evidence": {
+        "samples": 122,
+        "on_road": 122
+      }
+    },
+    {
+      "no": 4,
+      "width": 6,
+      "points": [
+        6117.5,
+        10563.5,
+        6117.5,
+        10662,
+        6118.5,
+        10672.5,
+        6121.5,
+        10689.5,
+        6166.5,
+        10735.5,
+        6167.5,
+        10739.5,
+        6172.5,
+        10741.5,
+        6189.5,
+        10757.5,
+        6193.5,
+        10758.5,
+        6196.5,
+        10764.5,
+        6213.5,
+        10781.5,
+        6239.5,
+        10783.5,
+        6272.5,
+        10783.5,
+        6275.5,
+        10780.5,
+        6278.5,
+        10780.5,
+        6280.5,
+        10782.5,
+        6295.5,
+        10782.5,
+        6295.5,
+        10800
+      ],
+      "evidence": {
+        "samples": 356,
+        "on_road": 356
+      }
+    },
+    {
+      "no": 5,
+      "width": 5,
+      "points": [
+        6295.5,
+        10727,
+        6295.5,
+        10782.5
+      ],
+      "evidence": {
+        "samples": 56,
+        "on_road": 56
+      }
+    }
+  ],
+  "retired": []
+}

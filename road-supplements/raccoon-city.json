@@ -1,0 +1,39 @@
+{
+  "dataset": "raccoon-city",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3388468313",
+    "map_mod": "RaccoonCityB42",
+    "map_dir": "RaccoonCity",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "4829e5ef74b33bad335bfd4fc4c0929c527caf40ec6ae2162cdd379792bf9813",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "浣熊市",
+    "cn": "浣熊市",
+    "en": "Raccoon City",
+    "jp": "ラクーンシティ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        9904,
+        9800,
+        9904,
+        10549,
+        9926,
+        10593.5
+      ],
+      "evidence": {
+        "samples": 799,
+        "on_road": 799
+      }
+    }
+  ],
+  "retired": []
+}

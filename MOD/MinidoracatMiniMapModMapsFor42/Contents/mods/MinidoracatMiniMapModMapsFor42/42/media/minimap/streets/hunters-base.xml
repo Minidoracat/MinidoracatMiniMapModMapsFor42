@@ -1,0 +1,10 @@
+<streets version="1">
+    <street name="Hunter's Base Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="5940.0" y="5836.0"/>
+            <point x="6152.5" y="5835.5"/>
+            <point x="6244.5" y="5789.5"/>
+            <point x="6295.0" y="5738.0"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,37 @@
+{
+  "dataset": "foxtrot-warehouse",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3600377019",
+    "map_mod": "FoxtrotWarehouse",
+    "map_dir": "FoxtrotWarehouse",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "8630e202af48e332d2a7161231010fcefb6166cf807803af6f071347c3a09c20",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "狐步軍事倉庫",
+    "cn": "狐步军事仓库",
+    "en": "Foxtrot Warehouse",
+    "jp": "フォックストロット軍事倉庫"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        10592,
+        13200,
+        10592,
+        13500
+      ],
+      "evidence": {
+        "samples": 301,
+        "on_road": 301
+      }
+    }
+  ],
+  "retired": []
+}

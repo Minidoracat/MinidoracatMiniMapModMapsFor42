@@ -1,0 +1,55 @@
+{
+  "dataset": "sz-riverside1",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_Riverside_Checkpoint_1",
+    "streets_xml_sha256": "a93dbc786b3cab4dd08579c767355fe2ab10c574a26f7121e91e2dbb9fb924d8",
+    "captured": "2026-12-18"
+  },
+  "operations": [
+    {
+      "name": "Otter Creek Road",
+      "index": 0,
+      "expectedWidth": 8,
+      "expectedPoints": [
+        4362,
+        6110,
+        4362,
+        6685,
+        4381,
+        6723,
+        4412,
+        6754,
+        4442,
+        6769,
+        6733,
+        6769
+      ],
+      "survey": "blocked",
+      "navCut": [
+        5
+      ],
+      "reason": "x=6695 的鐵門與兩側路障橫跨整個 8 格路面，兩側都留到門前。",
+      "replacementPoints": [
+        4362,
+        6110,
+        4362,
+        6685,
+        4381,
+        6723,
+        4412,
+        6754,
+        4442,
+        6769,
+        6694,
+        6769,
+        6696,
+        6769,
+        6733,
+        6769
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "dataset": "muldraugh-overpass",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3677600363",
+    "map_mod": "Muldraugh-Checkpoint",
+    "map_dir": "Muldraugh-SouthernCheckpoint",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "df78ff2a953a5bfd6f418a8cef945a2a3a8b2f73757ac4d64a75a8cab57b7f91",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "馬爾德勞軍事檢查站－天橋",
+    "cn": "马尔德劳军事检查站－天桥",
+    "en": "Muldraugh Checkpoint - Overpass",
+    "jp": "マルドロー検問所・陸橋"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        10592,
+        10800,
+        10592,
+        10898
+      ],
+      "evidence": {
+        "samples": 99,
+        "on_road": 99
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        10790,
+        10800,
+        10790,
+        10892,
+        10784,
+        10904,
+        10774,
+        10915,
+        10768,
+        10924,
+        10768,
+        10934,
+        10774,
+        10947,
+        10782,
+        10955,
+        10793,
+        10961,
+        10800,
+        10961
+      ],
+      "evidence": {
+        "samples": 184,
+        "on_road": 184
+      }
+    },
+    {
+      "no": 3,
+      "width": 4,
+      "points": [
+        10538.5,
+        11204.5,
+        10545.5,
+        11192.5,
+        10559.5,
+        11185.5,
+        10574.5,
+        11171.5,
+        10579.5,
+        11158.5,
+        10587.5,
+        11150,
+        10587.5,
+        11058
+      ],
+      "evidence": {
+        "samples": 165,
+        "on_road": 165
+      }
+    },
+    {
+      "no": 4,
+      "width": 15,
+      "points": [
+        10500,
+        11204.5,
+        10800,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 301,
+        "on_road": 301
+      }
+    },
+    {
+      "no": 5,
+      "width": 4,
+      "points": [
+        10537.5,
+        11204.5,
+        10546.5,
+        11217.5,
+        10558.5,
+        11222.5,
+        10573.5,
+        11238.5,
+        10581.5,
+        11253.5,
+        10586.5,
+        11264.5,
+        10592,
+        11267
+      ],
+      "evidence": {
+        "samples": 85,
+        "on_road": 85
+      }
+    },
+    {
+      "no": 6,
+      "width": 4,
+      "points": [
+        10647.5,
+        11204.5,
+        10642.5,
+        11215.5,
+        10625.5,
+        11224.5,
+        10609.5,
+        11240.5,
+        10602.5,
+        11255.5,
+        10597.5,
+        11264.5,
+        10592,
+        11267
+      ],
+      "evidence": {
+        "samples": 86,
+        "on_road": 86
+      }
+    },
+    {
+      "no": 7,
+      "width": 14,
+      "points": [
+        10592,
+        11267,
+        10592,
+        11400
+      ],
+      "evidence": {
+        "samples": 134,
+        "on_road": 134
+      }
+    }
+  ],
+  "retired": []
+}

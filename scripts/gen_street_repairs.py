@@ -98,8 +98,11 @@ canonical 道路仍在、仍看得見，才真的隱藏。所以「上游漂移�
    修後比例 >= `_SHIFT_MIN_ON_ROAD` 且比修前高。verify 讀上游：原本相接（相交或端點在吸附距離內）的街，套用本包
    全部修正後仍要相接，否則**錯誤**（路口斷了不是上游漂移，是這份資料錯）。同一份地圖的補充道路也算在套用後的路網裡。
 
+11. **survey → 實測封路與局部改道**：只收核准的整組來源及線形。封路以 `navCut` 切掉導航段，
+    不改路名；橋頭、分流或成對截短另核對接線和可行車範圍。`survey` 不進 Lua。
+
 `replacementPoints` 必須等於 `rect_centerline(expectedPoints, expectedWidth)`、合法的
-gap-bridge 延伸、合法的 drop-vertex、median-split、trim-detach、median-cut 或 center-shift，`hideLabel` 的
+gap-bridge 延伸、合法的 drop-vertex、median-split、trim-detach、median-cut、center-shift 或實測核准線形，`hideLabel` 的
 `reference.points` 必須等於 `expectedPoints`：其他手繪新幾何、或沒有逐點相同證據的隱藏，
 一律 fail-closed。要走新規則就先有人核准，同時改這支的判定。
 
@@ -122,6 +125,7 @@ out-of-bounds 自動剔除已廢除：那些為了藏標籤砍掉整條路，判
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import struct
@@ -209,6 +213,7 @@ _OP_KEYS = {
     "noJunctionEvidence",
     "navCut",
     "centerShift",
+    "survey",
     "reason",
 }
 # 註冊清單引用形如 `streetRepairs = StreetRepairs["daisy-county"]`
@@ -605,6 +610,7 @@ def find_vanilla_streets(game_dir: Path | None) -> Path | None:
 class Street(NamedTuple):
     width: float | None
     flat: list[float]  # [x0,y0,x1,y1,...]，已 float32 round-trip
+    name: str
 
 
 def parse_streets(xml_bytes: bytes) -> list[Street]:
@@ -619,7 +625,7 @@ def parse_streets(xml_bytes: bytes) -> list[Street]:
                 flat.append(f32(float(p.get("x", "0"))))
                 flat.append(f32(float(p.get("y", "0"))))
         raw_w = st.get("width")
-        out.append(Street(f32(float(raw_w)) if raw_w else None, flat))
+        out.append(Street(f32(float(raw_w)) if raw_w else None, flat, st.get("name", "")))
     return out
 
 
@@ -678,10 +684,11 @@ class Op(NamedTuple):
     split_pair: tuple[str, int] | None = None  # median-split：對向車道的補充道路 (dataset, no)
     detach_from: int | None = None  # trim-detach：端點退離哪一條街（0-based index）
     no_junction: tuple[int, ...] | None = None  # no-junction：不和這幾條同圖街建路口（進執行期）
-    nav_cut: int | None = None  # median-cut：只從導航拿掉的段序（0-based，進執行期）
+    nav_cut: tuple[int, ...] | None = None  # 套用後點列的 0-based 段序
     center_shift: bool = False  # center-shift：replacementPoints 是逐點平移（證據不進執行期）
     # median-split onCarriageway：medianEvidence.sections 的 (near, far)，verify 拿來驗 pair 在 far 車道（不進執行期）
     split_lane: tuple | None = None
+    survey: str | None = None
 
 
 KIND_RECT = "rect-centerline"
@@ -694,6 +701,49 @@ KIND_DETACH = "trim-detach"
 KIND_CUT = "median-cut"
 KIND_NOJ = "no-junction"
 KIND_SHIFT = "center-shift"
+KIND_BLOCK = "block-cut"
+KIND_APPROACH = "checkpoint"
+
+# 原始與修後幾何一起鎖；一般規則無法從街道 XML 推斷圍欄、斷橋和車道開口。
+# 同一地圖有成對修正，整組比對，不能只收其中一半。只在重新勘驗後更新。
+_SURVEY_SHA = {
+    "daisy-county": "243698689e6e108a009feb9a1974d73661ab82e4d522a43aa956441be78eeb3c",
+    "dirkerdam": "5d61c6803a310a7a016d2ff0c55c09e0e3a876eaf9c95462b0b1533c5fb0cdc2",
+    "megurigaoka-city": "d7ac0f2dfbb59145dad9619ecca2a2ed3a0c0fb74228a9066b566b966682325c",
+    "mount-crow-city": "418b05706262c479f9b17b458ab037998d5c28ae1df3fb7c6ab19e8ee1a5f9ef",
+    "raven-creek": "21893852a94f7dad20a654d6f90f4d87ae4da4647bb68f6fd0c709206202459e",
+    "raven-creek-kardinal": "74d8e91bdb7e127e26c4dbb5df37416887fad451ca52f1baf7fd0d0a5fedd702",
+    "sz-checkpoint6": "6bca99dd003b814ef0bae8571b9f1119fa789bc6f818ec99f2cd4d656c756b16",
+    "sz-checkpoint8": "2df426cf5fbaa21a33dc4c7d322903ecdac177d6b3e7006319c360c455daff18",
+    "sz-march-ridge-research": "559abc8a77b4c21adbd09c8d04ae663ce99dde993ead3c335898dbc12c81e74d",
+    "sz-riverside1": "2e9a05bdf21548751892cfb1e5a15c45418f967e5ea032326985bbe0bdc8d0f8",
+    "sz-riverside2": "8a07b284404b40851ce03f0698d42918b22f448d1835dbcfd798138ec643a71d",
+    "sz-westpoint-bridge": "093c7896ab386595674273db5d4bd2d9e22377d29382ec7048b6a26dd61c7334",
+    "tikitown": "ad8e1f93edb4b5eebdcad8d19e829fbca9b4a3b8929f07cf91bf203b73baca5c",
+}
+
+
+def _survey_digest(ds: str, src: dict, rows: list[dict]) -> str:
+    fields = ("index", "name", "expectedWidth", "expectedPoints", "survey",
+              "replacementWidth", "replacementPoints", "noJunction", "navCut")
+    records = [[row.get(k) for k in fields] for row in sorted(rows, key=lambda r: r["index"])]
+    payload = [ds, src["map_mod"], src["map_dir"], records]
+    return hashlib.sha256(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+
+
+def _cuts(raw: object, points: list[float]) -> tuple[int, ...] | None:
+    count = len(points) // 2 - 1
+    if (not isinstance(raw, list) or not 0 < len(raw) <= _NOJ_MAX or len(raw) >= count
+            or not all(type(i) is int and 0 <= i < count for i in raw) or raw != sorted(set(raw))):
+        return None
+    return tuple(raw)
+
+
+def _split_axis(original: list[float], survey: str | None) -> list[float]:
+    # Bristol Pike 的兩條車道在 x=6949 圍籬前同時結束；不放寬其他分隔路的端點容差。
+    if survey == "paired":
+        return original[:-4] + [6947.5, 4539.5]
+    return original
 
 
 def classify_op(op: Op) -> str:
@@ -703,6 +753,8 @@ def classify_op(op: Op) -> str:
         return KIND_HIDE
     if op.split_pair is not None:
         return KIND_SPLIT
+    if op.survey:
+        return KIND_BLOCK if op.survey == "blocked" else KIND_APPROACH
     if op.detach_from is not None:
         return KIND_DETACH
     if op.nav_cut is not None:
@@ -749,6 +801,23 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
     center_shift = False
     split_lane = None
     lane_mode = False
+    survey = raw.get("survey")
+    if "survey" in raw:
+        if survey not in ("blocked", "approach", "paired"):
+            errors.append(f"{where}.survey 不是已核准的實測類別")
+        if not isinstance(raw.get("reason"), str) or not raw["reason"].strip():
+            errors.append(f"{where} 缺實測阻斷或改道依據")
+        allowed = {"index", "name", "expectedWidth", "expectedPoints", "replacementPoints", "survey", "reason"}
+        if survey == "blocked":
+            allowed.update(("navCut", "noJunction", "noJunctionEvidence"))
+        elif survey == "paired":
+            allowed.update(("medianSplit", "widthEvidence", "replacementWidth"))
+            if "medianSplit" not in raw:
+                errors.append(f"{where} 缺成對車道資料")
+        else:
+            allowed.add("replacementWidth")
+        if set(raw) - allowed:
+            errors.append(f"{where} 實測修正不能混用其他操作：{sorted(set(raw) - allowed)}")
     if "replacementPoints" in raw:
         rep = _flat_points(errors, f"{where}.replacementPoints", raw["replacementPoints"])
         if rep is not None and len(rep) // 2 > MAX_REPLACEMENT_POINTS:
@@ -757,6 +826,9 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
                 f" {MAX_REPLACEMENT_POINTS}"
             )
             rep = None
+        elif survey in ("blocked", "approach"):
+            if rep is not None and any(rep[i:i + 2] == rep[i + 2:i + 4] for i in range(0, len(rep) - 2, 2)):
+                errors.append(f"{where} 實測線不能含零長度路段")
         elif rep is not None and exp is not None and width is not None and "centerShift" in raw:
             rw = raw.get("replacementWidth")
             problem = center_shift_error(exp, width / 2, rep, rw if type(rw) is int else width, raw["centerShift"])
@@ -801,7 +873,7 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
             if lane_mode is not True and lane_mode is not False:
                 errors.append(f"{where}.medianSplit.onCarriageway 只能是 true 或省略")
                 lane_mode = False
-            problem = carriageway_error(exp, width / 2, rep, side=not lane_mode)
+            problem = carriageway_error(_split_axis(exp, survey), width / 2, rep, side=not lane_mode)
             if problem:
                 errors.append(f"{where}.replacementPoints（median-split 車道線）{problem}")
             pair = ms.get("pair") if isinstance(ms.get("pair"), dict) else {}
@@ -882,7 +954,7 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
             elif "noJunction" not in raw:
                 errors.append(f"{where}.navCut 必須搭配 noJunction（列被穿過的那條街，兩截才不會各自吸回去）")
             else:
-                nav_cut = cut[0]
+                nav_cut = (cut[0],)
             if "bridgeTo" in raw:
                 errors.append(f"{where}.bridgeTo 只用於 gap-bridge（這筆是 median-cut）")
         elif rep is not None and exp is not None and width is not None:
@@ -914,6 +986,10 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
                     else:
                         bridge_to = ti
 
+    if survey == "blocked" and exp is not None:
+        nav_cut = _cuts(raw.get("navCut"), rep or exp)
+        if nav_cut is None:
+            errors.append(f"{where}.navCut 須按序列出有效段序，且至少保留一段通路")
     hide = raw.get("hideLabel", False)
     if hide is not True and hide is not False:
         errors.append(f"{where}.hideLabel 只能是 true 或省略")
@@ -923,6 +999,8 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
         rw = raw["replacementWidth"]
         if not isinstance(rw, int) or isinstance(rw, bool) or not 1 <= rw <= _WIDTH_MAX:
             errors.append(f"{where}.replacementWidth 必須是 1..{_WIDTH_MAX} 的整數（主 MOD 只收整數路寬）")
+        elif survey == "approach" and rep is not None and width is not None and rw < width:
+            new_width = rw
         elif hide or ("replacementPoints" in raw and not any(k in raw for k in ("medianSplit", "dropVertex", "centerShift"))):
             errors.append(
                 f"{where}.replacementWidth 只能單獨使用（width-fix 點列不動、不隱藏路名；"
@@ -945,7 +1023,7 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
                 new_width = rw
     elif "widthEvidence" in raw:
         errors.append(f"{where}.widthEvidence 只用於 width-fix／median-split（這筆沒有 replacementWidth）")
-    if not hide and rep is None and "replacementWidth" not in raw and "noJunction" not in raw:
+    if not hide and rep is None and "replacementWidth" not in raw and "noJunction" not in raw and not nav_cut:
         errors.append(f"{where} 既不改幾何也不隱藏路名＝空修正，請刪除")
     if "bridgeTo" in raw and rep is None:
         errors.append(f"{where}.bridgeTo 只用於 gap-bridge（這筆沒有 replacementPoints）")
@@ -954,7 +1032,7 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
     if "trimTo" in raw and "dropVertex" not in raw:
         errors.append(f"{where}.trimTo 只用於 drop-vertex 移除頭尾端點")
     for key in ("medianSplit", "detachFrom", "navCut", "centerShift"):
-        if key in raw and rep is None:
+        if key in raw and rep is None and not (key == "navCut" and survey == "blocked"):
             errors.append(f"{where}.{key} 必須搭配 replacementPoints")
     if "navCut" in raw and any(k in raw for k in ("dropVertex", "medianSplit", "detachFrom")):
         errors.append(f"{where}.navCut 不能和 dropVertex／medianSplit／detachFrom 並用（median-cut 只插兩點）")
@@ -1024,6 +1102,7 @@ def _load_op(errors: list[str], warnings: list[str], where: str, raw: dict) -> O
         nav_cut,
         center_shift,
         split_lane,
+        survey,
     )
 
 
@@ -1078,6 +1157,10 @@ def load_pins(path: Path) -> tuple[Pins | None, list[str], list[str]]:
             continue
         seen.add(op.index)
         ops.append(op)
+    if not errors:
+        surveyed = [r for r in raw_ops if "survey" in r]
+        if (surveyed or ds in _SURVEY_SHA) and _survey_digest(ds, src, surveyed) != _SURVEY_SHA.get(ds):
+            errors.append(f"{path.name} 實測修正與核准的來源、街名、原寬、點列或成對切段不符")
     # no-junction 寫成對稱：主 MOD 要兩條街都有相符的修正才生效，列回本筆讓兩筆互相作證
     by_index = {o.index: o for o in ops}
     for o in ops:
@@ -1127,14 +1210,15 @@ def render_repair_table(pins_by_ds: dict[str, Pins]) -> bytes:
         f"接線 {kinds.count(KIND_BRIDGE)}、移除轉折點 {kinds.count(KIND_DROP)}、"
         f"換路寬 {kinds.count(KIND_WIDTH)}、中線平移 {kinds.count(KIND_SHIFT)}、分隔路拆線 {kinds.count(KIND_SPLIT)}、"
         f"端點退離 {kinds.count(KIND_DETACH)}、拿掉穿越分隔帶的段 {kinds.count(KIND_CUT)}、"
-        f"不建路口 {kinds.count(KIND_NOJ)}、隱藏標籤候選 {kinds.count(KIND_HIDE)}）",
+        f"不建路口 {kinds.count(KIND_NOJ)}、封路 {kinds.count(KIND_BLOCK)}、檢查站改道 {kinds.count(KIND_APPROACH)}、"
+        f"隱藏標籤候選 {kinds.count(KIND_HIDE)}）",
         "--",
         "-- 執行期契約：逐值比對 expectedWidth／expectedPoints，不符就略過該筆並 log",
         "-- （上游改版＝安全退回原樣，不擋同圖其他修正、也不擋新道路）。",
         "-- replacementWidth 只換路寬、點列不動；主 MOD 42.21.0-0.46.0 及更早版本不認得它，",
         "-- 該筆當空修正略過（log 一次），照作者路寬。",
         "-- noJunction（不和這幾條同圖街建路口）／navCut（只從導航拿掉這幾段）：主 MOD 0.51.0 及更早版本",
-        "-- 不認得——只帶 noJunction 的筆當空修正略過（log 一次），navCut 的筆只套插了共線點的點列，照舊相通。",
+        "-- 不認得，無法阻止穿過路障；請搭配支援 navCut 的主 MOD。",
         "-- hideLabel 只影響玩家地圖上的路名顯示，**不從導航路網移除該道路**；",
         "-- reference 是 vanilla 對應街道的 index/width/points，執行期須確認那條",
         "-- canonical 道路仍在且看得見，才真的隱藏我方這份重複標籤。",
@@ -1148,7 +1232,7 @@ def render_repair_table(pins_by_ds: dict[str, Pins]) -> bytes:
         lines.append(f"-- ==== {ds} ({p.map_mod} / {p.map_dir}) ====")
         lines.append(
             f"-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／"
-            f"median-cut／no-junction／exact-copy）在 {REPAIRS_DIR_NAME}/{ds}.json 的 reason；"
+            f"median-cut／no-junction／exact-copy／survey）在 {REPAIRS_DIR_NAME}/{ds}.json 的 reason；"
             "有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，"
             "有 navCut／noJunction＝只改導航路網"
         )
@@ -1172,7 +1256,7 @@ def render_repair_table(pins_by_ds: dict[str, Pins]) -> bytes:
                     % (o.ref_index, _fmt_num(o.ref_width), _fmt_flat(o.ref_points))
                 )
             if o.nav_cut is not None:
-                parts.append(f"navCut = {{ {o.nav_cut} }}")
+                parts.append("navCut = { " + ", ".join(map(str, o.nav_cut)) + " }")
             if o.no_junction:
                 parts.append("noJunction = { " + ", ".join(str(v) for v in o.no_junction) + " }")
             lines.append(f"    ops[{o.index}] = {{ " + ", ".join(parts) + " }")
@@ -1237,7 +1321,7 @@ def survey_upstream(
             warnings.append("vanilla streets.xml sha256 已變（本體改版，須人工覆核 reference）")
     for ds in sorted(pins_by_ds):
         p = pins_by_ds[ds]
-        xml = gsi.find_streets_xml(roots, p.workshop_id, p.map_dir)
+        xml = gsi.find_map_file(roots, p.workshop_id, p.map_dir, "streets.xml", p.map_mod)
         if xml is None:
             warnings.append(f"{ds} 找不到本機上游副本，跳過漂移檢查")
         else:
@@ -1251,6 +1335,9 @@ def survey_upstream(
                 or up[o.index].width != o.expected_width
                 or up[o.index].flat != o.expected_points
             ]
+            changed = [o.index for o in p.ops if o.survey and (o.index in stale or up[o.index].name != o.name)]
+            if changed:
+                errors.append(f"{ds} 實測街名、原寬或點列已變，須重新勘驗：index {changed}")
             if stale:
                 warnings.append(
                     f"{ds} {len(stale)}/{len(p.ops)} 筆 pin 與上游不符（執行期會安全略過）"
@@ -1353,8 +1440,9 @@ def survey_upstream(
                         continue
                     if not linked(a, wa, *applied(ops_by[t])):
                         idle.append((o.index, t))
-                if o.nav_cut is not None:
-                    seg = a[2 * o.nav_cut:2 * o.nav_cut + 4]
+                if o.nav_cut is not None and not o.survey:
+                    k = o.nav_cut[0] * 2
+                    seg = a[k:k + 4]
                     if not any(segments_cross(seg, applied(ops_by[t])[0]) for t in o.no_junction if t in ops_by):
                         uncut.append(o.index)
             if idle:
@@ -1455,7 +1543,10 @@ def split_pair_errors(project_root: Path, pins_by_ds: dict[str, Pins]) -> list[s
                 if problem:
                     errors.append(f"{where}（線在一側車道上）{problem}")
                 continue
-            problem = carriageway_error(o.expected_points, o.expected_width / 2, pts)
+            if o.survey == "paired" and ((sds, no) != ("dirkerdam", 7) or pts[-2:] != [6947.5, 4534]
+                                         or road.get("width") != 6):
+                errors.append(f"{where} 必須與 Bristol Pike 成對截在圍籬西側")
+            problem = carriageway_error(_split_axis(o.expected_points, o.survey), o.expected_width / 2, pts)
             if problem:
                 errors.append(f"{where} {problem}")
             elif signed_side(pts, o.expected_points) * signed_side(o.replacement_points, o.expected_points) >= 0:
@@ -1464,7 +1555,8 @@ def split_pair_errors(project_root: Path, pins_by_ds: dict[str, Pins]) -> list[s
 
 
 def map_supplements(project_root: Path, pins_by_ds: dict[str, Pins]) -> dict[str, list[tuple[list[float], float]]]:
-    """每份道路修正對應的補充道路（同 dataset 名或同地圖資料夾）→ [(點列, 路寬)]：verify 檢查路口時算進套用後的路網。"""
+    """驗路口只算同一張圖的補線，或修正明指的配對（例如德克丹 Map Fix 配本體）。"""
+    pairs = {ds: {op.split_pair[0] for op in p.ops if op.split_pair} for ds, p in pins_by_ds.items()}
     out: dict[str, list[tuple[list[float], float]]] = {ds: [] for ds in pins_by_ds}
     for f in sorted((project_root / SUPPLEMENTS_DIR_NAME).glob("*.json")):
         got = _supplement_roads(f)
@@ -1472,7 +1564,7 @@ def map_supplements(project_root: Path, pins_by_ds: dict[str, Pins]) -> dict[str
             continue
         src, roads = got
         for ds, p in pins_by_ds.items():
-            if f.stem != ds and src.get("map_dir") != p.map_dir:
+            if f.stem not in pairs[ds] and (src.get("map_mod"), src.get("map_dir")) != (p.map_mod, p.map_dir):
                 continue
             for r in roads:
                 pts, w = _flat_or_none(r.get("points")), r.get("width")
@@ -2033,6 +2125,33 @@ def cmd_selftest() -> int:
     def _verify(root: Path) -> Result:
         return verify(root, prefer=[str(root / "workshop")], game_dir=root / "game")
 
+    line = [10, 10, 30, 10, 50, 10, 70, 10]
+    check("可切第一和最後一段、保留中段", _cuts([0, 2], line) == (0, 2))
+    for bad in ([], [-1], [3], [0, 0], [False], [0, 1, 2], [2, 1]):
+        check(f"拒收無效或整條切除 {bad}", _cuts(bad, line) is None)
+
+    with tempfile.TemporaryDirectory() as td:
+        doc = _pin_doc()
+        row = doc["operations"][0]
+        del row["replacementPoints"]
+        row.update(survey="blocked", navCut=[0, 2], reason="兩個封閉端，保留中間路段")
+        doc["operations"] = [row]
+        root = _fixture(Path(td), doc)
+        rejected, _ = gen(root)
+        check("不能自行新增實測地圖", not rejected.ok)
+        _SURVEY_SHA["demo"] = _survey_digest("demo", doc["source"], [row])
+        try:
+            res, pins = gen(root)
+            check("可保留中段並切掉兩個封閉端", res.ok and pins["demo"].ops[0].nav_cut == (0, 2), str(res.errors))
+            xml = next((root / "workshop").rglob("streets.xml"))
+            xml.write_text(_XML.replace("Outline Rd", "Other Rd"), encoding="utf-8")
+            check("同座標異名不可沿用切段", not _verify(root).ok)
+            row["navCut"] = [1]
+            _fixture(root, doc)
+            check("不得改切中間通路", not gen(root)[0].ok)
+        finally:
+            del _SURVEY_SHA["demo"]
+
     with tempfile.TemporaryDirectory() as td:
         root = _fixture(Path(td) / "a", _pin_doc())
         res, _ = gen(root)
@@ -2077,7 +2196,7 @@ def cmd_selftest() -> int:
             and [classify_op(o) for o in pins.ops]
             == [KIND_RECT, KIND_HIDE, KIND_BRIDGE, KIND_DROP, KIND_DROP, KIND_WIDTH, KIND_SPLIT, KIND_DETACH,
                 KIND_CUT, KIND_NOJ, KIND_SHIFT]
-            and pins.ops[8].nav_cut == 1 and pins.ops[8].no_junction == (12,) and pins.ops[9].no_junction == (11,)
+            and pins.ops[8].nav_cut == (1,) and pins.ops[8].no_junction == (12,) and pins.ops[9].no_junction == (11,)
             and pins.ops[4].drop_vertex == (1, 3) and pins.ops[4].trim_to == 6
             and pins.ops[5].replacement_width == 11 and pins.ops[5].replacement_points is None
             and pins.ops[6].split_pair == ("demo", 1) and pins.ops[6].replacement_width == 6
@@ -2278,6 +2397,16 @@ def cmd_selftest() -> int:
         res = _verify(root)
         check("onCarriageway pair 沒蓋到 Far Side 那段：原本相接的街斷開＝錯誤",
               not res.ok and any("斷開" in e and "(15, 17)" in e for e in res.errors), str(res.errors + res.warnings))
+        alias = root / SUPPLEMENTS_DIR_NAME / "other.json"
+        other = {"source": {"map_mod": "OtherMod", "map_dir": "Demo"},
+                 "roads": [{"no": 1, "width": 6, "points": [1209, 100, 1209, 300]}]}
+        alias.write_text(json.dumps(other), encoding="utf-8")
+        res = _verify(root)
+        check("同名目錄的別版補線不能掩蓋斷口", any("斷開" in e and "(15, 17)" in e for e in res.errors))
+        other["source"]["map_mod"] = "DemoMod"
+        alias.write_text(json.dumps(other), encoding="utf-8")
+        res = _verify(root)
+        check("同模組同目錄的另一份補線可接回斷口", res.ok, str(res.errors))
 
     print(f"\n{'✅' if n_ok == n_all else '❌'} selftest {n_ok}/{n_all}")
     return 0 if n_ok == n_all else 1
@@ -2305,6 +2434,7 @@ def main(argv: list[str] | None = None) -> int:
                 f" 移除轉折點 {kinds.count(KIND_DROP):4d} 換路寬 {kinds.count(KIND_WIDTH):4d} 中線平移 {kinds.count(KIND_SHIFT):4d}"
                 f" 分隔路拆線 {kinds.count(KIND_SPLIT):4d} 端點退離 {kinds.count(KIND_DETACH):4d}"
                 f" 拿掉穿越段 {kinds.count(KIND_CUT):4d} 不建路口 {kinds.count(KIND_NOJ):4d}"
+                f" 封路 {kinds.count(KIND_BLOCK):4d} 檢查站改道 {kinds.count(KIND_APPROACH):4d}"
                 f" 隱藏標籤候選 {kinds.count(KIND_HIDE):4d}"
             )
         return 0 if result.ok else 1

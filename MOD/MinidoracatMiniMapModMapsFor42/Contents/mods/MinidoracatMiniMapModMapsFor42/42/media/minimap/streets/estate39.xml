@@ -1,0 +1,10 @@
+<streets version="1">
+    <street name="Estate 39 Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="8505.0" y="9861.0"/>
+            <point x="8492.0" y="9889.0"/>
+            <point x="8492.0" y="10018.0"/>
+            <point x="8350.0" y="10018.0"/>
+        </points>
+    </street>
+</streets>

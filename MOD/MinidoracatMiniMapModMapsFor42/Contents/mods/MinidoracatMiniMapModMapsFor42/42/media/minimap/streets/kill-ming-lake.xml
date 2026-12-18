@@ -1,0 +1,8 @@
+<streets version="1">
+    <street name="KillMingLake Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="8347.0" y="12185.5"/>
+            <point x="8411.0" y="12185.5"/>
+        </points>
+    </street>
+</streets>

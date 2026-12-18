@@ -1,0 +1,335 @@
+{
+  "dataset": "megurigaoka-city",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3318210146",
+    "map_mod": "Project Gurashi",
+    "map_dir": "Megurigaoka City, Kanagawa",
+    "streets_xml_sha256": "e888d587897420a41fd4a1bd9d65649903032d1b12af4fb9423d404bfa273e65",
+    "upstream_street_count": 2,
+    "worldmap_xml_sha256": "9dd788a70ef4923f661e113bb990bfbbf6bb2ba71adfe13c1d2497583a4a15bf",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Megurigaoka, Kanagawa",
+    "ch": "巡之丘市（學園孤島）",
+    "cn": "巡之丘市（学园孤岛）",
+    "jp": "巡ヶ丘市（がっこうぐらし！）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        770,
+        3028,
+        833,
+        3028
+      ],
+      "evidence": {
+        "samples": 64,
+        "on_road": 64
+      }
+    },
+    {
+      "no": 2,
+      "width": 5,
+      "points": [
+        770,
+        3064,
+        833,
+        3064
+      ],
+      "evidence": {
+        "samples": 64,
+        "on_road": 64
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        833,
+        3145,
+        833,
+        3005,
+        895,
+        3005,
+        895,
+        3339
+      ],
+      "evidence": {
+        "samples": 537,
+        "on_road": 537
+      }
+    },
+    {
+      "no": 4,
+      "width": 8,
+      "points": [
+        770,
+        3145,
+        895,
+        3145
+      ],
+      "evidence": {
+        "samples": 126,
+        "on_road": 126
+      }
+    },
+    {
+      "no": 5,
+      "width": 6,
+      "points": [
+        770,
+        3203,
+        895,
+        3203
+      ],
+      "evidence": {
+        "samples": 126,
+        "on_road": 126
+      }
+    },
+    {
+      "no": 6,
+      "width": 6,
+      "points": [
+        770,
+        3248,
+        895,
+        3248
+      ],
+      "evidence": {
+        "samples": 126,
+        "on_road": 126
+      }
+    },
+    {
+      "no": 7,
+      "width": 6,
+      "points": [
+        770,
+        3339,
+        895,
+        3339
+      ],
+      "evidence": {
+        "samples": 126,
+        "on_road": 126
+      }
+    },
+    {
+      "no": 8,
+      "width": 6,
+      "points": [
+        895,
+        3395,
+        895,
+        3630
+      ],
+      "evidence": {
+        "samples": 236,
+        "on_road": 236
+      }
+    },
+    {
+      "no": 9,
+      "width": 4,
+      "points": [
+        770,
+        3559,
+        655,
+        3559
+      ],
+      "evidence": {
+        "samples": 116,
+        "on_road": 116
+      }
+    },
+    {
+      "no": 10,
+      "width": 5,
+      "points": [
+        814,
+        3395,
+        814,
+        3550,
+        815,
+        3553,
+        815,
+        3561,
+        814,
+        3564,
+        814,
+        3593,
+        844,
+        3593,
+        844,
+        3395
+      ],
+      "evidence": {
+        "samples": 427,
+        "on_road": 427
+      }
+    },
+    {
+      "no": 11,
+      "width": 6,
+      "points": [
+        770,
+        3630,
+        895,
+        3630
+      ],
+      "evidence": {
+        "samples": 126,
+        "on_road": 126
+      }
+    },
+    {
+      "no": 12,
+      "width": 6,
+      "points": [
+        818,
+        3630,
+        818,
+        3825,
+        770,
+        3825
+      ],
+      "evidence": {
+        "samples": 244,
+        "on_road": 244
+      }
+    },
+    {
+      "no": 13,
+      "width": 6,
+      "points": [
+        818,
+        3765,
+        897,
+        3765
+      ],
+      "evidence": {
+        "samples": 80,
+        "on_road": 80
+      }
+    },
+    {
+      "no": 14,
+      "width": 8,
+      "points": [
+        770,
+        3962,
+        897,
+        3962
+      ],
+      "evidence": {
+        "samples": 128,
+        "on_road": 128
+      }
+    },
+    {
+      "no": 15,
+      "width": 6,
+      "points": [
+        825,
+        3962,
+        825,
+        4004
+      ],
+      "evidence": {
+        "samples": 43,
+        "on_road": 43
+      }
+    },
+    {
+      "no": 16,
+      "width": 5,
+      "points": [
+        825,
+        4004.5,
+        897,
+        4004.5
+      ],
+      "evidence": {
+        "samples": 73,
+        "on_road": 73
+      }
+    },
+    {
+      "no": 17,
+      "width": 6,
+      "points": [
+        854.5,
+        4004,
+        854.5,
+        4281
+      ],
+      "evidence": {
+        "samples": 278,
+        "on_road": 278
+      }
+    },
+    {
+      "no": 18,
+      "width": 3,
+      "points": [
+        844,
+        3441.5,
+        895,
+        3441.5
+      ],
+      "evidence": {
+        "samples": 52,
+        "on_road": 52
+      }
+    },
+    {
+      "no": 19,
+      "width": 3,
+      "points": [
+        917.5,
+        3395,
+        917.5,
+        3597
+      ],
+      "evidence": {
+        "samples": 203,
+        "on_road": 203
+      }
+    },
+    {
+      "no": 20,
+      "width": 3,
+      "points": [
+        917.5,
+        3498.5,
+        988.5,
+        3498.5
+      ],
+      "evidence": {
+        "samples": 72,
+        "on_road": 72
+      }
+    },
+    {
+      "no": 21,
+      "width": 5,
+      "points": [
+        988.5,
+        3395,
+        988.5,
+        3595
+      ],
+      "evidence": {
+        "samples": 201,
+        "on_road": 201
+      }
+    }
+  ],
+  "retired": []
+}

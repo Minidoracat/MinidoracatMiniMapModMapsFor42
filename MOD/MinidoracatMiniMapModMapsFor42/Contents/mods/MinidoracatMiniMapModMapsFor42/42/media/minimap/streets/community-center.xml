@@ -1,0 +1,17 @@
+<streets version="1">
+    <street name="Community Center Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="11016.5" y="8903.0"/>
+            <point x="11099.0" y="8903.0"/>
+        </points>
+    </street>
+    <street name="Community Center Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="11312.0" y="9313.0"/>
+            <point x="11319.0" y="9299.0"/>
+            <point x="11325.0" y="9293.0"/>
+            <point x="11333.0" y="9289.0"/>
+            <point x="11500.0" y="9289.0"/>
+        </points>
+    </street>
+</streets>

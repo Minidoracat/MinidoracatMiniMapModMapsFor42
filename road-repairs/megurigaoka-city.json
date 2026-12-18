@@ -1,0 +1,37 @@
+{
+  "dataset": "megurigaoka-city",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3318210146",
+    "map_mod": "Project Gurashi",
+    "map_dir": "Megurigaoka City, Kanagawa",
+    "streets_xml_sha256": "e888d587897420a41fd4a1bd9d65649903032d1b12af4fb9423d404bfa273e65",
+    "captured": "2026-12-18"
+  },
+  "operations": [
+    {
+      "name": "Chuo-dori",
+      "index": 1,
+      "expectedWidth": 8,
+      "expectedPoints": [
+        766,
+        3395,
+        1200,
+        3395
+      ],
+      "survey": "blocked",
+      "navCut": [
+        1
+      ],
+      "reason": "y=3395 東段 x=1131 起有 pgwip 網格和圍欄，沒有能開車穿越的路面。保留至 x=1129。",
+      "replacementPoints": [
+        766,
+        3395,
+        1129,
+        3395,
+        1200,
+        3395
+      ]
+    }
+  ]
+}

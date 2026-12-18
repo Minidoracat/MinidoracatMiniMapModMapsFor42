@@ -1,0 +1,26 @@
+<streets version="1">
+    <street name="Blackpine County Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="14000.0"/>
+            <point x="10592.0" y="14126.0"/>
+        </points>
+    </street>
+    <street name="Blackpine County Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="9800.0" y="14116.0"/>
+            <point x="10585.0" y="14116.0"/>
+        </points>
+    </street>
+    <street name="Blackpine County Rd 03 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="14134.0"/>
+            <point x="10592.0" y="14251.0"/>
+        </points>
+    </street>
+    <street name="Blackpine County Rd 04 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="14251.0"/>
+            <point x="10592.5" y="14283.0"/>
+        </points>
+    </street>
+</streets>

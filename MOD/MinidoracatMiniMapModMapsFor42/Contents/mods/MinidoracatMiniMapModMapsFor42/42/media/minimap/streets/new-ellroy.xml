@@ -1,0 +1,547 @@
+<streets version="1">
+    <street name="New Ellroy Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="5418.0" y="9910.0"/>
+            <point x="5418.0" y="9800.0"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="5636.5" y="9913.0"/>
+            <point x="5655.0" y="9895.0"/>
+            <point x="5747.0" y="9895.0"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 03 (MiniMap)" width="8">
+        <points>
+            <point x="5561.5" y="9909.0"/>
+            <point x="5553.5" y="9909.0"/>
+            <point x="5552.5" y="9907.5"/>
+            <point x="5529.5" y="9907.5"/>
+            <point x="5528.5" y="9909.0"/>
+            <point x="5418.0" y="9908.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 04 (MiniMap)" width="5">
+        <points>
+            <point x="5636.5" y="9913.0"/>
+            <point x="5630.5" y="9909.5"/>
+            <point x="5561.5" y="9909.0"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 05 (MiniMap)" width="4">
+        <points>
+            <point x="5353.5" y="9969.5"/>
+            <point x="5379.5" y="9969.5"/>
+            <point x="5384.5" y="9973.5"/>
+            <point x="5386.5" y="9978.5"/>
+            <point x="5386.5" y="10014.0"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="5165.5" y="9990.5"/>
+            <point x="5165.5" y="10006.5"/>
+            <point x="5172.5" y="10016.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 07 (MiniMap)" width="8">
+        <points>
+            <point x="5418.0" y="9908.5"/>
+            <point x="5288.5" y="9908.0"/>
+            <point x="5268.5" y="9924.5"/>
+            <point x="5258.0" y="9943.5"/>
+            <point x="5257.0" y="10087.5"/>
+            <point x="5260.5" y="10201.5"/>
+            <point x="5258.5" y="10202.5"/>
+            <point x="5258.5" y="10255.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 08 (MiniMap)" width="5">
+        <points>
+            <point x="5559.5" y="10007.5"/>
+            <point x="5557.5" y="10009.5"/>
+            <point x="5533.5" y="10009.0"/>
+            <point x="5527.5" y="10010.5"/>
+            <point x="5509.5" y="10008.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 09 (MiniMap)" width="4">
+        <points>
+            <point x="5199.5" y="10034.5"/>
+            <point x="5185.5" y="10040.5"/>
+            <point x="5165.5" y="10040.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 10 (MiniMap)" width="4">
+        <points>
+            <point x="5386.5" y="10014.0"/>
+            <point x="5386.5" y="10045.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="5386.5" y="10047.5"/>
+            <point x="5388.5" y="10052.5"/>
+            <point x="5394.5" y="10055.5"/>
+            <point x="5490.5" y="10055.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 12 (MiniMap)" width="4">
+        <points>
+            <point x="5447.5" y="10023.5"/>
+            <point x="5447.5" y="10038.5"/>
+            <point x="5449.0" y="10039.5"/>
+            <point x="5448.5" y="10054.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 13 (MiniMap)" width="4">
+        <points>
+            <point x="5143.5" y="10090.5"/>
+            <point x="5163.5" y="10090.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 14 (MiniMap)" width="6">
+        <points>
+            <point x="5295.5" y="10087.5"/>
+            <point x="5291.5" y="10091.5"/>
+            <point x="5288.5" y="10090.0"/>
+            <point x="5268.5" y="10090.0"/>
+            <point x="5267.5" y="10091.5"/>
+            <point x="5259.5" y="10091.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 15 (MiniMap)" width="4">
+        <points>
+            <point x="5455.5" y="10085.5"/>
+            <point x="5491.5" y="10085.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 16 (MiniMap)" width="5">
+        <points>
+            <point x="5508.5" y="10008.5"/>
+            <point x="5504.5" y="10010.5"/>
+            <point x="5492.5" y="10023.5"/>
+            <point x="5492.5" y="10160.5"/>
+            <point x="5487.5" y="10170.5"/>
+            <point x="5483.0" y="10174.0"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 17 (MiniMap)" width="6">
+        <points>
+            <point x="5259.5" y="10100.5"/>
+            <point x="5292.5" y="10100.5"/>
+            <point x="5295.5" y="10103.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 18 (MiniMap)" width="4">
+        <points>
+            <point x="5457.5" y="10138.5"/>
+            <point x="5491.5" y="10138.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 19 (MiniMap)" width="18">
+        <points>
+            <point x="5683.5" y="10122.5"/>
+            <point x="5683.5" y="10137.5"/>
+            <point x="5688.0" y="10142.0"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 20 (MiniMap)" width="9">
+        <points>
+            <point x="5257.5" y="10003.5"/>
+            <point x="5189.5" y="10003.5"/>
+            <point x="5184.5" y="10005.0"/>
+            <point x="5166.0" y="10023.5"/>
+            <point x="5164.5" y="10028.5"/>
+            <point x="5165.0" y="10152.5"/>
+            <point x="5163.5" y="10153.5"/>
+            <point x="5164.0" y="10274.5"/>
+            <point x="5165.5" y="10277.5"/>
+            <point x="5192.5" y="10304.5"/>
+            <point x="5197.5" y="10306.5"/>
+            <point x="5257.5" y="10306.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 21 (MiniMap)" width="4">
+        <points>
+            <point x="5383.5" y="10139.5"/>
+            <point x="5382.0" y="10142.5"/>
+            <point x="5381.5" y="10158.5"/>
+            <point x="5383.0" y="10159.5"/>
+            <point x="5382.5" y="10178.5"/>
+            <point x="5389.5" y="10192.5"/>
+            <point x="5389.5" y="10197.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 22 (MiniMap)" width="4">
+        <points>
+            <point x="5182.5" y="10179.5"/>
+            <point x="5165.5" y="10180.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 23 (MiniMap)" width="7">
+        <points>
+            <point x="5358.5" y="10188.5"/>
+            <point x="5296.5" y="10189.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 24 (MiniMap)" width="8">
+        <points>
+            <point x="5358.5" y="10207.5"/>
+            <point x="5296.5" y="10208.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 25 (MiniMap)" width="6">
+        <points>
+            <point x="5259.5" y="10198.5"/>
+            <point x="5405.5" y="10198.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 26 (MiniMap)" width="4">
+        <points>
+            <point x="5139.5" y="10224.5"/>
+            <point x="5163.5" y="10224.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 27 (MiniMap)" width="5">
+        <points>
+            <point x="5246.0" y="10259.5"/>
+            <point x="5262.5" y="10259.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 28 (MiniMap)" width="5">
+        <points>
+            <point x="5364.0" y="10259.5"/>
+            <point x="5378.0" y="10259.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 29 (MiniMap)" width="9">
+        <points>
+            <point x="5405.5" y="10256.5"/>
+            <point x="5384.5" y="10256.5"/>
+            <point x="5378.0" y="10259.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 30 (MiniMap)" width="6">
+        <points>
+            <point x="5483.0" y="10174.0"/>
+            <point x="5476.0" y="10181.0"/>
+            <point x="5471.5" y="10183.5"/>
+            <point x="5419.5" y="10184.5"/>
+            <point x="5414.5" y="10186.5"/>
+            <point x="5409.5" y="10191.5"/>
+            <point x="5406.5" y="10197.5"/>
+            <point x="5406.5" y="10231.5"/>
+            <point x="5408.5" y="10232.5"/>
+            <point x="5408.5" y="10239.5"/>
+            <point x="5406.5" y="10240.5"/>
+            <point x="5406.5" y="10250.5"/>
+            <point x="5404.5" y="10251.5"/>
+            <point x="5404.5" y="10260.5"/>
+            <point x="5406.5" y="10261.5"/>
+            <point x="5406.5" y="10302.5"/>
+            <point x="5402.5" y="10309.5"/>
+            <point x="5376.5" y="10322.0"/>
+            <point x="5368.0" y="10330.5"/>
+            <point x="5361.0" y="10344.5"/>
+            <point x="5360.5" y="10351.5"/>
+            <point x="5364.0" y="10353.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 31 (MiniMap)" width="8">
+        <points>
+            <point x="5434.5" y="10229.5"/>
+            <point x="5429.5" y="10236.5"/>
+            <point x="5407.5" y="10236.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 32 (MiniMap)" width="7">
+        <points>
+            <point x="5688.0" y="10142.0"/>
+            <point x="5689.5" y="10143.5"/>
+            <point x="5689.5" y="10151.5"/>
+            <point x="5686.5" y="10154.5"/>
+            <point x="5668.5" y="10155.5"/>
+            <point x="5653.0" y="10163.5"/>
+            <point x="5634.5" y="10182.0"/>
+            <point x="5624.5" y="10202.5"/>
+            <point x="5624.5" y="10213.5"/>
+            <point x="5626.5" y="10214.5"/>
+            <point x="5626.5" y="10222.5"/>
+            <point x="5624.5" y="10223.5"/>
+            <point x="5624.5" y="10364.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 33 (MiniMap)" width="8">
+        <points>
+            <point x="5640.5" y="10219.5"/>
+            <point x="5640.5" y="10223.5"/>
+            <point x="5637.5" y="10227.5"/>
+            <point x="5637.5" y="10246.5"/>
+            <point x="5646.5" y="10248.5"/>
+            <point x="5648.5" y="10246.5"/>
+            <point x="5648.5" y="10228.5"/>
+            <point x="5646.5" y="10226.5"/>
+            <point x="5646.5" y="10216.5"/>
+            <point x="5642.5" y="10215.5"/>
+            <point x="5640.5" y="10218.5"/>
+            <point x="5625.5" y="10218.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 34 (MiniMap)" width="4">
+        <points>
+            <point x="5140.5" y="10268.5"/>
+            <point x="5163.5" y="10268.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 35 (MiniMap)" width="4">
+        <points>
+            <point x="5192.5" y="10253.5"/>
+            <point x="5190.5" y="10265.5"/>
+            <point x="5192.0" y="10266.5"/>
+            <point x="5191.5" y="10278.5"/>
+            <point x="5185.5" y="10291.5"/>
+            <point x="5179.5" y="10295.5"/>
+            <point x="5173.5" y="10303.5"/>
+            <point x="5172.5" y="10320.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 36 (MiniMap)" width="14">
+        <points>
+            <point x="5321.5" y="10285.5"/>
+            <point x="5321.5" y="10297.5"/>
+            <point x="5330.5" y="10297.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 37 (MiniMap)" width="5">
+        <points>
+            <point x="5330.5" y="10297.5"/>
+            <point x="5335.5" y="10297.5"/>
+            <point x="5340.5" y="10302.5"/>
+            <point x="5354.0" y="10300.5"/>
+            <point x="5379.5" y="10287.5"/>
+            <point x="5405.5" y="10288.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 38 (MiniMap)" width="6">
+        <points>
+            <point x="5407.5" y="10278.5"/>
+            <point x="5567.5" y="10278.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 39 (MiniMap)" width="10">
+        <points>
+            <point x="5461.5" y="10319.5"/>
+            <point x="5459.5" y="10332.5"/>
+            <point x="5461.0" y="10334.5"/>
+            <point x="5460.5" y="10349.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 40 (MiniMap)" width="10">
+        <points>
+            <point x="5502.5" y="10319.5"/>
+            <point x="5500.5" y="10332.5"/>
+            <point x="5502.0" y="10335.5"/>
+            <point x="5501.5" y="10349.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 41 (MiniMap)" width="8">
+        <points>
+            <point x="5623.5" y="10253.5"/>
+            <point x="5574.5" y="10253.5"/>
+            <point x="5573.5" y="10256.0"/>
+            <point x="5572.5" y="10254.5"/>
+            <point x="5568.5" y="10254.5"/>
+            <point x="5568.5" y="10389.5"/>
+            <point x="5596.5" y="10418.5"/>
+            <point x="5596.5" y="10441.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 42 (MiniMap)" width="8">
+        <points>
+            <point x="5569.5" y="10309.5"/>
+            <point x="5645.5" y="10309.5"/>
+            <point x="5646.5" y="10307.5"/>
+            <point x="5657.5" y="10307.5"/>
+            <point x="5658.5" y="10309.5"/>
+            <point x="5679.5" y="10309.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 43 (MiniMap)" width="9">
+        <points>
+            <point x="5258.5" y="10263.5"/>
+            <point x="5256.5" y="10310.5"/>
+            <point x="5260.5" y="10393.5"/>
+            <point x="5257.5" y="10416.5"/>
+            <point x="5227.5" y="10476.5"/>
+            <point x="5218.0" y="10476.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 44 (MiniMap)" width="10">
+        <points>
+            <point x="5364.0" y="10353.5"/>
+            <point x="5363.5" y="10362.5"/>
+            <point x="5359.5" y="10366.5"/>
+            <point x="5362.5" y="10370.5"/>
+            <point x="5361.5" y="10397.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 45 (MiniMap)" width="8">
+        <points>
+            <point x="5485.5" y="10414.5"/>
+            <point x="5490.5" y="10414.5"/>
+            <point x="5493.5" y="10417.5"/>
+            <point x="5507.5" y="10417.5"/>
+            <point x="5508.5" y="10415.5"/>
+            <point x="5510.5" y="10415.5"/>
+            <point x="5509.5" y="10417.5"/>
+            <point x="5509.5" y="10413.5"/>
+            <point x="5512.5" y="10412.5"/>
+            <point x="5512.5" y="10351.5"/>
+            <point x="5501.5" y="10349.5"/>
+            <point x="5476.5" y="10351.0"/>
+            <point x="5465.5" y="10350.0"/>
+            <point x="5464.5" y="10348.0"/>
+            <point x="5455.5" y="10348.5"/>
+            <point x="5454.5" y="10350.5"/>
+            <point x="5450.5" y="10350.5"/>
+            <point x="5449.5" y="10389.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 46 (MiniMap)" width="8">
+        <points>
+            <point x="5680.5" y="10310.5"/>
+            <point x="5679.5" y="10365.5"/>
+            <point x="5676.5" y="10365.5"/>
+            <point x="5675.5" y="10363.5"/>
+            <point x="5673.5" y="10365.5"/>
+            <point x="5661.5" y="10365.5"/>
+            <point x="5660.5" y="10367.5"/>
+            <point x="5656.5" y="10367.5"/>
+            <point x="5655.5" y="10365.5"/>
+            <point x="5629.5" y="10365.5"/>
+            <point x="5628.5" y="10363.5"/>
+            <point x="5626.5" y="10363.5"/>
+            <point x="5625.5" y="10365.5"/>
+            <point x="5513.5" y="10365.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 47 (MiniMap)" width="8">
+        <points>
+            <point x="5283.5" y="10391.5"/>
+            <point x="5283.5" y="10408.5"/>
+            <point x="5280.5" y="10411.5"/>
+            <point x="5259.5" y="10412.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 48 (MiniMap)" width="6">
+        <points>
+            <point x="5331.5" y="10391.5"/>
+            <point x="5331.5" y="10395.5"/>
+            <point x="5336.5" y="10407.5"/>
+            <point x="5340.5" y="10408.0"/>
+            <point x="5350.5" y="10406.5"/>
+            <point x="5349.5" y="10391.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 49 (MiniMap)" width="10">
+        <points>
+            <point x="5259.5" y="10390.5"/>
+            <point x="5448.5" y="10390.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 50 (MiniMap)" width="6">
+        <points>
+            <point x="5361.5" y="10397.5"/>
+            <point x="5360.5" y="10417.5"/>
+            <point x="5363.5" y="10422.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 51 (MiniMap)" width="10">
+        <points>
+            <point x="5404.5" y="10391.5"/>
+            <point x="5404.5" y="10415.5"/>
+            <point x="5407.5" y="10418.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 52 (MiniMap)" width="16">
+        <points>
+            <point x="5430.5" y="10420.5"/>
+            <point x="5423.5" y="10421.5"/>
+            <point x="5419.5" y="10418.5"/>
+            <point x="5410.5" y="10419.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 53 (MiniMap)" width="8">
+        <points>
+            <point x="5449.5" y="10391.5"/>
+            <point x="5449.0" y="10412.5"/>
+            <point x="5450.5" y="10413.5"/>
+            <point x="5450.5" y="10417.5"/>
+            <point x="5459.5" y="10417.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 54 (MiniMap)" width="12">
+        <points>
+            <point x="5459.5" y="10417.5"/>
+            <point x="5470.5" y="10417.5"/>
+            <point x="5473.5" y="10414.5"/>
+            <point x="5485.5" y="10414.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 55 (MiniMap)" width="11">
+        <points>
+            <point x="5363.5" y="10422.5"/>
+            <point x="5369.5" y="10421.0"/>
+            <point x="5371.5" y="10423.5"/>
+            <point x="5373.5" y="10423.5"/>
+            <point x="5377.5" y="10420.5"/>
+            <point x="5388.5" y="10420.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 56 (MiniMap)" width="11">
+        <points>
+            <point x="5407.5" y="10419.5"/>
+            <point x="5404.5" y="10423.5"/>
+            <point x="5404.5" y="10433.5"/>
+            <point x="5407.5" y="10436.5"/>
+            <point x="5409.5" y="10436.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 57 (MiniMap)" width="16">
+        <points>
+            <point x="5409.5" y="10436.5"/>
+            <point x="5431.5" y="10436.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 58 (MiniMap)" width="12">
+        <points>
+            <point x="5431.5" y="10436.5"/>
+            <point x="5434.5" y="10436.5"/>
+            <point x="5438.5" y="10432.5"/>
+            <point x="5437.5" y="10422.5"/>
+            <point x="5430.5" y="10420.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 59 (MiniMap)" width="7">
+        <points>
+            <point x="5661.5" y="10366.5"/>
+            <point x="5660.5" y="10442.5"/>
+            <point x="5658.5" y="10442.5"/>
+            <point x="5657.5" y="10440.5"/>
+            <point x="5655.5" y="10442.5"/>
+            <point x="5594.5" y="10442.5"/>
+            <point x="5593.5" y="10440.5"/>
+            <point x="5590.5" y="10440.5"/>
+            <point x="5589.5" y="10442.5"/>
+            <point x="5557.5" y="10442.5"/>
+        </points>
+    </street>
+    <street name="New Ellroy Rd 60 (MiniMap)" width="8">
+        <points>
+            <point x="5218.0" y="10599.0"/>
+            <point x="5218.0" y="10475.0"/>
+        </points>
+    </street>
+</streets>

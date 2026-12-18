@@ -8,7 +8,7 @@
     "streets_xml_sha256": null,
     "upstream_street_count": 0,
     "worldmap_xml_sha256": "4d2bcc7523ad2c6b5bd5cc14ba61a061016d279e2d57f84a7bd8200c04af0d87",
-    "captured": "2026-10-27",
+    "captured": "2026-12-18",
     "method": "worldmap-highway-skeleton-v1"
   },
   "label": {
@@ -172,8 +172,8 @@
       "no": 11,
       "width": 4,
       "points": [
-        8498.5,
-        7605.5,
+        8498,
+        7609,
         8496.5,
         7613.5,
         8485.5,
@@ -184,8 +184,8 @@
         7642.5
       ],
       "evidence": {
-        "samples": 52,
-        "on_road": 52
+        "samples": 48,
+        "on_road": 48
       }
     },
     {
@@ -548,32 +548,36 @@
     },
     {
       "no": 35,
-      "width": 10,
+      "width": 6,
       "points": [
         8654.5,
-        7753.5,
-        8641.5,
-        7755.5,
-        8618.5,
-        7754.5
+        7754,
+        8636,
+        7755,
+        8636,
+        7766.5
       ],
       "evidence": {
-        "samples": 37,
-        "on_road": 37
+        "samples": 30,
+        "on_road": 30
       }
     },
     {
       "no": 36,
-      "width": 14,
+      "width": 4,
       "points": [
         8792.5,
-        7758.5,
-        8779.5,
-        7759.5
+        7757,
+        8774,
+        7756,
+        8771.5,
+        7754,
+        8764.5,
+        7754
       ],
       "evidence": {
-        "samples": 14,
-        "on_road": 14
+        "samples": 29,
+        "on_road": 29
       }
     },
     {
@@ -997,7 +1001,7 @@
         8885.5,
         7967.5,
         8849.5,
-        7968.5
+        7967.5
       ],
       "evidence": {
         "samples": 113,
@@ -1241,15 +1245,15 @@
       "width": 4,
       "points": [
         8691.5,
-        8117.5,
-        8636.5,
-        8118.5,
-        8635.5,
+        8118,
+        8635,
+        8118,
+        8635,
         8150.5
       ],
       "evidence": {
-        "samples": 88,
-        "on_road": 88
+        "samples": 89,
+        "on_road": 89
       }
     },
     {

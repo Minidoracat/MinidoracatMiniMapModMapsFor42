@@ -1,0 +1,35 @@
+<streets version="1">
+    <street name="Daisy County Rd 01 (MiniMap)" width="3">
+        <points>
+            <point x="10204.0" y="7456.0"/>
+            <point x="10204.0" y="7646.0"/>
+            <point x="10278.0" y="7719.0"/>
+        </points>
+    </street>
+    <street name="Daisy County Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="10119.0" y="7701.0"/>
+            <point x="10141.5" y="7726.0"/>
+            <point x="10172.5" y="7756.5"/>
+            <point x="10189.0" y="7772.0"/>
+            <point x="10199.0" y="7776.5"/>
+        </points>
+    </street>
+    <street name="Daisy County Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="9876.0" y="7974.0"/>
+            <point x="9992.0" y="7974.0"/>
+            <point x="10003.0" y="7968.0"/>
+        </points>
+    </street>
+    <street name="Daisy County Rd 04 (MiniMap)" width="3">
+        <points>
+            <point x="9941.5" y="7491.0"/>
+            <point x="9949.5" y="7477.5"/>
+            <point x="9959.5" y="7466.0"/>
+            <point x="9968.5" y="7459.5"/>
+            <point x="9980.0" y="7453.0"/>
+            <point x="9986.0" y="7451.0"/>
+        </points>
+    </street>
+</streets>

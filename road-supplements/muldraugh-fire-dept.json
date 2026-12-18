@@ -1,0 +1,93 @@
+{
+  "dataset": "muldraugh-fire-dept",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3585472912",
+    "map_mod": "beek_muldraugh_firedept",
+    "map_dir": "Muldraugh_FireDept",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "9fa7768fe3310138b1d330ff656cea7ea5131f3cb8837b247a97011f94fb3ca9",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "馬爾德勞消防局",
+    "cn": "马尔德劳消防局",
+    "en": "Muldraugh Fire Dept",
+    "jp": "マルドロー消防署"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        10592,
+        8900,
+        10592,
+        9400
+      ],
+      "evidence": {
+        "samples": 501,
+        "on_road": 501
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        10503.5,
+        9087,
+        10503.5,
+        9255.5,
+        10514.5,
+        9259.5,
+        10521.5,
+        9266.5,
+        10525,
+        9274
+      ],
+      "evidence": {
+        "samples": 197,
+        "on_road": 197
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        10599,
+        9200,
+        10625,
+        9200,
+        10632,
+        9203,
+        10639.5,
+        9210.5,
+        10643,
+        9218.5,
+        10643,
+        9321
+      ],
+      "evidence": {
+        "samples": 154,
+        "on_road": 154
+      }
+    },
+    {
+      "no": 4,
+      "width": 8,
+      "points": [
+        10525,
+        9274,
+        10525,
+        9350
+      ],
+      "evidence": {
+        "samples": 77,
+        "on_road": 77
+      }
+    }
+  ],
+  "retired": []
+}

@@ -8,8 +8,8 @@
     "streets_xml_sha256": null,
     "upstream_street_count": 0,
     "worldmap_xml_sha256": "a7ac986b6e15926edae34eb8364a969b67979690d6c8665c17170d98ea495b43",
-    "captured": "2026-11-23",
-    "method": "vanilla-continuation-v1"
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
   },
   "label": {
     "en": "Wheatfield Town",
@@ -33,11 +33,111 @@
         8299.5,
         9536,
         8299.5,
-        9700
+        9586
       ],
       "evidence": {
-        "samples": 425,
-        "on_road": 425
+        "samples": 311,
+        "on_road": 311
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        8165,
+        9360,
+        8299,
+        9360
+      ],
+      "evidence": {
+        "samples": 135,
+        "on_road": 135
+      }
+    },
+    {
+      "no": 3,
+      "width": 7,
+      "points": [
+        8199,
+        9508.5,
+        8199,
+        9402,
+        8203,
+        9398,
+        8225,
+        9398,
+        8228,
+        9399.5,
+        8299,
+        9399.5
+      ],
+      "evidence": {
+        "samples": 208,
+        "on_road": 208
+      }
+    },
+    {
+      "no": 4,
+      "width": 8,
+      "points": [
+        8165,
+        9350,
+        8165,
+        9463,
+        8199,
+        9463
+      ],
+      "evidence": {
+        "samples": 148,
+        "on_road": 148
+      }
+    },
+    {
+      "no": 5,
+      "width": 8,
+      "points": [
+        8299,
+        9325,
+        8299,
+        9517,
+        8299.5,
+        9536
+      ],
+      "evidence": {
+        "samples": 212,
+        "on_road": 212
+      }
+    },
+    {
+      "no": 6,
+      "width": 8,
+      "points": [
+        8199,
+        9474,
+        8299,
+        9474
+      ],
+      "evidence": {
+        "samples": 101,
+        "on_road": 101
+      }
+    },
+    {
+      "no": 7,
+      "width": 4,
+      "points": [
+        8299.5,
+        9586,
+        8299,
+        9592,
+        8299,
+        9598,
+        8299.5,
+        9605
+      ],
+      "evidence": {
+        "samples": 20,
+        "on_road": 20
       }
     }
   ],

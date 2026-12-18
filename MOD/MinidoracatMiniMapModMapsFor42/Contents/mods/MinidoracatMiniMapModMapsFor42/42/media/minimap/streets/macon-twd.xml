@@ -1,0 +1,301 @@
+<streets version="1">
+    <street name="Macon (TWD) Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="3968.5" y="6752.5"/>
+            <point x="3971.5" y="6749.5"/>
+            <point x="3972.0" y="6716.5"/>
+            <point x="3970.0" y="6710.5"/>
+            <point x="3987.0" y="6710.5"/>
+            <point x="3988.5" y="6709.0"/>
+            <point x="3999.5" y="6712.5"/>
+            <point x="4002.5" y="6710.5"/>
+            <point x="4049.5" y="6710.5"/>
+            <point x="4051.0" y="6736.5"/>
+            <point x="4049.5" y="6740.5"/>
+            <point x="4049.0" y="6763.5"/>
+            <point x="4050.5" y="6764.0"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="4362.0" y="6500.0"/>
+            <point x="4362.0" y="6685.0"/>
+            <point x="4381.0" y="6723.0"/>
+            <point x="4412.0" y="6754.0"/>
+            <point x="4442.0" y="6769.0"/>
+            <point x="4599.0" y="6769.0"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 03 (MiniMap)" width="16">
+        <points>
+            <point x="3754.0" y="6500.0"/>
+            <point x="3754.0" y="6999.0"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="3946.5" y="6768.5"/>
+            <point x="3754.0" y="6769.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 05 (MiniMap)" width="10">
+        <points>
+            <point x="3952.5" y="6761.5"/>
+            <point x="3955.5" y="6764.0"/>
+            <point x="3955.0" y="6766.0"/>
+            <point x="3960.5" y="6770.5"/>
+            <point x="3996.5" y="6768.5"/>
+            <point x="4011.5" y="6770.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="3997.5" y="6767.5"/>
+            <point x="3998.5" y="6760.5"/>
+            <point x="3984.5" y="6760.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 07 (MiniMap)" width="5">
+        <points>
+            <point x="4007.5" y="6770.5"/>
+            <point x="4006.0" y="6772.0"/>
+            <point x="4004.0" y="6771.0"/>
+            <point x="4003.5" y="6772.5"/>
+            <point x="3992.5" y="6772.5"/>
+            <point x="3991.5" y="6774.5"/>
+            <point x="3989.5" y="6774.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 08 (MiniMap)" width="7">
+        <points>
+            <point x="4013.5" y="6755.5"/>
+            <point x="4012.5" y="6769.5"/>
+            <point x="4014.5" y="6773.5"/>
+            <point x="4023.5" y="6772.5"/>
+            <point x="4028.5" y="6766.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 09 (MiniMap)" width="14">
+        <points>
+            <point x="4030.5" y="6747.5"/>
+            <point x="4022.5" y="6747.5"/>
+            <point x="4016.5" y="6752.5"/>
+            <point x="4013.5" y="6752.5"/>
+            <point x="4013.5" y="6755.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 10 (MiniMap)" width="15">
+        <points>
+            <point x="4049.5" y="6743.5"/>
+            <point x="4044.5" y="6743.5"/>
+            <point x="4040.5" y="6747.5"/>
+            <point x="4030.5" y="6747.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="4082.5" y="6744.5"/>
+            <point x="4082.5" y="6772.5"/>
+            <point x="4080.5" y="6774.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 12 (MiniMap)" width="8">
+        <points>
+            <point x="4050.5" y="6764.0"/>
+            <point x="4053.0" y="6769.0"/>
+            <point x="4066.5" y="6769.5"/>
+            <point x="4067.5" y="6771.5"/>
+            <point x="4072.5" y="6769.5"/>
+            <point x="4079.5" y="6769.5"/>
+            <point x="4082.5" y="6771.0"/>
+            <point x="4084.5" y="6769.5"/>
+            <point x="4400.5" y="6769.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 13 (MiniMap)" width="8">
+        <points>
+            <point x="4412.5" y="6769.5"/>
+            <point x="4422.5" y="6769.5"/>
+            <point x="4426.5" y="6761.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 14 (MiniMap)" width="6">
+        <points>
+            <point x="4005.5" y="6822.5"/>
+            <point x="4002.5" y="6819.5"/>
+            <point x="3994.5" y="6820.0"/>
+            <point x="3992.5" y="6818.5"/>
+            <point x="3981.5" y="6820.5"/>
+            <point x="3978.5" y="6818.5"/>
+            <point x="3961.5" y="6818.0"/>
+            <point x="3960.5" y="6819.5"/>
+            <point x="3955.5" y="6820.0"/>
+            <point x="3955.5" y="6776.0"/>
+            <point x="3952.0" y="6770.0"/>
+            <point x="3948.5" y="6767.0"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 15 (MiniMap)" width="10">
+        <points>
+            <point x="3983.5" y="6798.5"/>
+            <point x="3967.5" y="6798.5"/>
+            <point x="3963.5" y="6796.5"/>
+            <point x="3956.5" y="6800.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 16 (MiniMap)" width="8">
+        <points>
+            <point x="3984.5" y="6760.5"/>
+            <point x="3983.5" y="6773.5"/>
+            <point x="3986.0" y="6780.0"/>
+            <point x="3983.5" y="6798.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 17 (MiniMap)" width="4">
+        <points>
+            <point x="4010.0" y="6793.0"/>
+            <point x="4007.5" y="6794.5"/>
+            <point x="4007.5" y="6812.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 18 (MiniMap)" width="9">
+        <points>
+            <point x="4049.5" y="6805.5"/>
+            <point x="4023.5" y="6806.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 19 (MiniMap)" width="12">
+        <points>
+            <point x="4069.5" y="6770.5"/>
+            <point x="4070.0" y="6773.5"/>
+            <point x="4072.0" y="6774.5"/>
+            <point x="4073.0" y="6784.5"/>
+            <point x="4071.5" y="6786.5"/>
+            <point x="4077.0" y="6794.0"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 20 (MiniMap)" width="11">
+        <points>
+            <point x="4080.5" y="6774.5"/>
+            <point x="4081.0" y="6785.0"/>
+            <point x="4071.0" y="6796.0"/>
+            <point x="4069.0" y="6800.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 21 (MiniMap)" width="10">
+        <points>
+            <point x="4120.5" y="6784.0"/>
+            <point x="4119.5" y="6792.5"/>
+            <point x="4097.0" y="6793.5"/>
+            <point x="4076.0" y="6790.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 22 (MiniMap)" width="6">
+        <points>
+            <point x="4129.5" y="6814.5"/>
+            <point x="4128.0" y="6816.0"/>
+            <point x="4121.0" y="6814.0"/>
+            <point x="4091.5" y="6814.5"/>
+            <point x="4083.5" y="6817.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 23 (MiniMap)" width="5">
+        <points>
+            <point x="4034.5" y="6844.5"/>
+            <point x="4030.5" y="6847.5"/>
+            <point x="4024.0" y="6846.5"/>
+            <point x="4017.0" y="6848.5"/>
+            <point x="4000.5" y="6845.0"/>
+            <point x="3995.5" y="6847.0"/>
+            <point x="3983.5" y="6846.5"/>
+            <point x="3979.5" y="6849.0"/>
+            <point x="3981.0" y="6858.5"/>
+            <point x="3978.5" y="6858.5"/>
+            <point x="3982.5" y="6850.5"/>
+            <point x="3980.5" y="6844.5"/>
+            <point x="3981.5" y="6819.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 24 (MiniMap)" width="6">
+        <points>
+            <point x="4007.5" y="6812.5"/>
+            <point x="4007.5" y="6820.0"/>
+            <point x="4008.0" y="6818.5"/>
+            <point x="4005.5" y="6822.0"/>
+            <point x="4004.5" y="6841.0"/>
+            <point x="3999.5" y="6845.5"/>
+            <point x="3995.0" y="6845.0"/>
+            <point x="3993.5" y="6846.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 25 (MiniMap)" width="10">
+        <points>
+            <point x="4017.5" y="6766.0"/>
+            <point x="4025.0" y="6770.5"/>
+            <point x="4027.5" y="6769.0"/>
+            <point x="4042.5" y="6768.5"/>
+            <point x="4045.5" y="6771.5"/>
+            <point x="4049.5" y="6771.5"/>
+            <point x="4051.5" y="6773.5"/>
+            <point x="4051.0" y="6801.5"/>
+            <point x="4049.0" y="6802.5"/>
+            <point x="4049.0" y="6810.5"/>
+            <point x="4052.0" y="6811.5"/>
+            <point x="4051.5" y="6826.5"/>
+            <point x="4048.5" y="6827.5"/>
+            <point x="4048.5" y="6830.5"/>
+            <point x="4050.5" y="6829.5"/>
+            <point x="4047.5" y="6829.5"/>
+            <point x="4046.5" y="6831.5"/>
+            <point x="4028.5" y="6832.5"/>
+            <point x="4026.5" y="6828.5"/>
+            <point x="4022.5" y="6828.5"/>
+            <point x="4023.5" y="6830.5"/>
+            <point x="4022.5" y="6824.5"/>
+            <point x="4020.0" y="6823.5"/>
+            <point x="4020.0" y="6815.5"/>
+            <point x="4024.5" y="6810.5"/>
+            <point x="4024.5" y="6802.5"/>
+            <point x="4022.5" y="6801.5"/>
+            <point x="4023.0" y="6778.5"/>
+            <point x="4021.5" y="6774.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 26 (MiniMap)" width="6">
+        <points>
+            <point x="4077.0" y="6794.0"/>
+            <point x="4081.5" y="6799.5"/>
+            <point x="4082.5" y="6863.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 27 (MiniMap)" width="5">
+        <points>
+            <point x="4146.5" y="6839.5"/>
+            <point x="4146.5" y="6841.5"/>
+            <point x="4150.0" y="6842.5"/>
+            <point x="4148.0" y="6843.0"/>
+            <point x="4149.5" y="6842.5"/>
+            <point x="4150.0" y="6838.5"/>
+            <point x="4149.5" y="6821.5"/>
+            <point x="4147.5" y="6820.5"/>
+            <point x="4147.5" y="6813.5"/>
+            <point x="4149.5" y="6814.5"/>
+            <point x="4129.5" y="6814.5"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 28 (MiniMap)" width="6">
+        <points>
+            <point x="4031.5" y="6832.5"/>
+            <point x="4033.5" y="6863.5"/>
+            <point x="4040.5" y="6862.5"/>
+            <point x="4072.5" y="6864.0"/>
+        </points>
+    </street>
+    <street name="Macon (TWD) Rd 29 (MiniMap)" width="5">
+        <points>
+            <point x="4072.5" y="6864.0"/>
+            <point x="4099.5" y="6864.5"/>
+            <point x="4108.5" y="6867.5"/>
+        </points>
+    </street>
+</streets>

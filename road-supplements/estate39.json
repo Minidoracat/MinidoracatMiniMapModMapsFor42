@@ -1,0 +1,41 @@
+{
+  "dataset": "estate39",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3606927986",
+    "map_mod": "Estate 39",
+    "map_dir": "Estate 39",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "27bc134eb84d545112524ef7c9564e9127faed82000ed3782e0ade0e1777bffd",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "Estate 39 莊園",
+    "cn": "Estate 39 庄园",
+    "en": "Estate 39",
+    "jp": "エステート39"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        8505,
+        9861,
+        8492,
+        9889,
+        8492,
+        10018,
+        8350,
+        10018
+      ],
+      "evidence": {
+        "samples": 302,
+        "on_road": 302
+      }
+    }
+  ],
+  "retired": []
+}

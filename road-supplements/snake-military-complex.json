@@ -1,0 +1,41 @@
+{
+  "dataset": "snake-military-complex",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3800233932",
+    "map_mod": "SMP_MilitaryComplex",
+    "map_dir": "MilitaryComplex",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "f6dcb2c1da26d343171380e149c8e24a8edd36cc1ea36c0a833544bffb9c51bd",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "Snake 軍事複合區",
+    "cn": "Snake 军事复合区",
+    "en": "Snake's Military Complex",
+    "jp": "Snake 軍事施設"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        5416.5,
+        9295,
+        5416.5,
+        9616,
+        5424.5,
+        9626,
+        5432,
+        9633
+      ],
+      "evidence": {
+        "samples": 344,
+        "on_road": 344
+      }
+    }
+  ],
+  "retired": []
+}

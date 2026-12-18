@@ -1,13 +1,13 @@
 -- MinidoracatMiniMapModMapsStreetRepairs.lua（生成檔，勿手編）
 -- 由 scripts/gen_street_repairs.py 從 road-repairs/*.json 編譯
--- 6 個 dataset／1053 筆修正（中心線 44、接線 7、移除轉折點 4、換路寬 69、中線平移 4、分隔路拆線 6、端點退離 2、拿掉穿越分隔帶的段 2、不建路口 2、隱藏標籤候選 913）
+-- 16 個 dataset／1083 筆修正（中心線 37、接線 9、移除轉折點 4、換路寬 69、中線平移 4、分隔路拆線 7、端點退離 2、拿掉穿越分隔帶的段 2、不建路口 4、封路 30、檢查站改道 2、隱藏標籤候選 913）
 --
 -- 執行期契約：逐值比對 expectedWidth／expectedPoints，不符就略過該筆並 log
 -- （上游改版＝安全退回原樣，不擋同圖其他修正、也不擋新道路）。
 -- replacementWidth 只換路寬、點列不動；主 MOD 42.21.0-0.46.0 及更早版本不認得它，
 -- 該筆當空修正略過（log 一次），照作者路寬。
 -- noJunction（不和這幾條同圖街建路口）／navCut（只從導航拿掉這幾段）：主 MOD 0.51.0 及更早版本
--- 不認得——只帶 noJunction 的筆當空修正略過（log 一次），navCut 的筆只套插了共線點的點列，照舊相通。
+-- 不認得，無法阻止穿過路障；請搭配支援 navCut 的主 MOD。
 -- hideLabel 只影響玩家地圖上的路名顯示，**不從導航路網移除該道路**；
 -- reference 是 vanilla 對應街道的 index/width/points，執行期須確認那條
 -- canonical 道路仍在且看得見，才真的隱藏我方這份重複標籤。
@@ -16,7 +16,7 @@ MinidoracatMiniMapModMapsStreetRepairs = MinidoracatMiniMapModMapsStreetRepairs 
 local Repairs = MinidoracatMiniMapModMapsStreetRepairs
 
 -- ==== big-bear-lake (bigbearlake42 / BBL_b42) ====
--- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy）在 road-repairs/big-bear-lake.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/big-bear-lake.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
 do
     local ops = {}
     -- #1 KY-18
@@ -24,11 +24,15 @@ do
     -- #2 Standfield Cutoff
     ops[2] = { expectedWidth = 10, expectedPoints = { 5524, 7731.5, 5524.5, 7604.5 }, replacementPoints = { 5524, 7731.5, 5524.5, 7604.5, 5517.5, 7598.5, 5516.5, 7589.5 } }
     -- #3 KY-38
-    ops[3] = { expectedWidth = 15, expectedPoints = { 3808, 8392, 3820, 8378, 3824, 8277, 3828.5, 8267.5, 3842.5, 8257, 3853.5, 8254, 3877.5, 8252, 3896, 8237, 3900.5, 8096.5, 3902, 7990, 3919, 7970, 3982, 7936, 4098, 7821.5, 4196, 7770, 4305, 7717.5, 4380.5, 7718, 4434.5, 7665, 4439, 7569.5, 4442, 7555.5, 4466.5, 7534.5, 4555.5, 7486.5, 4611.5, 7485, 4634.5, 7469, 4738, 7466, 4770, 7451, 4899.5, 7451, 4932, 7449.5, 4961, 7463, 4979.5, 7480.5, 4996.5, 7515, 5016.5, 7536, 5055, 7555, 5071.5, 7557, 5089, 7567, 5114, 7590.5, 5511, 7591.5, 5572, 7591.5, 5591.5, 7585.5, 5613, 7576, 5663.5, 7576, 5698.5, 7546, 5809.5, 7539.5, 5821, 7544, 5837, 7558.5, 5837.5, 7644, 5824.5, 7660.5, 5823.5, 7671.5, 5821, 8676 }, replacementWidth = 8, replacementPoints = { 3808, 8392, 3823, 8378, 3823, 8277, 3828.5, 8267.5, 3842.5, 8257, 3853.5, 8255, 3878, 8253, 3899.5, 8235.5, 3900.5, 8096.5, 3900, 7990.5, 3920.5, 7966, 3986.5, 7933, 4098, 7821.5, 4197, 7772, 4307.5, 7717, 4382, 7717, 4437.5, 7661.5, 4438, 7569.5, 4442.5, 7556, 4463, 7535.5, 4552, 7491, 4611.5, 7491, 4634.5, 7473, 4739.5, 7473, 4771.5, 7455.5, 4899.5, 7455.5, 4937.5, 7453.5, 4964.5, 7464.5, 4980.5, 7479.5, 4997, 7517.5, 5014.5, 7535.5, 5052.5, 7555, 5068, 7557, 5092.5, 7571, 5115.5, 7593.5, 5511, 7590, 5572, 7586.5, 5593, 7588.5, 5613.5, 7576.5, 5664.5, 7576, 5705.5, 7544.5, 5809.5, 7539, 5821.5, 7543.5, 5838, 7558.5, 5838, 7644, 5825, 7660.5, 5824, 7671.5, 5823.5, 8676 } }
+    ops[3] = { expectedWidth = 15, expectedPoints = { 3808, 8392, 3820, 8378, 3824, 8277, 3828.5, 8267.5, 3842.5, 8257, 3853.5, 8254, 3877.5, 8252, 3896, 8237, 3900.5, 8096.5, 3902, 7990, 3919, 7970, 3982, 7936, 4098, 7821.5, 4196, 7770, 4305, 7717.5, 4380.5, 7718, 4434.5, 7665, 4439, 7569.5, 4442, 7555.5, 4466.5, 7534.5, 4555.5, 7486.5, 4611.5, 7485, 4634.5, 7469, 4738, 7466, 4770, 7451, 4899.5, 7451, 4932, 7449.5, 4961, 7463, 4979.5, 7480.5, 4996.5, 7515, 5016.5, 7536, 5055, 7555, 5071.5, 7557, 5089, 7567, 5114, 7590.5, 5511, 7591.5, 5572, 7591.5, 5591.5, 7585.5, 5613, 7576, 5663.5, 7576, 5698.5, 7546, 5809.5, 7539.5, 5821, 7544, 5837, 7558.5, 5837.5, 7644, 5824.5, 7660.5, 5823.5, 7671.5, 5821, 8676 }, replacementWidth = 6, replacementPoints = { 3808, 8392, 3823, 8378, 3823, 8277, 3828.5, 8267.5, 3842.5, 8257, 3853.5, 8255, 3878, 8253, 3899.5, 8235.5, 3900.5, 8096.5, 3900, 7990.5, 3920.5, 7966, 3986.5, 7933, 4098, 7821.5, 4197, 7772, 4307.5, 7717, 4382, 7717, 4437.5, 7661.5, 4438, 7569.5, 4442.5, 7556, 4463, 7535.5, 4552, 7491, 4611.5, 7491, 4634.5, 7473, 4739.5, 7473, 4771.5, 7455.5, 4899.5, 7455.5, 4937.5, 7453.5, 4964.5, 7464.5, 4980.5, 7479.5, 4997, 7517.5, 5014.5, 7535.5, 5052.5, 7555, 5068, 7557, 5092.5, 7571, 5115.5, 7593.5, 5511, 7590, 5572, 7586.5, 5593, 7588.5, 5613.5, 7576.5, 5664.5, 7576, 5705.5, 7544.5, 5809.5, 7539, 5821.5, 7543.5, 5838, 7558.5, 5838, 7644, 5825, 7660.5, 5824, 7671.5, 5824.5, 8676 } }
     -- #13 Lakeview Dr
     ops[13] = { expectedWidth = 8, expectedPoints = { 5134.5, 8097, 4525, 8101, 4520, 8103, 4515, 8106.5, 4510, 8110.5, 4502.5, 8119.5, 4500.5, 8126.5, 4500, 8353.5, 4501, 8361, 4523, 8385, 4501, 8361, 4500.5, 8373, 4500.5, 8387 }, replacementWidth = 6 }
     -- #14 Tofu Rd
     ops[14] = { expectedWidth = 6, expectedPoints = { 4602.5, 8376.5, 4600, 8368, 4598, 8365, 4572.5, 8339, 4571, 8336.5, 4569, 8325.5, 4569.5, 8278, 4568, 8273.5, 4566, 8270.5, 4511, 8215.5, 4505, 8212 }, replacementPoints = { 4607.5, 8389.5, 4602.5, 8376.5, 4600, 8368, 4598, 8365, 4572.5, 8339, 4571, 8336.5, 4569, 8325.5, 4569.5, 8278, 4568, 8273.5, 4566, 8270.5, 4511, 8215.5, 4505, 8212 } }
+    -- #18 Oak St
+    ops[18] = { expectedWidth = 6, expectedPoints = { 4864, 8399.5, 5813, 8402 }, replacementPoints = { 4864, 8399.5, 5813, 8402, 5824.5, 8402 } }
+    -- #23 Baldwin Rd
+    ops[23] = { expectedWidth = 6, expectedPoints = { 5821.5, 7531.5, 5821, 6907.5 }, replacementPoints = { 5817.5, 7542, 5821.5, 7531.5, 5821, 6907.5 } }
     -- #37 Steinbach Rd
     ops[37] = { expectedWidth = 6, expectedPoints = { 5269.5, 8247.5, 5782.5, 8244, 5801, 8234.5, 5812, 8224.5 }, replacementPoints = { 5269.5, 8247.5, 5782.5, 8244, 5801, 8234.5, 5812, 8224.5, 5823.5, 8224.5 } }
     -- #78 Green Valley Lake Dr
@@ -39,7 +43,7 @@ do
 end
 
 -- ==== camden-county (CamdenCountyB42 / Camden County B42) ====
--- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy）在 road-repairs/camden-county.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/camden-county.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
 do
     local ops = {}
     -- #5 All Saints Pl
@@ -54,11 +58,11 @@ do
 end
 
 -- ==== daisy-county (Daisy County B42 version / Daisy County) ====
--- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy）在 road-repairs/daisy-county.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/daisy-county.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
 do
     local ops = {}
     -- #0 Weinifan Street
-    ops[0] = { expectedWidth = 10, expectedPoints = { 9928, 7308, 9938, 7308, 9938, 7491, 9928, 7491 }, replacementPoints = { 9933, 7308, 9933, 7491 } }
+    ops[0] = { expectedWidth = 10, expectedPoints = { 9928, 7308, 9938, 7308, 9938, 7491, 9928, 7491 }, replacementPoints = { 9933, 7308, 9933, 7491 }, noJunction = { 29 } }
     -- #1 Little Flower Street
     ops[1] = { expectedWidth = 10, expectedPoints = { 9913, 7239, 10023, 7239, 10023, 7247, 9913, 7247 }, replacementPoints = { 9913, 7243, 10023, 7243 } }
     -- #2 Taibei Road
@@ -82,9 +86,9 @@ do
     -- #11 Clover Street
     ops[11] = { expectedWidth = 10, expectedPoints = { 10114, 7342, 10200, 7342, 10200, 7352, 10114, 7352 }, replacementPoints = { 10114, 7347, 10200, 7347 } }
     -- #12 Maple Street
-    ops[12] = { expectedWidth = 10, expectedPoints = { 9978, 7302, 9986, 7302, 9986, 7372, 9978, 7372 }, replacementPoints = { 9982, 7302, 9982, 7372 } }
+    ops[12] = { expectedWidth = 10, expectedPoints = { 9978, 7302, 9986, 7302, 9986, 7372, 9978, 7372 }, replacementPoints = { 9982, 7302, 9982, 7360, 9982, 7372 }, navCut = { 1 } }
     -- #13 Pine Ridge Road
-    ops[13] = { expectedWidth = 10, expectedPoints = { 10013, 7302, 10023, 7302, 10023, 7446, 10013, 7446 }, replacementPoints = { 10018, 7302, 10018, 7446 } }
+    ops[13] = { expectedWidth = 10, expectedPoints = { 10013, 7302, 10023, 7302, 10023, 7446, 10013, 7446 }, replacementPoints = { 10018, 7302, 10018, 7312, 10018, 7349, 10018, 7353, 10018, 7410, 10018, 7415, 10018, 7446 }, navCut = { 0, 2, 4 } }
     -- #14 Meadow Way
     ops[14] = { expectedWidth = 10, expectedPoints = { 9986, 7446, 10200, 7446, 10200, 7456, 9986, 7456 }, replacementPoints = { 9986, 7451, 10200, 7451 } }
     -- #15 Buttercup Court
@@ -104,7 +108,7 @@ do
     -- #22 Birch Lane
     ops[22] = { expectedWidth = 10, expectedPoints = { 10468, 7356, 10478, 7356, 10478, 7446, 10468, 7446 }, replacementPoints = { 10473, 7356, 10473, 7446 } }
     -- #23 Ivy Road
-    ops[23] = { expectedWidth = 10, expectedPoints = { 10200, 7446, 10500, 7446, 10500, 7456, 10200, 7456 }, replacementPoints = { 10200, 7451, 10500, 7451 } }
+    ops[23] = { expectedWidth = 10, expectedPoints = { 10200, 7446, 10500, 7446, 10500, 7456, 10200, 7456 }, replacementPoints = { 10200, 7451, 10475, 7451, 10487, 7451, 10500, 7451 }, navCut = { 1 } }
     -- #24 Beech Street
     ops[24] = { expectedWidth = 10, expectedPoints = { 10333, 7352, 10341, 7352, 10341, 7446, 10333, 7446 }, replacementPoints = { 10337, 7352, 10337, 7446 } }
     -- #25 unknown
@@ -116,7 +120,7 @@ do
     -- #28 Tulip Lane
     ops[28] = { expectedWidth = 10, expectedPoints = { 10419, 7456, 10428, 7456, 10428, 7501, 10419, 7501 }, replacementPoints = { 10423.5, 7456, 10423.5, 7501 } }
     -- #29 Orchid Court
-    ops[29] = { expectedWidth = 10, expectedPoints = { 9936, 7500, 9946, 7500, 9946, 7752, 9936, 7752 }, replacementPoints = { 9941, 7500, 9941, 7752 } }
+    ops[29] = { expectedWidth = 10, expectedPoints = { 9936, 7500, 9946, 7500, 9946, 7752, 9936, 7752 }, replacementPoints = { 9941, 7500, 9941, 7666, 9941, 7670, 9941, 7704, 9941, 7708, 9941, 7746, 9941, 7752 }, navCut = { 1, 3, 5 }, noJunction = { 0 } }
     -- #30 Magnolia Lane
     ops[30] = { expectedWidth = 10, expectedPoints = { 10027, 7500, 10037, 7500, 10037, 7702, 10027, 7702 }, replacementPoints = { 10032, 7500, 10032, 7702 } }
     -- #31 Dogwood Road
@@ -124,7 +128,7 @@ do
     -- #32 Peony Way
     ops[32] = { expectedWidth = 10, expectedPoints = { 10044, 7696, 10119, 7696, 10119, 7706, 10044, 7706 }, replacementPoints = { 10044, 7701, 10119, 7701 } }
     -- #33 Palm Drive
-    ops[33] = { expectedWidth = 10, expectedPoints = { 9946, 7738, 10009, 7738, 10009, 7748, 9946, 7748 }, replacementPoints = { 9946, 7743, 10009, 7743 } }
+    ops[33] = { expectedWidth = 10, expectedPoints = { 9946, 7738, 10009, 7738, 10009, 7748, 9946, 7748 }, replacementPoints = { 9946, 7743, 9956, 7743, 9988, 7743, 10009, 7743 }, navCut = { 0, 2 } }
     -- #34 Hazel Road
     ops[34] = { expectedWidth = 10, expectedPoints = { 9998, 7748, 10008, 7748, 10008, 7801, 9998, 7801 }, replacementPoints = { 10003, 7748, 10003, 7801 } }
     -- #35 Aster Lane
@@ -138,9 +142,9 @@ do
     -- #39 Fern Way
     ops[39] = { expectedWidth = 10, expectedPoints = { 9996, 7803, 10010, 7803, 10010, 8055, 9996, 8055 }, replacementPoints = { 10003, 7803, 10003, 8055 } }
     -- #40 Pansy Street
-    ops[40] = { expectedWidth = 10, expectedPoints = { 9900, 8055, 10201, 8055, 10201, 8063, 9900, 8063 }, replacementPoints = { 9900, 8059, 10201, 8059 } }
+    ops[40] = { expectedWidth = 10, expectedPoints = { 9900, 8055, 10201, 8055, 10201, 8063, 9900, 8063 }, replacementPoints = { 9900, 8059, 10011, 8059, 10017, 8059, 10201, 8059 }, navCut = { 1 } }
     -- #41 Sycamore Drive
-    ops[41] = { expectedWidth = 10, expectedPoints = { 10130, 8010, 10136, 8010, 10136, 8055, 10130, 8055 }, replacementPoints = { 10133, 8010, 10133, 8055 } }
+    ops[41] = { expectedWidth = 10, expectedPoints = { 10130, 8010, 10136, 8010, 10136, 8055, 10130, 8055 }, replacementPoints = { 10133, 8010, 10133, 8018, 10133, 8055 }, navCut = { 0 } }
     -- #42 Mingshi Road
     ops[42] = { expectedWidth = 10, expectedPoints = { 10419, 7800, 10428, 7800, 10428, 8055, 10419, 8055 }, replacementPoints = { 10423.5, 7800, 10423.5, 8055 } }
     -- #43 Lily Lane
@@ -149,13 +153,13 @@ do
 end
 
 -- ==== dirkerdam (DirkerdamMapFix / Dirkerdam Integrated B42 Fix) ====
--- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy）在 road-repairs/dirkerdam.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/dirkerdam.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
 do
     local ops = {}
     -- #0 US Highway 13
     ops[0] = { expectedWidth = 10, expectedPoints = { 6301.5, 1945.5, 6299, 1944.5, 6278.5, 1940.4000244140625, 6210.39990234375, 1888, 6148.2001953125, 1888, 6122.89990234375, 1877.9000244140625, 6047.39990234375, 1865, 5926, 1865, 5920.2001953125, 1870.800048828125, 5823.10009765625, 1890.5999755859375, 5780, 1934.699951171875, 5780, 2139.699951171875, 5723.2001953125, 2194.5, 4987.89990234375, 2194.5, 4817.89990234375, 2361.5, 3694.800048828125, 2361.5, 3666, 2390.300048828125, 3666, 3983.800048828125, 3636.300048828125, 4023.300048828125, 3605.699951171875, 4032.5, 3303.5, 4032.5 }, replacementWidth = 6, replacementPoints = { 6301.5, 1945.5, 6299, 1944, 6279, 1940, 6212, 1889.5, 6148, 1886.5, 6123, 1877.5, 6051, 1863.5, 5926, 1864.5, 5920, 1869.5, 5821.5, 1891.5, 5780, 1932.5, 5780, 2137.5, 5723.5, 2194, 4986, 2194, 4819, 2361, 3694, 2361, 3666, 2389, 3666, 3983.5, 3638, 4019.5, 3606, 4033, 3303.5, 4032 } }
     -- #1 Bristol Pike
-    ops[1] = { expectedWidth = 18, expectedPoints = { 4352.5, 2800.300048828125, 4410, 2853.800048828125, 4410, 4044.39990234375, 4909.10009765625, 4539.5, 7554.5, 4539.5, 7556.5, 4538.5 }, replacementWidth = 6, replacementPoints = { 4350, 2803, 4357, 2807, 4401, 2851, 4405, 2858, 4405, 4042, 4905, 4542, 4909, 4544, 7554.5, 4544 } }
+    ops[1] = { expectedWidth = 18, expectedPoints = { 4352.5, 2800.300048828125, 4410, 2853.800048828125, 4410, 4044.39990234375, 4909.10009765625, 4539.5, 7554.5, 4539.5, 7556.5, 4538.5 }, replacementWidth = 6, replacementPoints = { 4350, 2803, 4357, 2807, 4401, 2851, 4405, 2858, 4405, 4042, 4905, 4542, 4909, 4544, 6947.5, 4544.75 } }
     -- #4 Garfield Ave
     ops[4] = { expectedWidth = 10, expectedPoints = { 10486.5, 4956, 10346.099609375, 4956, 10338.7998046875, 4950.2998046875, 10289.599609375, 4955.5, 9964.2001953125, 4955.5, 9950, 4967.89990234375, 9950, 5078.10009765625, 9930.5, 5101, 7918, 5101, 7906, 5098.5, 7894.7998046875, 5098.5, 7886.5, 5103.5 }, replacementWidth = 8 }
     -- #5 Highway 11
@@ -321,8 +325,34 @@ do
     Repairs["dirkerdam"] = { schemaVersion = 1, mapMod = "DirkerdamMapFix", mapDir = "Dirkerdam Integrated B42 Fix", operations = ops }
 end
 
+-- ==== megurigaoka-city (Project Gurashi / Megurigaoka City, Kanagawa) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/megurigaoka-city.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #1 Chuo-dori
+    ops[1] = { expectedWidth = 8, expectedPoints = { 766, 3395, 1200, 3395 }, replacementPoints = { 766, 3395, 1129, 3395, 1200, 3395 }, navCut = { 1 } }
+    Repairs["megurigaoka-city"] = { schemaVersion = 1, mapMod = "Project Gurashi", mapDir = "Megurigaoka City, Kanagawa", operations = ops }
+end
+
+-- ==== mount-crow-city (MountCrowCityVanilla / Mount Crow City) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/mount-crow-city.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #4 Timberline Way
+    ops[4] = { expectedWidth = 22, expectedPoints = { 14039, 10278.5, 14099, 10278.5, 14251, 10426, 14251, 10641.5 }, replacementWidth = 4, replacementPoints = { 14043, 10277, 14104, 10277, 14209.5, 10381.5, 14224.5, 10397.5, 14237.5, 10410.5, 14250.5, 10422.5, 14255.5, 10428, 14255.5, 10640, 14252, 10646 }, noJunction = { 5, 51 } }
+    -- #5 South Waterside Drive
+    ops[5] = { expectedWidth = 6, expectedPoints = { 14031.5, 10647.5, 14031.5, 10577.5, 14043.5, 10562.5, 14043.5, 10520, 14038, 10514.5, 14038, 10390.5, 14033, 10381, 14033, 10217 }, noJunction = { 4 } }
+    -- #18 Municipal Drive
+    ops[18] = { expectedWidth = 6, expectedPoints = { 13245.5, 10210.5, 13245.5, 10061.5, 13245.5, 10052.5 }, navCut = { 0 } }
+    -- #51 Timberlane Way
+    ops[51] = { expectedWidth = 11, expectedPoints = { 14038, 10279.5, 13954.5, 10279.5 }, noJunction = { 4 } }
+    -- #52 Independence Avenue
+    ops[52] = { expectedWidth = 6, expectedPoints = { 13569.5, 10399.5, 13569.5, 10648 }, replacementPoints = { 13569.5, 10399.5, 13569.5, 10510, 13569.5, 10648 }, navCut = { 1 } }
+    Repairs["mount-crow-city"] = { schemaVersion = 1, mapMod = "MountCrowCityVanilla", mapDir = "Mount Crow City", operations = ops }
+end
+
 -- ==== muldraugh-1993 (muldraugh1993b42 / Muldraugh 1993 B42) ====
--- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy）在 road-repairs/muldraugh-1993.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/muldraugh-1993.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
 do
     local ops = {}
     -- #3 Goggins St
@@ -2155,10 +2185,110 @@ do
 end
 
 -- ==== raven-creek (RavenCreekB42 / Raven Creek B42) ====
--- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy）在 road-repairs/raven-creek.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/raven-creek.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
 do
     local ops = {}
     -- #0 David Blane Rd
     ops[0] = { expectedWidth = 6, expectedPoints = { 6600, 14608, 6585.5, 14610, 6421.5, 14610, 6413.5, 14613 }, replacementPoints = { 6600, 14608, 6421.5, 14610 } }
+    -- #4 Raven Creek Way
+    ops[4] = { expectedWidth = 17, expectedPoints = { 5028.5, 16024, 5028.5, 17570.5, 4200, 17570.5 }, replacementPoints = { 5028.5, 16024, 5028.5, 16974, 5028.5, 17101, 5028.5, 17570.5, 4200, 17570.5 }, navCut = { 1 } }
+    -- #5 Ludwin Bridge St
+    ops[5] = { expectedWidth = 11, expectedPoints = { 4433.5, 15580, 4433.5, 16113, 4278.5, 16113, 4278.5, 17018.5, 4278.5, 17562 }, replacementPoints = { 4433.5, 15580, 4433.5, 15601, 4433.5, 15909, 4433.5, 16113, 4278.5, 16113, 4278.5, 17018.5, 4278.5, 17039, 4278.5, 17305, 4278.5, 17562 }, navCut = { 1, 6 } }
     Repairs["raven-creek"] = { schemaVersion = 1, mapMod = "RavenCreekB42", mapDir = "Raven Creek B42", operations = ops }
+end
+
+-- ==== raven-creek-kardinal (kardinal_ravencreek_B42 / Raven Creek B42) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/raven-creek-kardinal.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Falmouth Road
+    ops[0] = { expectedWidth = 14, expectedPoints = { 6418, 15405, 6418, 15120, 6418, 14800, 6418, 14607, 6592, 14607, 6800, 14607 }, replacementPoints = { 6418, 15405, 6418, 15120, 6418, 15100, 6418, 14800, 6418, 14607, 6592, 14607, 6800, 14607 }, navCut = { 0, 1 } }
+    -- #1 Main Street
+    ops[1] = { expectedWidth = 15, expectedPoints = { 6418, 15120, 6418, 15405, 5209, 15405 }, navCut = { 1 } }
+    -- #4 Raven Creek Road
+    ops[4] = { expectedWidth = 17, expectedPoints = { 5020.5, 15920, 5020.5, 17466.5, 4192, 17466.5 }, replacementPoints = { 5020.5, 15920, 5020.5, 16870, 5020.5, 16997, 5020.5, 17466.5, 4192, 17466.5 }, navCut = { 1 } }
+    -- #5 Bridge Street
+    ops[5] = { expectedWidth = 11, expectedPoints = { 4425.5, 15476, 4425.5, 16009, 4270.5, 16009, 4270.5, 16914.5, 4270.5, 17458 }, replacementPoints = { 4425.5, 15476, 4425.5, 15496, 4425.5, 15807, 4425.5, 16009, 4270.5, 16009, 4270.5, 16914.5, 4270.5, 16991, 4270.5, 17144, 4270.5, 17458 }, navCut = { 1, 6 } }
+    -- #7 Pearl Street
+    ops[7] = { expectedWidth = 9, expectedPoints = { 5132, 15920, 5132, 15302, 4645, 15303.5, 4645, 15217.5, 4603.5, 15217.5, 4603.5, 15201, 4554, 15201 }, replacementPoints = { 5132, 15920, 5132, 15302, 4707, 15303.30859375, 4701, 15303.3271484375, 4645, 15303.5, 4645, 15217.5, 4603.5, 15217.5, 4603.5, 15201, 4554, 15201 }, navCut = { 2 } }
+    Repairs["raven-creek-kardinal"] = { schemaVersion = 1, mapMod = "kardinal_ravencreek_B42", mapDir = "Raven Creek B42", operations = ops }
+end
+
+-- ==== sz-checkpoint6 (Secretz42 / SZ_Checkpoint6) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/sz-checkpoint6.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Olin Road
+    ops[0] = { expectedWidth = 8, expectedPoints = { 5462, 5836, 6006.5, 5836, 6101.5, 5788, 6226.5, 5662.5, 6289.5, 5631, 6780, 5631, 6934, 5709, 7096, 5870 }, replacementPoints = { 5462, 5836, 5700, 5836, 5713.5, 5836, 5952, 5836, 5959, 5836, 6006.5, 5836, 6101.5, 5788, 6226.5, 5662.5, 6289.5, 5631, 6780, 5631, 6934, 5709, 7096, 5870 }, navCut = { 1, 3 } }
+    -- #1 Rock Ridge Road
+    ops[1] = { expectedWidth = 8, expectedPoints = { 5881, 5832, 5881, 5315, 5889, 5298, 5896, 5291, 5912, 5283, 6000, 5283 }, replacementPoints = { 5881, 5832, 5881, 5713.5, 5881, 5700, 5881, 5315, 5889, 5298, 5896, 5291, 5912, 5283, 6000, 5283 }, navCut = { 1 } }
+    Repairs["sz-checkpoint6"] = { schemaVersion = 1, mapMod = "Secretz42", mapDir = "SZ_Checkpoint6", operations = ops }
+end
+
+-- ==== sz-checkpoint8 (Secretz42 / SZ_Checkpoint8) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/sz-checkpoint8.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Horselick Road
+    ops[0] = { expectedWidth = 5, expectedPoints = { 6695, 11212, 6695, 11469, 6729, 11536, 7276, 12084, 7294, 12119, 7294, 13312, 7566, 13856, 8031, 14321 }, replacementPoints = { 6695, 11212, 6695, 11225.5, 6695, 11228.5, 6695, 11469, 6729, 11536, 7276, 12084, 7294, 12119, 7294, 13312, 7566, 13856, 8031, 14321 }, navCut = { 1 } }
+    -- #1 KY-60
+    ops[1] = { expectedWidth = 15, expectedPoints = { 6000, 11204.5, 12900, 11204.5 }, replacementPoints = { 6000, 11204.5, 6664, 11204.5, 6672, 11204.5, 6707.5, 11204.5, 6720, 11204.5, 6780, 11204.5, 6782, 11204.5, 6805, 11204.5, 6808, 11204.5, 12900, 11204.5 }, navCut = { 1, 3, 5, 7 } }
+    Repairs["sz-checkpoint8"] = { schemaVersion = 1, mapMod = "Secretz42", mapDir = "SZ_Checkpoint8", operations = ops }
+end
+
+-- ==== sz-march-ridge-research (Secretz42 / SZ_MarchRidge_ResearchFacility) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/sz-march-ridge-research.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Fiddler's Trail
+    ops[0] = { expectedWidth = 15, expectedPoints = { 8343, 12323.5, 10585, 12324.5 }, replacementPoints = { 8343, 12323.5, 10276, 12324.3623046875, 10280, 12324.3642578125, 10459.5, 12324.4443359375, 10462, 12324.4453125, 10585, 12324.5 }, navCut = { 1, 3 } }
+    -- #1 Patton St
+    ops[1] = { expectedWidth = 8, expectedPoints = { 10364, 12332, 10364, 12829 }, replacementPoints = { 10364, 12332, 10364, 12373, 10364, 12400.5, 10364, 12456, 10364, 12470.5, 10364, 12541.5, 10364, 12551.5, 10364, 12829 }, navCut = { 1, 3, 5 } }
+    Repairs["sz-march-ridge-research"] = { schemaVersion = 1, mapMod = "Secretz42", mapDir = "SZ_MarchRidge_ResearchFacility", operations = ops }
+end
+
+-- ==== sz-riverside1 (Secretz42 / SZ_Riverside_Checkpoint_1) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/sz-riverside1.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Otter Creek Road
+    ops[0] = { expectedWidth = 8, expectedPoints = { 4362, 6110, 4362, 6685, 4381, 6723, 4412, 6754, 4442, 6769, 6733, 6769 }, replacementPoints = { 4362, 6110, 4362, 6685, 4381, 6723, 4412, 6754, 4442, 6769, 6694, 6769, 6696, 6769, 6733, 6769 }, navCut = { 5 } }
+    Repairs["sz-riverside1"] = { schemaVersion = 1, mapMod = "Secretz42", mapDir = "SZ_Riverside_Checkpoint_1", operations = ops }
+end
+
+-- ==== sz-riverside2 (Secretz42 / SZ_Riverside_Checkpoint_2) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/sz-riverside2.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Olin Road
+    ops[0] = { expectedWidth = 8, expectedPoints = { 5462, 5836, 6006.5, 5836, 6101.5, 5788, 6226.5, 5662.5, 6289.5, 5631, 6780, 5631, 6934, 5709, 7096, 5870 }, replacementPoints = { 5462, 5836, 5700, 5836, 5713.5, 5836, 5952, 5836, 5959, 5836, 6006.5, 5836, 6101.5, 5788, 6226.5, 5662.5, 6289.5, 5631, 6780, 5631, 6934, 5709, 7096, 5870 }, navCut = { 1, 3 } }
+    -- #1 Rock Ridge Road
+    ops[1] = { expectedWidth = 8, expectedPoints = { 5881, 5832, 5881, 5315, 5889, 5298, 5896, 5291, 5912, 5283, 6000, 5283 }, replacementPoints = { 5881, 5832, 5881, 5713.5, 5881, 5700, 5881, 5315, 5889, 5298, 5896, 5291, 5912, 5283, 6000, 5283 }, navCut = { 1 } }
+    Repairs["sz-riverside2"] = { schemaVersion = 1, mapMod = "Secretz42", mapDir = "SZ_Riverside_Checkpoint_2", operations = ops }
+end
+
+-- ==== sz-westpoint-bridge (Secretz42 / SZ_Westpoint_Bridge_Checkpoint) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/sz-westpoint-bridge.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #0 Dixie Highway (Route 31W)
+    ops[0] = { expectedWidth = 14, expectedPoints = { 10681, 8764, 11582.5, 8764, 11610, 8750, 11629, 8731, 11644, 8701, 11644.5, 7232, 11662, 7203.5, 11678, 7191, 11697.5, 7183, 12188.5, 7183, 12209, 7173, 12222, 7160, 12232, 7139.5, 12232, 6887.5, 12244, 6863.5, 12247, 6860, 12258.5, 6848.5, 12298.5, 6828, 12309.5, 6819, 12316, 6803, 12316, 6753 }, replacementPoints = { 10681, 8764, 11582.5, 8764, 11610, 8750, 11629, 8731, 11644, 8701, 11644.5, 7232, 11662, 7203.5, 11678, 7191, 11697.5, 7183, 12188.5, 7183, 12209, 7173, 12222, 7160, 12232, 7139.5, 12232, 6887.5, 12244, 6863.5, 12247, 6860, 12258.5, 6848.5, 12298.5, 6828, 12309.5, 6819, 12316, 6803, 12316, 6786 } }
+    -- #1 Salt River Bridge
+    ops[1] = { expectedWidth = 14, expectedPoints = { 12316, 6753, 12316, 6689 }, replacementWidth = 5, replacementPoints = { 12316, 6786, 12320.5, 6786, 12320.5, 6689, 12316, 6689 } }
+    Repairs["sz-westpoint-bridge"] = { schemaVersion = 1, mapMod = "Secretz42", mapDir = "SZ_Westpoint_Bridge_Checkpoint", operations = ops }
+end
+
+-- ==== tikitown (tikitown / Tikitown) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/tikitown.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #19 Rosecrans Street
+    ops[19] = { expectedWidth = 5, expectedPoints = { 7383.5, 7230, 7286.5, 7230, 7286.5, 7248 }, replacementPoints = { 7383.5, 7230, 7286.5, 7230, 7286.5, 7235, 7286.5, 7248 }, navCut = { 2 } }
+    -- #79 Spanner St
+    ops[79] = { expectedWidth = 4, expectedPoints = { 6870, 7243.5, 6870, 7194, 6848.5, 7194, 6840.5, 7194, 6840.5, 7175, 6831.5, 7175, 6815, 7190.5, 6806, 7190.5, 6806, 7244 }, replacementPoints = { 6870, 7243.5, 6870, 7194, 6864, 7194, 6848.5, 7194, 6840.5, 7194, 6840.5, 7175, 6836, 7175, 6831.5, 7175, 6815, 7190.5, 6806, 7190.5, 6806, 7244 }, navCut = { 1, 6 } }
+    -- #95 Memorial Way
+    ops[95] = { expectedWidth = 5, expectedPoints = { 7435, 7528, 7490.5, 7528 }, replacementPoints = { 7435, 7528, 7441, 7528, 7490.5, 7528 }, navCut = { 0 } }
+    -- #104 Industry St
+    ops[104] = { expectedWidth = 6, expectedPoints = { 6659, 7551, 6659, 7479.5, 6662, 7477, 6733, 7477 }, replacementPoints = { 6659, 7551, 6659, 7506, 6659, 7501, 6659, 7479.5, 6662, 7477, 6733, 7477 }, navCut = { 1 } }
+    Repairs["tikitown"] = { schemaVersion = 1, mapMod = "tikitown", mapDir = "Tikitown", operations = ops }
 end

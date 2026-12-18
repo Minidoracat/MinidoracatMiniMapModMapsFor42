@@ -1,0 +1,646 @@
+<streets version="1">
+    <street name="Yanghu Town Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="9417.0" y="9333.0"/>
+            <point x="9417.0" y="9000.0"/>
+            <point x="9122.0" y="9000.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="8756.0" y="9021.5"/>
+            <point x="8765.5" y="9021.5"/>
+            <point x="8772.5" y="9026.5"/>
+            <point x="8784.5" y="9026.5"/>
+            <point x="8796.5" y="9019.5"/>
+            <point x="8807.5" y="9019.5"/>
+            <point x="8826.5" y="9030.5"/>
+            <point x="8834.5" y="9033.5"/>
+            <point x="8980.5" y="9033.5"/>
+            <point x="8988.0" y="9043.5"/>
+            <point x="8988.5" y="9074.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="8991.5" y="9054.5"/>
+            <point x="9119.0" y="9054.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="9182.5" y="9035.5"/>
+            <point x="9178.5" y="9037.5"/>
+            <point x="9119.0" y="9037.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="8894.5" y="9091.5"/>
+            <point x="8914.5" y="9093.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 06 (MiniMap)" width="6">
+        <points>
+            <point x="8933.0" y="9094.5"/>
+            <point x="8990.0" y="9094.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 07 (MiniMap)" width="8">
+        <points>
+            <point x="8988.5" y="9074.5"/>
+            <point x="8990.0" y="9095.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 08 (MiniMap)" width="5">
+        <points>
+            <point x="9462.5" y="9042.5"/>
+            <point x="9460.5" y="9046.5"/>
+            <point x="9460.5" y="9060.5"/>
+            <point x="9462.5" y="9061.5"/>
+            <point x="9462.5" y="9070.5"/>
+            <point x="9461.0" y="9071.5"/>
+            <point x="9461.0" y="9086.5"/>
+            <point x="9462.5" y="9088.5"/>
+            <point x="9462.5" y="9096.5"/>
+            <point x="9461.0" y="9097.5"/>
+            <point x="9461.0" y="9105.5"/>
+            <point x="9462.5" y="9107.5"/>
+            <point x="9462.5" y="9135.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 09 (MiniMap)" width="8">
+        <points>
+            <point x="8756.0" y="9136.5"/>
+            <point x="8761.5" y="9136.5"/>
+            <point x="8762.5" y="9138.5"/>
+            <point x="8856.5" y="9139.0"/>
+            <point x="8861.5" y="9135.0"/>
+            <point x="8953.5" y="9135.5"/>
+            <point x="8954.5" y="9137.5"/>
+            <point x="8955.5" y="9135.5"/>
+            <point x="8985.0" y="9136.0"/>
+            <point x="8989.0" y="9139.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 10 (MiniMap)" width="7">
+        <points>
+            <point x="8891.5" y="9079.5"/>
+            <point x="8891.5" y="9088.5"/>
+            <point x="8894.5" y="9091.5"/>
+            <point x="8893.5" y="9103.5"/>
+            <point x="8891.5" y="9108.5"/>
+            <point x="8891.5" y="9135.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="8914.5" y="9093.0"/>
+            <point x="8919.5" y="9093.0"/>
+            <point x="8920.5" y="9091.5"/>
+            <point x="8922.5" y="9093.5"/>
+            <point x="8922.5" y="9135.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 12 (MiniMap)" width="5">
+        <points>
+            <point x="8959.5" y="9094.5"/>
+            <point x="8959.5" y="9135.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 13 (MiniMap)" width="5">
+        <points>
+            <point x="8990.0" y="9095.5"/>
+            <point x="8990.0" y="9100.5"/>
+            <point x="8988.0" y="9103.5"/>
+            <point x="8988.5" y="9116.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 14 (MiniMap)" width="8">
+        <points>
+            <point x="8988.5" y="9116.5"/>
+            <point x="8988.5" y="9122.5"/>
+            <point x="8990.5" y="9125.5"/>
+            <point x="8990.5" y="9139.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 15 (MiniMap)" width="9">
+        <points>
+            <point x="9119.0" y="9136.5"/>
+            <point x="9131.5" y="9136.5"/>
+            <point x="9133.5" y="9138.5"/>
+            <point x="9154.5" y="9138.5"/>
+            <point x="9155.5" y="9136.5"/>
+            <point x="9268.5" y="9136.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 16 (MiniMap)" width="5">
+        <points>
+            <point x="9268.5" y="9136.5"/>
+            <point x="9417.0" y="9136.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 17 (MiniMap)" width="5">
+        <points>
+            <point x="9417.0" y="9136.5"/>
+            <point x="9444.5" y="9136.5"/>
+            <point x="9445.5" y="9138.0"/>
+            <point x="9500.5" y="9136.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 18 (MiniMap)" width="5">
+        <points>
+            <point x="8894.5" y="9137.5"/>
+            <point x="8892.5" y="9139.5"/>
+            <point x="8892.5" y="9145.5"/>
+            <point x="8890.5" y="9146.5"/>
+            <point x="8890.5" y="9194.5"/>
+            <point x="8892.5" y="9195.5"/>
+            <point x="8892.5" y="9214.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 19 (MiniMap)" width="6">
+        <points>
+            <point x="8954.5" y="9138.5"/>
+            <point x="8954.5" y="9156.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 20 (MiniMap)" width="4">
+        <points>
+            <point x="9116.0" y="9139.0"/>
+            <point x="8989.0" y="9139.0"/>
+            <point x="8989.0" y="9214.0"/>
+            <point x="8860.0" y="9214.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 21 (MiniMap)" width="5">
+        <points>
+            <point x="9003.5" y="9139.0"/>
+            <point x="9003.5" y="9165.5"/>
+            <point x="9008.5" y="9169.5"/>
+            <point x="9011.5" y="9169.5"/>
+            <point x="9012.5" y="9167.5"/>
+            <point x="9060.0" y="9167.5"/>
+            <point x="9065.5" y="9165.5"/>
+            <point x="9070.5" y="9160.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 22 (MiniMap)" width="6">
+        <points>
+            <point x="9064.5" y="9139.0"/>
+            <point x="9064.0" y="9149.5"/>
+            <point x="9069.5" y="9152.5"/>
+            <point x="9071.5" y="9158.5"/>
+            <point x="9082.5" y="9163.5"/>
+            <point x="9119.0" y="9163.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 23 (MiniMap)" width="5">
+        <points>
+            <point x="9153.5" y="9137.5"/>
+            <point x="9152.0" y="9144.5"/>
+            <point x="9151.5" y="9188.5"/>
+            <point x="9153.5" y="9189.5"/>
+            <point x="9153.5" y="9192.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 24 (MiniMap)" width="4">
+        <points>
+            <point x="9182.5" y="9137.5"/>
+            <point x="9181.5" y="9186.5"/>
+            <point x="9183.0" y="9189.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 25 (MiniMap)" width="5">
+        <points>
+            <point x="9476.5" y="9137.5"/>
+            <point x="9477.0" y="9143.5"/>
+            <point x="9484.5" y="9150.0"/>
+            <point x="9485.5" y="9162.5"/>
+            <point x="9487.5" y="9165.5"/>
+            <point x="9487.5" y="9217.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 26 (MiniMap)" width="5">
+        <points>
+            <point x="8756.0" y="9214.5"/>
+            <point x="8785.5" y="9216.0"/>
+            <point x="8787.5" y="9214.5"/>
+            <point x="8860.0" y="9214.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 27 (MiniMap)" width="5">
+        <points>
+            <point x="9135.5" y="9137.5"/>
+            <point x="9135.5" y="9185.5"/>
+            <point x="9137.5" y="9186.5"/>
+            <point x="9137.5" y="9190.5"/>
+            <point x="9135.5" y="9191.5"/>
+            <point x="9135.5" y="9253.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 28 (MiniMap)" width="5">
+        <points>
+            <point x="9180.0" y="9192.5"/>
+            <point x="9180.5" y="9194.0"/>
+            <point x="9155.5" y="9193.5"/>
+            <point x="9147.5" y="9191.5"/>
+            <point x="9136.5" y="9193.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 29 (MiniMap)" width="4">
+        <points>
+            <point x="9183.5" y="9188.5"/>
+            <point x="9213.5" y="9188.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 30 (MiniMap)" width="6">
+        <points>
+            <point x="9214.5" y="9137.5"/>
+            <point x="9214.5" y="9300.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 31 (MiniMap)" width="6">
+        <points>
+            <point x="9215.5" y="9180.5"/>
+            <point x="9242.5" y="9181.0"/>
+            <point x="9244.5" y="9179.5"/>
+            <point x="9267.5" y="9180.0"/>
+            <point x="9268.5" y="9181.5"/>
+            <point x="9271.5" y="9181.5"/>
+            <point x="9270.5" y="9232.5"/>
+            <point x="9215.5" y="9232.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 32 (MiniMap)" width="5">
+        <points>
+            <point x="8989.0" y="9214.0"/>
+            <point x="8992.5" y="9220.5"/>
+            <point x="9002.5" y="9229.5"/>
+            <point x="9008.5" y="9229.5"/>
+            <point x="9009.5" y="9231.5"/>
+            <point x="9088.5" y="9231.5"/>
+            <point x="9095.5" y="9228.5"/>
+            <point x="9109.5" y="9228.5"/>
+            <point x="9111.5" y="9230.5"/>
+            <point x="9119.0" y="9230.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 33 (MiniMap)" width="6">
+        <points>
+            <point x="9097.5" y="9278.5"/>
+            <point x="9097.5" y="9266.5"/>
+            <point x="9093.5" y="9259.5"/>
+            <point x="9003.5" y="9259.5"/>
+            <point x="9002.5" y="9269.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 34 (MiniMap)" width="4">
+        <points>
+            <point x="9136.5" y="9224.5"/>
+            <point x="9175.5" y="9224.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 35 (MiniMap)" width="4">
+        <points>
+            <point x="9176.5" y="9194.5"/>
+            <point x="9176.5" y="9225.5"/>
+            <point x="9178.5" y="9226.5"/>
+            <point x="9178.5" y="9251.5"/>
+            <point x="9176.5" y="9255.0"/>
+            <point x="9172.5" y="9255.0"/>
+            <point x="9171.5" y="9253.5"/>
+            <point x="9161.5" y="9255.5"/>
+            <point x="9159.5" y="9254.0"/>
+            <point x="9136.5" y="9254.5"/>
+            <point x="9125.5" y="9256.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 36 (MiniMap)" width="8">
+        <points>
+            <point x="8756.0" y="8900.0"/>
+            <point x="8756.0" y="9699.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 37 (MiniMap)" width="11">
+        <points>
+            <point x="8794.5" y="9300.5"/>
+            <point x="8787.5" y="9300.5"/>
+            <point x="8784.5" y="9298.5"/>
+            <point x="8756.0" y="9300.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 38 (MiniMap)" width="6">
+        <points>
+            <point x="8892.5" y="9214.0"/>
+            <point x="8892.5" y="9299.5"/>
+            <point x="8895.5" y="9308.5"/>
+            <point x="8921.5" y="9335.0"/>
+            <point x="8925.0" y="9335.5"/>
+            <point x="8937.5" y="9348.5"/>
+            <point x="8938.5" y="9352.0"/>
+            <point x="8943.0" y="9357.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 39 (MiniMap)" width="8">
+        <points>
+            <point x="8936.5" y="9300.5"/>
+            <point x="8934.5" y="9300.5"/>
+            <point x="8933.5" y="9298.5"/>
+            <point x="8918.5" y="9298.5"/>
+            <point x="8916.5" y="9300.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 40 (MiniMap)" width="8">
+        <points>
+            <point x="9004.5" y="9300.5"/>
+            <point x="8994.5" y="9298.5"/>
+            <point x="8957.5" y="9298.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 41 (MiniMap)" width="5">
+        <points>
+            <point x="9003.5" y="9270.5"/>
+            <point x="9093.5" y="9270.5"/>
+            <point x="9099.5" y="9267.5"/>
+            <point x="9119.0" y="9269.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 42 (MiniMap)" width="8">
+        <points>
+            <point x="9104.5" y="9298.5"/>
+            <point x="9082.5" y="9298.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 43 (MiniMap)" width="4">
+        <points>
+            <point x="9097.5" y="9299.5"/>
+            <point x="9097.5" y="9278.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 44 (MiniMap)" width="6">
+        <points>
+            <point x="9119.0" y="8900.0"/>
+            <point x="9119.0" y="9290.0"/>
+            <point x="9129.0" y="9300.0"/>
+            <point x="9280.0" y="9300.0"/>
+            <point x="9316.0" y="9336.0"/>
+            <point x="9420.0" y="9336.0"/>
+            <point x="9440.0" y="9356.0"/>
+            <point x="9440.0" y="9699.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 45 (MiniMap)" width="6">
+        <points>
+            <point x="9417.0" y="9297.5"/>
+            <point x="9414.0" y="9297.5"/>
+            <point x="9413.0" y="9295.5"/>
+            <point x="9406.5" y="9295.5"/>
+            <point x="9405.5" y="9297.5"/>
+            <point x="9388.5" y="9297.5"/>
+            <point x="9387.5" y="9295.5"/>
+            <point x="9377.5" y="9295.5"/>
+            <point x="9371.5" y="9297.5"/>
+            <point x="9356.5" y="9297.5"/>
+            <point x="9355.5" y="9295.5"/>
+            <point x="9348.5" y="9295.5"/>
+            <point x="9347.5" y="9297.5"/>
+            <point x="9330.5" y="9297.5"/>
+            <point x="9329.5" y="9295.5"/>
+            <point x="9322.5" y="9295.5"/>
+            <point x="9321.5" y="9297.5"/>
+            <point x="9317.5" y="9297.5"/>
+            <point x="9316.5" y="9295.5"/>
+            <point x="9303.5" y="9295.5"/>
+            <point x="9301.5" y="9297.5"/>
+            <point x="9288.5" y="9297.5"/>
+            <point x="9283.0" y="9303.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 46 (MiniMap)" width="12">
+        <points>
+            <point x="8916.5" y="9300.5"/>
+            <point x="8794.5" y="9300.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 47 (MiniMap)" width="12">
+        <points>
+            <point x="8957.5" y="9298.5"/>
+            <point x="8949.5" y="9298.5"/>
+            <point x="8948.5" y="9300.5"/>
+            <point x="8936.5" y="9300.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 48 (MiniMap)" width="12">
+        <points>
+            <point x="9061.5" y="9302.5"/>
+            <point x="9054.5" y="9300.5"/>
+            <point x="9028.5" y="9300.5"/>
+            <point x="9024.5" y="9302.5"/>
+            <point x="9004.5" y="9300.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 49 (MiniMap)" width="16">
+        <points>
+            <point x="9082.5" y="9298.5"/>
+            <point x="9080.5" y="9300.5"/>
+            <point x="9075.5" y="9300.5"/>
+            <point x="9071.5" y="9302.5"/>
+            <point x="9061.5" y="9302.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 50 (MiniMap)" width="13">
+        <points>
+            <point x="9122.0" y="9293.0"/>
+            <point x="9114.5" y="9300.5"/>
+            <point x="9104.5" y="9298.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 51 (MiniMap)" width="12">
+        <points>
+            <point x="9124.0" y="9295.0"/>
+            <point x="9116.5" y="9302.5"/>
+            <point x="9116.5" y="9322.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 52 (MiniMap)" width="4">
+        <points>
+            <point x="9300.0" y="9320.0"/>
+            <point x="9283.5" y="9335.5"/>
+            <point x="9117.5" y="9335.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 53 (MiniMap)" width="6">
+        <points>
+            <point x="9000.5" y="9301.5"/>
+            <point x="9000.5" y="9320.5"/>
+            <point x="8997.0" y="9326.0"/>
+            <point x="9000.5" y="9334.5"/>
+            <point x="8999.5" y="9447.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 54 (MiniMap)" width="6">
+        <points>
+            <point x="9041.5" y="9301.5"/>
+            <point x="9041.5" y="9451.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 55 (MiniMap)" width="8">
+        <points>
+            <point x="9116.5" y="9322.5"/>
+            <point x="9116.5" y="9333.5"/>
+            <point x="9114.5" y="9334.5"/>
+            <point x="9114.5" y="9418.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 56 (MiniMap)" width="4">
+        <points>
+            <point x="9358.5" y="9379.5"/>
+            <point x="9440.0" y="9379.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 57 (MiniMap)" width="8">
+        <points>
+            <point x="8947.5" y="9358.5"/>
+            <point x="8951.5" y="9363.0"/>
+            <point x="8950.0" y="9365.5"/>
+            <point x="8951.5" y="9369.5"/>
+            <point x="8952.0" y="9386.5"/>
+            <point x="8950.5" y="9388.5"/>
+            <point x="8951.0" y="9402.5"/>
+            <point x="8952.5" y="9405.5"/>
+            <point x="8968.5" y="9421.5"/>
+            <point x="8970.5" y="9421.5"/>
+            <point x="8973.5" y="9426.5"/>
+            <point x="8991.5" y="9444.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 58 (MiniMap)" width="5">
+        <points>
+            <point x="9381.5" y="9336.0"/>
+            <point x="9381.5" y="9344.5"/>
+            <point x="9376.5" y="9346.5"/>
+            <point x="9364.5" y="9356.0"/>
+            <point x="9357.5" y="9374.5"/>
+            <point x="9357.5" y="9441.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 59 (MiniMap)" width="5">
+        <points>
+            <point x="8756.0" y="9438.5"/>
+            <point x="8832.5" y="9438.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 60 (MiniMap)" width="4">
+        <points>
+            <point x="8972.5" y="9422.5"/>
+            <point x="8974.5" y="9420.5"/>
+            <point x="8999.5" y="9420.5"/>
+            <point x="9005.5" y="9418.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 61 (MiniMap)" width="12">
+        <points>
+            <point x="9114.5" y="9418.5"/>
+            <point x="9114.5" y="9425.5"/>
+            <point x="9116.5" y="9429.5"/>
+            <point x="9116.5" y="9451.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 62 (MiniMap)" width="11">
+        <points>
+            <point x="8991.5" y="9444.5"/>
+            <point x="9002.5" y="9452.5"/>
+            <point x="9325.5" y="9452.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 63 (MiniMap)" width="7">
+        <points>
+            <point x="9325.5" y="9452.5"/>
+            <point x="9332.5" y="9452.5"/>
+            <point x="9335.5" y="9450.5"/>
+            <point x="9351.5" y="9450.5"/>
+            <point x="9357.5" y="9445.5"/>
+            <point x="9357.5" y="9443.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 64 (MiniMap)" width="5">
+        <points>
+            <point x="9358.5" y="9442.5"/>
+            <point x="9440.0" y="9442.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 65 (MiniMap)" width="6">
+        <points>
+            <point x="8600.0" y="9478.0"/>
+            <point x="8752.0" y="9478.0"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 66 (MiniMap)" width="5">
+        <points>
+            <point x="8756.0" y="9538.5"/>
+            <point x="8779.5" y="9538.5"/>
+            <point x="8781.5" y="9536.5"/>
+            <point x="8792.5" y="9536.5"/>
+            <point x="8793.5" y="9538.5"/>
+            <point x="8878.5" y="9538.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 67 (MiniMap)" width="4">
+        <points>
+            <point x="9072.5" y="9453.5"/>
+            <point x="9072.5" y="9564.5"/>
+            <point x="9058.5" y="9579.5"/>
+            <point x="9058.5" y="9589.5"/>
+            <point x="9056.5" y="9592.5"/>
+            <point x="9055.5" y="9599.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 68 (MiniMap)" width="5">
+        <points>
+            <point x="9141.5" y="9453.5"/>
+            <point x="9141.5" y="9500.5"/>
+            <point x="9159.5" y="9517.5"/>
+            <point x="9181.5" y="9517.5"/>
+            <point x="9199.5" y="9536.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 69 (MiniMap)" width="5">
+        <points>
+            <point x="9343.5" y="9469.5"/>
+            <point x="9346.5" y="9480.5"/>
+            <point x="9346.5" y="9489.5"/>
+            <point x="9343.5" y="9497.5"/>
+            <point x="9342.0" y="9497.5"/>
+            <point x="9325.5" y="9514.5"/>
+            <point x="9326.0" y="9515.5"/>
+            <point x="9324.0" y="9516.0"/>
+            <point x="9302.5" y="9537.5"/>
+            <point x="9200.5" y="9537.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 70 (MiniMap)" width="4">
+        <points>
+            <point x="9333.5" y="9453.5"/>
+            <point x="9343.5" y="9465.5"/>
+            <point x="9347.5" y="9467.5"/>
+            <point x="9411.5" y="9530.5"/>
+            <point x="9414.5" y="9531.5"/>
+            <point x="9415.5" y="9534.5"/>
+            <point x="9432.5" y="9551.5"/>
+            <point x="9440.0" y="9551.5"/>
+        </points>
+    </street>
+    <street name="Yanghu Town Rd 71 (MiniMap)" width="4">
+        <points>
+            <point x="9199.5" y="9538.5"/>
+            <point x="9190.5" y="9545.0"/>
+            <point x="9186.0" y="9550.5"/>
+            <point x="9186.5" y="9570.5"/>
+            <point x="9190.5" y="9573.5"/>
+            <point x="9247.5" y="9573.5"/>
+            <point x="9248.5" y="9591.5"/>
+            <point x="9246.5" y="9599.5"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,55 @@
+{
+  "dataset": "sz-riverside1",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_Riverside_Checkpoint_1",
+    "streets_xml_sha256": "a93dbc786b3cab4dd08579c767355fe2ab10c574a26f7121e91e2dbb9fb924d8",
+    "upstream_street_count": 2,
+    "worldmap_xml_sha256": "b857fb19ae12d4991e2ba081019c0080a9d1c2182bf698295b0b92badb1989ca",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "en": "SecretZ Riverside Checkpoint 1",
+    "ch": "SecretZ 河畔鎮一號檢查站",
+    "cn": "SecretZ 河畔镇一号检查站",
+    "jp": "SecretZ リバーサイド検問所1号"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        6847,
+        6541.5,
+        6749.5,
+        6639,
+        6737,
+        6663,
+        6737,
+        6714
+      ],
+      "evidence": {
+        "samples": 216,
+        "on_road": 216
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        6737,
+        6888,
+        6737,
+        7000
+      ],
+      "evidence": {
+        "samples": 113,
+        "on_road": 113
+      }
+    }
+  ],
+  "retired": []
+}

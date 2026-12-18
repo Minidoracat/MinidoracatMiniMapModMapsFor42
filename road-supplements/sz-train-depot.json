@@ -1,0 +1,141 @@
+{
+  "dataset": "sz-train-depot",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_Muldraugh_Traindepot_Refugee",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "35d8073d8abd0a0ce453e255595c3d43e011980ad552f2ad05e3b06fd4ce399c",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "SecretZ 火車站難民營",
+    "cn": "SecretZ 火车站难民营",
+    "en": "SecretZ Train Depot Refugee Camp",
+    "jp": "SecretZ 駅難民キャンプ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 5,
+      "points": [
+        12050,
+        9608.5,
+        11977,
+        9608.5,
+        11954,
+        9620,
+        11940,
+        9634,
+        11927.5,
+        9659,
+        11927.5,
+        9708
+      ],
+      "evidence": {
+        "samples": 194,
+        "on_road": 194
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        11340,
+        9746,
+        11533,
+        9746
+      ],
+      "evidence": {
+        "samples": 194,
+        "on_road": 194
+      }
+    },
+    {
+      "no": 3,
+      "width": 5,
+      "points": [
+        11890.5,
+        9894,
+        11890.5,
+        10059,
+        11913.5,
+        10105,
+        11945.5,
+        10137,
+        11968.5,
+        10183,
+        11968.5,
+        10299.5,
+        11958,
+        10320.5,
+        11952,
+        10326.5,
+        11931.5,
+        10337
+      ],
+      "evidence": {
+        "samples": 483,
+        "on_road": 483
+      }
+    },
+    {
+      "no": 4,
+      "width": 4,
+      "points": [
+        11357,
+        9992,
+        11416,
+        10051,
+        11437,
+        10093,
+        11437,
+        10300,
+        11444.5,
+        10315,
+        11459.5,
+        10329.5,
+        11474,
+        10337,
+        11601,
+        10337
+      ],
+      "evidence": {
+        "samples": 516,
+        "on_road": 516
+      }
+    },
+    {
+      "no": 5,
+      "width": 4,
+      "points": [
+        11609,
+        10337,
+        11931.5,
+        10337
+      ],
+      "evidence": {
+        "samples": 323,
+        "on_road": 323
+      }
+    },
+    {
+      "no": 6,
+      "width": 8,
+      "points": [
+        11605,
+        10207,
+        11605,
+        10519
+      ],
+      "evidence": {
+        "samples": 313,
+        "on_road": 308
+      }
+    }
+  ],
+  "retired": []
+}

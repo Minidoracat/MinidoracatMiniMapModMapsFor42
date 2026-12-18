@@ -1,0 +1,154 @@
+{
+  "dataset": "tikitown",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3037854728",
+    "map_mod": "tikitown",
+    "map_dir": "Tikitown",
+    "streets_xml_sha256": "d2437fbdc2ad319ce9728d2f49d0c754c5bc3f0f68121a9415283d639026c39d",
+    "captured": "2026-12-18"
+  },
+  "operations": [
+    {
+      "name": "Rosecrans Street",
+      "index": 19,
+      "expectedWidth": 5,
+      "expectedPoints": [
+        7383.5,
+        7230,
+        7286.5,
+        7230,
+        7286.5,
+        7248
+      ],
+      "survey": "blocked",
+      "navCut": [
+        2
+      ],
+      "reason": "南端 x=7286.5 穿過公園座椅等固定設施；保留東西向路與南側入口至 y=7235。",
+      "replacementPoints": [
+        7383.5,
+        7230,
+        7286.5,
+        7230,
+        7286.5,
+        7235,
+        7286.5,
+        7248
+      ]
+    },
+    {
+      "name": "Spanner St",
+      "index": 79,
+      "expectedWidth": 4,
+      "expectedPoints": [
+        6870,
+        7243.5,
+        6870,
+        7194,
+        6848.5,
+        7194,
+        6840.5,
+        7194,
+        6840.5,
+        7175,
+        6831.5,
+        7175,
+        6815,
+        7190.5,
+        6806,
+        7190.5,
+        6806,
+        7244
+      ],
+      "survey": "blocked",
+      "navCut": [
+        1,
+        6
+      ],
+      "reason": "院落兩側分別有 x=6866 的圍籬和 y=7175 的鐵門，兩側都無兩格出口。",
+      "replacementPoints": [
+        6870,
+        7243.5,
+        6870,
+        7194,
+        6864,
+        7194,
+        6848.5,
+        7194,
+        6840.5,
+        7194,
+        6840.5,
+        7175,
+        6836,
+        7175,
+        6831.5,
+        7175,
+        6815,
+        7190.5,
+        6806,
+        7190.5,
+        6806,
+        7244
+      ]
+    },
+    {
+      "name": "Memorial Way",
+      "index": 95,
+      "expectedWidth": 5,
+      "expectedPoints": [
+        7435,
+        7528,
+        7490.5,
+        7528
+      ],
+      "survey": "blocked",
+      "navCut": [
+        0
+      ],
+      "reason": "西端圍籬 x=7437 封路，退至 x=7441，避免隔牆接上 Sheriff Loop。",
+      "replacementPoints": [
+        7435,
+        7528,
+        7441,
+        7528,
+        7490.5,
+        7528
+      ]
+    },
+    {
+      "name": "Industry St",
+      "index": 104,
+      "expectedWidth": 6,
+      "expectedPoints": [
+        6659,
+        7551,
+        6659,
+        7479.5,
+        6662,
+        7477,
+        6733,
+        7477
+      ],
+      "survey": "blocked",
+      "navCut": [
+        1
+      ],
+      "reason": "y=7503 橫排護柱只留單格縫，沒有連續的兩格車行開口。",
+      "replacementPoints": [
+        6659,
+        7551,
+        6659,
+        7506,
+        6659,
+        7501,
+        6659,
+        7479.5,
+        6662,
+        7477,
+        6733,
+        7477
+      ]
+    }
+  ]
+}

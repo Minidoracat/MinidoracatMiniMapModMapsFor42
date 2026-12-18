@@ -1,0 +1,37 @@
+{
+  "dataset": "fort-boonesborough",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "2968421358",
+    "map_mod": "Fort_Boonesborough",
+    "map_dir": "Fort_Boonesborough",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "82aca25514173c53a3203ae521531fea6e93f6f6b08c4ef00269752f91821faf",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "布恩斯伯勒堡",
+    "cn": "布恩斯伯勒堡",
+    "en": "Fort Boonesborough",
+    "jp": "フォート・ブーンズボロ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        13865.5,
+        1993.5,
+        14103,
+        1993.5
+      ],
+      "evidence": {
+        "samples": 238,
+        "on_road": 238
+      }
+    }
+  ],
+  "retired": []
+}

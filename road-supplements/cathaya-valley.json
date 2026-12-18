@@ -1,0 +1,211 @@
+{
+  "dataset": "cathaya-valley",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3576150391",
+    "map_mod": "Cathaya Valley 2.0 B42 version",
+    "map_dir": "Cathaya Valley2.0",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "e96b8bb4401ebcf7161cfec96c43be9bea4bb64db1abc4968cf1b1d8668409ab",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "銀杉谷 2.0",
+    "cn": "银杉谷 2.0",
+    "en": "Cathaya Valley 2.0",
+    "jp": "カタヤ渓谷2.0"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        7301.5,
+        12630,
+        7301.5,
+        12724.5
+      ],
+      "evidence": {
+        "samples": 95,
+        "on_road": 95
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        7244.5,
+        12724.5,
+        7368.5,
+        12724.5
+      ],
+      "evidence": {
+        "samples": 125,
+        "on_road": 125
+      }
+    },
+    {
+      "no": 3,
+      "width": 8,
+      "points": [
+        7368.5,
+        12724.5,
+        7368.5,
+        12792.5
+      ],
+      "evidence": {
+        "samples": 69,
+        "on_road": 69
+      }
+    },
+    {
+      "no": 4,
+      "width": 6,
+      "points": [
+        7368.5,
+        12792.5,
+        7499.5,
+        12792.5
+      ],
+      "evidence": {
+        "samples": 132,
+        "on_road": 132
+      }
+    },
+    {
+      "no": 5,
+      "width": 8,
+      "points": [
+        7368.5,
+        12859,
+        7472.5,
+        12859
+      ],
+      "evidence": {
+        "samples": 105,
+        "on_road": 105
+      }
+    },
+    {
+      "no": 6,
+      "width": 8,
+      "points": [
+        7244.5,
+        12871.5,
+        7368.5,
+        12871.5,
+        7368.5,
+        12859
+      ],
+      "evidence": {
+        "samples": 137,
+        "on_road": 137
+      }
+    },
+    {
+      "no": 7,
+      "width": 8,
+      "points": [
+        7472.5,
+        12792.5,
+        7472.5,
+        13004.5
+      ],
+      "evidence": {
+        "samples": 213,
+        "on_road": 213
+      }
+    },
+    {
+      "no": 8,
+      "width": 8,
+      "points": [
+        7244.5,
+        12724.5,
+        7244.5,
+        13108
+      ],
+      "evidence": {
+        "samples": 384,
+        "on_road": 384
+      }
+    },
+    {
+      "no": 9,
+      "width": 6,
+      "points": [
+        7343,
+        12871.5,
+        7343,
+        12936
+      ],
+      "evidence": {
+        "samples": 65,
+        "on_road": 65
+      }
+    },
+    {
+      "no": 10,
+      "width": 8,
+      "points": [
+        7343,
+        12936,
+        7472.5,
+        12936
+      ],
+      "evidence": {
+        "samples": 130,
+        "on_road": 130
+      }
+    },
+    {
+      "no": 11,
+      "width": 8,
+      "points": [
+        7244.5,
+        13004.5,
+        7472.5,
+        13004.5
+      ],
+      "evidence": {
+        "samples": 229,
+        "on_road": 229
+      }
+    },
+    {
+      "no": 12,
+      "width": 14,
+      "points": [
+        7205,
+        13108,
+        7492,
+        13108
+      ],
+      "evidence": {
+        "samples": 288,
+        "on_road": 288
+      }
+    },
+    {
+      "no": 13,
+      "width": 6,
+      "points": [
+        7338.5,
+        13108,
+        7338.5,
+        13158.5,
+        7380.5,
+        13158.5,
+        7380.5,
+        13108
+      ],
+      "evidence": {
+        "samples": 143,
+        "on_road": 143
+      }
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,89 @@
+{
+  "dataset": "shadyside",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3747339147",
+    "map_mod": "NewEllroyShadysideB42",
+    "map_dir": "Shadyside",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "6cc2f3f2f9e93bc80e473fd96e30bbafc26977a42c10cd23e24d42390c95b753",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "沙德賽德",
+    "cn": "沙德赛德",
+    "en": "Shadyside",
+    "jp": "シェイディサイド"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 3,
+      "points": [
+        5701.5,
+        9942,
+        5701.5,
+        10308.5
+      ],
+      "evidence": {
+        "samples": 367,
+        "on_road": 367
+      }
+    },
+    {
+      "no": 2,
+      "width": 5,
+      "points": [
+        5701.5,
+        10308.5,
+        6093,
+        10308.5,
+        6111,
+        10299,
+        6204,
+        10206,
+        6214.5,
+        10184,
+        6214.5,
+        10136
+      ],
+      "evidence": {
+        "samples": 615,
+        "on_road": 615
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        5750.5,
+        10308.5,
+        5751.5,
+        10410.5,
+        5754.5,
+        10416.5,
+        5767.5,
+        10429.5,
+        5783.5,
+        10436.5,
+        5966.5,
+        10436.5,
+        5979.5,
+        10431.5,
+        5993.5,
+        10417.5,
+        5998.5,
+        10404.5,
+        5998.5,
+        10308.5
+      ],
+      "evidence": {
+        "samples": 468,
+        "on_road": 468
+      }
+    }
+  ],
+  "retired": []
+}

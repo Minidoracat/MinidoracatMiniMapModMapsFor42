@@ -1,0 +1,5234 @@
+<streets version="1">
+    <street name="Atlanta Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="12200.0"/>
+            <point x="10592.0" y="12335.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 02 (MiniMap)" width="15">
+        <points>
+            <point x="10400.0" y="12324.5"/>
+            <point x="10577.5" y="12324.5"/>
+            <point x="10580.0" y="12323.5"/>
+            <point x="10583.0" y="12323.5"/>
+            <point x="10585.0" y="12324.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 03 (MiniMap)" width="18">
+        <points>
+            <point x="10592.0" y="12324.5"/>
+            <point x="10612.5" y="12322.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="10612.5" y="12322.5"/>
+            <point x="10789.5" y="12323.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 05 (MiniMap)" width="15">
+        <points>
+            <point x="10789.5" y="12323.0"/>
+            <point x="10799.5" y="12323.0"/>
+            <point x="10800.5" y="12325.0"/>
+            <point x="11061.5" y="12324.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 06 (MiniMap)" width="15">
+        <points>
+            <point x="11102.5" y="12324.5"/>
+            <point x="11221.5" y="12324.5"/>
+            <point x="11221.5" y="12200.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 07 (MiniMap)" width="15">
+        <points>
+            <point x="11221.5" y="12324.5"/>
+            <point x="11724.5" y="12324.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 08 (MiniMap)" width="15">
+        <points>
+            <point x="11737.5" y="12324.5"/>
+            <point x="12863.5" y="12324.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 09 (MiniMap)" width="14">
+        <points>
+            <point x="11093.5" y="12350.5"/>
+            <point x="11094.5" y="12375.5"/>
+            <point x="11093.5" y="12401.5"/>
+            <point x="11095.5" y="12404.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 10 (MiniMap)" width="12">
+        <points>
+            <point x="11095.5" y="12377.5"/>
+            <point x="11108.5" y="12382.0"/>
+            <point x="11113.5" y="12392.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 11 (MiniMap)" width="10">
+        <points>
+            <point x="11095.5" y="12404.5"/>
+            <point x="11104.5" y="12401.5"/>
+            <point x="11113.5" y="12392.5"/>
+            <point x="11116.0" y="12392.0"/>
+            <point x="11116.5" y="12393.5"/>
+            <point x="11120.5" y="12394.5"/>
+            <point x="11152.5" y="12427.5"/>
+            <point x="11185.0" y="12458.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 12 (MiniMap)" width="8">
+        <points>
+            <point x="11404.5" y="12325.5"/>
+            <point x="11404.0" y="12438.5"/>
+            <point x="11406.5" y="12439.5"/>
+            <point x="11407.5" y="12443.5"/>
+            <point x="11403.5" y="12449.5"/>
+            <point x="11403.5" y="12492.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 13 (MiniMap)" width="12">
+        <points>
+            <point x="11691.5" y="12370.5"/>
+            <point x="11692.0" y="12416.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 14 (MiniMap)" width="11">
+        <points>
+            <point x="11405.5" y="12444.5"/>
+            <point x="11487.5" y="12444.5"/>
+            <point x="11489.5" y="12446.5"/>
+            <point x="11495.5" y="12446.5"/>
+            <point x="11497.5" y="12444.5"/>
+            <point x="11559.5" y="12444.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 15 (MiniMap)" width="12">
+        <points>
+            <point x="11559.5" y="12444.5"/>
+            <point x="11570.5" y="12444.5"/>
+            <point x="11578.0" y="12452.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 16 (MiniMap)" width="18">
+        <points>
+            <point x="11692.5" y="12438.5"/>
+            <point x="11692.5" y="12444.5"/>
+            <point x="11668.5" y="12470.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 17 (MiniMap)" width="16">
+        <points>
+            <point x="11692.0" y="12416.5"/>
+            <point x="11692.5" y="12438.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 18 (MiniMap)" width="4">
+        <points>
+            <point x="10592.0" y="12335.0"/>
+            <point x="10592.0" y="12337.0"/>
+            <point x="10594.0" y="12338.0"/>
+            <point x="10594.5" y="12592.5"/>
+            <point x="10594.0" y="12595.0"/>
+            <point x="10592.0" y="12594.0"/>
+            <point x="10588.5" y="12597.5"/>
+            <point x="10587.5" y="12618.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 19 (MiniMap)" width="12">
+        <points>
+            <point x="11185.0" y="12458.0"/>
+            <point x="11187.0" y="12466.0"/>
+            <point x="11187.5" y="12499.5"/>
+            <point x="11189.5" y="12500.5"/>
+            <point x="11187.5" y="12522.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 20 (MiniMap)" width="8">
+        <points>
+            <point x="11473.5" y="12486.5"/>
+            <point x="11473.5" y="12508.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 21 (MiniMap)" width="5">
+        <points>
+            <point x="11492.5" y="12445.5"/>
+            <point x="11492.5" y="12448.5"/>
+            <point x="11490.5" y="12450.5"/>
+            <point x="11490.5" y="12495.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 22 (MiniMap)" width="5">
+        <points>
+            <point x="11517.5" y="12475.5"/>
+            <point x="11512.5" y="12479.5"/>
+            <point x="11477.5" y="12479.5"/>
+            <point x="11473.5" y="12480.5"/>
+            <point x="11473.5" y="12486.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 23 (MiniMap)" width="5">
+        <points>
+            <point x="11491.5" y="12496.5"/>
+            <point x="11512.5" y="12495.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 24 (MiniMap)" width="5">
+        <points>
+            <point x="11508.5" y="12467.5"/>
+            <point x="11507.5" y="12495.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 25 (MiniMap)" width="4">
+        <points>
+            <point x="11493.5" y="12449.5"/>
+            <point x="11507.5" y="12463.5"/>
+            <point x="11507.5" y="12466.5"/>
+            <point x="11512.5" y="12468.5"/>
+            <point x="11516.5" y="12474.0"/>
+            <point x="11518.0" y="12474.0"/>
+            <point x="11533.5" y="12489.5"/>
+            <point x="11534.5" y="12495.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 26 (MiniMap)" width="5">
+        <points>
+            <point x="11555.5" y="12445.5"/>
+            <point x="11555.0" y="12501.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 27 (MiniMap)" width="18">
+        <points>
+            <point x="11581.0" y="12491.0"/>
+            <point x="11567.5" y="12504.5"/>
+            <point x="11564.5" y="12504.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 28 (MiniMap)" width="18">
+        <points>
+            <point x="11596.5" y="12470.5"/>
+            <point x="11583.5" y="12483.5"/>
+            <point x="11581.0" y="12491.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 29 (MiniMap)" width="18">
+        <points>
+            <point x="11578.0" y="12452.0"/>
+            <point x="11596.5" y="12470.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 30 (MiniMap)" width="7">
+        <points>
+            <point x="12874.5" y="12403.5"/>
+            <point x="12852.5" y="12404.0"/>
+            <point x="12851.5" y="12402.5"/>
+            <point x="12833.5" y="12403.0"/>
+            <point x="12829.5" y="12404.5"/>
+            <point x="12828.5" y="12479.5"/>
+            <point x="12830.5" y="12515.5"/>
+            <point x="12832.5" y="12518.5"/>
+            <point x="12832.5" y="12537.5"/>
+            <point x="12830.5" y="12540.5"/>
+            <point x="12831.5" y="12547.5"/>
+            <point x="12829.5" y="12563.0"/>
+            <point x="12826.0" y="12570.5"/>
+            <point x="12816.5" y="12575.5"/>
+            <point x="12805.0" y="12585.5"/>
+            <point x="12796.5" y="12589.5"/>
+            <point x="12791.0" y="12590.0"/>
+            <point x="12789.5" y="12592.5"/>
+            <point x="12783.5" y="12592.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 31 (MiniMap)" width="10">
+        <points>
+            <point x="10808.5" y="12532.5"/>
+            <point x="11065.0" y="12532.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 32 (MiniMap)" width="3">
+        <points>
+            <point x="11064.5" y="12532.5"/>
+            <point x="11074.5" y="12532.5"/>
+            <point x="11078.5" y="12536.5"/>
+            <point x="11085.5" y="12536.5"/>
+            <point x="11086.5" y="12535.5"/>
+            <point x="11087.5" y="12535.5"/>
+            <point x="11088.5" y="12534.5"/>
+            <point x="11089.5" y="12534.5"/>
+            <point x="11090.5" y="12533.5"/>
+            <point x="11092.5" y="12533.5"/>
+            <point x="11093.5" y="12532.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 33 (MiniMap)" width="14">
+        <points>
+            <point x="11094.0" y="12532.5"/>
+            <point x="11184.5" y="12534.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 34 (MiniMap)" width="16">
+        <points>
+            <point x="11190.5" y="12508.5"/>
+            <point x="11231.5" y="12508.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 35 (MiniMap)" width="18">
+        <points>
+            <point x="11231.5" y="12508.5"/>
+            <point x="11239.5" y="12508.5"/>
+            <point x="11267.5" y="12536.5"/>
+            <point x="11267.5" y="12542.5"/>
+            <point x="11235.5" y="12575.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 36 (MiniMap)" width="18">
+        <points>
+            <point x="11268.5" y="12536.5"/>
+            <point x="11296.5" y="12508.5"/>
+            <point x="11314.5" y="12508.5"/>
+            <point x="11384.5" y="12578.5"/>
+            <point x="11390.5" y="12578.5"/>
+            <point x="11403.5" y="12592.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 37 (MiniMap)" width="18">
+        <points>
+            <point x="11404.5" y="12520.5"/>
+            <point x="11393.5" y="12531.5"/>
+            <point x="11378.5" y="12531.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 38 (MiniMap)" width="10">
+        <points>
+            <point x="11403.5" y="12492.5"/>
+            <point x="11403.5" y="12503.5"/>
+            <point x="11396.0" y="12511.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 39 (MiniMap)" width="5">
+        <points>
+            <point x="11423.5" y="12513.5"/>
+            <point x="11411.5" y="12513.5"/>
+            <point x="11404.5" y="12520.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 40 (MiniMap)" width="5">
+        <points>
+            <point x="11450.5" y="12513.5"/>
+            <point x="11423.5" y="12513.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 41 (MiniMap)" width="18">
+        <points>
+            <point x="11471.5" y="12513.5"/>
+            <point x="11450.5" y="12513.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 42 (MiniMap)" width="18">
+        <points>
+            <point x="11473.5" y="12508.5"/>
+            <point x="11473.5" y="12530.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 43 (MiniMap)" width="5">
+        <points>
+            <point x="11491.5" y="12530.5"/>
+            <point x="11523.5" y="12530.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 44 (MiniMap)" width="12">
+        <points>
+            <point x="11512.5" y="12495.5"/>
+            <point x="11516.5" y="12495.5"/>
+            <point x="11520.5" y="12497.5"/>
+            <point x="11524.5" y="12503.5"/>
+            <point x="11524.5" y="12529.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 45 (MiniMap)" width="6">
+        <points>
+            <point x="11564.5" y="12504.5"/>
+            <point x="11550.5" y="12505.5"/>
+            <point x="11538.5" y="12495.5"/>
+            <point x="11525.5" y="12501.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 46 (MiniMap)" width="8">
+        <points>
+            <point x="11555.0" y="12501.5"/>
+            <point x="11555.5" y="12529.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 47 (MiniMap)" width="5">
+        <points>
+            <point x="11583.5" y="12529.5"/>
+            <point x="11573.5" y="12531.0"/>
+            <point x="11556.5" y="12530.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 48 (MiniMap)" width="5">
+        <points>
+            <point x="11689.5" y="12511.5"/>
+            <point x="11655.5" y="12513.0"/>
+            <point x="11607.5" y="12512.5"/>
+            <point x="11606.5" y="12591.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 49 (MiniMap)" width="18">
+        <points>
+            <point x="11668.5" y="12471.5"/>
+            <point x="11690.5" y="12493.5"/>
+            <point x="11691.5" y="12589.5"/>
+            <point x="11688.5" y="12592.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 50 (MiniMap)" width="5">
+        <points>
+            <point x="12607.5" y="12488.5"/>
+            <point x="12607.5" y="12485.5"/>
+            <point x="12608.5" y="12514.5"/>
+            <point x="12610.5" y="12516.5"/>
+            <point x="12610.5" y="12528.5"/>
+            <point x="12614.5" y="12541.5"/>
+            <point x="12620.5" y="12551.5"/>
+            <point x="12637.5" y="12567.5"/>
+            <point x="12643.5" y="12568.5"/>
+            <point x="12645.5" y="12571.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 51 (MiniMap)" width="14">
+        <points>
+            <point x="11187.5" y="12522.5"/>
+            <point x="11187.5" y="12531.5"/>
+            <point x="11184.5" y="12534.5"/>
+            <point x="11187.5" y="12540.5"/>
+            <point x="11187.5" y="12587.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 52 (MiniMap)" width="13">
+        <points>
+            <point x="11188.5" y="12542.5"/>
+            <point x="11198.5" y="12545.5"/>
+            <point x="11226.5" y="12573.5"/>
+            <point x="11234.5" y="12576.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 53 (MiniMap)" width="18">
+        <points>
+            <point x="11396.0" y="12511.5"/>
+            <point x="11357.5" y="12550.5"/>
+            <point x="11354.5" y="12551.5"/>
+            <point x="11317.5" y="12588.5"/>
+            <point x="11317.5" y="12591.5"/>
+            <point x="11305.5" y="12603.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 54 (MiniMap)" width="5">
+        <points>
+            <point x="11473.5" y="12530.5"/>
+            <point x="11473.5" y="12546.5"/>
+            <point x="11489.5" y="12547.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 55 (MiniMap)" width="5">
+        <points>
+            <point x="11490.5" y="12531.5"/>
+            <point x="11490.5" y="12557.5"/>
+            <point x="11492.5" y="12558.5"/>
+            <point x="11491.5" y="12560.5"/>
+            <point x="11523.5" y="12561.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 56 (MiniMap)" width="5">
+        <points>
+            <point x="11584.5" y="12529.5"/>
+            <point x="11584.5" y="12591.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 57 (MiniMap)" width="5">
+        <points>
+            <point x="11629.5" y="12493.5"/>
+            <point x="11629.5" y="12590.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 58 (MiniMap)" width="5">
+        <points>
+            <point x="11586.5" y="12544.5"/>
+            <point x="11690.5" y="12544.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 59 (MiniMap)" width="5">
+        <points>
+            <point x="11652.5" y="12493.5"/>
+            <point x="11652.5" y="12590.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 60 (MiniMap)" width="5">
+        <points>
+            <point x="11668.5" y="12513.5"/>
+            <point x="11668.5" y="12590.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 61 (MiniMap)" width="6">
+        <points>
+            <point x="10592.5" y="12594.5"/>
+            <point x="10596.5" y="12598.5"/>
+            <point x="10596.5" y="12618.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 62 (MiniMap)" width="14">
+        <points>
+            <point x="11028.0" y="12604.5"/>
+            <point x="10806.5" y="12607.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 63 (MiniMap)" width="8">
+        <points>
+            <point x="11032.5" y="12594.5"/>
+            <point x="11044.5" y="12594.5"/>
+            <point x="11044.5" y="12612.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 64 (MiniMap)" width="8">
+        <points>
+            <point x="11094.5" y="12598.5"/>
+            <point x="11085.5" y="12594.0"/>
+            <point x="11044.5" y="12594.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 65 (MiniMap)" width="4">
+        <points>
+            <point x="11336.0" y="12593.5"/>
+            <point x="11335.5" y="12625.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 66 (MiniMap)" width="18">
+        <points>
+            <point x="11336.5" y="12572.5"/>
+            <point x="11336.0" y="12593.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 67 (MiniMap)" width="18">
+        <points>
+            <point x="11368.5" y="12562.5"/>
+            <point x="11367.5" y="12608.5"/>
+            <point x="11356.5" y="12626.5"/>
+            <point x="11361.0" y="12657.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 68 (MiniMap)" width="14">
+        <points>
+            <point x="11423.5" y="12594.5"/>
+            <point x="11419.5" y="12598.5"/>
+            <point x="11418.5" y="12628.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 69 (MiniMap)" width="18">
+        <points>
+            <point x="11404.5" y="12592.5"/>
+            <point x="11423.5" y="12594.5"/>
+            <point x="11444.5" y="12594.5"/>
+            <point x="11446.5" y="12592.5"/>
+            <point x="11489.5" y="12592.5"/>
+            <point x="11494.5" y="12597.5"/>
+            <point x="11506.5" y="12597.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 70 (MiniMap)" width="18">
+        <points>
+            <point x="11688.5" y="12592.5"/>
+            <point x="11578.5" y="12592.5"/>
+            <point x="11568.5" y="12602.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 71 (MiniMap)" width="16">
+        <points>
+            <point x="11688.5" y="12592.5"/>
+            <point x="11691.5" y="12613.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 72 (MiniMap)" width="6">
+        <points>
+            <point x="12638.5" y="12568.5"/>
+            <point x="12639.5" y="12574.5"/>
+            <point x="12648.5" y="12572.5"/>
+            <point x="12677.5" y="12583.5"/>
+            <point x="12691.5" y="12585.5"/>
+            <point x="12699.5" y="12589.5"/>
+            <point x="12706.5" y="12589.5"/>
+            <point x="12708.5" y="12591.5"/>
+            <point x="12723.5" y="12593.5"/>
+            <point x="12728.5" y="12592.5"/>
+            <point x="12733.5" y="12588.5"/>
+            <point x="12740.5" y="12574.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 73 (MiniMap)" width="5">
+        <points>
+            <point x="12783.5" y="12592.5"/>
+            <point x="12758.5" y="12586.5"/>
+            <point x="12735.5" y="12588.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 74 (MiniMap)" width="8">
+        <points>
+            <point x="10837.5" y="12608.5"/>
+            <point x="10839.5" y="12618.5"/>
+            <point x="10924.5" y="12704.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 75 (MiniMap)" width="16">
+        <points>
+            <point x="11096.0" y="12708.5"/>
+            <point x="11093.5" y="12597.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 76 (MiniMap)" width="15">
+        <points>
+            <point x="11095.0" y="12643.5"/>
+            <point x="11185.5" y="12643.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 77 (MiniMap)" width="14">
+        <points>
+            <point x="11187.5" y="12587.5"/>
+            <point x="11185.5" y="12643.5"/>
+            <point x="11186.0" y="12679.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 78 (MiniMap)" width="18">
+        <points>
+            <point x="11418.5" y="12628.5"/>
+            <point x="11418.5" y="12636.5"/>
+            <point x="11422.5" y="12640.5"/>
+            <point x="11422.5" y="12646.5"/>
+            <point x="11425.5" y="12649.5"/>
+            <point x="11426.5" y="12654.5"/>
+            <point x="11434.5" y="12662.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 79 (MiniMap)" width="18">
+        <points>
+            <point x="11457.5" y="12621.5"/>
+            <point x="11479.5" y="12641.5"/>
+            <point x="11487.5" y="12641.5"/>
+            <point x="11491.5" y="12644.5"/>
+            <point x="11504.5" y="12645.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 80 (MiniMap)" width="17">
+        <points>
+            <point x="11485.5" y="12642.5"/>
+            <point x="11485.5" y="12663.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 81 (MiniMap)" width="6">
+        <points>
+            <point x="11508.5" y="12645.5"/>
+            <point x="11508.5" y="12666.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 82 (MiniMap)" width="5">
+        <points>
+            <point x="11519.5" y="12609.5"/>
+            <point x="11519.0" y="12639.0"/>
+            <point x="11513.5" y="12643.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 83 (MiniMap)" width="16">
+        <points>
+            <point x="11504.5" y="12645.0"/>
+            <point x="11512.5" y="12644.5"/>
+            <point x="11515.5" y="12647.5"/>
+            <point x="11522.5" y="12648.5"/>
+            <point x="11547.5" y="12648.5"/>
+            <point x="11549.5" y="12650.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 84 (MiniMap)" width="18">
+        <points>
+            <point x="11609.5" y="12648.5"/>
+            <point x="11616.5" y="12641.5"/>
+            <point x="11627.5" y="12641.5"/>
+            <point x="11631.5" y="12637.5"/>
+            <point x="11682.5" y="12637.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 85 (MiniMap)" width="18">
+        <points>
+            <point x="11691.5" y="12613.5"/>
+            <point x="11692.0" y="12618.5"/>
+            <point x="11690.0" y="12620.5"/>
+            <point x="11690.5" y="12626.5"/>
+            <point x="11683.5" y="12636.5"/>
+            <point x="11686.5" y="12641.5"/>
+            <point x="11686.5" y="12645.5"/>
+            <point x="11690.5" y="12648.5"/>
+            <point x="11691.0" y="12664.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 86 (MiniMap)" width="8">
+        <points>
+            <point x="11691.5" y="12648.5"/>
+            <point x="11797.5" y="12647.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 87 (MiniMap)" width="8">
+        <points>
+            <point x="11765.5" y="12603.5"/>
+            <point x="11764.0" y="12606.5"/>
+            <point x="11763.5" y="12624.5"/>
+            <point x="11765.0" y="12625.5"/>
+            <point x="11764.5" y="12646.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 88 (MiniMap)" width="9">
+        <points>
+            <point x="11044.5" y="12612.5"/>
+            <point x="11045.0" y="12661.5"/>
+            <point x="11043.5" y="12712.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 89 (MiniMap)" width="18">
+        <points>
+            <point x="11255.5" y="12640.5"/>
+            <point x="11278.5" y="12663.5"/>
+            <point x="11282.5" y="12672.5"/>
+            <point x="11299.5" y="12689.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 90 (MiniMap)" width="16">
+        <points>
+            <point x="11299.5" y="12689.5"/>
+            <point x="11307.5" y="12697.5"/>
+            <point x="11318.5" y="12697.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 91 (MiniMap)" width="12">
+        <points>
+            <point x="11318.5" y="12697.5"/>
+            <point x="11333.0" y="12695.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 92 (MiniMap)" width="6">
+        <points>
+            <point x="11339.0" y="12695.0"/>
+            <point x="11340.5" y="12671.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 93 (MiniMap)" width="11">
+        <points>
+            <point x="11360.0" y="12659.5"/>
+            <point x="11353.0" y="12666.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 94 (MiniMap)" width="16">
+        <points>
+            <point x="11361.0" y="12657.5"/>
+            <point x="11373.0" y="12674.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 95 (MiniMap)" width="5">
+        <points>
+            <point x="11373.0" y="12674.0"/>
+            <point x="11373.0" y="12695.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 96 (MiniMap)" width="10">
+        <points>
+            <point x="11403.5" y="12593.5"/>
+            <point x="11403.5" y="12603.5"/>
+            <point x="11401.5" y="12604.5"/>
+            <point x="11401.5" y="12636.5"/>
+            <point x="11403.5" y="12640.5"/>
+            <point x="11402.5" y="12683.5"/>
+            <point x="11404.0" y="12723.5"/>
+            <point x="11400.5" y="12730.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 97 (MiniMap)" width="18">
+        <points>
+            <point x="11471.5" y="12635.5"/>
+            <point x="11458.5" y="12647.5"/>
+            <point x="11450.5" y="12647.5"/>
+            <point x="11435.5" y="12662.5"/>
+            <point x="11434.5" y="12700.5"/>
+            <point x="11423.5" y="12711.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 98 (MiniMap)" width="12">
+        <points>
+            <point x="11485.5" y="12663.5"/>
+            <point x="11487.0" y="12675.5"/>
+            <point x="11485.5" y="12717.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 99 (MiniMap)" width="13">
+        <points>
+            <point x="11508.5" y="12666.5"/>
+            <point x="11506.5" y="12686.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 100 (MiniMap)" width="7">
+        <points>
+            <point x="11526.5" y="12666.5"/>
+            <point x="11524.5" y="12678.5"/>
+            <point x="11520.5" y="12682.5"/>
+            <point x="11521.5" y="12715.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 101 (MiniMap)" width="8">
+        <points>
+            <point x="11525.5" y="12666.5"/>
+            <point x="11543.5" y="12668.5"/>
+            <point x="11550.5" y="12674.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 102 (MiniMap)" width="18">
+        <points>
+            <point x="11550.5" y="12651.5"/>
+            <point x="11550.5" y="12693.5"/>
+            <point x="11553.5" y="12696.5"/>
+            <point x="11554.0" y="12711.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 103 (MiniMap)" width="12">
+        <points>
+            <point x="11619.5" y="12666.5"/>
+            <point x="11622.5" y="12669.5"/>
+            <point x="11617.5" y="12712.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 104 (MiniMap)" width="17">
+        <points>
+            <point x="11691.0" y="12664.5"/>
+            <point x="11691.5" y="12701.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 105 (MiniMap)" width="8">
+        <points>
+            <point x="11799.5" y="12603.5"/>
+            <point x="11798.0" y="12606.5"/>
+            <point x="11797.5" y="12688.5"/>
+            <point x="11799.0" y="12689.5"/>
+            <point x="11798.5" y="12767.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 106 (MiniMap)" width="18">
+        <points>
+            <point x="10816.5" y="12729.0"/>
+            <point x="10805.5" y="12739.5"/>
+            <point x="10800.5" y="12739.5"/>
+            <point x="10799.5" y="12741.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 107 (MiniMap)" width="18">
+        <points>
+            <point x="10830.5" y="12724.5"/>
+            <point x="10830.5" y="12745.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 108 (MiniMap)" width="18">
+        <points>
+            <point x="10917.5" y="12740.0"/>
+            <point x="10900.5" y="12735.5"/>
+            <point x="10888.5" y="12723.5"/>
+            <point x="10824.5" y="12721.5"/>
+            <point x="10816.5" y="12729.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 109 (MiniMap)" width="16">
+        <points>
+            <point x="10924.5" y="12704.0"/>
+            <point x="10936.5" y="12735.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 110 (MiniMap)" width="8">
+        <points>
+            <point x="10989.5" y="12739.5"/>
+            <point x="10974.5" y="12739.5"/>
+            <point x="10973.5" y="12741.5"/>
+            <point x="10968.5" y="12741.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 111 (MiniMap)" width="10">
+        <points>
+            <point x="11095.5" y="12737.5"/>
+            <point x="11091.5" y="12740.5"/>
+            <point x="11072.5" y="12738.5"/>
+            <point x="11020.0" y="12739.0"/>
+            <point x="11017.0" y="12743.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 112 (MiniMap)" width="14">
+        <points>
+            <point x="11183.5" y="12740.5"/>
+            <point x="11109.5" y="12738.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 113 (MiniMap)" width="16">
+        <points>
+            <point x="11186.0" y="12679.5"/>
+            <point x="11186.5" y="12740.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 114 (MiniMap)" width="3">
+        <points>
+            <point x="11299.5" y="12689.5"/>
+            <point x="11299.5" y="12695.5"/>
+            <point x="11280.5" y="12714.5"/>
+            <point x="11280.5" y="12716.5"/>
+            <point x="11289.5" y="12725.5"/>
+            <point x="11298.5" y="12725.5"/>
+            <point x="11299.5" y="12724.5"/>
+            <point x="11300.5" y="12724.5"/>
+            <point x="11303.5" y="12721.5"/>
+            <point x="11307.5" y="12721.5"/>
+            <point x="11308.5" y="12720.5"/>
+            <point x="11309.5" y="12720.5"/>
+            <point x="11310.5" y="12719.5"/>
+            <point x="11311.5" y="12719.5"/>
+            <point x="11312.5" y="12718.5"/>
+            <point x="11314.5" y="12718.5"/>
+            <point x="11315.5" y="12717.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 115 (MiniMap)" width="9">
+        <points>
+            <point x="11373.0" y="12695.0"/>
+            <point x="11373.0" y="12704.0"/>
+            <point x="11369.5" y="12707.5"/>
+            <point x="11367.0" y="12706.5"/>
+            <point x="11357.0" y="12716.0"/>
+            <point x="11356.5" y="12714.5"/>
+            <point x="11347.5" y="12714.0"/>
+            <point x="11346.5" y="12716.0"/>
+            <point x="11333.5" y="12714.5"/>
+            <point x="11315.5" y="12717.5"/>
+            <point x="11293.5" y="12728.5"/>
+            <point x="11289.5" y="12728.5"/>
+            <point x="11287.5" y="12731.5"/>
+            <point x="11282.5" y="12730.5"/>
+            <point x="11283.0" y="12732.0"/>
+            <point x="11274.5" y="12739.5"/>
+            <point x="11261.5" y="12741.0"/>
+            <point x="11260.5" y="12739.5"/>
+            <point x="11255.5" y="12740.5"/>
+            <point x="11251.0" y="12744.5"/>
+            <point x="11246.5" y="12744.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 116 (MiniMap)" width="10">
+        <points>
+            <point x="11350.5" y="12702.5"/>
+            <point x="11352.5" y="12707.5"/>
+            <point x="11360.0" y="12707.0"/>
+            <point x="11369.5" y="12715.5"/>
+            <point x="11390.5" y="12716.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 117 (MiniMap)" width="16">
+        <points>
+            <point x="11390.5" y="12716.5"/>
+            <point x="11419.5" y="12716.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 118 (MiniMap)" width="18">
+        <points>
+            <point x="11486.5" y="12718.5"/>
+            <point x="11507.5" y="12718.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 119 (MiniMap)" width="6">
+        <points>
+            <point x="11506.5" y="12686.0"/>
+            <point x="11503.5" y="12692.5"/>
+            <point x="11502.5" y="12718.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 120 (MiniMap)" width="16">
+        <points>
+            <point x="11507.5" y="12718.5"/>
+            <point x="11511.5" y="12719.5"/>
+            <point x="11516.5" y="12715.5"/>
+            <point x="11528.5" y="12716.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 121 (MiniMap)" width="11">
+        <points>
+            <point x="11528.5" y="12716.0"/>
+            <point x="11550.5" y="12716.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 122 (MiniMap)" width="14">
+        <points>
+            <point x="11554.0" y="12711.5"/>
+            <point x="11553.5" y="12714.5"/>
+            <point x="11555.5" y="12717.5"/>
+            <point x="11555.5" y="12752.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 123 (MiniMap)" width="8">
+        <points>
+            <point x="11550.5" y="12716.0"/>
+            <point x="11558.5" y="12713.5"/>
+            <point x="11577.5" y="12713.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 124 (MiniMap)" width="8">
+        <points>
+            <point x="11577.5" y="12713.5"/>
+            <point x="11592.5" y="12713.5"/>
+            <point x="11597.5" y="12716.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 125 (MiniMap)" width="9">
+        <points>
+            <point x="11595.0" y="12715.0"/>
+            <point x="11593.5" y="12735.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 126 (MiniMap)" width="15">
+        <points>
+            <point x="11597.5" y="12716.5"/>
+            <point x="11617.5" y="12712.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 127 (MiniMap)" width="17">
+        <points>
+            <point x="11624.0" y="12755.5"/>
+            <point x="11624.5" y="12718.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 128 (MiniMap)" width="18">
+        <points>
+            <point x="11617.5" y="12712.5"/>
+            <point x="11624.5" y="12718.5"/>
+            <point x="11656.5" y="12722.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 129 (MiniMap)" width="18">
+        <points>
+            <point x="11689.5" y="12716.5"/>
+            <point x="11654.5" y="12722.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 130 (MiniMap)" width="8">
+        <points>
+            <point x="11711.5" y="12716.5"/>
+            <point x="11689.5" y="12716.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 131 (MiniMap)" width="8">
+        <points>
+            <point x="11797.5" y="12716.5"/>
+            <point x="11711.5" y="12716.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 132 (MiniMap)" width="12">
+        <points>
+            <point x="10691.5" y="12717.5"/>
+            <point x="10689.0" y="12794.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 133 (MiniMap)" width="12">
+        <points>
+            <point x="10799.5" y="12741.5"/>
+            <point x="10791.5" y="12741.5"/>
+            <point x="10790.5" y="12739.5"/>
+            <point x="10675.5" y="12740.5"/>
+            <point x="10667.5" y="12748.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 134 (MiniMap)" width="14">
+        <points>
+            <point x="10937.5" y="12734.5"/>
+            <point x="10931.5" y="12740.5"/>
+            <point x="10917.5" y="12740.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 135 (MiniMap)" width="13">
+        <points>
+            <point x="11008.5" y="12744.5"/>
+            <point x="11000.5" y="12744.5"/>
+            <point x="10997.5" y="12741.5"/>
+            <point x="10992.5" y="12741.5"/>
+            <point x="10989.5" y="12739.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 136 (MiniMap)" width="10">
+        <points>
+            <point x="11097.5" y="12737.5"/>
+            <point x="11094.5" y="12815.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 137 (MiniMap)" width="18">
+        <points>
+            <point x="11202.5" y="12755.5"/>
+            <point x="11200.5" y="12769.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 138 (MiniMap)" width="3">
+        <points>
+            <point x="11250.5" y="12744.5"/>
+            <point x="11246.5" y="12744.5"/>
+            <point x="11244.5" y="12742.5"/>
+            <point x="11234.5" y="12742.5"/>
+            <point x="11230.5" y="12746.5"/>
+            <point x="11230.5" y="12747.5"/>
+            <point x="11229.5" y="12748.5"/>
+            <point x="11217.5" y="12748.5"/>
+            <point x="11216.5" y="12749.5"/>
+            <point x="11215.5" y="12749.5"/>
+            <point x="11214.5" y="12750.5"/>
+            <point x="11212.5" y="12750.5"/>
+            <point x="11211.5" y="12751.5"/>
+            <point x="11210.5" y="12751.5"/>
+            <point x="11209.5" y="12752.5"/>
+            <point x="11208.5" y="12752.5"/>
+            <point x="11207.5" y="12753.5"/>
+            <point x="11206.5" y="12753.5"/>
+            <point x="11205.5" y="12754.5"/>
+            <point x="11203.5" y="12754.5"/>
+            <point x="11202.5" y="12755.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 139 (MiniMap)" width="13">
+        <points>
+            <point x="11481.0" y="12734.0"/>
+            <point x="11486.5" y="12739.5"/>
+            <point x="11487.5" y="12776.5"/>
+            <point x="11483.0" y="12794.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 140 (MiniMap)" width="18">
+        <points>
+            <point x="11555.5" y="12752.5"/>
+            <point x="11555.5" y="12769.5"/>
+            <point x="11561.5" y="12775.5"/>
+            <point x="11570.5" y="12775.5"/>
+            <point x="11576.5" y="12781.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 141 (MiniMap)" width="15">
+        <points>
+            <point x="11593.5" y="12735.5"/>
+            <point x="11591.0" y="12755.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 142 (MiniMap)" width="5">
+        <points>
+            <point x="11591.0" y="12755.5"/>
+            <point x="11594.5" y="12762.5"/>
+            <point x="11593.5" y="12782.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 143 (MiniMap)" width="18">
+        <points>
+            <point x="11597.5" y="12784.0"/>
+            <point x="11608.5" y="12783.5"/>
+            <point x="11614.5" y="12777.5"/>
+            <point x="11618.5" y="12777.5"/>
+            <point x="11623.5" y="12772.5"/>
+            <point x="11624.0" y="12755.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 144 (MiniMap)" width="18">
+        <points>
+            <point x="11691.5" y="12701.5"/>
+            <point x="11690.5" y="12711.5"/>
+            <point x="11688.5" y="12714.5"/>
+            <point x="11689.5" y="12780.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 145 (MiniMap)" width="8">
+        <points>
+            <point x="11763.5" y="12717.5"/>
+            <point x="11763.5" y="12773.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 146 (MiniMap)" width="6">
+        <points>
+            <point x="12106.5" y="12757.5"/>
+            <point x="12040.0" y="12757.5"/>
+            <point x="12017.0" y="12782.0"/>
+            <point x="12000.0" y="12782.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 147 (MiniMap)" width="18">
+        <points>
+            <point x="12233.5" y="12733.5"/>
+            <point x="12233.5" y="12790.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 148 (MiniMap)" width="18">
+        <points>
+            <point x="10681.5" y="12813.5"/>
+            <point x="10663.0" y="12808.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 149 (MiniMap)" width="3">
+        <points>
+            <point x="10688.5" y="12794.5"/>
+            <point x="10688.5" y="12796.5"/>
+            <point x="10681.5" y="12803.5"/>
+            <point x="10681.5" y="12813.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 150 (MiniMap)" width="12">
+        <points>
+            <point x="10796.5" y="12740.5"/>
+            <point x="10795.5" y="12894.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 151 (MiniMap)" width="11">
+        <points>
+            <point x="10917.5" y="12740.0"/>
+            <point x="10916.0" y="12795.5"/>
+            <point x="10916.5" y="12852.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 152 (MiniMap)" width="11">
+        <points>
+            <point x="10953.5" y="12784.5"/>
+            <point x="10950.0" y="12788.5"/>
+            <point x="10951.0" y="12790.5"/>
+            <point x="10949.5" y="12791.5"/>
+            <point x="10949.0" y="12801.0"/>
+            <point x="10963.0" y="12812.5"/>
+            <point x="10965.5" y="12812.0"/>
+            <point x="10967.5" y="12816.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 153 (MiniMap)" width="5">
+        <points>
+            <point x="10967.5" y="12816.5"/>
+            <point x="10970.5" y="12816.5"/>
+            <point x="10972.5" y="12811.5"/>
+            <point x="10979.0" y="12811.5"/>
+            <point x="10983.0" y="12813.0"/>
+            <point x="10989.0" y="12820.0"/>
+            <point x="10988.0" y="12822.5"/>
+            <point x="11000.0" y="12837.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 154 (MiniMap)" width="18">
+        <points>
+            <point x="11200.5" y="12791.5"/>
+            <point x="11200.5" y="12811.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 155 (MiniMap)" width="10">
+        <points>
+            <point x="11200.5" y="12769.5"/>
+            <point x="11200.5" y="12791.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 156 (MiniMap)" width="10">
+        <points>
+            <point x="11200.5" y="12811.5"/>
+            <point x="11200.5" y="12824.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 157 (MiniMap)" width="18">
+        <points>
+            <point x="11377.5" y="12795.5"/>
+            <point x="11375.5" y="12795.5"/>
+            <point x="11366.5" y="12804.5"/>
+            <point x="11361.5" y="12804.5"/>
+            <point x="11349.5" y="12818.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 158 (MiniMap)" width="12">
+        <points>
+            <point x="11398.5" y="12794.5"/>
+            <point x="11377.5" y="12795.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 159 (MiniMap)" width="9">
+        <points>
+            <point x="11399.0" y="12783.5"/>
+            <point x="11399.0" y="12787.5"/>
+            <point x="11400.5" y="12790.0"/>
+            <point x="11400.5" y="12792.5"/>
+            <point x="11399.5" y="12793.5"/>
+            <point x="11402.5" y="12796.5"/>
+            <point x="11403.5" y="12802.5"/>
+            <point x="11403.5" y="12833.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 160 (MiniMap)" width="16">
+        <points>
+            <point x="11400.5" y="12784.5"/>
+            <point x="11421.5" y="12784.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 161 (MiniMap)" width="10">
+        <points>
+            <point x="11423.5" y="12711.5"/>
+            <point x="11420.5" y="12714.5"/>
+            <point x="11416.5" y="12726.5"/>
+            <point x="11417.5" y="12902.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 162 (MiniMap)" width="4">
+        <points>
+            <point x="11453.5" y="12785.5"/>
+            <point x="11453.5" y="12845.5"/>
+            <point x="11457.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 163 (MiniMap)" width="12">
+        <points>
+            <point x="11483.0" y="12793.0"/>
+            <point x="11488.5" y="12801.5"/>
+            <point x="11487.5" y="12845.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 164 (MiniMap)" width="11">
+        <points>
+            <point x="11421.5" y="12784.5"/>
+            <point x="11510.5" y="12785.0"/>
+            <point x="11519.5" y="12783.5"/>
+            <point x="11556.5" y="12783.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 165 (MiniMap)" width="18">
+        <points>
+            <point x="11601.5" y="12819.5"/>
+            <point x="11591.5" y="12819.5"/>
+            <point x="11583.5" y="12816.5"/>
+            <point x="11576.5" y="12816.5"/>
+            <point x="11575.5" y="12818.0"/>
+            <point x="11573.5" y="12816.5"/>
+            <point x="11571.5" y="12818.0"/>
+            <point x="11569.5" y="12816.5"/>
+            <point x="11563.5" y="12816.5"/>
+            <point x="11560.5" y="12819.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 166 (MiniMap)" width="15">
+        <points>
+            <point x="11576.5" y="12781.5"/>
+            <point x="11578.5" y="12783.5"/>
+            <point x="11597.5" y="12784.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 167 (MiniMap)" width="17">
+        <points>
+            <point x="11625.5" y="12822.5"/>
+            <point x="11622.5" y="12822.5"/>
+            <point x="11618.5" y="12818.5"/>
+            <point x="11601.5" y="12819.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 168 (MiniMap)" width="16">
+        <points>
+            <point x="11619.5" y="12777.5"/>
+            <point x="11621.5" y="12779.5"/>
+            <point x="11621.5" y="12783.5"/>
+            <point x="11625.0" y="12787.5"/>
+            <point x="11623.0" y="12789.0"/>
+            <point x="11622.0" y="12808.0"/>
+            <point x="11618.5" y="12818.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 169 (MiniMap)" width="13">
+        <points>
+            <point x="11684.5" y="12783.5"/>
+            <point x="11683.5" y="12781.5"/>
+            <point x="11677.5" y="12781.5"/>
+            <point x="11676.0" y="12783.0"/>
+            <point x="11670.5" y="12780.0"/>
+            <point x="11630.5" y="12780.5"/>
+            <point x="11625.5" y="12785.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 170 (MiniMap)" width="18">
+        <points>
+            <point x="11686.0" y="12815.0"/>
+            <point x="11690.0" y="12808.0"/>
+            <point x="11688.5" y="12806.5"/>
+            <point x="11692.5" y="12802.5"/>
+            <point x="11692.5" y="12797.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 171 (MiniMap)" width="17">
+        <points>
+            <point x="11692.5" y="12797.5"/>
+            <point x="11692.5" y="12784.5"/>
+            <point x="11689.5" y="12781.5"/>
+            <point x="11684.5" y="12783.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 172 (MiniMap)" width="18">
+        <points>
+            <point x="11686.5" y="12808.5"/>
+            <point x="11692.5" y="12815.5"/>
+            <point x="11692.5" y="12827.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 173 (MiniMap)" width="5">
+        <points>
+            <point x="11693.5" y="12783.5"/>
+            <point x="11713.5" y="12782.0"/>
+            <point x="11724.5" y="12783.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 174 (MiniMap)" width="6">
+        <points>
+            <point x="11724.5" y="12783.0"/>
+            <point x="11735.5" y="12782.5"/>
+            <point x="11737.5" y="12784.5"/>
+            <point x="11745.5" y="12784.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 175 (MiniMap)" width="14">
+        <points>
+            <point x="11763.5" y="12773.5"/>
+            <point x="11763.5" y="12797.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 176 (MiniMap)" width="18">
+        <points>
+            <point x="11745.5" y="12784.5"/>
+            <point x="11748.5" y="12784.5"/>
+            <point x="11781.5" y="12818.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 177 (MiniMap)" width="12">
+        <points>
+            <point x="11874.5" y="12783.0"/>
+            <point x="11860.0" y="12798.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 178 (MiniMap)" width="6">
+        <points>
+            <point x="11968.5" y="12782.0"/>
+            <point x="11874.5" y="12783.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 179 (MiniMap)" width="8">
+        <points>
+            <point x="11993.5" y="12788.5"/>
+            <point x="11997.5" y="12792.5"/>
+            <point x="12045.5" y="12792.5"/>
+            <point x="12055.5" y="12783.5"/>
+            <point x="12125.5" y="12783.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 180 (MiniMap)" width="8">
+        <points>
+            <point x="12140.5" y="12787.5"/>
+            <point x="12137.5" y="12790.5"/>
+            <point x="12134.5" y="12798.5"/>
+            <point x="12134.5" y="12818.5"/>
+            <point x="12136.0" y="12821.0"/>
+            <point x="12131.5" y="12826.0"/>
+            <point x="12128.5" y="12826.5"/>
+            <point x="12127.5" y="12833.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 181 (MiniMap)" width="10">
+        <points>
+            <point x="12125.5" y="12783.5"/>
+            <point x="12137.5" y="12783.5"/>
+            <point x="12142.5" y="12787.5"/>
+            <point x="12146.5" y="12787.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 182 (MiniMap)" width="18">
+        <points>
+            <point x="12234.5" y="12791.5"/>
+            <point x="12264.5" y="12791.5"/>
+            <point x="12266.5" y="12789.5"/>
+            <point x="12288.5" y="12789.5"/>
+            <point x="12290.5" y="12791.5"/>
+            <point x="12290.5" y="12817.5"/>
+            <point x="12284.5" y="12823.5"/>
+            <point x="12284.5" y="12832.5"/>
+            <point x="12253.5" y="12863.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 183 (MiniMap)" width="6">
+        <points>
+            <point x="12593.5" y="12783.5"/>
+            <point x="12487.5" y="12783.5"/>
+            <point x="12487.0" y="12823.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 184 (MiniMap)" width="12">
+        <points>
+            <point x="12595.5" y="12736.5"/>
+            <point x="12594.0" y="12739.5"/>
+            <point x="12593.5" y="12786.5"/>
+            <point x="12595.0" y="12787.5"/>
+            <point x="12594.5" y="12834.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 185 (MiniMap)" width="7">
+        <points>
+            <point x="10500.0" y="12804.5"/>
+            <point x="10507.5" y="12808.5"/>
+            <point x="10507.5" y="12877.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 186 (MiniMap)" width="16">
+        <points>
+            <point x="10663.0" y="12808.5"/>
+            <point x="10654.5" y="12815.5"/>
+            <point x="10654.5" y="12831.5"/>
+            <point x="10668.5" y="12847.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 187 (MiniMap)" width="4">
+        <points>
+            <point x="10681.5" y="12815.5"/>
+            <point x="10682.5" y="12834.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 188 (MiniMap)" width="14">
+        <points>
+            <point x="10688.0" y="12847.0"/>
+            <point x="10693.5" y="12853.5"/>
+            <point x="10691.5" y="12864.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 189 (MiniMap)" width="12">
+        <points>
+            <point x="10998.5" y="12835.5"/>
+            <point x="10998.5" y="12847.5"/>
+            <point x="10992.5" y="12852.5"/>
+            <point x="10752.5" y="12851.5"/>
+            <point x="10692.5" y="12852.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 190 (MiniMap)" width="5">
+        <points>
+            <point x="10951.5" y="12821.5"/>
+            <point x="10956.5" y="12821.5"/>
+            <point x="10956.0" y="12836.0"/>
+            <point x="10953.0" y="12840.5"/>
+            <point x="10948.5" y="12839.0"/>
+            <point x="10950.0" y="12829.0"/>
+            <point x="10948.0" y="12827.5"/>
+            <point x="10948.5" y="12825.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 191 (MiniMap)" width="7">
+        <points>
+            <point x="11001.0" y="12862.5"/>
+            <point x="11000.5" y="12848.5"/>
+            <point x="10988.5" y="12829.5"/>
+            <point x="10995.5" y="12842.5"/>
+            <point x="10998.5" y="12842.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 192 (MiniMap)" width="11">
+        <points>
+            <point x="11015.0" y="12852.0"/>
+            <point x="11015.5" y="12852.5"/>
+            <point x="11095.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 193 (MiniMap)" width="13">
+        <points>
+            <point x="11094.5" y="12815.5"/>
+            <point x="11094.5" y="12821.5"/>
+            <point x="11096.0" y="12824.5"/>
+            <point x="11095.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 194 (MiniMap)" width="12">
+        <points>
+            <point x="11141.5" y="12855.5"/>
+            <point x="11187.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 195 (MiniMap)" width="18">
+        <points>
+            <point x="11194.0" y="12842.5"/>
+            <point x="11187.5" y="12847.5"/>
+            <point x="11187.5" y="12860.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 196 (MiniMap)" width="5">
+        <points>
+            <point x="11271.5" y="12830.5"/>
+            <point x="11272.0" y="12846.5"/>
+            <point x="11273.5" y="12847.5"/>
+            <point x="11273.5" y="12851.5"/>
+            <point x="11269.5" y="12859.5"/>
+            <point x="11271.5" y="12866.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 197 (MiniMap)" width="11">
+        <points>
+            <point x="11332.5" y="12852.5"/>
+            <point x="11301.5" y="12852.5"/>
+            <point x="11300.5" y="12854.5"/>
+            <point x="11292.5" y="12854.5"/>
+            <point x="11291.5" y="12852.5"/>
+            <point x="11274.5" y="12852.5"/>
+            <point x="11266.5" y="12857.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 198 (MiniMap)" width="16">
+        <points>
+            <point x="11354.0" y="12847.0"/>
+            <point x="11360.5" y="12850.5"/>
+            <point x="11379.5" y="12851.5"/>
+            <point x="11389.5" y="12861.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 199 (MiniMap)" width="17">
+        <points>
+            <point x="11398.5" y="12852.5"/>
+            <point x="11419.5" y="12852.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 200 (MiniMap)" width="12">
+        <points>
+            <point x="11419.5" y="12852.0"/>
+            <point x="11485.0" y="12854.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 201 (MiniMap)" width="16">
+        <points>
+            <point x="11555.5" y="12851.5"/>
+            <point x="11525.0" y="12852.0"/>
+            <point x="11517.5" y="12859.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 202 (MiniMap)" width="11">
+        <points>
+            <point x="11558.5" y="12821.5"/>
+            <point x="11554.5" y="12825.5"/>
+            <point x="11554.5" y="12840.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 203 (MiniMap)" width="18">
+        <points>
+            <point x="11589.5" y="12856.5"/>
+            <point x="11559.5" y="12856.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 204 (MiniMap)" width="10">
+        <points>
+            <point x="11588.5" y="12818.5"/>
+            <point x="11583.5" y="12824.5"/>
+            <point x="11582.5" y="12855.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 205 (MiniMap)" width="16">
+        <points>
+            <point x="11609.5" y="12852.5"/>
+            <point x="11595.0" y="12852.0"/>
+            <point x="11589.5" y="12856.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 206 (MiniMap)" width="12">
+        <points>
+            <point x="11621.5" y="12823.5"/>
+            <point x="11621.5" y="12877.5"/>
+            <point x="11624.5" y="12880.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 207 (MiniMap)" width="11">
+        <points>
+            <point x="11658.5" y="12857.5"/>
+            <point x="11653.5" y="12852.5"/>
+            <point x="11609.5" y="12852.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 208 (MiniMap)" width="11">
+        <points>
+            <point x="11714.5" y="12851.5"/>
+            <point x="11693.5" y="12850.5"/>
+            <point x="11689.5" y="12853.5"/>
+            <point x="11664.5" y="12853.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 209 (MiniMap)" width="9">
+        <points>
+            <point x="11736.5" y="12851.5"/>
+            <point x="11714.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 210 (MiniMap)" width="14">
+        <points>
+            <point x="11756.0" y="12843.5"/>
+            <point x="11747.5" y="12850.5"/>
+            <point x="11736.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 211 (MiniMap)" width="18">
+        <points>
+            <point x="11764.5" y="12838.5"/>
+            <point x="11764.5" y="12859.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 212 (MiniMap)" width="18">
+        <points>
+            <point x="11781.5" y="12818.5"/>
+            <point x="11756.0" y="12843.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 213 (MiniMap)" width="18">
+        <points>
+            <point x="11816.5" y="12852.5"/>
+            <point x="11837.5" y="12852.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 214 (MiniMap)" width="5">
+        <points>
+            <point x="11816.5" y="12846.5"/>
+            <point x="11834.5" y="12846.5"/>
+            <point x="11835.5" y="12848.5"/>
+            <point x="11857.0" y="12848.0"/>
+            <point x="11860.0" y="12851.0"/>
+            <point x="11862.0" y="12850.0"/>
+            <point x="11863.5" y="12851.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 215 (MiniMap)" width="7">
+        <points>
+            <point x="11860.0" y="12798.5"/>
+            <point x="11855.5" y="12804.5"/>
+            <point x="11855.5" y="12815.5"/>
+            <point x="11861.5" y="12824.5"/>
+            <point x="11873.5" y="12836.5"/>
+            <point x="11928.5" y="12837.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 216 (MiniMap)" width="10">
+        <points>
+            <point x="11837.5" y="12852.5"/>
+            <point x="11924.0" y="12852.0"/>
+            <point x="11936.5" y="12855.5"/>
+            <point x="12008.5" y="12894.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 217 (MiniMap)" width="12">
+        <points>
+            <point x="11928.5" y="12837.5"/>
+            <point x="11939.5" y="12835.5"/>
+            <point x="12039.5" y="12835.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 218 (MiniMap)" width="14">
+        <points>
+            <point x="12039.5" y="12835.0"/>
+            <point x="12058.5" y="12836.5"/>
+            <point x="12076.5" y="12834.5"/>
+            <point x="12126.5" y="12834.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 219 (MiniMap)" width="18">
+        <points>
+            <point x="12127.5" y="12834.5"/>
+            <point x="12139.5" y="12846.5"/>
+            <point x="12151.5" y="12851.5"/>
+            <point x="12155.5" y="12855.5"/>
+            <point x="12175.5" y="12854.5"/>
+            <point x="12192.5" y="12837.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 220 (MiniMap)" width="18">
+        <points>
+            <point x="12316.5" y="12837.5"/>
+            <point x="12306.5" y="12837.5"/>
+            <point x="12278.5" y="12865.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 221 (MiniMap)" width="16">
+        <points>
+            <point x="12405.0" y="12846.0"/>
+            <point x="12396.5" y="12837.5"/>
+            <point x="12316.5" y="12837.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 222 (MiniMap)" width="18">
+        <points>
+            <point x="12423.5" y="12864.5"/>
+            <point x="12405.0" y="12846.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 223 (MiniMap)" width="18">
+        <points>
+            <point x="12487.0" y="12823.5"/>
+            <point x="12486.5" y="12864.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 224 (MiniMap)" width="10">
+        <points>
+            <point x="12595.5" y="12835.5"/>
+            <point x="12874.5" y="12835.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 225 (MiniMap)" width="5">
+        <points>
+            <point x="10595.5" y="12868.5"/>
+            <point x="10594.0" y="12890.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 226 (MiniMap)" width="11">
+        <points>
+            <point x="10691.5" y="12864.5"/>
+            <point x="10691.0" y="12911.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 227 (MiniMap)" width="12">
+        <points>
+            <point x="10830.5" y="12745.5"/>
+            <point x="10829.0" y="12994.5"/>
+            <point x="10830.0" y="12995.5"/>
+            <point x="10828.5" y="13023.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 228 (MiniMap)" width="3">
+        <points>
+            <point x="10998.5" y="12913.5"/>
+            <point x="10998.5" y="12910.5"/>
+            <point x="11003.5" y="12905.5"/>
+            <point x="11003.5" y="12896.5"/>
+            <point x="11004.5" y="12895.5"/>
+            <point x="11004.5" y="12889.5"/>
+            <point x="11005.5" y="12888.5"/>
+            <point x="11013.5" y="12888.5"/>
+            <point x="11014.5" y="12889.5"/>
+            <point x="11015.5" y="12889.5"/>
+            <point x="11016.5" y="12890.5"/>
+            <point x="11018.5" y="12890.5"/>
+            <point x="11019.5" y="12891.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 229 (MiniMap)" width="13">
+        <points>
+            <point x="11019.5" y="12892.0"/>
+            <point x="11029.5" y="12891.0"/>
+            <point x="11085.5" y="12891.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 230 (MiniMap)" width="17">
+        <points>
+            <point x="11187.5" y="12860.5"/>
+            <point x="11184.5" y="12900.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 231 (MiniMap)" width="12">
+        <points>
+            <point x="11266.0" y="12866.0"/>
+            <point x="11270.5" y="12872.5"/>
+            <point x="11269.0" y="12884.0"/>
+            <point x="11270.5" y="12885.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 232 (MiniMap)" width="18">
+        <points>
+            <point x="11270.5" y="12885.5"/>
+            <point x="11279.5" y="12893.5"/>
+            <point x="11284.5" y="12893.5"/>
+            <point x="11288.0" y="12890.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 233 (MiniMap)" width="10">
+        <points>
+            <point x="11288.0" y="12890.0"/>
+            <point x="11295.5" y="12882.5"/>
+            <point x="11296.5" y="12879.5"/>
+            <point x="11295.5" y="12853.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 234 (MiniMap)" width="10">
+        <points>
+            <point x="11320.5" y="12853.5"/>
+            <point x="11320.5" y="12874.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 235 (MiniMap)" width="14">
+        <points>
+            <point x="11320.5" y="12874.5"/>
+            <point x="11320.5" y="12888.5"/>
+            <point x="11314.5" y="12894.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 236 (MiniMap)" width="16">
+        <points>
+            <point x="11355.0" y="12847.5"/>
+            <point x="11351.0" y="12875.0"/>
+            <point x="11362.0" y="12891.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 237 (MiniMap)" width="18">
+        <points>
+            <point x="11403.5" y="12833.5"/>
+            <point x="11402.5" y="12840.0"/>
+            <point x="11396.5" y="12847.0"/>
+            <point x="11396.5" y="12854.0"/>
+            <point x="11389.5" y="12861.5"/>
+            <point x="11389.5" y="12883.5"/>
+            <point x="11383.0" y="12891.5"/>
+            <point x="11362.0" y="12891.5"/>
+            <point x="11353.0" y="12900.0"/>
+            <point x="11351.0" y="12903.5"/>
+            <point x="11340.5" y="12903.5"/>
+            <point x="11337.5" y="12906.5"/>
+            <point x="11316.5" y="12906.5"/>
+            <point x="11313.5" y="12904.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 238 (MiniMap)" width="18">
+        <points>
+            <point x="11391.5" y="12884.5"/>
+            <point x="11407.0" y="12899.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 239 (MiniMap)" width="12">
+        <points>
+            <point x="11487.5" y="12839.0"/>
+            <point x="11484.5" y="12855.5"/>
+            <point x="11487.0" y="12875.5"/>
+            <point x="11480.5" y="12903.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 240 (MiniMap)" width="12">
+        <points>
+            <point x="11508.5" y="12874.0"/>
+            <point x="11486.5" y="12873.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 241 (MiniMap)" width="18">
+        <points>
+            <point x="11516.0" y="12857.5"/>
+            <point x="11517.5" y="12859.0"/>
+            <point x="11518.0" y="12866.0"/>
+            <point x="11508.5" y="12874.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 242 (MiniMap)" width="18">
+        <points>
+            <point x="11554.5" y="12840.5"/>
+            <point x="11554.5" y="12845.5"/>
+            <point x="11556.5" y="12846.5"/>
+            <point x="11558.5" y="12855.5"/>
+            <point x="11556.5" y="12873.5"/>
+            <point x="11555.0" y="12874.5"/>
+            <point x="11553.5" y="12888.5"/>
+            <point x="11551.5" y="12891.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 243 (MiniMap)" width="10">
+        <points>
+            <point x="11590.5" y="12857.5"/>
+            <point x="11595.5" y="12862.5"/>
+            <point x="11595.5" y="12871.5"/>
+            <point x="11593.5" y="12875.5"/>
+            <point x="11592.5" y="12903.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 244 (MiniMap)" width="18">
+        <points>
+            <point x="11622.0" y="12895.5"/>
+            <point x="11624.5" y="12880.5"/>
+            <point x="11641.0" y="12881.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 245 (MiniMap)" width="18">
+        <points>
+            <point x="11664.5" y="12853.5"/>
+            <point x="11661.0" y="12870.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 246 (MiniMap)" width="10">
+        <points>
+            <point x="11661.0" y="12870.0"/>
+            <point x="11666.5" y="12876.5"/>
+            <point x="11692.0" y="12875.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 247 (MiniMap)" width="17">
+        <points>
+            <point x="11692.5" y="12827.5"/>
+            <point x="11691.5" y="12899.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 248 (MiniMap)" width="8">
+        <points>
+            <point x="11764.5" y="12859.5"/>
+            <point x="11764.5" y="12904.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 249 (MiniMap)" width="18">
+        <points>
+            <point x="11841.5" y="12890.5"/>
+            <point x="11827.0" y="12905.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 250 (MiniMap)" width="13">
+        <points>
+            <point x="12058.5" y="12836.5"/>
+            <point x="12054.5" y="12848.5"/>
+            <point x="12008.5" y="12894.5"/>
+            <point x="12008.5" y="12902.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 251 (MiniMap)" width="18">
+        <points>
+            <point x="12195.5" y="12866.5"/>
+            <point x="12162.5" y="12899.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 252 (MiniMap)" width="18">
+        <points>
+            <point x="12197.5" y="12864.5"/>
+            <point x="12278.5" y="12865.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 253 (MiniMap)" width="18">
+        <points>
+            <point x="12278.5" y="12865.5"/>
+            <point x="12297.0" y="12884.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 254 (MiniMap)" width="18">
+        <points>
+            <point x="12297.0" y="12884.0"/>
+            <point x="12308.5" y="12895.5"/>
+            <point x="12311.0" y="12895.0"/>
+            <point x="12312.5" y="12896.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 255 (MiniMap)" width="5">
+        <points>
+            <point x="12312.5" y="12896.5"/>
+            <point x="12384.0" y="12897.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 256 (MiniMap)" width="10">
+        <points>
+            <point x="12384.0" y="12897.0"/>
+            <point x="12393.5" y="12895.5"/>
+            <point x="12401.5" y="12887.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 257 (MiniMap)" width="18">
+        <points>
+            <point x="12401.5" y="12887.5"/>
+            <point x="12423.5" y="12865.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 258 (MiniMap)" width="18">
+        <points>
+            <point x="12594.5" y="12836.5"/>
+            <point x="12565.5" y="12865.5"/>
+            <point x="12424.5" y="12865.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 259 (MiniMap)" width="16">
+        <points>
+            <point x="10594.0" y="12890.0"/>
+            <point x="10591.5" y="12964.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 260 (MiniMap)" width="13">
+        <points>
+            <point x="10994.5" y="12993.0"/>
+            <point x="10993.5" y="12944.5"/>
+            <point x="11001.5" y="12892.5"/>
+            <point x="11001.0" y="12862.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 261 (MiniMap)" width="5">
+        <points>
+            <point x="10997.5" y="12913.5"/>
+            <point x="10999.5" y="12913.5"/>
+            <point x="11000.5" y="12915.5"/>
+            <point x="11016.0" y="12915.0"/>
+            <point x="11019.0" y="12918.0"/>
+            <point x="11021.0" y="12917.0"/>
+            <point x="11023.5" y="12919.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 262 (MiniMap)" width="14">
+        <points>
+            <point x="10996.5" y="12920.5"/>
+            <point x="11062.5" y="12919.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 263 (MiniMap)" width="18">
+        <points>
+            <point x="11062.5" y="12919.5"/>
+            <point x="11072.5" y="12919.5"/>
+            <point x="11083.5" y="12930.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 264 (MiniMap)" width="18">
+        <points>
+            <point x="11111.5" y="12939.0"/>
+            <point x="11095.5" y="12938.5"/>
+            <point x="11085.5" y="12947.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 265 (MiniMap)" width="14">
+        <points>
+            <point x="11123.5" y="12901.5"/>
+            <point x="11125.5" y="12939.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 266 (MiniMap)" width="15">
+        <points>
+            <point x="11152.5" y="12940.0"/>
+            <point x="11111.5" y="12939.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 267 (MiniMap)" width="18">
+        <points>
+            <point x="11136.0" y="12901.5"/>
+            <point x="11139.5" y="12904.5"/>
+            <point x="11143.5" y="12904.5"/>
+            <point x="11144.5" y="12902.5"/>
+            <point x="11182.5" y="12901.5"/>
+            <point x="11184.0" y="12900.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 268 (MiniMap)" width="18">
+        <points>
+            <point x="11164.5" y="12903.5"/>
+            <point x="11163.5" y="12928.5"/>
+            <point x="11157.5" y="12936.5"/>
+            <point x="11152.5" y="12940.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 269 (MiniMap)" width="5">
+        <points>
+            <point x="11158.5" y="12935.0"/>
+            <point x="11184.5" y="12935.5"/>
+            <point x="11191.5" y="12940.5"/>
+            <point x="11203.5" y="12939.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 270 (MiniMap)" width="17">
+        <points>
+            <point x="11184.0" y="12900.0"/>
+            <point x="11188.5" y="12902.5"/>
+            <point x="11220.5" y="12902.5"/>
+            <point x="11222.5" y="12907.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 271 (MiniMap)" width="5">
+        <points>
+            <point x="11203.5" y="12939.5"/>
+            <point x="11211.5" y="12940.0"/>
+            <point x="11218.5" y="12934.5"/>
+            <point x="11244.5" y="12935.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 272 (MiniMap)" width="18">
+        <points>
+            <point x="11223.5" y="12908.5"/>
+            <point x="11233.5" y="12908.5"/>
+            <point x="11236.0" y="12907.5"/>
+            <point x="11238.5" y="12907.5"/>
+            <point x="11239.5" y="12908.5"/>
+            <point x="11245.5" y="12914.5"/>
+            <point x="11246.5" y="12927.5"/>
+            <point x="11244.5" y="12932.5"/>
+            <point x="11244.0" y="12946.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 273 (MiniMap)" width="5">
+        <points>
+            <point x="11281.0" y="12925.0"/>
+            <point x="11296.0" y="12932.5"/>
+            <point x="11303.0" y="12932.0"/>
+            <point x="11317.0" y="12945.5"/>
+            <point x="11329.0" y="12950.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 274 (MiniMap)" width="12">
+        <points>
+            <point x="11307.5" y="12913.5"/>
+            <point x="11308.5" y="12917.5"/>
+            <point x="11306.5" y="12935.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 275 (MiniMap)" width="18">
+        <points>
+            <point x="11314.5" y="12894.5"/>
+            <point x="11312.5" y="12896.5"/>
+            <point x="11313.5" y="12903.5"/>
+            <point x="11307.5" y="12909.5"/>
+            <point x="11307.5" y="12913.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 276 (MiniMap)" width="13">
+        <points>
+            <point x="11337.5" y="12906.5"/>
+            <point x="11341.5" y="12945.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 277 (MiniMap)" width="8">
+        <points>
+            <point x="11402.5" y="12911.5"/>
+            <point x="11402.5" y="12914.5"/>
+            <point x="11404.5" y="12915.5"/>
+            <point x="11404.0" y="12939.5"/>
+            <point x="11401.5" y="12942.5"/>
+            <point x="11401.0" y="12948.0"/>
+            <point x="11405.0" y="12954.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 278 (MiniMap)" width="11">
+        <points>
+            <point x="11407.0" y="12899.0"/>
+            <point x="11412.5" y="12903.5"/>
+            <point x="11439.5" y="12904.5"/>
+            <point x="11443.5" y="12901.5"/>
+            <point x="11454.0" y="12901.0"/>
+            <point x="11455.5" y="12902.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 279 (MiniMap)" width="9">
+        <points>
+            <point x="11463.5" y="12901.0"/>
+            <point x="11461.0" y="12903.0"/>
+            <point x="11455.0" y="12903.0"/>
+            <point x="11446.5" y="12907.0"/>
+            <point x="11443.0" y="12904.5"/>
+            <point x="11439.5" y="12904.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 280 (MiniMap)" width="9">
+        <points>
+            <point x="11457.0" y="12901.0"/>
+            <point x="11460.5" y="12903.5"/>
+            <point x="11469.5" y="12902.0"/>
+            <point x="11474.0" y="12905.5"/>
+            <point x="11486.0" y="12907.5"/>
+            <point x="11486.5" y="12909.5"/>
+            <point x="11494.5" y="12902.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 281 (MiniMap)" width="5">
+        <points>
+            <point x="11480.5" y="12901.5"/>
+            <point x="11481.0" y="12908.5"/>
+            <point x="11483.0" y="12909.5"/>
+            <point x="11483.0" y="12918.5"/>
+            <point x="11484.5" y="12921.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 282 (MiniMap)" width="10">
+        <points>
+            <point x="11484.5" y="12921.0"/>
+            <point x="11486.5" y="12944.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 283 (MiniMap)" width="14">
+        <points>
+            <point x="11546.5" y="12900.0"/>
+            <point x="11542.5" y="12903.5"/>
+            <point x="11526.5" y="12903.5"/>
+            <point x="11518.5" y="12901.5"/>
+            <point x="11514.5" y="12903.5"/>
+            <point x="11496.5" y="12903.5"/>
+            <point x="11495.0" y="12899.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 284 (MiniMap)" width="13">
+        <points>
+            <point x="11552.5" y="12897.5"/>
+            <point x="11554.0" y="12917.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 285 (MiniMap)" width="8">
+        <points>
+            <point x="11554.0" y="12917.5"/>
+            <point x="11554.5" y="12954.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 286 (MiniMap)" width="17">
+        <points>
+            <point x="11550.5" y="12895.5"/>
+            <point x="11560.5" y="12903.5"/>
+            <point x="11568.5" y="12904.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 287 (MiniMap)" width="11">
+        <points>
+            <point x="11622.5" y="12917.5"/>
+            <point x="11622.5" y="12904.5"/>
+            <point x="11620.5" y="12900.5"/>
+            <point x="11622.0" y="12895.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 288 (MiniMap)" width="12">
+        <points>
+            <point x="11568.5" y="12904.5"/>
+            <point x="11609.5" y="12904.5"/>
+            <point x="11619.5" y="12902.5"/>
+            <point x="11651.5" y="12904.5"/>
+            <point x="11652.5" y="12903.0"/>
+            <point x="11688.5" y="12903.5"/>
+            <point x="11690.5" y="12901.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 289 (MiniMap)" width="14">
+        <points>
+            <point x="11691.5" y="12899.5"/>
+            <point x="11693.5" y="12902.5"/>
+            <point x="11692.0" y="12955.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 290 (MiniMap)" width="9">
+        <points>
+            <point x="11722.5" y="12902.5"/>
+            <point x="11714.5" y="12902.5"/>
+            <point x="11711.5" y="12905.5"/>
+            <point x="11708.5" y="12905.5"/>
+            <point x="11707.5" y="12904.0"/>
+            <point x="11694.5" y="12905.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 291 (MiniMap)" width="5">
+        <points>
+            <point x="11744.5" y="12902.5"/>
+            <point x="11722.5" y="12902.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 292 (MiniMap)" width="6">
+        <points>
+            <point x="11757.5" y="12906.5"/>
+            <point x="11756.5" y="12910.5"/>
+            <point x="11741.5" y="12925.0"/>
+            <point x="11738.5" y="12930.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 293 (MiniMap)" width="8">
+        <points>
+            <point x="11765.5" y="12905.5"/>
+            <point x="11744.5" y="12902.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 294 (MiniMap)" width="10">
+        <points>
+            <point x="11806.5" y="12903.5"/>
+            <point x="11804.5" y="12903.5"/>
+            <point x="11803.5" y="12905.5"/>
+            <point x="11765.5" y="12905.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 295 (MiniMap)" width="5">
+        <points>
+            <point x="11797.5" y="12911.5"/>
+            <point x="11794.0" y="12915.0"/>
+            <point x="11795.5" y="12915.5"/>
+            <point x="11794.5" y="12928.5"/>
+            <point x="11792.5" y="12929.5"/>
+            <point x="11796.5" y="12933.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 296 (MiniMap)" width="8">
+        <points>
+            <point x="11827.0" y="12905.0"/>
+            <point x="11826.5" y="12903.5"/>
+            <point x="11806.5" y="12903.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 297 (MiniMap)" width="18">
+        <points>
+            <point x="11867.5" y="12904.5"/>
+            <point x="11857.5" y="12904.5"/>
+            <point x="11843.5" y="12890.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 298 (MiniMap)" width="12">
+        <points>
+            <point x="11889.5" y="12904.5"/>
+            <point x="11867.5" y="12904.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 299 (MiniMap)" width="16">
+        <points>
+            <point x="11962.0" y="12903.5"/>
+            <point x="11889.5" y="12904.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 300 (MiniMap)" width="12">
+        <points>
+            <point x="12003.5" y="12902.0"/>
+            <point x="12004.5" y="12940.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 301 (MiniMap)" width="5">
+        <points>
+            <point x="12048.5" y="12905.5"/>
+            <point x="12048.5" y="12907.5"/>
+            <point x="12047.0" y="12907.0"/>
+            <point x="12045.5" y="12909.5"/>
+            <point x="12023.5" y="12909.5"/>
+            <point x="12009.5" y="12911.0"/>
+            <point x="12004.0" y="12913.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 302 (MiniMap)" width="14">
+        <points>
+            <point x="12162.5" y="12899.0"/>
+            <point x="12154.5" y="12906.5"/>
+            <point x="12014.5" y="12901.5"/>
+            <point x="11995.5" y="12902.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 303 (MiniMap)" width="18">
+        <points>
+            <point x="12146.5" y="12787.5"/>
+            <point x="12151.5" y="12787.5"/>
+            <point x="12181.5" y="12816.5"/>
+            <point x="12181.5" y="12819.5"/>
+            <point x="12192.5" y="12830.5"/>
+            <point x="12195.5" y="12843.5"/>
+            <point x="12196.5" y="12960.5"/>
+            <point x="12198.5" y="12962.5"/>
+            <point x="12198.5" y="13008.5"/>
+            <point x="12171.5" y="13034.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 304 (MiniMap)" width="14">
+        <points>
+            <point x="10606.5" y="12972.0"/>
+            <point x="10625.5" y="12973.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 305 (MiniMap)" width="7">
+        <points>
+            <point x="10625.5" y="12973.5"/>
+            <point x="10689.5" y="12974.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 306 (MiniMap)" width="8">
+        <points>
+            <point x="10831.5" y="12911.5"/>
+            <point x="10841.5" y="12915.5"/>
+            <point x="10875.5" y="12950.5"/>
+            <point x="10880.5" y="12952.5"/>
+            <point x="10896.5" y="12953.0"/>
+            <point x="10898.5" y="12951.5"/>
+            <point x="10914.5" y="12953.5"/>
+            <point x="10931.5" y="12952.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 307 (MiniMap)" width="12">
+        <points>
+            <point x="10931.5" y="12952.0"/>
+            <point x="10992.5" y="12951.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 308 (MiniMap)" width="18">
+        <points>
+            <point x="11099.0" y="12915.0"/>
+            <point x="11083.5" y="12930.5"/>
+            <point x="11083.5" y="12944.5"/>
+            <point x="11085.5" y="12947.5"/>
+            <point x="11083.5" y="12964.5"/>
+            <point x="11082.5" y="12999.5"/>
+            <point x="11105.0" y="13023.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 309 (MiniMap)" width="4">
+        <points>
+            <point x="11189.5" y="12939.5"/>
+            <point x="11189.5" y="12960.5"/>
+            <point x="11187.5" y="12964.5"/>
+            <point x="11167.5" y="12964.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 310 (MiniMap)" width="5">
+        <points>
+            <point x="11190.5" y="12960.5"/>
+            <point x="11206.5" y="12960.5"/>
+            <point x="11207.5" y="12958.5"/>
+            <point x="11211.5" y="12959.0"/>
+            <point x="11218.5" y="12964.5"/>
+            <point x="11239.5" y="12964.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 311 (MiniMap)" width="6">
+        <points>
+            <point x="11244.0" y="12946.0"/>
+            <point x="11240.5" y="12949.5"/>
+            <point x="11231.5" y="12949.5"/>
+            <point x="11225.5" y="12944.0"/>
+            <point x="11212.5" y="12945.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 312 (MiniMap)" width="18">
+        <points>
+            <point x="11289.5" y="12979.5"/>
+            <point x="11270.5" y="12976.5"/>
+            <point x="11252.5" y="12976.5"/>
+            <point x="11246.5" y="12982.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 313 (MiniMap)" width="5">
+        <points>
+            <point x="11340.5" y="12943.5"/>
+            <point x="11336.5" y="12943.5"/>
+            <point x="11335.5" y="12945.5"/>
+            <point x="11331.0" y="12945.0"/>
+            <point x="11329.0" y="12947.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 314 (MiniMap)" width="10">
+        <points>
+            <point x="11341.5" y="12945.5"/>
+            <point x="11343.5" y="12956.5"/>
+            <point x="11330.5" y="12988.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 315 (MiniMap)" width="11">
+        <points>
+            <point x="11329.0" y="12950.0"/>
+            <point x="11343.5" y="12960.5"/>
+            <point x="11363.5" y="12963.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 316 (MiniMap)" width="5">
+        <points>
+            <point x="11405.0" y="12954.0"/>
+            <point x="11406.0" y="12956.0"/>
+            <point x="11406.0" y="12985.0"/>
+            <point x="11409.5" y="12987.5"/>
+            <point x="11414.5" y="12987.5"/>
+            <point x="11416.0" y="12986.0"/>
+            <point x="11419.5" y="12989.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 317 (MiniMap)" width="18">
+        <points>
+            <point x="11469.5" y="12955.5"/>
+            <point x="11467.0" y="12988.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 318 (MiniMap)" width="6">
+        <points>
+            <point x="11486.5" y="12944.5"/>
+            <point x="11487.0" y="12955.5"/>
+            <point x="11485.0" y="12960.5"/>
+            <point x="11488.5" y="12968.5"/>
+            <point x="11485.5" y="12974.5"/>
+            <point x="11485.5" y="12983.5"/>
+            <point x="11480.5" y="12985.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 319 (MiniMap)" width="5">
+        <points>
+            <point x="11486.0" y="12938.0"/>
+            <point x="11489.0" y="12944.0"/>
+            <point x="11490.0" y="12963.0"/>
+            <point x="11488.5" y="12969.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 320 (MiniMap)" width="5">
+        <points>
+            <point x="11558.0" y="12939.5"/>
+            <point x="11558.0" y="12963.0"/>
+            <point x="11555.0" y="12966.0"/>
+            <point x="11553.5" y="12970.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 321 (MiniMap)" width="8">
+        <points>
+            <point x="11622.5" y="12968.5"/>
+            <point x="11622.5" y="12917.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 322 (MiniMap)" width="10">
+        <points>
+            <point x="11637.5" y="12952.5"/>
+            <point x="11631.5" y="12959.5"/>
+            <point x="11629.5" y="12959.0"/>
+            <point x="11623.5" y="12965.5"/>
+            <point x="11621.5" y="12979.0"/>
+            <point x="11618.0" y="12985.0"/>
+            <point x="11614.5" y="12986.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 323 (MiniMap)" width="14">
+        <points>
+            <point x="11692.0" y="12955.5"/>
+            <point x="11692.0" y="12971.5"/>
+            <point x="11693.5" y="12972.5"/>
+            <point x="11691.5" y="12975.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 324 (MiniMap)" width="10">
+        <points>
+            <point x="11711.5" y="12905.5"/>
+            <point x="11713.5" y="12910.5"/>
+            <point x="11732.5" y="12929.5"/>
+            <point x="11737.5" y="12930.5"/>
+            <point x="11739.5" y="12935.5"/>
+            <point x="11780.5" y="12976.5"/>
+            <point x="11780.5" y="12979.5"/>
+            <point x="11785.5" y="12984.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 325 (MiniMap)" width="12">
+        <points>
+            <point x="11799.5" y="12932.5"/>
+            <point x="11795.5" y="12934.5"/>
+            <point x="11791.5" y="12942.5"/>
+            <point x="11791.5" y="12973.5"/>
+            <point x="11789.5" y="12974.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 326 (MiniMap)" width="9">
+        <points>
+            <point x="11799.5" y="12923.5"/>
+            <point x="11799.5" y="12928.5"/>
+            <point x="11803.5" y="12934.5"/>
+            <point x="11805.5" y="12934.5"/>
+            <point x="11813.5" y="12948.5"/>
+            <point x="11829.5" y="12964.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 327 (MiniMap)" width="7">
+        <points>
+            <point x="11966.5" y="12945.5"/>
+            <point x="11968.5" y="12947.5"/>
+            <point x="11994.5" y="12947.5"/>
+            <point x="12000.5" y="12953.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 328 (MiniMap)" width="16">
+        <points>
+            <point x="12004.5" y="12940.5"/>
+            <point x="12004.5" y="12949.5"/>
+            <point x="12000.5" y="12953.5"/>
+            <point x="12000.5" y="12960.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 329 (MiniMap)" width="8">
+        <points>
+            <point x="12053.5" y="12948.5"/>
+            <point x="12052.0" y="12951.5"/>
+            <point x="12051.5" y="12972.5"/>
+            <point x="12053.0" y="12973.5"/>
+            <point x="12052.5" y="12997.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 330 (MiniMap)" width="18">
+        <points>
+            <point x="12195.5" y="12961.5"/>
+            <point x="12166.5" y="12990.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 331 (MiniMap)" width="6">
+        <points>
+            <point x="10591.5" y="12964.5"/>
+            <point x="10591.0" y="12974.5"/>
+            <point x="10589.0" y="12975.5"/>
+            <point x="10590.0" y="12987.5"/>
+            <point x="10594.0" y="12987.0"/>
+            <point x="10595.5" y="13000.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 332 (MiniMap)" width="6">
+        <points>
+            <point x="10594.0" y="12987.5"/>
+            <point x="10600.5" y="12981.0"/>
+            <point x="10603.0" y="12975.5"/>
+            <point x="10606.5" y="12972.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 333 (MiniMap)" width="12">
+        <points>
+            <point x="10915.5" y="12954.5"/>
+            <point x="10915.5" y="12993.5"/>
+            <point x="10925.5" y="13003.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 334 (MiniMap)" width="18">
+        <points>
+            <point x="10971.5" y="12992.5"/>
+            <point x="10965.5" y="12992.5"/>
+            <point x="10948.5" y="13009.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 335 (MiniMap)" width="10">
+        <points>
+            <point x="11003.5" y="12993.0"/>
+            <point x="10971.5" y="12992.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 336 (MiniMap)" width="16">
+        <points>
+            <point x="11060.5" y="12993.5"/>
+            <point x="11003.5" y="12993.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 337 (MiniMap)" width="18">
+        <points>
+            <point x="11081.5" y="12993.5"/>
+            <point x="11060.5" y="12993.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 338 (MiniMap)" width="18">
+        <points>
+            <point x="11222.5" y="12997.5"/>
+            <point x="11204.5" y="12999.5"/>
+            <point x="11137.5" y="12999.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 339 (MiniMap)" width="12">
+        <points>
+            <point x="11203.5" y="13006.5"/>
+            <point x="11212.5" y="13015.5"/>
+            <point x="11220.0" y="13018.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 340 (MiniMap)" width="7">
+        <points>
+            <point x="11299.5" y="12978.5"/>
+            <point x="11302.5" y="12977.5"/>
+            <point x="11303.5" y="12980.5"/>
+            <point x="11300.5" y="12983.5"/>
+            <point x="11289.5" y="12979.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 341 (MiniMap)" width="14">
+        <points>
+            <point x="11303.5" y="12996.5"/>
+            <point x="11305.0" y="12990.5"/>
+            <point x="11300.5" y="12988.5"/>
+            <point x="11299.5" y="12978.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 342 (MiniMap)" width="10">
+        <points>
+            <point x="11381.5" y="12990.5"/>
+            <point x="11365.0" y="12992.5"/>
+            <point x="11362.5" y="12989.5"/>
+            <point x="11329.0" y="12988.5"/>
+            <point x="11323.5" y="12992.5"/>
+            <point x="11317.5" y="12989.5"/>
+            <point x="11305.0" y="12991.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 343 (MiniMap)" width="18">
+        <points>
+            <point x="11400.5" y="13001.5"/>
+            <point x="11386.0" y="12995.5"/>
+            <point x="11381.5" y="12990.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 344 (MiniMap)" width="18">
+        <points>
+            <point x="11400.5" y="13001.5"/>
+            <point x="11403.0" y="13021.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 345 (MiniMap)" width="7">
+        <points>
+            <point x="11416.0" y="12990.0"/>
+            <point x="11406.0" y="12993.0"/>
+            <point x="11404.5" y="12994.5"/>
+            <point x="11405.5" y="12996.5"/>
+            <point x="11400.5" y="13001.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 346 (MiniMap)" width="8">
+        <points>
+            <point x="11436.5" y="12990.0"/>
+            <point x="11418.0" y="12988.0"/>
+            <point x="11416.0" y="12990.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 347 (MiniMap)" width="18">
+        <points>
+            <point x="11453.0" y="13003.0"/>
+            <point x="11436.5" y="12990.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 348 (MiniMap)" width="18">
+        <points>
+            <point x="11461.0" y="12991.0"/>
+            <point x="11449.0" y="13008.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 349 (MiniMap)" width="9">
+        <points>
+            <point x="11472.5" y="12978.5"/>
+            <point x="11472.5" y="12985.5"/>
+            <point x="11461.0" y="12991.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 350 (MiniMap)" width="10">
+        <points>
+            <point x="11485.5" y="12982.5"/>
+            <point x="11493.5" y="12987.5"/>
+            <point x="11523.5" y="12989.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 351 (MiniMap)" width="4">
+        <points>
+            <point x="11514.5" y="13016.5"/>
+            <point x="11508.5" y="13010.5"/>
+            <point x="11495.5" y="13010.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 352 (MiniMap)" width="13">
+        <points>
+            <point x="11520.5" y="12990.5"/>
+            <point x="11520.5" y="13006.5"/>
+            <point x="11517.5" y="13010.5"/>
+            <point x="11515.5" y="13020.5"/>
+            <point x="11511.5" y="13025.5"/>
+            <point x="11511.5" y="13038.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 353 (MiniMap)" width="8">
+        <points>
+            <point x="11523.5" y="12989.5"/>
+            <point x="11525.5" y="12988.0"/>
+            <point x="11548.5" y="12988.0"/>
+            <point x="11552.5" y="12991.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 354 (MiniMap)" width="12">
+        <points>
+            <point x="11554.5" y="12954.5"/>
+            <point x="11554.5" y="12971.5"/>
+            <point x="11553.0" y="12973.5"/>
+            <point x="11555.5" y="12987.5"/>
+            <point x="11553.5" y="12991.5"/>
+            <point x="11553.5" y="13014.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 355 (MiniMap)" width="17">
+        <points>
+            <point x="11580.5" y="12989.5"/>
+            <point x="11582.5" y="13001.5"/>
+            <point x="11581.0" y="13003.5"/>
+            <point x="11581.5" y="13015.5"/>
+            <point x="11572.5" y="13024.5"/>
+            <point x="11563.5" y="13025.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 356 (MiniMap)" width="12">
+        <points>
+            <point x="11611.5" y="12989.5"/>
+            <point x="11604.5" y="12989.5"/>
+            <point x="11603.5" y="12987.5"/>
+            <point x="11589.5" y="12987.5"/>
+            <point x="11588.5" y="12989.5"/>
+            <point x="11575.5" y="12989.5"/>
+            <point x="11574.5" y="12987.5"/>
+            <point x="11556.5" y="12987.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 357 (MiniMap)" width="6">
+        <points>
+            <point x="11610.5" y="13017.5"/>
+            <point x="11616.5" y="13012.5"/>
+            <point x="11620.5" y="13012.5"/>
+            <point x="11622.5" y="13009.5"/>
+            <point x="11622.0" y="12997.5"/>
+            <point x="11623.5" y="12995.5"/>
+            <point x="11615.0" y="12988.0"/>
+            <point x="11614.5" y="12989.5"/>
+            <point x="11611.5" y="12989.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 358 (MiniMap)" width="6">
+        <points>
+            <point x="11649.5" y="12985.5"/>
+            <point x="11644.5" y="12986.0"/>
+            <point x="11641.5" y="12989.0"/>
+            <point x="11639.0" y="12988.5"/>
+            <point x="11636.5" y="12990.5"/>
+            <point x="11626.5" y="12990.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 359 (MiniMap)" width="7">
+        <points>
+            <point x="11630.5" y="12985.5"/>
+            <point x="11639.0" y="12987.0"/>
+            <point x="11640.5" y="12985.5"/>
+            <point x="11643.5" y="12988.0"/>
+            <point x="11646.5" y="12988.0"/>
+            <point x="11649.0" y="12991.5"/>
+            <point x="11660.0" y="12989.0"/>
+            <point x="11661.5" y="12991.0"/>
+            <point x="11663.5" y="12990.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 360 (MiniMap)" width="11">
+        <points>
+            <point x="11690.5" y="12980.5"/>
+            <point x="11686.5" y="12985.5"/>
+            <point x="11680.0" y="12986.0"/>
+            <point x="11677.5" y="12988.0"/>
+            <point x="11665.0" y="12988.0"/>
+            <point x="11663.0" y="12985.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 361 (MiniMap)" width="12">
+        <points>
+            <point x="11691.5" y="12975.5"/>
+            <point x="11697.0" y="12994.5"/>
+            <point x="11692.5" y="13007.5"/>
+            <point x="11694.5" y="13045.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 362 (MiniMap)" width="12">
+        <points>
+            <point x="11696.5" y="12987.5"/>
+            <point x="11717.5" y="12987.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 363 (MiniMap)" width="8">
+        <points>
+            <point x="11717.5" y="12987.5"/>
+            <point x="11718.5" y="12989.5"/>
+            <point x="11742.5" y="12989.5"/>
+            <point x="11743.5" y="12987.5"/>
+            <point x="11752.5" y="12987.5"/>
+            <point x="11753.5" y="12989.5"/>
+            <point x="11766.5" y="12989.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 364 (MiniMap)" width="15">
+        <points>
+            <point x="11764.5" y="13003.5"/>
+            <point x="11762.5" y="13003.5"/>
+            <point x="11759.0" y="13016.0"/>
+            <point x="11754.0" y="13019.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 365 (MiniMap)" width="18">
+        <points>
+            <point x="11785.5" y="13003.5"/>
+            <point x="11764.5" y="13003.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 366 (MiniMap)" width="10">
+        <points>
+            <point x="11766.5" y="12989.5"/>
+            <point x="11777.5" y="12989.5"/>
+            <point x="11778.5" y="12987.5"/>
+            <point x="11782.5" y="12987.5"/>
+            <point x="11785.5" y="12984.5"/>
+            <point x="11788.5" y="12984.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 367 (MiniMap)" width="16">
+        <points>
+            <point x="11789.5" y="12974.5"/>
+            <point x="11789.5" y="12981.5"/>
+            <point x="11791.5" y="12982.5"/>
+            <point x="11789.5" y="12984.5"/>
+            <point x="11789.5" y="12996.5"/>
+            <point x="11786.5" y="13002.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 368 (MiniMap)" width="14">
+        <points>
+            <point x="11786.5" y="13003.5"/>
+            <point x="11790.5" y="13007.5"/>
+            <point x="11790.5" y="13012.5"/>
+            <point x="11793.5" y="13022.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 369 (MiniMap)" width="10">
+        <points>
+            <point x="11872.0" y="12999.0"/>
+            <point x="11819.5" y="12998.5"/>
+            <point x="11789.5" y="12990.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 370 (MiniMap)" width="12">
+        <points>
+            <point x="12000.5" y="12960.5"/>
+            <point x="12004.5" y="12965.5"/>
+            <point x="12001.5" y="12999.5"/>
+            <point x="11898.0" y="12999.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 371 (MiniMap)" width="10">
+        <points>
+            <point x="12148.5" y="12999.0"/>
+            <point x="12047.5" y="12999.0"/>
+            <point x="12001.5" y="12997.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 372 (MiniMap)" width="15">
+        <points>
+            <point x="12166.5" y="12990.5"/>
+            <point x="12159.5" y="12997.5"/>
+            <point x="12148.5" y="12999.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 373 (MiniMap)" width="18">
+        <points>
+            <point x="12199.5" y="12999.5"/>
+            <point x="12225.5" y="12999.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 374 (MiniMap)" width="14">
+        <points>
+            <point x="12225.5" y="12999.5"/>
+            <point x="12293.5" y="12999.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 375 (MiniMap)" width="9">
+        <points>
+            <point x="10751.5" y="13026.5"/>
+            <point x="10744.5" y="13027.0"/>
+            <point x="10743.5" y="13025.0"/>
+            <point x="10692.5" y="13025.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 376 (MiniMap)" width="8">
+        <points>
+            <point x="10830.5" y="13016.5"/>
+            <point x="10837.5" y="13017.5"/>
+            <point x="10840.5" y="13023.5"/>
+            <point x="10832.5" y="13027.5"/>
+            <point x="10826.5" y="13024.5"/>
+            <point x="10809.5" y="13024.5"/>
+            <point x="10808.5" y="13026.5"/>
+            <point x="10751.5" y="13026.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 377 (MiniMap)" width="8">
+        <points>
+            <point x="10904.5" y="13018.5"/>
+            <point x="10904.5" y="13020.5"/>
+            <point x="10902.5" y="13021.5"/>
+            <point x="10901.5" y="13036.5"/>
+            <point x="10902.0" y="13068.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 378 (MiniMap)" width="18">
+        <points>
+            <point x="10947.5" y="13010.5"/>
+            <point x="10959.0" y="13044.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 379 (MiniMap)" width="16">
+        <points>
+            <point x="10959.0" y="13044.5"/>
+            <point x="10964.0" y="13065.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 380 (MiniMap)" width="5">
+        <points>
+            <point x="11160.5" y="13042.5"/>
+            <point x="11160.5" y="13050.5"/>
+            <point x="11155.5" y="13055.5"/>
+            <point x="11154.0" y="13055.0"/>
+            <point x="11139.5" y="13069.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 381 (MiniMap)" width="5">
+        <points>
+            <point x="11162.5" y="13000.5"/>
+            <point x="11162.5" y="13003.5"/>
+            <point x="11159.0" y="13009.5"/>
+            <point x="11159.5" y="13026.0"/>
+            <point x="11156.5" y="13028.5"/>
+            <point x="11160.5" y="13033.5"/>
+            <point x="11160.5" y="13042.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 382 (MiniMap)" width="18">
+        <points>
+            <point x="11203.5" y="13000.5"/>
+            <point x="11203.5" y="13005.5"/>
+            <point x="11201.5" y="13008.5"/>
+            <point x="11201.5" y="13033.5"/>
+            <point x="11203.5" y="13035.5"/>
+            <point x="11201.5" y="13078.5"/>
+            <point x="11203.5" y="13081.5"/>
+            <point x="11204.5" y="13099.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 383 (MiniMap)" width="18">
+        <points>
+            <point x="11227.5" y="13038.0"/>
+            <point x="11214.5" y="13038.5"/>
+            <point x="11211.5" y="13035.5"/>
+            <point x="11203.5" y="13035.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 384 (MiniMap)" width="12">
+        <points>
+            <point x="11246.5" y="13030.5"/>
+            <point x="11238.5" y="13037.5"/>
+            <point x="11227.5" y="13038.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 385 (MiniMap)" width="7">
+        <points>
+            <point x="11220.0" y="13018.0"/>
+            <point x="11224.5" y="13022.5"/>
+            <point x="11233.5" y="13022.5"/>
+            <point x="11235.0" y="13024.0"/>
+            <point x="11234.5" y="13026.0"/>
+            <point x="11242.5" y="13029.5"/>
+            <point x="11244.5" y="13028.5"/>
+            <point x="11284.5" y="13051.5"/>
+            <point x="11290.5" y="13051.5"/>
+            <point x="11295.5" y="13056.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 386 (MiniMap)" width="10">
+        <points>
+            <point x="11265.5" y="13041.5"/>
+            <point x="11276.5" y="13054.5"/>
+            <point x="11276.5" y="13059.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 387 (MiniMap)" width="16">
+        <points>
+            <point x="11303.5" y="13026.5"/>
+            <point x="11301.5" y="13034.5"/>
+            <point x="11301.5" y="13043.5"/>
+            <point x="11298.5" y="13046.5"/>
+            <point x="11298.5" y="13053.5"/>
+            <point x="11295.5" y="13056.5"/>
+            <point x="11294.5" y="13062.5"/>
+            <point x="11290.5" y="13063.5"/>
+            <point x="11282.5" y="13071.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 388 (MiniMap)" width="14">
+        <points>
+            <point x="11449.0" y="13008.5"/>
+            <point x="11434.5" y="13034.5"/>
+            <point x="11438.5" y="13055.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 389 (MiniMap)" width="15">
+        <points>
+            <point x="11453.5" y="13063.5"/>
+            <point x="11457.5" y="13059.5"/>
+            <point x="11460.5" y="13059.5"/>
+            <point x="11467.5" y="13054.5"/>
+            <point x="11475.5" y="13055.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 390 (MiniMap)" width="7">
+        <points>
+            <point x="11495.5" y="13010.5"/>
+            <point x="11490.5" y="13011.5"/>
+            <point x="11484.5" y="13017.5"/>
+            <point x="11484.5" y="13022.5"/>
+            <point x="11486.5" y="13026.5"/>
+            <point x="11485.0" y="13060.5"/>
+            <point x="11486.5" y="13061.5"/>
+            <point x="11487.0" y="13076.0"/>
+            <point x="11491.5" y="13080.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 391 (MiniMap)" width="8">
+        <points>
+            <point x="11475.5" y="13055.0"/>
+            <point x="11507.5" y="13057.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 392 (MiniMap)" width="8">
+        <points>
+            <point x="11525.5" y="13048.5"/>
+            <point x="11520.5" y="13042.5"/>
+            <point x="11512.5" y="13039.5"/>
+            <point x="11506.5" y="13042.5"/>
+            <point x="11486.0" y="13041.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 393 (MiniMap)" width="6">
+        <points>
+            <point x="11507.5" y="13057.0"/>
+            <point x="11529.5" y="13055.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 394 (MiniMap)" width="10">
+        <points>
+            <point x="11529.5" y="13055.5"/>
+            <point x="11538.0" y="13057.0"/>
+            <point x="11546.5" y="13065.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 395 (MiniMap)" width="8">
+        <points>
+            <point x="11606.5" y="13061.5"/>
+            <point x="11602.5" y="13056.5"/>
+            <point x="11553.5" y="13057.5"/>
+            <point x="11546.0" y="13065.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 396 (MiniMap)" width="16">
+        <points>
+            <point x="11693.5" y="13044.5"/>
+            <point x="11711.5" y="13053.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 397 (MiniMap)" width="18">
+        <points>
+            <point x="11754.0" y="13019.5"/>
+            <point x="11728.5" y="13027.5"/>
+            <point x="11720.5" y="13036.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 398 (MiniMap)" width="10">
+        <points>
+            <point x="11711.5" y="13053.0"/>
+            <point x="11714.5" y="13056.5"/>
+            <point x="11799.5" y="13056.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 399 (MiniMap)" width="11">
+        <points>
+            <point x="11793.5" y="13022.0"/>
+            <point x="11795.5" y="13027.5"/>
+            <point x="11806.0" y="13039.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 400 (MiniMap)" width="10">
+        <points>
+            <point x="11817.0" y="13054.0"/>
+            <point x="11814.0" y="13058.0"/>
+            <point x="11813.5" y="13056.5"/>
+            <point x="11805.5" y="13056.5"/>
+            <point x="11804.5" y="13058.5"/>
+            <point x="11802.5" y="13058.5"/>
+            <point x="11799.5" y="13056.5"/>
+            <point x="11801.5" y="13045.5"/>
+            <point x="11805.5" y="13041.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 401 (MiniMap)" width="18">
+        <points>
+            <point x="11806.0" y="13039.5"/>
+            <point x="11808.5" y="13042.5"/>
+            <point x="11815.5" y="13044.5"/>
+            <point x="11818.5" y="13049.5"/>
+            <point x="11817.0" y="13054.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 402 (MiniMap)" width="11">
+        <points>
+            <point x="11838.5" y="13056.5"/>
+            <point x="11862.5" y="13055.5"/>
+            <point x="11870.5" y="13057.5"/>
+            <point x="11879.5" y="13057.5"/>
+            <point x="11880.5" y="13055.5"/>
+            <point x="11930.5" y="13055.5"/>
+            <point x="11931.5" y="13057.5"/>
+            <point x="11960.5" y="13055.5"/>
+            <point x="11989.5" y="13055.5"/>
+            <point x="11990.5" y="13057.0"/>
+            <point x="11997.5" y="13057.0"/>
+            <point x="11998.5" y="13055.5"/>
+            <point x="12158.5" y="13055.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 403 (MiniMap)" width="12">
+        <points>
+            <point x="12001.5" y="12999.5"/>
+            <point x="12005.0" y="13119.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 404 (MiniMap)" width="18">
+        <points>
+            <point x="12171.5" y="13034.5"/>
+            <point x="12159.5" y="13045.5"/>
+            <point x="12159.5" y="13051.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 405 (MiniMap)" width="18">
+        <points>
+            <point x="12189.5" y="13020.5"/>
+            <point x="12190.0" y="13041.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 406 (MiniMap)" width="11">
+        <points>
+            <point x="12190.0" y="13041.5"/>
+            <point x="12190.5" y="13063.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 407 (MiniMap)" width="18">
+        <points>
+            <point x="12198.5" y="13009.5"/>
+            <point x="12221.5" y="13032.5"/>
+            <point x="12221.5" y="13040.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 408 (MiniMap)" width="12">
+        <points>
+            <point x="12221.5" y="13040.5"/>
+            <point x="12221.5" y="13054.5"/>
+            <point x="12215.5" y="13061.5"/>
+            <point x="12215.5" y="13065.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 409 (MiniMap)" width="8">
+        <points>
+            <point x="10692.5" y="13092.5"/>
+            <point x="10696.5" y="13094.5"/>
+            <point x="10702.5" y="13094.5"/>
+            <point x="10704.5" y="13092.5"/>
+            <point x="10870.5" y="13092.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 410 (MiniMap)" width="5">
+        <points>
+            <point x="10904.5" y="13034.5"/>
+            <point x="10906.0" y="13036.0"/>
+            <point x="10905.0" y="13038.0"/>
+            <point x="10906.5" y="13038.5"/>
+            <point x="10906.5" y="13080.5"/>
+            <point x="10908.5" y="13081.5"/>
+            <point x="10908.5" y="13100.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 411 (MiniMap)" width="11">
+        <points>
+            <point x="10964.0" y="13065.0"/>
+            <point x="10968.0" y="13070.0"/>
+            <point x="10980.0" y="13074.0"/>
+            <point x="10979.5" y="13073.0"/>
+            <point x="10987.0" y="13088.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 412 (MiniMap)" width="16">
+        <points>
+            <point x="10987.0" y="13088.5"/>
+            <point x="10997.5" y="13093.0"/>
+            <point x="10999.0" y="13092.0"/>
+            <point x="11006.5" y="13094.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 413 (MiniMap)" width="18">
+        <points>
+            <point x="11103.5" y="12986.5"/>
+            <point x="11084.5" y="13005.5"/>
+            <point x="11083.5" y="13102.5"/>
+            <point x="11053.0" y="13131.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 414 (MiniMap)" width="18">
+        <points>
+            <point x="11273.0" y="13108.0"/>
+            <point x="11271.5" y="13106.5"/>
+            <point x="11271.5" y="13102.5"/>
+            <point x="11264.5" y="13096.5"/>
+            <point x="11247.5" y="13097.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 415 (MiniMap)" width="18">
+        <points>
+            <point x="11276.5" y="13059.5"/>
+            <point x="11276.5" y="13066.5"/>
+            <point x="11281.5" y="13071.5"/>
+            <point x="11281.5" y="13074.5"/>
+            <point x="11275.5" y="13081.5"/>
+            <point x="11275.5" y="13087.5"/>
+            <point x="11265.0" y="13098.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 416 (MiniMap)" width="11">
+        <points>
+            <point x="11403.5" y="13084.5"/>
+            <point x="11404.5" y="13105.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 417 (MiniMap)" width="8">
+        <points>
+            <point x="11420.5" y="13055.5"/>
+            <point x="11420.5" y="13077.5"/>
+            <point x="11424.5" y="13081.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 418 (MiniMap)" width="16">
+        <points>
+            <point x="11449.5" y="13077.5"/>
+            <point x="11447.5" y="13079.5"/>
+            <point x="11442.5" y="13079.5"/>
+            <point x="11433.5" y="13082.5"/>
+            <point x="11404.5" y="13083.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 419 (MiniMap)" width="18">
+        <points>
+            <point x="11438.5" y="13055.5"/>
+            <point x="11444.5" y="13055.5"/>
+            <point x="11452.5" y="13063.5"/>
+            <point x="11451.0" y="13077.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 420 (MiniMap)" width="16">
+        <points>
+            <point x="11451.0" y="13077.5"/>
+            <point x="11453.5" y="13080.5"/>
+            <point x="11453.5" y="13120.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 421 (MiniMap)" width="8">
+        <points>
+            <point x="11546.5" y="13065.5"/>
+            <point x="11553.5" y="13071.5"/>
+            <point x="11554.5" y="13107.5"/>
+            <point x="11558.5" y="13111.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 422 (MiniMap)" width="5">
+        <points>
+            <point x="11553.5" y="13077.5"/>
+            <point x="11556.0" y="13090.0"/>
+            <point x="11565.0" y="13093.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 423 (MiniMap)" width="8">
+        <points>
+            <point x="11622.5" y="13059.5"/>
+            <point x="11621.0" y="13100.5"/>
+            <point x="11622.5" y="13114.5"/>
+            <point x="11618.5" y="13121.0"/>
+            <point x="11614.0" y="13122.5"/>
+            <point x="11611.5" y="13127.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 424 (MiniMap)" width="10">
+        <points>
+            <point x="11799.5" y="13032.0"/>
+            <point x="11791.5" y="13039.5"/>
+            <point x="11787.5" y="13068.5"/>
+            <point x="11791.5" y="13109.5"/>
+            <point x="11791.5" y="13112.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 425 (MiniMap)" width="11">
+        <points>
+            <point x="11875.5" y="13057.5"/>
+            <point x="11875.5" y="13123.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 426 (MiniMap)" width="13">
+        <points>
+            <point x="11938.5" y="13058.5"/>
+            <point x="11938.5" y="13123.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 427 (MiniMap)" width="10">
+        <points>
+            <point x="12084.5" y="12999.5"/>
+            <point x="12084.5" y="13140.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 428 (MiniMap)" width="12">
+        <points>
+            <point x="12159.5" y="13051.5"/>
+            <point x="12160.5" y="13123.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 429 (MiniMap)" width="6">
+        <points>
+            <point x="12185.0" y="13084.0"/>
+            <point x="12179.5" y="13089.5"/>
+            <point x="12166.5" y="13089.5"/>
+            <point x="12161.5" y="13086.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 430 (MiniMap)" width="18">
+        <points>
+            <point x="12190.5" y="13063.5"/>
+            <point x="12190.5" y="13067.5"/>
+            <point x="12188.5" y="13071.5"/>
+            <point x="12188.5" y="13080.5"/>
+            <point x="12185.0" y="13084.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 431 (MiniMap)" width="6">
+        <points>
+            <point x="12215.5" y="13065.5"/>
+            <point x="12224.5" y="13075.5"/>
+            <point x="12224.5" y="13087.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 432 (MiniMap)" width="12">
+        <points>
+            <point x="12233.5" y="13068.5"/>
+            <point x="12233.0" y="13089.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 433 (MiniMap)" width="12">
+        <points>
+            <point x="12234.5" y="13068.5"/>
+            <point x="12294.5" y="13068.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 434 (MiniMap)" width="10">
+        <points>
+            <point x="12863.5" y="12324.5"/>
+            <point x="12872.5" y="12324.5"/>
+            <point x="12875.5" y="12327.5"/>
+            <point x="12875.5" y="12398.5"/>
+            <point x="12873.5" y="12399.5"/>
+            <point x="12873.5" y="12406.5"/>
+            <point x="12875.5" y="12407.5"/>
+            <point x="12875.0" y="12829.5"/>
+            <point x="12873.0" y="12830.5"/>
+            <point x="12873.0" y="12839.5"/>
+            <point x="12875.0" y="12840.5"/>
+            <point x="12874.5" y="13812.5"/>
+            <point x="12872.5" y="13813.5"/>
+            <point x="12872.5" y="13816.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 435 (MiniMap)" width="6">
+        <points>
+            <point x="10805.5" y="13121.5"/>
+            <point x="10829.5" y="13121.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 436 (MiniMap)" width="8">
+        <points>
+            <point x="10831.5" y="13028.5"/>
+            <point x="10831.5" y="13032.5"/>
+            <point x="10829.5" y="13035.5"/>
+            <point x="10830.5" y="13202.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 437 (MiniMap)" width="6">
+        <points>
+            <point x="10872.5" y="13035.5"/>
+            <point x="10871.0" y="13038.5"/>
+            <point x="10870.5" y="13117.5"/>
+            <point x="10872.0" y="13119.5"/>
+            <point x="10871.5" y="13202.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 438 (MiniMap)" width="6">
+        <points>
+            <point x="10902.0" y="13068.5"/>
+            <point x="10902.0" y="13080.5"/>
+            <point x="10904.0" y="13081.5"/>
+            <point x="10904.0" y="13102.5"/>
+            <point x="10902.0" y="13103.5"/>
+            <point x="10902.0" y="13117.5"/>
+            <point x="10900.5" y="13119.5"/>
+            <point x="10900.5" y="13143.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 439 (MiniMap)" width="18">
+        <points>
+            <point x="11034.5" y="13134.5"/>
+            <point x="11032.5" y="13129.5"/>
+            <point x="11032.5" y="13122.5"/>
+            <point x="11046.5" y="13108.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 440 (MiniMap)" width="18">
+        <points>
+            <point x="11006.5" y="13094.5"/>
+            <point x="11044.5" y="13106.5"/>
+            <point x="11046.5" y="13108.5"/>
+            <point x="11062.5" y="13108.5"/>
+            <point x="11068.5" y="13114.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 441 (MiniMap)" width="16">
+        <points>
+            <point x="11053.0" y="13131.5"/>
+            <point x="11045.5" y="13138.5"/>
+            <point x="11041.5" y="13138.5"/>
+            <point x="11034.5" y="13134.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 442 (MiniMap)" width="18">
+        <points>
+            <point x="11139.5" y="13070.5"/>
+            <point x="11140.5" y="13085.0"/>
+            <point x="11148.5" y="13093.0"/>
+            <point x="11148.5" y="13104.5"/>
+            <point x="11145.5" y="13107.5"/>
+            <point x="11145.5" y="13129.5"/>
+            <point x="11139.5" y="13135.5"/>
+            <point x="11139.5" y="13177.5"/>
+            <point x="11126.5" y="13189.0"/>
+            <point x="11125.5" y="13194.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 443 (MiniMap)" width="18">
+        <points>
+            <point x="11148.5" y="13105.5"/>
+            <point x="11163.5" y="13120.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 444 (MiniMap)" width="13">
+        <points>
+            <point x="11163.5" y="13120.0"/>
+            <point x="11176.5" y="13132.5"/>
+            <point x="11190.5" y="13132.5"/>
+            <point x="11195.5" y="13127.5"/>
+            <point x="11194.5" y="13113.5"/>
+            <point x="11196.0" y="13111.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 445 (MiniMap)" width="7">
+        <points>
+            <point x="11244.5" y="13117.5"/>
+            <point x="11244.5" y="13115.5"/>
+            <point x="11213.5" y="13099.5"/>
+            <point x="11205.5" y="13100.5"/>
+            <point x="11201.5" y="13104.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 446 (MiniMap)" width="13">
+        <points>
+            <point x="11247.5" y="13097.0"/>
+            <point x="11239.5" y="13097.5"/>
+            <point x="11238.5" y="13104.5"/>
+            <point x="11232.5" y="13108.5"/>
+            <point x="11232.5" y="13113.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 447 (MiniMap)" width="13">
+        <points>
+            <point x="11250.0" y="13136.5"/>
+            <point x="11247.0" y="13133.0"/>
+            <point x="11246.5" y="13118.5"/>
+            <point x="11244.5" y="13117.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 448 (MiniMap)" width="14">
+        <points>
+            <point x="11265.0" y="13098.0"/>
+            <point x="11251.5" y="13112.5"/>
+            <point x="11247.5" y="13119.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 449 (MiniMap)" width="6">
+        <points>
+            <point x="11288.0" y="13120.0"/>
+            <point x="11282.0" y="13120.0"/>
+            <point x="11278.0" y="13115.5"/>
+            <point x="11278.5" y="13113.5"/>
+            <point x="11273.0" y="13108.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 450 (MiniMap)" width="5">
+        <points>
+            <point x="11309.5" y="13113.5"/>
+            <point x="11310.0" y="13116.0"/>
+            <point x="11304.5" y="13120.5"/>
+            <point x="11288.0" y="13120.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 451 (MiniMap)" width="15">
+        <points>
+            <point x="11353.5" y="13124.5"/>
+            <point x="11401.5" y="13125.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 452 (MiniMap)" width="18">
+        <points>
+            <point x="11404.5" y="13105.0"/>
+            <point x="11420.0" y="13120.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 453 (MiniMap)" width="12">
+        <points>
+            <point x="11420.0" y="13120.5"/>
+            <point x="11428.5" y="13124.5"/>
+            <point x="11440.5" y="13124.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 454 (MiniMap)" width="16">
+        <points>
+            <point x="11440.5" y="13124.5"/>
+            <point x="11450.5" y="13124.5"/>
+            <point x="11453.5" y="13121.5"/>
+            <point x="11461.5" y="13122.5"/>
+            <point x="11463.5" y="13124.5"/>
+            <point x="11479.5" y="13124.5"/>
+            <point x="11485.5" y="13117.5"/>
+            <point x="11485.5" y="13111.0"/>
+            <point x="11488.5" y="13105.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 455 (MiniMap)" width="8">
+        <points>
+            <point x="11527.5" y="13120.0"/>
+            <point x="11525.5" y="13121.5"/>
+            <point x="11521.0" y="13121.0"/>
+            <point x="11516.5" y="13124.0"/>
+            <point x="11506.5" y="13123.5"/>
+            <point x="11500.5" y="13125.0"/>
+            <point x="11499.5" y="13123.5"/>
+            <point x="11486.5" y="13126.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 456 (MiniMap)" width="5">
+        <points>
+            <point x="11505.0" y="13119.5"/>
+            <point x="11510.0" y="13126.5"/>
+            <point x="11512.5" y="13126.0"/>
+            <point x="11512.5" y="13127.5"/>
+            <point x="11518.5" y="13127.5"/>
+            <point x="11519.5" y="13129.5"/>
+            <point x="11522.5" y="13129.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 457 (MiniMap)" width="10">
+        <points>
+            <point x="11508.5" y="13138.5"/>
+            <point x="11540.5" y="13138.5"/>
+            <point x="11543.5" y="13136.5"/>
+            <point x="11552.5" y="13136.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 458 (MiniMap)" width="6">
+        <points>
+            <point x="11542.5" y="13119.5"/>
+            <point x="11542.0" y="13139.5"/>
+            <point x="11540.0" y="13140.5"/>
+            <point x="11540.5" y="13154.0"/>
+            <point x="11541.5" y="13155.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 459 (MiniMap)" width="5">
+        <points>
+            <point x="11580.5" y="13108.5"/>
+            <point x="11590.5" y="13120.5"/>
+            <point x="11602.5" y="13120.0"/>
+            <point x="11606.5" y="13122.5"/>
+            <point x="11612.0" y="13121.5"/>
+            <point x="11619.5" y="13131.0"/>
+            <point x="11619.5" y="13138.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 460 (MiniMap)" width="3">
+        <points>
+            <point x="11594.5" y="13174.5"/>
+            <point x="11595.5" y="13173.5"/>
+            <point x="11595.5" y="13166.5"/>
+            <point x="11608.5" y="13153.5"/>
+            <point x="11608.5" y="13129.5"/>
+            <point x="11609.5" y="13128.5"/>
+            <point x="11617.5" y="13128.5"/>
+            <point x="11619.5" y="13130.5"/>
+            <point x="11619.5" y="13142.5"/>
+            <point x="11620.5" y="13143.5"/>
+            <point x="11620.5" y="13148.5"/>
+            <point x="11621.5" y="13149.5"/>
+            <point x="11624.5" y="13149.5"/>
+            <point x="11626.5" y="13147.5"/>
+            <point x="11626.5" y="13145.5"/>
+            <point x="11627.5" y="13144.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 461 (MiniMap)" width="6">
+        <points>
+            <point x="11644.0" y="13120.5"/>
+            <point x="11641.5" y="13127.5"/>
+            <point x="11623.5" y="13150.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 462 (MiniMap)" width="4">
+        <points>
+            <point x="11648.0" y="13118.5"/>
+            <point x="11647.5" y="13129.5"/>
+            <point x="11643.0" y="13134.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 463 (MiniMap)" width="10">
+        <points>
+            <point x="11662.5" y="13126.0"/>
+            <point x="11644.0" y="13120.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 464 (MiniMap)" width="5">
+        <points>
+            <point x="11685.5" y="13127.5"/>
+            <point x="11685.5" y="13131.5"/>
+            <point x="11672.0" y="13134.0"/>
+            <point x="11662.5" y="13126.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 465 (MiniMap)" width="14">
+        <points>
+            <point x="11745.5" y="13119.5"/>
+            <point x="11735.5" y="13123.5"/>
+            <point x="11719.5" y="13123.5"/>
+            <point x="11711.5" y="13119.5"/>
+            <point x="11705.5" y="13122.5"/>
+            <point x="11696.5" y="13123.5"/>
+            <point x="11693.5" y="13130.5"/>
+            <point x="11692.5" y="13145.5"/>
+            <point x="11688.5" y="13148.5"/>
+            <point x="11688.5" y="13161.5"/>
+            <point x="11685.5" y="13168.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 466 (MiniMap)" width="13">
+        <points>
+            <point x="11745.5" y="13119.5"/>
+            <point x="11791.0" y="13124.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 467 (MiniMap)" width="12">
+        <points>
+            <point x="11809.0" y="13124.5"/>
+            <point x="11885.5" y="13124.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 468 (MiniMap)" width="8">
+        <points>
+            <point x="11885.5" y="13124.5"/>
+            <point x="11891.5" y="13124.5"/>
+            <point x="11892.5" y="13123.0"/>
+            <point x="11961.5" y="13123.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 469 (MiniMap)" width="12">
+        <points>
+            <point x="11961.5" y="13123.5"/>
+            <point x="12153.5" y="13124.5"/>
+            <point x="12154.5" y="13122.5"/>
+            <point x="12165.5" y="13122.5"/>
+            <point x="12166.5" y="13124.5"/>
+            <point x="12294.5" y="13124.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 470 (MiniMap)" width="16">
+        <points>
+            <point x="12233.0" y="13089.5"/>
+            <point x="12231.5" y="13186.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 471 (MiniMap)" width="12">
+        <points>
+            <point x="10900.5" y="13143.5"/>
+            <point x="10900.5" y="13149.5"/>
+            <point x="10902.0" y="13150.5"/>
+            <point x="10902.5" y="13200.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 472 (MiniMap)" width="6">
+        <points>
+            <point x="11037.0" y="13154.0"/>
+            <point x="10980.5" y="13153.5"/>
+            <point x="10979.5" y="13157.0"/>
+            <point x="10972.5" y="13157.0"/>
+            <point x="10971.5" y="13155.0"/>
+            <point x="10905.5" y="13154.5"/>
+            <point x="10903.5" y="13156.5"/>
+            <point x="10899.5" y="13154.5"/>
+            <point x="10805.5" y="13154.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 473 (MiniMap)" width="8">
+        <points>
+            <point x="10976.5" y="13155.5"/>
+            <point x="10976.5" y="13202.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 474 (MiniMap)" width="5">
+        <points>
+            <point x="11244.5" y="13174.5"/>
+            <point x="11246.0" y="13172.5"/>
+            <point x="11244.5" y="13172.0"/>
+            <point x="11243.5" y="13163.0"/>
+            <point x="11247.0" y="13156.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 475 (MiniMap)" width="7">
+        <points>
+            <point x="11248.0" y="13156.5"/>
+            <point x="11250.5" y="13142.5"/>
+            <point x="11252.5" y="13139.5"/>
+            <point x="11250.0" y="13136.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 476 (MiniMap)" width="14">
+        <points>
+            <point x="11482.0" y="13122.0"/>
+            <point x="11489.5" y="13145.5"/>
+            <point x="11484.5" y="13151.5"/>
+            <point x="11482.5" y="13173.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 477 (MiniMap)" width="9">
+        <points>
+            <point x="11500.0" y="13171.5"/>
+            <point x="11497.5" y="13151.5"/>
+            <point x="11492.0" y="13145.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 478 (MiniMap)" width="16">
+        <points>
+            <point x="11489.5" y="13145.5"/>
+            <point x="11493.5" y="13144.5"/>
+            <point x="11496.5" y="13141.5"/>
+            <point x="11502.5" y="13141.5"/>
+            <point x="11508.5" y="13138.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 479 (MiniMap)" width="10">
+        <points>
+            <point x="11605.0" y="13132.5"/>
+            <point x="11604.5" y="13139.5"/>
+            <point x="11608.0" y="13142.0"/>
+            <point x="11603.0" y="13169.5"/>
+            <point x="11595.0" y="13175.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 480 (MiniMap)" width="14">
+        <points>
+            <point x="11685.5" y="13169.5"/>
+            <point x="11690.5" y="13189.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 481 (MiniMap)" width="9">
+        <points>
+            <point x="12005.0" y="13119.5"/>
+            <point x="12005.5" y="13129.5"/>
+            <point x="12003.5" y="13130.5"/>
+            <point x="12003.0" y="13153.5"/>
+            <point x="12005.0" y="13170.5"/>
+            <point x="12005.0" y="13190.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 482 (MiniMap)" width="7">
+        <points>
+            <point x="12084.5" y="13140.5"/>
+            <point x="12085.5" y="13151.5"/>
+            <point x="12108.5" y="13173.5"/>
+            <point x="12113.5" y="13181.5"/>
+            <point x="12117.5" y="13197.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 483 (MiniMap)" width="8">
+        <points>
+            <point x="11058.5" y="13274.5"/>
+            <point x="11058.0" y="13239.5"/>
+            <point x="11061.0" y="13238.5"/>
+            <point x="11059.5" y="13231.0"/>
+            <point x="11033.5" y="13204.5"/>
+            <point x="11030.5" y="13203.5"/>
+            <point x="10980.5" y="13203.5"/>
+            <point x="10979.5" y="13201.5"/>
+            <point x="10972.5" y="13201.5"/>
+            <point x="10971.5" y="13203.5"/>
+            <point x="10904.5" y="13203.5"/>
+            <point x="10904.0" y="13201.0"/>
+            <point x="10901.5" y="13200.5"/>
+            <point x="10899.5" y="13203.5"/>
+            <point x="10834.5" y="13203.5"/>
+            <point x="10833.5" y="13201.5"/>
+            <point x="10826.5" y="13201.5"/>
+            <point x="10825.5" y="13203.5"/>
+            <point x="10805.5" y="13203.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 484 (MiniMap)" width="17">
+        <points>
+            <point x="11125.5" y="13194.5"/>
+            <point x="11125.5" y="13209.5"/>
+            <point x="11122.5" y="13216.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 485 (MiniMap)" width="18">
+        <points>
+            <point x="11138.5" y="13178.5"/>
+            <point x="11153.5" y="13193.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 486 (MiniMap)" width="6">
+        <points>
+            <point x="11153.5" y="13193.5"/>
+            <point x="11156.5" y="13196.5"/>
+            <point x="11220.5" y="13196.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 487 (MiniMap)" width="18">
+        <points>
+            <point x="11227.5" y="13180.0"/>
+            <point x="11228.5" y="13182.5"/>
+            <point x="11222.5" y="13188.5"/>
+            <point x="11221.5" y="13199.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 488 (MiniMap)" width="4">
+        <points>
+            <point x="11252.5" y="13192.5"/>
+            <point x="11247.0" y="13193.0"/>
+            <point x="11243.5" y="13196.5"/>
+            <point x="11243.5" y="13199.5"/>
+            <point x="11228.5" y="13199.5"/>
+            <point x="11222.5" y="13193.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 489 (MiniMap)" width="12">
+        <points>
+            <point x="11228.5" y="13182.5"/>
+            <point x="11235.5" y="13182.5"/>
+            <point x="11239.5" y="13178.5"/>
+            <point x="11242.5" y="13178.5"/>
+            <point x="11245.5" y="13175.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 490 (MiniMap)" width="8">
+        <points>
+            <point x="11293.5" y="13194.0"/>
+            <point x="11282.5" y="13194.5"/>
+            <point x="11281.5" y="13192.5"/>
+            <point x="11252.5" y="13192.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 491 (MiniMap)" width="17">
+        <points>
+            <point x="11399.5" y="13181.5"/>
+            <point x="11398.0" y="13182.0"/>
+            <point x="11397.5" y="13183.0"/>
+            <point x="11397.0" y="13186.0"/>
+            <point x="11394.5" y="13190.5"/>
+            <point x="11380.5" y="13189.0"/>
+            <point x="11342.5" y="13189.5"/>
+            <point x="11338.5" y="13186.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 492 (MiniMap)" width="4">
+        <points>
+            <point x="11431.5" y="13191.5"/>
+            <point x="11437.5" y="13191.5"/>
+            <point x="11441.5" y="13187.5"/>
+            <point x="11476.5" y="13187.5"/>
+            <point x="11482.5" y="13181.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 493 (MiniMap)" width="8">
+        <points>
+            <point x="11482.5" y="13173.5"/>
+            <point x="11482.5" y="13181.5"/>
+            <point x="11485.5" y="13184.5"/>
+            <point x="11484.5" y="13201.5"/>
+            <point x="11486.5" y="13238.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 494 (MiniMap)" width="7">
+        <points>
+            <point x="11510.5" y="13189.5"/>
+            <point x="11500.5" y="13178.5"/>
+            <point x="11500.0" y="13171.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 495 (MiniMap)" width="9">
+        <points>
+            <point x="11541.5" y="13186.5"/>
+            <point x="11540.5" y="13190.5"/>
+            <point x="11510.5" y="13189.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 496 (MiniMap)" width="8">
+        <points>
+            <point x="11619.5" y="13158.5"/>
+            <point x="11620.5" y="13228.5"/>
+            <point x="11612.5" y="13235.5"/>
+            <point x="11602.5" y="13235.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 497 (MiniMap)" width="5">
+        <points>
+            <point x="11722.0" y="13194.5"/>
+            <point x="11696.5" y="13195.5"/>
+            <point x="11691.5" y="13198.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 498 (MiniMap)" width="4">
+        <points>
+            <point x="11702.5" y="13197.5"/>
+            <point x="11701.5" y="13206.5"/>
+            <point x="11721.5" y="13223.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 499 (MiniMap)" width="14">
+        <points>
+            <point x="11734.0" y="13177.0"/>
+            <point x="11723.5" y="13187.5"/>
+            <point x="11722.0" y="13194.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 500 (MiniMap)" width="18">
+        <points>
+            <point x="11718.0" y="13227.0"/>
+            <point x="11721.5" y="13223.5"/>
+            <point x="11731.5" y="13221.5"/>
+            <point x="11742.5" y="13210.5"/>
+            <point x="11741.5" y="13179.5"/>
+            <point x="11737.5" y="13175.5"/>
+            <point x="11734.0" y="13177.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 501 (MiniMap)" width="10">
+        <points>
+            <point x="11743.5" y="13204.5"/>
+            <point x="11757.5" y="13203.5"/>
+            <point x="11770.5" y="13214.5"/>
+            <point x="11776.5" y="13214.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 502 (MiniMap)" width="11">
+        <points>
+            <point x="11790.5" y="13147.0"/>
+            <point x="11790.0" y="13171.5"/>
+            <point x="11791.5" y="13232.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 503 (MiniMap)" width="8">
+        <points>
+            <point x="10635.5" y="13235.5"/>
+            <point x="10802.5" y="13235.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 504 (MiniMap)" width="8">
+        <points>
+            <point x="10804.5" y="13026.5"/>
+            <point x="10803.0" y="13193.5"/>
+            <point x="10804.0" y="13199.5"/>
+            <point x="10806.0" y="13200.5"/>
+            <point x="10806.0" y="13207.5"/>
+            <point x="10804.0" y="13208.5"/>
+            <point x="10804.0" y="13230.5"/>
+            <point x="10802.0" y="13231.5"/>
+            <point x="10802.0" y="13238.5"/>
+            <point x="10804.0" y="13239.5"/>
+            <point x="10804.0" y="13271.5"/>
+            <point x="10806.0" y="13272.5"/>
+            <point x="10806.0" y="13279.5"/>
+            <point x="10804.0" y="13280.5"/>
+            <point x="10803.5" y="13446.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 505 (MiniMap)" width="10">
+        <points>
+            <point x="11059.5" y="13235.5"/>
+            <point x="11101.5" y="13235.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 506 (MiniMap)" width="10">
+        <points>
+            <point x="11122.5" y="13216.0"/>
+            <point x="11106.0" y="13232.5"/>
+            <point x="11105.5" y="13235.0"/>
+            <point x="11103.5" y="13235.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 507 (MiniMap)" width="5">
+        <points>
+            <point x="11289.5" y="13243.5"/>
+            <point x="11291.0" y="13245.0"/>
+            <point x="11290.0" y="13247.0"/>
+            <point x="11292.5" y="13248.5"/>
+            <point x="11292.5" y="13261.5"/>
+            <point x="11294.5" y="13262.5"/>
+            <point x="11294.5" y="13265.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 508 (MiniMap)" width="7">
+        <points>
+            <point x="11486.5" y="13238.5"/>
+            <point x="11488.0" y="13252.5"/>
+            <point x="11487.0" y="13262.5"/>
+            <point x="11484.5" y="13263.5"/>
+            <point x="11484.5" y="13265.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 509 (MiniMap)" width="8">
+        <points>
+            <point x="11554.0" y="13147.5"/>
+            <point x="11553.0" y="13167.5"/>
+            <point x="11556.5" y="13192.5"/>
+            <point x="11560.5" y="13199.5"/>
+            <point x="11560.5" y="13293.5"/>
+            <point x="11538.0" y="13336.5"/>
+            <point x="11534.0" y="13338.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 510 (MiniMap)" width="10">
+        <points>
+            <point x="11690.5" y="13189.5"/>
+            <point x="11690.5" y="13221.5"/>
+            <point x="11685.5" y="13233.5"/>
+            <point x="11680.5" y="13238.5"/>
+            <point x="11679.0" y="13243.0"/>
+            <point x="11658.5" y="13262.5"/>
+            <point x="11657.0" y="13262.0"/>
+            <point x="11654.5" y="13267.5"/>
+            <point x="11648.0" y="13274.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 511 (MiniMap)" width="7">
+        <points>
+            <point x="11673.5" y="13242.5"/>
+            <point x="11683.0" y="13252.0"/>
+            <point x="11684.0" y="13251.0"/>
+            <point x="11697.5" y="13253.5"/>
+            <point x="11707.0" y="13245.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 512 (MiniMap)" width="12">
+        <points>
+            <point x="11707.0" y="13245.5"/>
+            <point x="11708.5" y="13236.5"/>
+            <point x="11718.0" y="13227.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 513 (MiniMap)" width="18">
+        <points>
+            <point x="11745.5" y="13241.5"/>
+            <point x="11735.5" y="13231.5"/>
+            <point x="11732.5" y="13222.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 514 (MiniMap)" width="12">
+        <points>
+            <point x="11764.5" y="13243.5"/>
+            <point x="11759.5" y="13246.5"/>
+            <point x="11750.5" y="13246.5"/>
+            <point x="11745.5" y="13241.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 515 (MiniMap)" width="18">
+        <points>
+            <point x="11783.0" y="13249.5"/>
+            <point x="11778.5" y="13251.5"/>
+            <point x="11770.5" y="13243.5"/>
+            <point x="11764.5" y="13243.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 516 (MiniMap)" width="10">
+        <points>
+            <point x="11790.5" y="13208.5"/>
+            <point x="11782.5" y="13209.5"/>
+            <point x="11777.5" y="13216.5"/>
+            <point x="11778.0" y="13231.5"/>
+            <point x="11776.0" y="13232.5"/>
+            <point x="11775.0" y="13240.5"/>
+            <point x="11777.0" y="13241.5"/>
+            <point x="11776.5" y="13247.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 517 (MiniMap)" width="14">
+        <points>
+            <point x="11791.5" y="13232.5"/>
+            <point x="11791.5" y="13243.5"/>
+            <point x="11783.0" y="13249.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 518 (MiniMap)" width="8">
+        <points>
+            <point x="10691.0" y="12911.5"/>
+            <point x="10690.5" y="12982.5"/>
+            <point x="10692.0" y="12983.5"/>
+            <point x="10692.5" y="13028.5"/>
+            <point x="10690.5" y="13029.5"/>
+            <point x="10690.5" y="13072.5"/>
+            <point x="10692.0" y="13073.5"/>
+            <point x="10690.5" y="13076.5"/>
+            <point x="10690.5" y="13085.5"/>
+            <point x="10692.5" y="13088.5"/>
+            <point x="10692.5" y="13095.5"/>
+            <point x="10690.5" y="13098.5"/>
+            <point x="10690.5" y="13132.5"/>
+            <point x="10692.0" y="13133.5"/>
+            <point x="10692.0" y="13142.5"/>
+            <point x="10690.5" y="13143.5"/>
+            <point x="10691.5" y="13665.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 519 (MiniMap)" width="8">
+        <points>
+            <point x="11095.5" y="13275.5"/>
+            <point x="11062.5" y="13275.5"/>
+            <point x="11061.5" y="13273.5"/>
+            <point x="11054.5" y="13273.5"/>
+            <point x="11053.5" y="13275.5"/>
+            <point x="10804.5" y="13276.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 520 (MiniMap)" width="8">
+        <points>
+            <point x="11096.5" y="13274.5"/>
+            <point x="11102.0" y="13266.5"/>
+            <point x="11222.5" y="13265.5"/>
+            <point x="11389.5" y="13266.5"/>
+            <point x="11403.5" y="13273.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 521 (MiniMap)" width="7">
+        <points>
+            <point x="11416.5" y="13323.5"/>
+            <point x="11417.0" y="13317.5"/>
+            <point x="11415.0" y="13312.5"/>
+            <point x="11419.0" y="13301.0"/>
+            <point x="11415.5" y="13293.5"/>
+            <point x="11416.5" y="13286.5"/>
+            <point x="11415.5" y="13282.5"/>
+            <point x="11412.5" y="13279.5"/>
+            <point x="11406.5" y="13279.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 522 (MiniMap)" width="6">
+        <points>
+            <point x="11462.5" y="13268.5"/>
+            <point x="11468.0" y="13274.5"/>
+            <point x="11473.0" y="13277.0"/>
+            <point x="11491.5" y="13296.5"/>
+            <point x="11496.5" y="13296.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 523 (MiniMap)" width="6">
+        <points>
+            <point x="11490.5" y="13269.5"/>
+            <point x="11497.5" y="13289.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 524 (MiniMap)" width="8">
+        <points>
+            <point x="11436.0" y="13265.5"/>
+            <point x="11455.5" y="13265.5"/>
+            <point x="11462.0" y="13268.5"/>
+            <point x="11464.5" y="13265.5"/>
+            <point x="11478.5" y="13265.5"/>
+            <point x="11489.5" y="13268.5"/>
+            <point x="11493.5" y="13268.0"/>
+            <point x="11494.0" y="13265.5"/>
+            <point x="11501.5" y="13264.5"/>
+            <point x="11503.5" y="13266.5"/>
+            <point x="11522.5" y="13267.5"/>
+            <point x="11542.5" y="13266.5"/>
+            <point x="11547.5" y="13264.5"/>
+            <point x="11555.5" y="13264.0"/>
+            <point x="11556.5" y="13266.0"/>
+            <point x="11590.5" y="13264.5"/>
+            <point x="11592.5" y="13266.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 525 (MiniMap)" width="6">
+        <points>
+            <point x="11578.5" y="13280.0"/>
+            <point x="11577.0" y="13279.5"/>
+            <point x="11572.0" y="13284.5"/>
+            <point x="11573.5" y="13285.5"/>
+            <point x="11574.5" y="13292.5"/>
+            <point x="11569.5" y="13297.5"/>
+            <point x="11563.5" y="13308.5"/>
+            <point x="11564.5" y="13318.5"/>
+            <point x="11566.0" y="13322.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 526 (MiniMap)" width="5">
+        <points>
+            <point x="11580.5" y="13285.5"/>
+            <point x="11576.5" y="13289.5"/>
+            <point x="11570.0" y="13286.0"/>
+            <point x="11566.5" y="13290.5"/>
+            <point x="11561.5" y="13291.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 527 (MiniMap)" width="9">
+        <points>
+            <point x="11592.5" y="13266.5"/>
+            <point x="11588.5" y="13275.5"/>
+            <point x="11578.5" y="13280.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 528 (MiniMap)" width="15">
+        <points>
+            <point x="11619.5" y="13281.5"/>
+            <point x="11616.5" y="13287.5"/>
+            <point x="11616.5" y="13301.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 529 (MiniMap)" width="4">
+        <points>
+            <point x="11648.0" y="13274.0"/>
+            <point x="11642.5" y="13277.5"/>
+            <point x="11637.5" y="13272.5"/>
+            <point x="11627.5" y="13273.5"/>
+            <point x="11622.5" y="13278.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 530 (MiniMap)" width="4">
+        <points>
+            <point x="11648.5" y="13273.5"/>
+            <point x="11650.5" y="13275.5"/>
+            <point x="11648.0" y="13279.0"/>
+            <point x="11649.5" y="13281.5"/>
+            <point x="11648.5" y="13279.5"/>
+            <point x="11637.0" y="13279.0"/>
+            <point x="11634.0" y="13282.0"/>
+            <point x="11632.5" y="13286.5"/>
+            <point x="11625.5" y="13286.5"/>
+            <point x="11620.5" y="13281.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 531 (MiniMap)" width="6">
+        <points>
+            <point x="11175.5" y="13279.5"/>
+            <point x="11174.0" y="13282.5"/>
+            <point x="11173.5" y="13307.5"/>
+            <point x="11175.0" y="13309.5"/>
+            <point x="11174.5" y="13337.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 532 (MiniMap)" width="8">
+        <points>
+            <point x="11097.5" y="13338.5"/>
+            <point x="11402.5" y="13338.5"/>
+            <point x="11406.5" y="13336.5"/>
+            <point x="11438.5" y="13337.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 533 (MiniMap)" width="11">
+        <points>
+            <point x="11497.5" y="13289.0"/>
+            <point x="11510.5" y="13317.5"/>
+            <point x="11520.5" y="13327.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 534 (MiniMap)" width="8">
+        <points>
+            <point x="11566.0" y="13322.0"/>
+            <point x="11572.5" y="13329.5"/>
+            <point x="11579.5" y="13331.5"/>
+            <point x="11581.5" y="13333.5"/>
+            <point x="11604.0" y="13329.0"/>
+            <point x="11613.5" y="13331.0"/>
+            <point x="11614.0" y="13333.5"/>
+            <point x="11617.5" y="13334.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 535 (MiniMap)" width="10">
+        <points>
+            <point x="11709.5" y="13303.5"/>
+            <point x="11620.5" y="13303.5"/>
+            <point x="11618.5" y="13305.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 536 (MiniMap)" width="7">
+        <points>
+            <point x="11791.5" y="13302.5"/>
+            <point x="11709.5" y="13303.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 537 (MiniMap)" width="8">
+        <points>
+            <point x="11221.5" y="13199.5"/>
+            <point x="11220.0" y="13204.5"/>
+            <point x="11219.5" y="13248.5"/>
+            <point x="11221.0" y="13249.5"/>
+            <point x="11219.5" y="13268.5"/>
+            <point x="11220.5" y="13484.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 538 (MiniMap)" width="8">
+        <points>
+            <point x="11289.5" y="13195.5"/>
+            <point x="11288.0" y="13204.5"/>
+            <point x="11287.5" y="13261.5"/>
+            <point x="11289.0" y="13262.5"/>
+            <point x="11287.5" y="13496.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 539 (MiniMap)" width="10">
+        <points>
+            <point x="11397.5" y="13189.5"/>
+            <point x="11404.5" y="13196.5"/>
+            <point x="11403.5" y="13273.5"/>
+            <point x="11405.5" y="13279.5"/>
+            <point x="11405.5" y="13327.5"/>
+            <point x="11407.5" y="13328.5"/>
+            <point x="11403.5" y="13340.5"/>
+            <point x="11403.5" y="13446.5"/>
+            <point x="11405.5" y="13450.5"/>
+            <point x="11405.5" y="13503.5"/>
+            <point x="11469.5" y="13504.5"/>
+            <point x="11473.5" y="13500.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 540 (MiniMap)" width="9">
+        <points>
+            <point x="11582.0" y="13358.5"/>
+            <point x="11583.5" y="13355.0"/>
+            <point x="11581.5" y="13356.5"/>
+            <point x="11591.5" y="13355.0"/>
+            <point x="11595.0" y="13356.5"/>
+            <point x="11617.5" y="13355.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 541 (MiniMap)" width="11">
+        <points>
+            <point x="11616.5" y="13301.5"/>
+            <point x="11618.5" y="13331.5"/>
+            <point x="11620.5" y="13332.5"/>
+            <point x="11618.5" y="13335.5"/>
+            <point x="11618.5" y="13360.5"/>
+            <point x="11621.0" y="13389.5"/>
+            <point x="11619.0" y="13430.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 542 (MiniMap)" width="6">
+        <points>
+            <point x="11619.5" y="13344.5"/>
+            <point x="11634.5" y="13344.5"/>
+            <point x="11641.5" y="13347.5"/>
+            <point x="11657.5" y="13348.5"/>
+            <point x="11663.5" y="13346.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 543 (MiniMap)" width="12">
+        <points>
+            <point x="11782.5" y="13251.5"/>
+            <point x="11784.0" y="13253.0"/>
+            <point x="11786.0" y="13252.5"/>
+            <point x="11791.0" y="13257.5"/>
+            <point x="11789.5" y="13455.5"/>
+            <point x="11790.5" y="13503.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 544 (MiniMap)" width="11">
+        <points>
+            <point x="11984.5" y="13374.5"/>
+            <point x="11809.5" y="13374.5"/>
+            <point x="11806.5" y="13376.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 545 (MiniMap)" width="12">
+        <points>
+            <point x="11898.5" y="13302.5"/>
+            <point x="11898.5" y="13446.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 546 (MiniMap)" width="12">
+        <points>
+            <point x="12005.0" y="13190.5"/>
+            <point x="12004.0" y="13499.5"/>
+            <point x="12002.0" y="13501.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 547 (MiniMap)" width="5">
+        <points>
+            <point x="11183.5" y="13410.5"/>
+            <point x="11097.5" y="13411.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 548 (MiniMap)" width="5">
+        <points>
+            <point x="11438.5" y="13337.5"/>
+            <point x="11446.5" y="13337.5"/>
+            <point x="11447.0" y="13439.5"/>
+            <point x="11448.5" y="13440.5"/>
+            <point x="11448.5" y="13447.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 549 (MiniMap)" width="6">
+        <points>
+            <point x="11522.0" y="13325.5"/>
+            <point x="11520.5" y="13443.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 550 (MiniMap)" width="8">
+        <points>
+            <point x="10625.5" y="13447.5"/>
+            <point x="10799.5" y="13447.5"/>
+            <point x="10800.5" y="13445.5"/>
+            <point x="10807.5" y="13445.5"/>
+            <point x="10808.5" y="13447.5"/>
+            <point x="11425.5" y="13448.0"/>
+            <point x="11427.5" y="13446.5"/>
+            <point x="11434.5" y="13446.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 551 (MiniMap)" width="5">
+        <points>
+            <point x="11144.5" y="13412.5"/>
+            <point x="11145.0" y="13452.5"/>
+            <point x="11143.5" y="13479.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 552 (MiniMap)" width="6">
+        <points>
+            <point x="11183.5" y="13339.5"/>
+            <point x="11183.5" y="13410.5"/>
+            <point x="11185.5" y="13451.5"/>
+            <point x="11184.0" y="13452.5"/>
+            <point x="11183.5" y="13466.5"/>
+            <point x="11185.0" y="13467.5"/>
+            <point x="11183.5" y="13483.5"/>
+            <point x="11184.5" y="13485.5"/>
+            <point x="11219.5" y="13485.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 553 (MiniMap)" width="15">
+        <points>
+            <point x="11434.5" y="13446.5"/>
+            <point x="11450.5" y="13448.5"/>
+            <point x="11467.5" y="13457.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 554 (MiniMap)" width="6">
+        <points>
+            <point x="11520.5" y="13435.5"/>
+            <point x="11507.5" y="13447.5"/>
+            <point x="11487.5" y="13447.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 555 (MiniMap)" width="14">
+        <points>
+            <point x="11536.0" y="13444.5"/>
+            <point x="11812.5" y="13447.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 556 (MiniMap)" width="12">
+        <points>
+            <point x="11812.5" y="13447.0"/>
+            <point x="12003.5" y="13446.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 557 (MiniMap)" width="5">
+        <points>
+            <point x="11096.5" y="13479.5"/>
+            <point x="11142.5" y="13479.0"/>
+            <point x="11183.5" y="13480.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 558 (MiniMap)" width="18">
+        <points>
+            <point x="11487.5" y="13447.5"/>
+            <point x="11476.5" y="13447.5"/>
+            <point x="11468.5" y="13456.5"/>
+            <point x="11468.5" y="13462.5"/>
+            <point x="11473.5" y="13483.5"/>
+            <point x="11474.5" y="13499.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 559 (MiniMap)" width="6">
+        <points>
+            <point x="11520.5" y="13443.5"/>
+            <point x="11520.5" y="13479.5"/>
+            <point x="11517.5" y="13488.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 560 (MiniMap)" width="6">
+        <points>
+            <point x="11520.5" y="13460.5"/>
+            <point x="11529.5" y="13460.5"/>
+            <point x="11529.5" y="13479.0"/>
+            <point x="11533.5" y="13484.5"/>
+            <point x="11534.0" y="13491.5"/>
+            <point x="11536.5" y="13494.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 561 (MiniMap)" width="8">
+        <points>
+            <point x="11520.5" y="13482.5"/>
+            <point x="11530.5" y="13495.5"/>
+            <point x="11533.0" y="13494.5"/>
+            <point x="11536.0" y="13494.5"/>
+            <point x="11538.5" y="13495.5"/>
+            <point x="11542.5" y="13495.5"/>
+            <point x="11546.5" y="13505.5"/>
+            <point x="11551.0" y="13510.0"/>
+            <point x="11561.5" y="13507.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 562 (MiniMap)" width="15">
+        <points>
+            <point x="11619.0" y="13430.5"/>
+            <point x="11619.5" y="13492.5"/>
+            <point x="11617.5" y="13494.5"/>
+            <point x="11617.5" y="13500.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 563 (MiniMap)" width="12">
+        <points>
+            <point x="11836.5" y="13448.5"/>
+            <point x="11836.5" y="13503.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 564 (MiniMap)" width="12">
+        <points>
+            <point x="11924.5" y="13448.5"/>
+            <point x="11924.5" y="13503.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 565 (MiniMap)" width="6">
+        <points>
+            <point x="10595.5" y="13000.5"/>
+            <point x="10594.0" y="13195.0"/>
+            <point x="10592.0" y="13194.0"/>
+            <point x="10588.5" y="13197.5"/>
+            <point x="10588.5" y="13803.5"/>
+            <point x="10594.5" y="13808.5"/>
+            <point x="10594.5" y="14024.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 566 (MiniMap)" width="6">
+        <points>
+            <point x="10592.5" y="13194.5"/>
+            <point x="10596.5" y="13198.5"/>
+            <point x="10596.5" y="13802.5"/>
+            <point x="10592.5" y="13806.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 567 (MiniMap)" width="16">
+        <points>
+            <point x="11517.5" y="13488.0"/>
+            <point x="11511.5" y="13494.5"/>
+            <point x="11511.5" y="13498.5"/>
+            <point x="11503.5" y="13505.5"/>
+            <point x="11478.5" y="13504.5"/>
+            <point x="11474.5" y="13500.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 568 (MiniMap)" width="6">
+        <points>
+            <point x="11500.5" y="13506.5"/>
+            <point x="11501.5" y="13520.5"/>
+            <point x="11506.5" y="13524.0"/>
+            <point x="11511.5" y="13531.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 569 (MiniMap)" width="5">
+        <points>
+            <point x="11512.5" y="13542.5"/>
+            <point x="11512.5" y="13533.5"/>
+            <point x="11511.0" y="13531.5"/>
+            <point x="11516.5" y="13519.0"/>
+            <point x="11521.5" y="13515.5"/>
+            <point x="11523.5" y="13516.5"/>
+            <point x="11527.5" y="13513.5"/>
+            <point x="11534.5" y="13512.0"/>
+            <point x="11536.0" y="13509.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 570 (MiniMap)" width="5">
+        <points>
+            <point x="11529.5" y="13517.5"/>
+            <point x="11528.0" y="13520.0"/>
+            <point x="11529.5" y="13520.5"/>
+            <point x="11529.0" y="13528.5"/>
+            <point x="11532.5" y="13535.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 571 (MiniMap)" width="5">
+        <points>
+            <point x="11559.5" y="13502.5"/>
+            <point x="11561.5" y="13507.5"/>
+            <point x="11560.0" y="13511.5"/>
+            <point x="11552.0" y="13516.0"/>
+            <point x="11532.5" y="13536.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 572 (MiniMap)" width="7">
+        <points>
+            <point x="11536.0" y="13509.5"/>
+            <point x="11540.0" y="13510.5"/>
+            <point x="11538.5" y="13512.0"/>
+            <point x="11540.0" y="13507.0"/>
+            <point x="11547.0" y="13502.5"/>
+            <point x="11561.0" y="13504.0"/>
+            <point x="11562.5" y="13501.5"/>
+            <point x="11572.0" y="13506.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 573 (MiniMap)" width="11">
+        <points>
+            <point x="11561.5" y="13507.5"/>
+            <point x="11592.5" y="13504.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 574 (MiniMap)" width="12">
+        <points>
+            <point x="11592.5" y="13504.5"/>
+            <point x="11616.5" y="13501.5"/>
+            <point x="11620.5" y="13504.5"/>
+            <point x="11797.5" y="13504.5"/>
+            <point x="11929.5" y="13502.5"/>
+            <point x="12002.0" y="13504.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 575 (MiniMap)" width="9">
+        <points>
+            <point x="11849.5" y="13506.5"/>
+            <point x="11848.0" y="13512.5"/>
+            <point x="11849.5" y="13528.5"/>
+            <point x="11848.0" y="13533.5"/>
+            <point x="11848.0" y="13542.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 576 (MiniMap)" width="10">
+        <points>
+            <point x="11096.5" y="13276.5"/>
+            <point x="11097.0" y="13333.5"/>
+            <point x="11099.0" y="13334.5"/>
+            <point x="11099.0" y="13341.5"/>
+            <point x="11097.0" y="13342.5"/>
+            <point x="11097.0" y="13360.5"/>
+            <point x="11095.5" y="13362.5"/>
+            <point x="11096.0" y="13442.5"/>
+            <point x="11097.5" y="13443.5"/>
+            <point x="11097.5" y="13446.5"/>
+            <point x="11095.5" y="13450.5"/>
+            <point x="11095.5" y="13782.5"/>
+            <point x="11093.5" y="13783.5"/>
+            <point x="11093.5" y="13786.5"/>
+            <point x="11095.5" y="13785.5"/>
+            <point x="11090.5" y="13785.5"/>
+            <point x="11089.5" y="13787.5"/>
+            <point x="11039.5" y="13788.0"/>
+            <point x="11038.5" y="13790.0"/>
+            <point x="11029.5" y="13790.0"/>
+            <point x="11028.5" y="13788.0"/>
+            <point x="10968.5" y="13788.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 577 (MiniMap)" width="10">
+        <points>
+            <point x="11705.5" y="13505.5"/>
+            <point x="11705.5" y="13655.5"/>
+            <point x="11704.5" y="13658.5"/>
+            <point x="11656.0" y="13706.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 578 (MiniMap)" width="7">
+        <points>
+            <point x="11624.0" y="13738.0"/>
+            <point x="11599.0" y="13710.0"/>
+            <point x="11549.5" y="13661.5"/>
+            <point x="11537.5" y="13634.0"/>
+            <point x="11512.5" y="13585.5"/>
+            <point x="11512.5" y="13542.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 579 (MiniMap)" width="7">
+        <points>
+            <point x="11532.5" y="13535.5"/>
+            <point x="11530.5" y="13567.5"/>
+            <point x="11591.0" y="13684.0"/>
+            <point x="11621.5" y="13715.5"/>
+            <point x="11633.5" y="13729.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 580 (MiniMap)" width="8">
+        <points>
+            <point x="12002.0" y="13501.5"/>
+            <point x="12002.0" y="13509.5"/>
+            <point x="12004.0" y="13510.5"/>
+            <point x="12004.5" y="13818.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 581 (MiniMap)" width="4">
+        <points>
+            <point x="10691.5" y="13665.5"/>
+            <point x="10693.5" y="13677.5"/>
+            <point x="10692.5" y="13719.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 582 (MiniMap)" width="5">
+        <points>
+            <point x="10953.5" y="13659.5"/>
+            <point x="10942.5" y="13660.5"/>
+            <point x="10939.0" y="13663.0"/>
+            <point x="10929.5" y="13665.5"/>
+            <point x="10923.5" y="13665.5"/>
+            <point x="10921.5" y="13663.5"/>
+            <point x="10918.5" y="13663.5"/>
+            <point x="10914.5" y="13666.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 583 (MiniMap)" width="5">
+        <points>
+            <point x="10953.5" y="13659.5"/>
+            <point x="10966.5" y="13668.5"/>
+            <point x="10989.5" y="13667.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 584 (MiniMap)" width="8">
+        <points>
+            <point x="10990.5" y="13668.5"/>
+            <point x="10990.5" y="13683.5"/>
+            <point x="10993.5" y="13692.5"/>
+            <point x="10993.5" y="13699.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 585 (MiniMap)" width="6">
+        <points>
+            <point x="11013.5" y="13660.5"/>
+            <point x="11012.5" y="13686.5"/>
+            <point x="11005.5" y="13698.5"/>
+            <point x="10996.5" y="13700.5"/>
+            <point x="10994.0" y="13699.5"/>
+            <point x="10988.5" y="13703.5"/>
+            <point x="10938.5" y="13702.5"/>
+            <point x="10932.5" y="13704.0"/>
+            <point x="10923.5" y="13712.5"/>
+            <point x="10919.5" y="13721.5"/>
+            <point x="10914.5" y="13744.5"/>
+            <point x="10914.5" y="13761.5"/>
+            <point x="10918.5" y="13767.0"/>
+            <point x="10930.5" y="13777.5"/>
+            <point x="10933.5" y="13785.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 586 (MiniMap)" width="17">
+        <points>
+            <point x="11641.0" y="13721.0"/>
+            <point x="11633.5" y="13728.5"/>
+            <point x="11632.5" y="13732.5"/>
+            <point x="11627.5" y="13737.5"/>
+            <point x="11622.5" y="13738.5"/>
+            <point x="11618.5" y="13742.5"/>
+            <point x="11618.5" y="13744.5"/>
+            <point x="11614.5" y="13746.5"/>
+            <point x="11611.5" y="13753.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 587 (MiniMap)" width="13">
+        <points>
+            <point x="11656.0" y="13706.5"/>
+            <point x="11645.0" y="13717.0"/>
+            <point x="11644.5" y="13719.5"/>
+            <point x="11641.0" y="13721.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 588 (MiniMap)" width="6">
+        <points>
+            <point x="10792.5" y="13643.5"/>
+            <point x="10792.5" y="13675.5"/>
+            <point x="10790.5" y="13676.5"/>
+            <point x="10790.5" y="13713.5"/>
+            <point x="10792.5" y="13714.5"/>
+            <point x="10792.5" y="13721.5"/>
+            <point x="10790.5" y="13722.5"/>
+            <point x="10790.5" y="13771.5"/>
+            <point x="10792.5" y="13772.5"/>
+            <point x="10794.5" y="13792.5"/>
+            <point x="10790.5" y="13797.5"/>
+            <point x="10710.5" y="13797.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 589 (MiniMap)" width="11">
+        <points>
+            <point x="11611.5" y="13753.5"/>
+            <point x="11600.5" y="13760.0"/>
+            <point x="11598.0" y="13764.5"/>
+            <point x="11560.0" y="13783.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 590 (MiniMap)" width="4">
+        <points>
+            <point x="11630.0" y="13735.0"/>
+            <point x="11635.5" y="13740.5"/>
+            <point x="11638.5" y="13754.5"/>
+            <point x="11656.5" y="13766.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 591 (MiniMap)" width="4">
+        <points>
+            <point x="11635.5" y="13741.0"/>
+            <point x="11644.0" y="13738.5"/>
+            <point x="11664.5" y="13762.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 592 (MiniMap)" width="10">
+        <points>
+            <point x="10968.5" y="13788.5"/>
+            <point x="10957.5" y="13788.5"/>
+            <point x="10934.0" y="13785.0"/>
+            <point x="10928.5" y="13787.0"/>
+            <point x="10921.5" y="13787.0"/>
+            <point x="10920.5" y="13788.5"/>
+            <point x="10793.5" y="13788.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 593 (MiniMap)" width="4">
+        <points>
+            <point x="11479.5" y="13802.5"/>
+            <point x="11528.5" y="13802.5"/>
+            <point x="11531.5" y="13805.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 594 (MiniMap)" width="6">
+        <points>
+            <point x="11560.0" y="13783.5"/>
+            <point x="11547.5" y="13790.0"/>
+            <point x="11543.0" y="13799.0"/>
+            <point x="11544.0" y="13798.5"/>
+            <point x="11535.5" y="13802.0"/>
+            <point x="11534.5" y="13804.5"/>
+            <point x="11531.5" y="13805.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 595 (MiniMap)" width="3">
+        <points>
+            <point x="11677.0" y="13786.5"/>
+            <point x="11699.5" y="13810.5"/>
+            <point x="11704.5" y="13809.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 596 (MiniMap)" width="3">
+        <points>
+            <point x="11679.5" y="13778.0"/>
+            <point x="11707.5" y="13803.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 597 (MiniMap)" width="12">
+        <points>
+            <point x="11707.5" y="13803.0"/>
+            <point x="11707.5" y="13811.5"/>
+            <point x="11713.5" y="13817.5"/>
+            <point x="11716.5" y="13818.5"/>
+            <point x="12873.5" y="13819.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 598 (MiniMap)" width="5">
+        <points>
+            <point x="10980.5" y="13869.5"/>
+            <point x="11005.5" y="13869.5"/>
+            <point x="11011.5" y="13875.5"/>
+            <point x="11012.5" y="13882.5"/>
+            <point x="11008.5" y="13885.5"/>
+            <point x="11006.5" y="13889.5"/>
+            <point x="11006.0" y="13901.0"/>
+            <point x="11003.5" y="13904.0"/>
+            <point x="11004.5" y="13908.0"/>
+            <point x="11006.0" y="13908.5"/>
+            <point x="11005.0" y="13911.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 599 (MiniMap)" width="10">
+        <points>
+            <point x="11006.5" y="13878.5"/>
+            <point x="11032.5" y="13879.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 600 (MiniMap)" width="10">
+        <points>
+            <point x="11034.5" y="13789.5"/>
+            <point x="11034.5" y="13865.5"/>
+            <point x="11033.0" y="13867.5"/>
+            <point x="11032.5" y="13884.5"/>
+            <point x="11034.5" y="13894.5"/>
+            <point x="11034.5" y="13940.5"/>
+            <point x="11036.5" y="13941.5"/>
+            <point x="11036.5" y="13944.5"/>
+            <point x="11034.5" y="13943.5"/>
+            <point x="11038.5" y="13943.5"/>
+            <point x="11039.5" y="13945.5"/>
+            <point x="11096.5" y="13945.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 601 (MiniMap)" width="12">
+        <points>
+            <point x="11531.5" y="13805.5"/>
+            <point x="11531.5" y="13809.5"/>
+            <point x="11530.0" y="13810.5"/>
+            <point x="11530.5" y="14045.5"/>
+            <point x="11528.5" y="14046.5"/>
+            <point x="11528.5" y="14073.5"/>
+            <point x="11530.5" y="14074.5"/>
+            <point x="11530.5" y="14088.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 602 (MiniMap)" width="16">
+        <points>
+            <point x="10613.5" y="14051.5"/>
+            <point x="10605.5" y="14051.5"/>
+            <point x="10596.0" y="14062.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 603 (MiniMap)" width="11">
+        <points>
+            <point x="11529.5" y="14051.5"/>
+            <point x="10979.0" y="14051.5"/>
+            <point x="10976.0" y="14053.5"/>
+            <point x="10971.0" y="14053.5"/>
+            <point x="10968.0" y="14051.5"/>
+            <point x="10613.5" y="14051.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 604 (MiniMap)" width="16">
+        <points>
+            <point x="10566.0" y="14079.5"/>
+            <point x="10559.5" y="14083.5"/>
+            <point x="10557.5" y="14098.5"/>
+            <point x="10557.5" y="14116.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 605 (MiniMap)" width="14">
+        <points>
+            <point x="10597.0" y="14061.0"/>
+            <point x="10604.5" y="14068.5"/>
+            <point x="10615.5" y="14068.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 606 (MiniMap)" width="11">
+        <points>
+            <point x="10615.5" y="14068.5"/>
+            <point x="11529.5" y="14068.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 607 (MiniMap)" width="8">
+        <points>
+            <point x="12872.5" y="13816.5"/>
+            <point x="12874.5" y="13823.5"/>
+            <point x="12876.5" y="13825.5"/>
+            <point x="12876.5" y="14091.5"/>
+            <point x="12874.5" y="14092.5"/>
+            <point x="12874.5" y="14094.5"/>
+            <point x="12876.5" y="14093.5"/>
+            <point x="12872.5" y="14093.5"/>
+            <point x="12871.5" y="14095.5"/>
+            <point x="11532.5" y="14096.5"/>
+            <point x="11530.5" y="14094.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 608 (MiniMap)" width="8">
+        <points>
+            <point x="10400.0" y="14116.0"/>
+            <point x="10585.0" y="14116.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 609 (MiniMap)" width="4">
+        <points>
+            <point x="10593.5" y="14089.0"/>
+            <point x="10595.0" y="14089.5"/>
+            <point x="10595.5" y="14108.0"/>
+            <point x="10585.0" y="14116.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 610 (MiniMap)" width="8">
+        <points>
+            <point x="11530.5" y="14088.5"/>
+            <point x="11530.5" y="14093.5"/>
+            <point x="11528.5" y="14095.5"/>
+            <point x="11528.0" y="14100.5"/>
+            <point x="11528.5" y="14126.5"/>
+            <point x="11526.0" y="14141.0"/>
+            <point x="11528.5" y="14144.5"/>
+            <point x="11528.0" y="14150.5"/>
+            <point x="11529.5" y="14154.5"/>
+            <point x="11526.5" y="14164.0"/>
+            <point x="11528.0" y="14166.5"/>
+            <point x="11526.0" y="14179.0"/>
+            <point x="11527.5" y="14180.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 611 (MiniMap)" width="8">
+        <points>
+            <point x="12825.5" y="14097.5"/>
+            <point x="12825.5" y="14213.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 612 (MiniMap)" width="8">
+        <points>
+            <point x="11528.5" y="14181.5"/>
+            <point x="11527.5" y="14247.5"/>
+            <point x="11529.0" y="14251.5"/>
+            <point x="11529.5" y="14260.5"/>
+            <point x="11528.0" y="14261.5"/>
+            <point x="11530.5" y="14273.5"/>
+            <point x="11530.5" y="14290.5"/>
+            <point x="11533.5" y="14293.5"/>
+            <point x="11539.5" y="14293.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 613 (MiniMap)" width="5">
+        <points>
+            <point x="12821.5" y="14232.5"/>
+            <point x="12754.5" y="14234.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 614 (MiniMap)" width="10">
+        <points>
+            <point x="12825.5" y="14213.5"/>
+            <point x="12824.5" y="14220.5"/>
+            <point x="12826.0" y="14221.5"/>
+            <point x="12824.5" y="14230.5"/>
+            <point x="12821.5" y="14232.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 615 (MiniMap)" width="5">
+        <points>
+            <point x="11403.5" y="14214.5"/>
+            <point x="11402.0" y="14245.5"/>
+            <point x="11402.5" y="14265.5"/>
+            <point x="11404.5" y="14266.5"/>
+            <point x="11404.5" y="14273.5"/>
+            <point x="11402.5" y="14274.5"/>
+            <point x="11403.0" y="14312.5"/>
+            <point x="11401.5" y="14341.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 616 (MiniMap)" width="8">
+        <points>
+            <point x="11473.0" y="14269.5"/>
+            <point x="11404.5" y="14270.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 617 (MiniMap)" width="5">
+        <points>
+            <point x="11515.5" y="14272.0"/>
+            <point x="11501.5" y="14272.0"/>
+            <point x="11497.0" y="14269.5"/>
+            <point x="11484.0" y="14271.5"/>
+            <point x="11485.0" y="14272.0"/>
+            <point x="11480.5" y="14269.0"/>
+            <point x="11473.0" y="14269.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 618 (MiniMap)" width="11">
+        <points>
+            <point x="11536.5" y="14271.5"/>
+            <point x="11526.5" y="14269.5"/>
+            <point x="11515.5" y="14272.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 619 (MiniMap)" width="6">
+        <points>
+            <point x="11553.5" y="14280.5"/>
+            <point x="11545.5" y="14271.5"/>
+            <point x="11536.5" y="14271.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 620 (MiniMap)" width="7">
+        <points>
+            <point x="11547.5" y="14263.5"/>
+            <point x="11555.5" y="14270.5"/>
+            <point x="11556.0" y="14273.5"/>
+            <point x="11553.0" y="14279.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Rd 621 (MiniMap)" width="6">
+        <points>
+            <point x="11565.5" y="14246.5"/>
+            <point x="11565.0" y="14272.5"/>
+            <point x="11567.0" y="14273.5"/>
+            <point x="11567.0" y="14280.5"/>
+            <point x="11565.0" y="14281.5"/>
+            <point x="11563.5" y="14350.5"/>
+        </points>
+    </street>
+</streets>

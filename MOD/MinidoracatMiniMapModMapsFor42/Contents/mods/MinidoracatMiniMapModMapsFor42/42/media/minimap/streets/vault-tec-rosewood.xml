@@ -1,0 +1,54 @@
+<streets version="1">
+    <street name="VaultTec Vault - Rosewood Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="6117.5" y="10563.5"/>
+            <point x="6295.5" y="10563.5"/>
+            <point x="6295.5" y="10594.0"/>
+            <point x="6296.5" y="10593.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Rosewood Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="6232.0" y="10563.5"/>
+            <point x="6232.0" y="10682.0"/>
+            <point x="6270.5" y="10682.0"/>
+            <point x="6279.5" y="10674.5"/>
+            <point x="6288.5" y="10682.0"/>
+            <point x="6295.5" y="10682.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Rosewood Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="6295.5" y="10594.0"/>
+            <point x="6295.5" y="10715.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Rosewood Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="6117.5" y="10563.5"/>
+            <point x="6117.5" y="10662.0"/>
+            <point x="6118.5" y="10672.5"/>
+            <point x="6121.5" y="10689.5"/>
+            <point x="6166.5" y="10735.5"/>
+            <point x="6167.5" y="10739.5"/>
+            <point x="6172.5" y="10741.5"/>
+            <point x="6189.5" y="10757.5"/>
+            <point x="6193.5" y="10758.5"/>
+            <point x="6196.5" y="10764.5"/>
+            <point x="6213.5" y="10781.5"/>
+            <point x="6239.5" y="10783.5"/>
+            <point x="6272.5" y="10783.5"/>
+            <point x="6275.5" y="10780.5"/>
+            <point x="6278.5" y="10780.5"/>
+            <point x="6280.5" y="10782.5"/>
+            <point x="6295.5" y="10782.5"/>
+            <point x="6295.5" y="10800.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Rosewood Rd 05 (MiniMap)" width="5">
+        <points>
+            <point x="6295.5" y="10727.0"/>
+            <point x="6295.5" y="10782.5"/>
+        </points>
+    </street>
+</streets>

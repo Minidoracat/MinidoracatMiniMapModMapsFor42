@@ -1,0 +1,59 @@
+{
+  "dataset": "bunker42",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3762184916",
+    "map_mod": "Bunker42",
+    "map_dir": "Bunker 42",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "89a3d85b6e9457c33b238c4def9a0e33ec618d9e5ad898a38f8803a78a8e67e0",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "42 號地堡",
+    "cn": "42 号地堡",
+    "en": "Bunker 42",
+    "jp": "バンカー42"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        11331,
+        9850,
+        11331,
+        9939,
+        11357,
+        9992,
+        11416,
+        10051
+      ],
+      "evidence": {
+        "samples": 232,
+        "on_road": 232
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        11185,
+        9997.5,
+        11334.5,
+        9997.5,
+        11342.5,
+        9989.5,
+        11354,
+        9989
+      ],
+      "evidence": {
+        "samples": 172,
+        "on_road": 172
+      }
+    }
+  ],
+  "retired": []
+}

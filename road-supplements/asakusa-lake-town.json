@@ -1,0 +1,107 @@
+{
+  "dataset": "asakusa-lake-town",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3482962418",
+    "map_mod": "Asakusa lake town",
+    "map_dir": "Asakusa lake town",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "2c4afd4435c1c13e290aca48cf03779fa9ef97079e246c444e38e39db077b7ca",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "淺草湖畔小鎮",
+    "cn": "浅草湖畔小镇",
+    "en": "Asakusa Lake Town",
+    "jp": "浅草レイクタウン"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        10592,
+        11509.5,
+        10789.5,
+        11509.5
+      ],
+      "evidence": {
+        "samples": 198,
+        "on_road": 198
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        10592,
+        11562,
+        10787.5,
+        11562
+      ],
+      "evidence": {
+        "samples": 196,
+        "on_road": 196
+      }
+    },
+    {
+      "no": 3,
+      "width": 4,
+      "points": [
+        10789.5,
+        11484.5,
+        10789.5,
+        11506.5,
+        10787.5,
+        11511.5,
+        10787.5,
+        11559.5,
+        10783.5,
+        11564.5,
+        10782.5,
+        11585.5,
+        10783.5,
+        11627.5,
+        10779.5,
+        11631.5,
+        10779.5,
+        11694.5
+      ],
+      "evidence": {
+        "samples": 213,
+        "on_road": 213
+      }
+    },
+    {
+      "no": 4,
+      "width": 4,
+      "points": [
+        10592,
+        11627.5,
+        10645,
+        11627.5
+      ],
+      "evidence": {
+        "samples": 54,
+        "on_road": 54
+      }
+    },
+    {
+      "no": 5,
+      "width": 14,
+      "points": [
+        10592,
+        11400,
+        10592,
+        12000
+      ],
+      "evidence": {
+        "samples": 601,
+        "on_road": 601
+      }
+    }
+  ],
+  "retired": []
+}

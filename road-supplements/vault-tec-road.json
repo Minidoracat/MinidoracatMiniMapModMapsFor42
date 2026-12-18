@@ -1,0 +1,81 @@
+{
+  "dataset": "vault-tec-road",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3697082724",
+    "map_mod": "VaultTec B42 version",
+    "map_dir": "VaultTec_road",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "e674adf9327f1e8792a9d2a86a937e5fe997543fe18c59ede631c09d629f33dd",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "VaultTec 聯絡道路",
+    "cn": "VaultTec 联络道路",
+    "en": "VaultTec Road",
+    "jp": "VaultTec 連絡道路"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        12115,
+        9113,
+        12159.5,
+        9070.5,
+        12266.5,
+        9070.5
+      ],
+      "evidence": {
+        "samples": 169,
+        "on_road": 169
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        12266.5,
+        9111,
+        12298.5,
+        9111
+      ],
+      "evidence": {
+        "samples": 33,
+        "on_road": 33
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        12266.5,
+        8950,
+        12266.5,
+        9350
+      ],
+      "evidence": {
+        "samples": 401,
+        "on_road": 401
+      }
+    },
+    {
+      "no": 4,
+      "width": 8,
+      "points": [
+        12190,
+        9219.5,
+        12266.5,
+        9219.5
+      ],
+      "evidence": {
+        "samples": 77,
+        "on_road": 77
+      }
+    }
+  ],
+  "retired": []
+}

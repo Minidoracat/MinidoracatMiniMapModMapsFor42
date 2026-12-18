@@ -1,0 +1,113 @@
+<streets version="1">
+    <street name="Hartburg, KY Rd 01 (MiniMap)" width="4">
+        <points>
+            <point x="6711.5" y="11135.5"/>
+            <point x="6704.5" y="11127.5"/>
+            <point x="6701.5" y="11126.5"/>
+            <point x="6665.5" y="11126.5"/>
+            <point x="6650.5" y="11133.5"/>
+            <point x="6645.5" y="11138.5"/>
+            <point x="6635.5" y="11143.5"/>
+            <point x="6623.5" y="11142.5"/>
+            <point x="6621.5" y="11140.5"/>
+            <point x="6621.5" y="11137.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="6858.5" y="11126.5"/>
+            <point x="6814.5" y="11127.5"/>
+            <point x="6798.5" y="11135.5"/>
+            <point x="6713.5" y="11135.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="6712.5" y="11136.5"/>
+            <point x="6711.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 04 (MiniMap)" width="15">
+        <points>
+            <point x="6500.0" y="11204.5"/>
+            <point x="6950.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="6712.5" y="11181.5"/>
+            <point x="6768.5" y="11182.5"/>
+            <point x="6771.5" y="11184.5"/>
+            <point x="6773.5" y="11190.5"/>
+            <point x="6773.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="6647.5" y="11338.5"/>
+            <point x="6642.5" y="11340.5"/>
+            <point x="6636.5" y="11347.5"/>
+            <point x="6636.5" y="11434.5"/>
+            <point x="6637.5" y="11437.5"/>
+            <point x="6643.5" y="11443.5"/>
+            <point x="6648.5" y="11444.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 07 (MiniMap)" width="6">
+        <points>
+            <point x="6678.5" y="11204.5"/>
+            <point x="6678.5" y="11266.5"/>
+            <point x="6668.5" y="11287.5"/>
+            <point x="6658.5" y="11297.5"/>
+            <point x="6649.5" y="11315.5"/>
+            <point x="6649.5" y="11458.5"/>
+            <point x="6657.5" y="11467.5"/>
+            <point x="6660.5" y="11468.5"/>
+            <point x="6725.5" y="11468.5"/>
+            <point x="6742.5" y="11477.5"/>
+            <point x="6783.5" y="11518.5"/>
+            <point x="6785.5" y="11523.5"/>
+            <point x="6793.0" y="11526.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 08 (MiniMap)" width="4">
+        <points>
+            <point x="6793.0" y="11471.5"/>
+            <point x="6861.5" y="11470.5"/>
+            <point x="6866.5" y="11474.5"/>
+            <point x="6865.5" y="11556.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 09 (MiniMap)" width="4">
+        <points>
+            <point x="6812.5" y="11472.5"/>
+            <point x="6812.5" y="11533.5"/>
+            <point x="6815.5" y="11536.5"/>
+            <point x="6864.5" y="11536.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 10 (MiniMap)" width="5">
+        <points>
+            <point x="6793.0" y="11404.5"/>
+            <point x="6793.0" y="11685.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="6827.5" y="11537.5"/>
+            <point x="6827.5" y="11593.5"/>
+            <point x="6818.5" y="11604.5"/>
+            <point x="6793.0" y="11607.5"/>
+        </points>
+    </street>
+    <street name="Hartburg, KY Rd 12 (MiniMap)" width="5">
+        <points>
+            <point x="6793.0" y="11607.5"/>
+            <point x="6817.5" y="11622.5"/>
+            <point x="6820.5" y="11628.5"/>
+            <point x="6890.5" y="11698.5"/>
+            <point x="6910.0" y="11716.0"/>
+            <point x="6930.0" y="11737.0"/>
+        </points>
+    </street>
+</streets>

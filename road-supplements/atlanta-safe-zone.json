@@ -1,0 +1,120 @@
+{
+  "dataset": "atlanta-safe-zone",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3580819781",
+    "map_mod": "Atlanta - Safe Zone-Chinese Survivors’ Community",
+    "map_dir": "Atlanta - Safe Zone-Chinese Survivors’ Community",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "856a3c58111174d8a2a2641b5756e157762273f277b2c778bcc99811d414df63",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "亞特蘭大安全區（華人社區）",
+    "cn": "亚特兰大安全区（华人社区）",
+    "en": "Atlanta Safe Zone",
+    "jp": "アトランタ安全区"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 5,
+      "points": [
+        8831.5,
+        7900.5,
+        8735.5,
+        7900.5,
+        8707.5,
+        7902,
+        8704.5,
+        7901,
+        8701,
+        7902.5,
+        8700,
+        8055,
+        8701.5,
+        8056,
+        8701.5,
+        8059
+      ],
+      "evidence": {
+        "samples": 287,
+        "on_road": 287
+      }
+    },
+    {
+      "no": 2,
+      "width": 7,
+      "points": [
+        8820,
+        8039,
+        8807.5,
+        8042.5,
+        8801.0,
+        8046.0
+      ],
+      "evidence": {
+        "samples": 20,
+        "on_road": 20
+      }
+    },
+    {
+      "no": 3,
+      "width": 7,
+      "points": [
+        8825,
+        8038,
+        8814.5,
+        8046.5,
+        8812.5,
+        8050.5,
+        8812.5,
+        8059
+      ],
+      "evidence": {
+        "samples": 26,
+        "on_road": 23,
+        "dirt": 3
+      }
+    },
+    {
+      "no": 4,
+      "width": 8,
+      "points": [
+        8646,
+        8124,
+        8646,
+        8095,
+        8655,
+        8077,
+        8664,
+        8068,
+        8682,
+        8059,
+        9099,
+        8059
+      ],
+      "evidence": {
+        "samples": 499,
+        "on_road": 499
+      }
+    },
+    {
+      "no": 5,
+      "width": 8,
+      "points": [
+        8849.5,
+        8059,
+        8849.5,
+        8165
+      ],
+      "evidence": {
+        "samples": 107,
+        "on_road": 107
+      }
+    }
+  ],
+  "retired": []
+}

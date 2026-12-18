@@ -8,7 +8,7 @@
     "streets_xml_sha256": null,
     "upstream_street_count": 0,
     "worldmap_xml_sha256": "2edd3eb267f88bc4772878d46cc5a1d78dbd5a0452dfc42d2a4cbbc283e0ffb4",
-    "captured": "2026-09-27",
+    "captured": "2026-12-18",
     "method": "worldmap-highway-skeleton-v1"
   },
   "label": {
@@ -94,8 +94,8 @@
       "no": 5,
       "width": 8,
       "points": [
-        5387.5,
-        10865.5,
+        5383.5,
+        10862.5,
         5381.5,
         10862.5,
         5328.5,
@@ -110,8 +110,8 @@
         10899.5
       ],
       "evidence": {
-        "samples": 121,
-        "on_road": 121
+        "samples": 117,
+        "on_road": 117
       }
     },
     {

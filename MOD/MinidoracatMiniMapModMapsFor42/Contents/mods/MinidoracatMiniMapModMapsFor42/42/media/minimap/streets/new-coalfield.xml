@@ -1,0 +1,26 @@
+<streets version="1">
+    <street name="New Coalfield Rd 01 (MiniMap)" width="4">
+        <points>
+            <point x="3122.5" y="8459.5"/>
+            <point x="3206.0" y="8459.5"/>
+        </points>
+    </street>
+    <street name="New Coalfield Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="3122.5" y="8394.0"/>
+            <point x="3122.5" y="8536.0"/>
+        </points>
+    </street>
+    <street name="New Coalfield Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="3206.0" y="8459.5"/>
+            <point x="3219.5" y="8443.5"/>
+            <point x="3254.5" y="8443.5"/>
+            <point x="3264.5" y="8454.0"/>
+            <point x="3264.5" y="8470.0"/>
+            <point x="3251.5" y="8484.5"/>
+            <point x="3229.5" y="8484.5"/>
+            <point x="3206.0" y="8459.5"/>
+        </points>
+    </street>
+</streets>

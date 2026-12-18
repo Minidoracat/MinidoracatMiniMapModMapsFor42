@@ -22,6 +22,11 @@
    `{ schemaVersion, mapMod, mapDir, file, upstreamStreetCount, roadCount, names }`，
    註冊清單以 `streetSupplement = StreetSupplements["<dataset>"]` 引用。
 3. 四語 `UI.json` 的 `UI_MinidoracatMiniMapModMaps_Road_<dataset>_<NN>` 鍵。
+4. 有頂層 `alternate`（`{absent_map_dir, roads}`，roads 只放預設之外新增的路）的 dataset 另出
+   `42/media/minimap/streets/<dataset>-standalone.xml`＝預設＋新增的完整一份，shared 表同一筆加
+   `alternate = { ..., absentMapDir, file, roadCount, names }`（不巢狀）。主 MOD 只在世界載了
+   mapDir、沒載 absentMapDir 時整份改用它，不和預設混用；舊主 MOD 不認得 alternate，照舊讀預設。
+   號碼、退役與 UI 鍵和預設共用：新增路的鍵四語各生成一次，01 起沿用預設的鍵。
 
 路名格式（使用者 2026-09-27 選定）：EN `Constown Rd 07 (MiniMap)`、CH `康斯鎮 07 號路（小地圖補）`、
 CN `康斯镇 07 号路（小地图补）`、JP `コンスタウン 07号線（ミニマップ補完）`。號碼一經發出就固定，
@@ -74,8 +79,9 @@ MIN_ON_ROAD = 0.9  # 每條路中線取樣至少九成落在實際路面：推�
 # 手寫接線跨過一小段裸土（`road_surfaces` 的 dirt-candidate：路面本體與曠野裸泥同 tile、分不出來）
 # 時，evidence.dirt 記那段取樣數，算進下限但總數有上限——只准補短缺口，不准沿土地畫新路
 MAX_DIRT_SAMPLES = 48
-MAX_WIDTH = 64.0
-MAX_NO = 999
+MAX_WIDTH = 64
+MAX_NO = 9999
+ALT_SUFFIX = "-standalone"  # 替代補線檔名 `<dataset>-standalone.xml`，不得和別的 dataset 撞名
 
 _DATASET_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 _SHA_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -107,8 +113,13 @@ def road_name(label: dict[str, str], no: int, lang: str) -> str:
 
 class Road(NamedTuple):
     no: int
-    width: float
+    width: int
     points: list[float]
+
+
+class Alternate(NamedTuple):
+    absent_map_dir: str
+    roads: list[Road]  # 獨立完整檔的全部路（預設＋新增），依號碼排序
 
 
 class Supplement(NamedTuple):
@@ -122,6 +133,17 @@ class Supplement(NamedTuple):
     label: dict[str, str]
     roads: list[Road]
     retired: list[int]
+    alternate: Alternate | None = None
+
+
+def standalone(dataset: str) -> str:
+    """替代補線 XML 的檔名主幹（同 dataset 命名空間）。"""
+    return dataset + ALT_SUFFIX
+
+
+def all_roads(sup: Supplement) -> list[Road]:
+    """這份 dataset 發出的全部號碼（有替代補線時是它的完整集合，否則是預設）。"""
+    return sup.alternate.roads if sup.alternate else sup.roads
 
 
 # ============================================================
@@ -157,9 +179,8 @@ def _road(errors: list[str], where: str, raw: object) -> Road | None:
     if unknown:
         errors.append(f"{where} 有未知欄位 {unknown}")
     no = _count(errors, f"{where}.no", raw.get("no"), 1, MAX_NO)
-    width = gsr._num(errors, f"{where}.width", raw.get("width"), positive=True)
-    if width is not None and width > MAX_WIDTH:
-        errors.append(f"{where}.width {width:g} 超過 {MAX_WIDTH:g}")
+    # WorldMapStreetsXML.parseStreet 把小數寬度靜默讀成 5 格，會隔欄接通。
+    width = _count(errors, f"{where}.width", raw.get("width"), 1, MAX_WIDTH)
     pts = gsr._flat_points(errors, f"{where}.points", raw.get("points"))
     if pts is not None:
         if len(pts) // 2 > gsr.MAX_REPLACEMENT_POINTS:
@@ -189,6 +210,51 @@ def _road(errors: list[str], where: str, raw: object) -> Road | None:
     if no is None or width is None or pts is None:
         return None
     return Road(no, width, pts)
+
+
+def _roads(errors: list[str], fname: str, field: str, raw_roads: list, retired: list[int],
+           seen: set[int], signatures: dict[tuple[int, ...], int]) -> list[Road]:
+    """逐條驗證並登記號碼與搜尋簽章；seen／signatures 由呼叫端帶入，替代補線才會和預設一起比。"""
+    roads: list[Road] = []
+    for i, raw in enumerate(raw_roads):
+        road = _road(errors, f"{fname} {field}[{i}]", raw)
+        if road is None:
+            continue
+        if road.no in seen:
+            errors.append(f"{fname} {field}[{i}].no={road.no} 重複")
+        elif road.no in retired:
+            errors.append(f"{fname} {field}[{i}].no={road.no} 已退役，號碼不得重用")
+        seen.add(road.no)
+        # NavRoute.stepExtract 只按點數與首尾半格去重，中間分道也會整條消失。
+        pts = road.points
+        signature = (len(pts) // 2, *(int(pts[j] * 2 + 0.5) for j in (0, 1, -2, -1)))
+        if signature in signatures:
+            errors.append(f"{fname} {road.no} 與 {signatures[signature]} 號搜尋簽章相同，遊戲只會載入一條")
+        signatures[signature] = road.no
+        roads.append(road)
+    return roads
+
+
+def _alternate(errors: list[str], fname: str, raw: object, map_dir: str | None, roads: list[Road],
+               retired: list[int], seen: set[int], signatures: dict[tuple[int, ...], int]) -> Alternate | None:
+    where = f"{fname} alternate"
+    if not isinstance(raw, dict):
+        errors.append(f"{where} 必須是物件")
+        return None
+    unknown = sorted(set(raw) - {"absent_map_dir", "roads"})
+    if unknown:
+        errors.append(f"{where} 有未知欄位 {unknown}（只收 absent_map_dir、roads，不可巢狀）")
+    absent = _str(errors, f"{where}.absent_map_dir", raw.get("absent_map_dir"))
+    if absent is not None and absent != absent.strip():
+        errors.append(f"{where}.absent_map_dir 前後不得有空白（對不上實際目錄＝載了也照樣改用替代補線）")
+    if absent is not None and map_dir is not None and absent.strip().lower() == map_dir.strip().lower():
+        errors.append(f"{where}.absent_map_dir 不得等於 source.map_dir")
+    extra_raw = raw.get("roads")
+    if not isinstance(extra_raw, list) or not extra_raw:
+        errors.append(f"{where}.roads 必須是非空陣列（只放預設之外新增的路）")
+        extra_raw = []
+    extra = _roads(errors, fname, "alternate.roads", extra_raw, retired, seen, signatures)
+    return Alternate(absent, sorted(roads + extra, key=lambda r: r.no)) if absent is not None else None
 
 
 def load_supplement(path: Path) -> tuple[Supplement | None, list[str], list[str]]:
@@ -240,23 +306,17 @@ def load_supplement(path: Path) -> tuple[Supplement | None, list[str], list[str]
     if not isinstance(raw_roads, list) or not raw_roads:
         errors.append(f"{path.name} roads 必須是非空陣列")
         raw_roads = []
-    roads: list[Road] = []
     seen: set[int] = set()
-    for i, raw in enumerate(raw_roads):
-        road = _road(errors, f"{path.name} roads[{i}]", raw)
-        if road is None:
-            continue
-        if road.no in seen:
-            errors.append(f"{path.name} roads[{i}].no={road.no} 重複")
-        elif road.no in retired:
-            errors.append(f"{path.name} roads[{i}].no={road.no} 已退役，號碼不得重用")
-        seen.add(road.no)
-        roads.append(road)
+    signatures: dict[tuple[int, ...], int] = {}
+    roads = _roads(errors, path.name, "roads", raw_roads, retired, seen, signatures)
+    # 替代補線和預設共用號碼、退役與簽章空間：新增的路不得撞預設的號碼或簽章
+    alternate = (_alternate(errors, path.name, data["alternate"], map_dir, roads, retired, seen, signatures)
+                 if "alternate" in data else None)
     if errors:
         return None, errors, warnings
     return (
         Supplement(ds, wid, map_mod, map_dir, streets_sha, upstream, worldmap_sha, label,
-                   sorted(roads, key=lambda r: r.no), sorted(set(retired))),
+                   sorted(roads, key=lambda r: r.no), sorted(set(retired)), alternate),
         errors,
         warnings,
     )
@@ -272,6 +332,8 @@ def load_all(project_root: Path) -> tuple[dict[str, Supplement], list[str], list
         warnings.extend(warns)
         if sup is not None:
             out[sup.dataset] = sup
+    errors += [f"{ds} 的替代補線檔 {standalone(ds)}.xml 與 dataset {standalone(ds)} 撞名"
+               for ds, sup in sorted(out.items()) if sup.alternate and standalone(ds) in out]
     reg = project_root / REGISTRY_REL
     if not reg.is_file():
         errors.append(f"缺註冊清單 {REGISTRY_REL}")
@@ -291,11 +353,10 @@ def _fmt(v: float) -> str:
     return f"{v:.1f}" if float(v).is_integer() else repr(float(v))
 
 
-def render_xml(sup: Supplement) -> bytes:
+def render_xml(label: dict[str, str], roads: list[Road]) -> bytes:
     lines = ['<streets version="1">']
-    for r in sup.roads:
-        width = str(int(r.width)) if float(r.width).is_integer() else repr(float(r.width))
-        lines.append(f"    <street name={quoteattr(road_name(sup.label, r.no, 'en'))} width=\"{width}\">")
+    for r in roads:
+        lines.append(f"    <street name={quoteattr(road_name(label, r.no, 'en'))} width=\"{r.width}\">")
         lines.append("        <points>")
         for i in range(0, len(r.points), 2):
             lines.append(f'            <point x="{_fmt(r.points[i])}" y="{_fmt(r.points[i + 1])}"/>')
@@ -315,22 +376,38 @@ def render_table(sups: dict[str, Supplement]) -> bytes:
         "-- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。",
         "-- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，",
         "-- 載入的 file 街道數 ≠ roadCount 也停用。names＝英文原名 → UI 翻譯鍵。",
+    ]
+    if any(x.alternate for x in sups.values()):
+        lines += [
+            "-- alternate＝世界載了 mapDir、沒載 absentMapDir 時整份改用的獨立完整補線（含預設全部路），",
+            "-- 不和預設混用；舊主 MOD 不認得 alternate，照舊讀預設。",
+        ]
+    lines += [
         "",
         f"{TABLE_GLOBAL} = {TABLE_GLOBAL} or {{}}",
         f"local Supplements = {TABLE_GLOBAL}",
         "",
     ]
+
+    def body(indent: str, ds: str, x: Supplement, file: str, roads: list[Road], absent: str | None) -> None:
+        lines.append(f"{indent}schemaVersion = {SCHEMA_VERSION}, mapMod = {s(x.map_mod)}, mapDir = {s(x.map_dir)},"
+                     + (f" absentMapDir = {s(absent)}," if absent is not None else ""))
+        lines.append(f"{indent}file = {s(runtime_file(file))}, upstreamStreetCount = {x.upstream_count},"
+                     f" roadCount = {len(roads)},")
+        lines.append(f"{indent}names = {{")
+        for r in roads:
+            lines.append(f"{indent}    [{s(road_name(x.label, r.no, 'en'))}] = {s(ui_key(ds, r.no))},")
+        lines.append(f"{indent}}},")
+
     for ds in sorted(sups):
         x = sups[ds]
         lines.append(f"-- ==== {ds} ({x.map_mod} / {x.map_dir}) ====")
         lines.append(f"Supplements[{s(ds)}] = {{")
-        lines.append(f"    schemaVersion = {SCHEMA_VERSION}, mapMod = {s(x.map_mod)}, mapDir = {s(x.map_dir)},")
-        lines.append(f"    file = {s(runtime_file(ds))}, upstreamStreetCount = {x.upstream_count},"
-                     f" roadCount = {len(x.roads)},")
-        lines.append("    names = {")
-        for r in x.roads:
-            lines.append(f"        [{s(road_name(x.label, r.no, 'en'))}] = {s(ui_key(ds, r.no))},")
-        lines.append("    },")
+        body("    ", ds, x, ds, x.roads, None)
+        if x.alternate:
+            lines.append("    alternate = {")
+            body("        ", ds, x, standalone(ds), x.alternate.roads, x.alternate.absent_map_dir)
+            lines.append("    },")
         lines.append("}")
         lines.append("")
     return ("\n".join(lines)).encode("utf-8")
@@ -338,7 +415,7 @@ def render_table(sups: dict[str, Supplement]) -> bytes:
 
 def render_ui_json(existing: dict[str, str], sups: dict[str, Supplement], lang: str) -> bytes:
     own = {ui_key(ds, r.no): gsi._escape_pct(road_name(sups[ds].label, r.no, UI_LANG[lang]))
-           for ds in sorted(sups) for r in sups[ds].roads}
+           for ds in sorted(sups) for r in all_roads(sups[ds])}
     out: dict[str, str] = {}
     placed = False
     for k, v in existing.items():
@@ -357,7 +434,9 @@ def render_all(project_root: Path, sups: dict[str, Supplement]) -> tuple[dict[Pa
     errors: list[str] = []
     out: dict[Path, bytes] = {project_root / TABLE_REL: render_table(sups)}
     for ds, sup in sups.items():
-        out[project_root / XML_DIR_REL / f"{ds}.xml"] = render_xml(sup)
+        out[project_root / XML_DIR_REL / f"{ds}.xml"] = render_xml(sup.label, sup.roads)
+        if sup.alternate:
+            out[project_root / XML_DIR_REL / f"{standalone(ds)}.xml"] = render_xml(sup.label, sup.alternate.roads)
     for lang in gsi.UI_LANGS:
         path = gsi.ui_json_path(project_root, lang)
         existing, err = gsi.load_ui_json(path)
@@ -370,7 +449,8 @@ def render_all(project_root: Path, sups: dict[str, Supplement]) -> tuple[dict[Pa
 
 def _stale_xml(project_root: Path, sups: dict[str, Supplement]) -> list[Path]:
     d = project_root / XML_DIR_REL
-    return sorted(p for p in d.glob("*.xml") if p.stem not in sups) if d.is_dir() else []
+    keep = set(sups) | {standalone(ds) for ds, x in sups.items() if x.alternate}
+    return sorted(p for p in d.glob("*.xml") if p.stem not in keep) if d.is_dir() else []
 
 
 def gen(project_root: Path) -> tuple[Result, dict[str, Supplement]]:
@@ -390,17 +470,6 @@ def gen(project_root: Path) -> tuple[Result, dict[str, Supplement]]:
 # ============================================================
 # 上游漂移（只讀、只警告）
 # ============================================================
-def _find_map_file(roots: list[Path], wid: str, map_dir: str, name: str) -> Path | None:
-    found = gsi.find_streets_xml(roots, wid, map_dir)
-    if found is not None:
-        cand = found.with_name(name)
-        return cand if cand.is_file() else None
-    for item in gsi.item_dirs(roots, wid):
-        for p in sorted(item.glob(f"mods/*/*/media/maps/{map_dir}/{name}")):
-            return p
-    return None
-
-
 def survey_upstream(sups: dict[str, Supplement], *, prefer: list[str]) -> list[str]:
     warnings: list[str] = []
     roots = gsi.iter_workshop_roots(prefer)
@@ -409,14 +478,14 @@ def survey_upstream(sups: dict[str, Supplement], *, prefer: list[str]) -> list[s
         if not any((r / x.workshop_id).is_dir() for r in roots):
             warnings.append(f"{ds} 找不到本機上游副本，跳過漂移檢查")
             continue
-        streets = _find_map_file(roots, x.workshop_id, x.map_dir, "streets.xml")
+        streets = gsi.find_map_file(roots, x.workshop_id, x.map_dir, "streets.xml", x.map_mod)
         now = gsi.file_sha256(streets) if streets else None
         if now != x.streets_sha:
             warnings.append(
                 f"{ds} 作者的 streets.xml 已變（{'新增' if x.streets_sha is None else '變更'}）："
                 "執行期街道數不符時補充道路會自動停用，請評估改用作者資料"
             )
-        wm = _find_map_file(roots, x.workshop_id, x.map_dir, "worldmap.xml")
+        wm = gsi.find_map_file(roots, x.workshop_id, x.map_dir, "worldmap.xml", x.map_mod)
         if x.worldmap_sha and (wm is None or gsi.file_sha256(wm) != x.worldmap_sha):
             warnings.append(f"{ds} worldmap.xml 已變（補充道路的推導來源）：重跑 derive 比對")
     return warnings
@@ -547,6 +616,12 @@ def cmd_selftest() -> int:
     bad("schemaVersion", _doc(schemaVersion=2), "schemaVersion")
     doc = _doc(); doc["roads"][0]["no"] = 1
     bad("號碼重複", doc, "重複")
+    doc = _doc(); doc["roads"][0]["width"] = 2.5
+    bad("引擎會把小數路寬當成 5 格", doc, ".width")
+    doc = _doc()
+    doc["roads"][0]["points"] = [100, 100, 150, 105, 200, 100]
+    doc["roads"][1]["points"] = [100, 100, 150, 95, 200, 100]
+    bad("分隔車道被當作同一條，漏掉搜尋名稱", doc, "搜尋簽章相同")
     doc = _doc(); doc["roads"][0]["no"] = 3
     bad("重用退役號碼", doc, "不得重用")
     doc = _doc(); doc["roads"][0]["evidence"]["on_road"] = 8
@@ -590,6 +665,82 @@ def cmd_selftest() -> int:
         res = verify(root, prefer=[str(root / "workshop")])
         check("作者新增 streets.xml 只警告", res.ok and any("新增" in w for w in res.warnings), str(res.warnings))
 
+    # 替代補線：世界沒載 absent_map_dir 時整份改用的獨立完整檔（預設＋新增），號碼與鍵共用
+    def alt(**over: object) -> dict:
+        a: dict = {"absent_map_dir": "Demo Town Fix", "roads": [
+            {"no": 4, "width": 5, "points": [300, 100, 300, 180], "evidence": {"samples": 10, "on_road": 10}}]}
+        a.update(over)
+        return a
+
+    with tempfile.TemporaryDirectory() as td:
+        root = _fixture(Path(td) / "alt", _doc(alternate=alt()))
+        res, _ = gen(root)
+        check("gen 含替代補線", res.ok, str(res.errors))
+        lua = (root / TABLE_REL).read_text(encoding="utf-8")
+        default, _, sub = lua.partition("    alternate = {\n")
+        check("預設那份不變：roadCount 2、只列 01–02",
+              "roadCount = 2," in default and "Road_demo_04" not in default, lua)
+        check("alternate 子表：absentMapDir、standalone 檔、全部 3 條、沿用 01 的鍵、不巢狀",
+              'mapDir = "Demo Town", absentMapDir = "Demo Town Fix",' in sub
+              and 'file = "media/minimap/streets/demo-standalone.xml", upstreamStreetCount = 0, roadCount = 3,' in sub
+              and '["Demo Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_demo_01",' in sub
+              and '["Demo Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_demo_04",' in sub
+              and "alternate" not in sub, lua)
+        xml = (root / XML_DIR_REL / "demo-standalone.xml").read_text(encoding="utf-8")
+        names = re.findall(r'name="([^"]+)"', xml)
+        check("standalone XML＝預設＋新增、依號碼排序",
+              names == ["Demo Rd 01 (MiniMap)", "Demo Rd 02 (MiniMap)", "Demo Rd 04 (MiniMap)"], str(names))
+        check("預設 XML 不含新增的路", "Rd 04" not in (root / XML_DIR_REL / "demo.xml").read_text(encoding="utf-8"))
+        raw = gsi.ui_json_path(root, "JP").read_text(encoding="utf-8")
+        check("新鍵四語各一次", all(gsi.ui_json_path(root, lang).read_text(encoding="utf-8")
+                                     .count(f'"{ui_key("demo", 4)}"') == 1 for lang in gsi.UI_LANGS)
+              and "デモ 04号線（ミニマップ補完）" in raw, raw)
+        check("verify 通過含替代補線的生成物", verify(root, prefer=[]).ok)
+        (root / XML_DIR_REL / "demo-standalone.xml").unlink()
+        res = verify(root, prefer=[])
+        check("verify 抓到缺 standalone XML", any("demo-standalone.xml" in e for e in res.errors), str(res.errors))
+        (root / SUPPLEMENTS_DIR_NAME / "demo.json").write_text(json.dumps(_doc()), encoding="utf-8")
+        (root / XML_DIR_REL / "demo-standalone.xml").write_text("x", encoding="utf-8")
+        gen(root)
+        check("拿掉 alternate 後 gen 清掉 standalone XML 與新鍵",
+              not (root / XML_DIR_REL / "demo-standalone.xml").exists()
+              and ui_key("demo", 4) not in gsi.ui_json_path(root, "EN").read_text(encoding="utf-8"))
+
+    with tempfile.TemporaryDirectory() as td:
+        numbers = (999, 1000, 9999)
+        roads = [{**alt()["roads"][0], "no": n, "points": [n, 100, n, 180]} for n in numbers]
+        root = _fixture(Path(td) / "digits", _doc(alternate=alt(roads=roads)))
+        res, _ = gen(root)
+        check("補線跨入四位數", res.ok, str(res.errors))
+        if res.ok:
+            xml = (root / XML_DIR_REL / "demo-standalone.xml").read_text(encoding="utf-8")
+            check("XML 保留完整路號", all(f'name="Demo Rd {n} (MiniMap)"' in xml for n in numbers))
+            for lang in gsi.UI_LANGS:
+                ui = json.loads(gsi.ui_json_path(root, lang).read_text(encoding="utf-8"))
+                check(f"{lang} 四位數路號與鍵一致", all(
+                    str(n) in ui.get(f"UI_MinidoracatMiniMapModMaps_Road_demo_{n}", "") for n in numbers))
+    bad("路號超過四位數", _doc(alternate=alt(roads=[{**alt()["roads"][0], "no": 10000}])),
+        "alternate.roads[0].no")
+    bad("退役號碼超過四位數", _doc(retired=[10000]), "retired[0]")
+
+    bad("替代補線與預設重號", _doc(alternate=alt(roads=[{**alt()["roads"][0], "no": 2}])), "alternate.roads[0].no=2 重複")
+    bad("替代補線重用退役號碼", _doc(alternate=alt(roads=[{**alt()["roads"][0], "no": 3}])), "不得重用")
+    bad("替代補線與預設搜尋簽章相同",
+        _doc(alternate=alt(roads=[{**alt()["roads"][0], "points": [100, 100, 100, 180]}])), "搜尋簽章相同")
+    bad("替代補線沒有新增的路", _doc(alternate=alt(roads=[])), "alternate.roads 必須是非空陣列")
+    bad("替代補線缺 absent_map_dir", _doc(alternate={"roads": alt()["roads"]}), "absent_map_dir")
+    bad("absent_map_dir 前後空白", _doc(alternate=alt(absent_map_dir="Demo Town Fix ")), "前後不得有空白")
+    bad("absent_map_dir 等於自己的目錄", _doc(alternate=alt(absent_map_dir="demo town")), "不得等於 source.map_dir")
+    bad("替代補線巢狀", _doc(alternate=alt(alternate=alt())), "不可巢狀")
+    bad("替代補線不是物件", _doc(alternate=[]), "alternate 必須是物件")
+    with tempfile.TemporaryDirectory() as td:
+        root = _fixture(Path(td) / "c", _doc(alternate=alt()))
+        (root / SUPPLEMENTS_DIR_NAME / "demo-standalone.json").write_text(
+            json.dumps(_doc(dataset="demo-standalone", retired=[])), encoding="utf-8")
+        res, _ = gen(root)
+        check("拒收：standalone 檔名與別的 dataset 撞名", not res.ok and any("撞名" in e for e in res.errors)
+              and not (root / TABLE_REL).exists(), str(res.errors))
+
     print(f"\n{'✅' if n_ok == n_all else '❌'} selftest {n_ok}/{n_all}")
     return 0 if n_ok == n_all else 1
 
@@ -609,6 +760,9 @@ def main(argv: list[str] | None = None) -> int:
         _print_result("gen 補充道路", result)
         for ds in sorted(sups):
             print(f"   {ds:24s} {len(sups[ds].roads):4d} 條（{sups[ds].map_dir}）")
+            if sups[ds].alternate:
+                print(f"   {standalone(ds):24s} {len(sups[ds].alternate.roads):4d} 條"
+                      f"（未載 {sups[ds].alternate.absent_map_dir} 時整份改用）")
         return 0 if result.ok else 1
     if args.cmd == "verify":
         result = verify(PROJECT_ROOT, prefer=args.prefer or [])

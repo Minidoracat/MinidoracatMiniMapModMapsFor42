@@ -1,0 +1,1959 @@
+<streets version="1">
+    <street name="Nekomata Ridge Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="12266.5" y="8442.5"/>
+            <point x="12517.5" y="8442.5"/>
+            <point x="12518.5" y="8444.5"/>
+            <point x="12526.5" y="8444.5"/>
+            <point x="12527.5" y="8442.5"/>
+            <point x="12614.5" y="8442.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="12196.5" y="8516.5"/>
+            <point x="12196.5" y="8547.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="12253.5" y="8510.5"/>
+            <point x="12248.5" y="8515.5"/>
+            <point x="12167.0" y="8515.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="12615.5" y="8443.5"/>
+            <point x="12615.5" y="8582.5"/>
+            <point x="12617.0" y="8584.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 05 (MiniMap)" width="11">
+        <points>
+            <point x="12196.5" y="8547.5"/>
+            <point x="12200.0" y="8568.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="12197.5" y="8546.5"/>
+            <point x="12209.5" y="8546.5"/>
+            <point x="12217.5" y="8549.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 07 (MiniMap)" width="18">
+        <points>
+            <point x="12217.5" y="8549.5"/>
+            <point x="12222.5" y="8549.5"/>
+            <point x="12227.5" y="8554.5"/>
+            <point x="12232.5" y="8554.5"/>
+            <point x="12236.0" y="8558.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 08 (MiniMap)" width="7">
+        <points>
+            <point x="12223.0" y="8577.5"/>
+            <point x="12242.5" y="8577.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="12236.0" y="8558.0"/>
+            <point x="12245.5" y="8567.5"/>
+            <point x="12245.5" y="8572.5"/>
+            <point x="12243.5" y="8573.5"/>
+            <point x="12242.0" y="8581.5"/>
+            <point x="12243.5" y="8582.5"/>
+            <point x="12243.0" y="8604.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 10 (MiniMap)" width="4">
+        <points>
+            <point x="12605.0" y="8449.0"/>
+            <point x="12604.5" y="8672.5"/>
+            <point x="12602.5" y="8672.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 11 (MiniMap)" width="8">
+        <points>
+            <point x="12207.5" y="8580.5"/>
+            <point x="12211.5" y="8584.0"/>
+            <point x="12243.5" y="8586.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 12 (MiniMap)" width="11">
+        <points>
+            <point x="12243.0" y="8604.5"/>
+            <point x="12239.0" y="8624.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 13 (MiniMap)" width="10">
+        <points>
+            <point x="12617.5" y="8588.5"/>
+            <point x="12624.5" y="8588.5"/>
+            <point x="12625.5" y="8590.5"/>
+            <point x="12631.5" y="8590.5"/>
+            <point x="12632.5" y="8588.5"/>
+            <point x="12636.5" y="8588.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 14 (MiniMap)" width="14">
+        <points>
+            <point x="12636.5" y="8588.5"/>
+            <point x="12638.5" y="8591.5"/>
+            <point x="12639.0" y="8609.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 15 (MiniMap)" width="8">
+        <points>
+            <point x="12782.5" y="8628.5"/>
+            <point x="12778.5" y="8628.5"/>
+            <point x="12767.5" y="8615.5"/>
+            <point x="12761.5" y="8614.5"/>
+            <point x="12762.0" y="8613.0"/>
+            <point x="12758.5" y="8607.5"/>
+            <point x="12754.5" y="8605.0"/>
+            <point x="12753.0" y="8600.0"/>
+            <point x="12751.5" y="8599.5"/>
+            <point x="12752.5" y="8594.5"/>
+            <point x="12758.5" y="8587.5"/>
+            <point x="12765.5" y="8586.5"/>
+            <point x="12771.5" y="8588.5"/>
+            <point x="12776.5" y="8593.5"/>
+            <point x="12779.5" y="8601.5"/>
+            <point x="12784.5" y="8605.5"/>
+            <point x="12784.5" y="8623.5"/>
+            <point x="12782.5" y="8624.5"/>
+            <point x="12782.5" y="8631.5"/>
+            <point x="12784.5" y="8634.5"/>
+            <point x="12784.0" y="8657.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 16 (MiniMap)" width="8">
+        <points>
+            <point x="12806.5" y="8600.5"/>
+            <point x="12784.5" y="8601.5"/>
+            <point x="12767.5" y="8614.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 17 (MiniMap)" width="4">
+        <points>
+            <point x="12178.0" y="8614.5"/>
+            <point x="12178.0" y="8622.5"/>
+            <point x="12202.5" y="8623.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 18 (MiniMap)" width="4">
+        <points>
+            <point x="12202.5" y="8623.0"/>
+            <point x="12224.5" y="8622.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 19 (MiniMap)" width="13">
+        <points>
+            <point x="12224.5" y="8622.0"/>
+            <point x="12252.5" y="8620.5"/>
+            <point x="12257.5" y="8617.5"/>
+            <point x="12266.5" y="8617.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 20 (MiniMap)" width="6">
+        <points>
+            <point x="12253.0" y="8620.5"/>
+            <point x="12253.5" y="8657.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 21 (MiniMap)" width="7">
+        <points>
+            <point x="12216.0" y="8331.0"/>
+            <point x="12237.5" y="8341.5"/>
+            <point x="12254.0" y="8358.0"/>
+            <point x="12266.5" y="8383.5"/>
+            <point x="12266.5" y="9000.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 22 (MiniMap)" width="8">
+        <points>
+            <point x="12615.5" y="8623.5"/>
+            <point x="12613.0" y="8652.5"/>
+            <point x="12616.5" y="8683.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 23 (MiniMap)" width="4">
+        <points>
+            <point x="12619.5" y="8617.5"/>
+            <point x="12622.5" y="8620.5"/>
+            <point x="12622.5" y="8637.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 24 (MiniMap)" width="8">
+        <points>
+            <point x="12622.5" y="8637.5"/>
+            <point x="12622.5" y="8643.5"/>
+            <point x="12625.5" y="8646.5"/>
+            <point x="12626.5" y="8654.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 25 (MiniMap)" width="8">
+        <points>
+            <point x="12642.5" y="8640.5"/>
+            <point x="12638.5" y="8642.5"/>
+            <point x="12616.5" y="8644.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 26 (MiniMap)" width="8">
+        <points>
+            <point x="12639.0" y="8609.5"/>
+            <point x="12638.5" y="8615.5"/>
+            <point x="12643.5" y="8620.5"/>
+            <point x="12643.5" y="8624.5"/>
+            <point x="12642.0" y="8625.5"/>
+            <point x="12642.0" y="8641.5"/>
+            <point x="12639.5" y="8645.5"/>
+            <point x="12642.5" y="8651.5"/>
+            <point x="12639.5" y="8657.0"/>
+            <point x="12638.5" y="8660.5"/>
+            <point x="12634.5" y="8665.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 27 (MiniMap)" width="6">
+        <points>
+            <point x="12206.5" y="8688.5"/>
+            <point x="12136.0" y="8689.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 28 (MiniMap)" width="10">
+        <points>
+            <point x="12224.5" y="8692.5"/>
+            <point x="12218.5" y="8688.5"/>
+            <point x="12206.5" y="8688.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 29 (MiniMap)" width="4">
+        <points>
+            <point x="12222.5" y="8688.5"/>
+            <point x="12224.0" y="8687.0"/>
+            <point x="12226.0" y="8688.0"/>
+            <point x="12226.5" y="8686.5"/>
+            <point x="12241.5" y="8686.0"/>
+            <point x="12242.5" y="8682.0"/>
+            <point x="12266.5" y="8683.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 30 (MiniMap)" width="9">
+        <points>
+            <point x="12253.5" y="8657.5"/>
+            <point x="12253.5" y="8668.5"/>
+            <point x="12249.5" y="8673.5"/>
+            <point x="12249.5" y="8675.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 31 (MiniMap)" width="6">
+        <points>
+            <point x="12319.5" y="8684.5"/>
+            <point x="12315.5" y="8688.5"/>
+            <point x="12292.5" y="8689.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 32 (MiniMap)" width="6">
+        <points>
+            <point x="12290.0" y="8683.0"/>
+            <point x="12292.5" y="8680.5"/>
+            <point x="12316.5" y="8680.5"/>
+            <point x="12321.5" y="8686.5"/>
+            <point x="12391.5" y="8687.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 33 (MiniMap)" width="8">
+        <points>
+            <point x="12391.5" y="8687.0"/>
+            <point x="12402.5" y="8687.0"/>
+            <point x="12403.5" y="8685.0"/>
+            <point x="12412.5" y="8685.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 34 (MiniMap)" width="6">
+        <points>
+            <point x="12412.5" y="8685.0"/>
+            <point x="12415.5" y="8685.0"/>
+            <point x="12416.5" y="8687.0"/>
+            <point x="12548.5" y="8687.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 35 (MiniMap)" width="6">
+        <points>
+            <point x="12548.5" y="8687.5"/>
+            <point x="12561.5" y="8687.5"/>
+            <point x="12562.5" y="8685.5"/>
+            <point x="12569.5" y="8685.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 36 (MiniMap)" width="11">
+        <points>
+            <point x="12575.5" y="8699.5"/>
+            <point x="12575.5" y="8686.5"/>
+            <point x="12569.5" y="8692.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 37 (MiniMap)" width="16">
+        <points>
+            <point x="12569.5" y="8685.0"/>
+            <point x="12591.5" y="8684.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 38 (MiniMap)" width="4">
+        <points>
+            <point x="12591.5" y="8684.5"/>
+            <point x="12597.5" y="8684.0"/>
+            <point x="12598.5" y="8681.5"/>
+            <point x="12615.5" y="8683.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 39 (MiniMap)" width="7">
+        <points>
+            <point x="12599.5" y="8696.5"/>
+            <point x="12663.5" y="8696.5"/>
+            <point x="12666.5" y="8699.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 40 (MiniMap)" width="9">
+        <points>
+            <point x="12642.5" y="8665.5"/>
+            <point x="12642.5" y="8666.5"/>
+            <point x="12646.5" y="8669.5"/>
+            <point x="12656.5" y="8668.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 41 (MiniMap)" width="4">
+        <points>
+            <point x="12615.5" y="8683.5"/>
+            <point x="12620.5" y="8683.5"/>
+            <point x="12623.5" y="8681.5"/>
+            <point x="12721.5" y="8682.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 42 (MiniMap)" width="6">
+        <points>
+            <point x="12656.5" y="8668.0"/>
+            <point x="12661.5" y="8667.5"/>
+            <point x="12666.5" y="8663.5"/>
+            <point x="12727.5" y="8663.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 43 (MiniMap)" width="6">
+        <points>
+            <point x="12666.0" y="8672.0"/>
+            <point x="12776.5" y="8672.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 44 (MiniMap)" width="4">
+        <points>
+            <point x="12727.5" y="8663.0"/>
+            <point x="12764.5" y="8664.5"/>
+            <point x="12771.5" y="8663.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 45 (MiniMap)" width="12">
+        <points>
+            <point x="12784.0" y="8657.5"/>
+            <point x="12781.5" y="8680.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 46 (MiniMap)" width="7">
+        <points>
+            <point x="12913.5" y="8694.5"/>
+            <point x="12899.5" y="8694.5"/>
+            <point x="12897.5" y="8696.5"/>
+            <point x="12671.5" y="8696.5"/>
+            <point x="12668.5" y="8699.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 47 (MiniMap)" width="4">
+        <points>
+            <point x="12725.5" y="8686.0"/>
+            <point x="12846.0" y="8686.0"/>
+            <point x="12845.0" y="8684.0"/>
+            <point x="12848.5" y="8680.5"/>
+            <point x="12896.5" y="8680.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 48 (MiniMap)" width="4">
+        <points>
+            <point x="12776.5" y="8672.5"/>
+            <point x="12780.5" y="8672.5"/>
+            <point x="12783.5" y="8674.5"/>
+            <point x="12850.5" y="8673.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 49 (MiniMap)" width="6">
+        <points>
+            <point x="12844.5" y="8684.5"/>
+            <point x="12848.5" y="8688.5"/>
+            <point x="12904.5" y="8688.5"/>
+            <point x="12908.5" y="8684.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 50 (MiniMap)" width="8">
+        <points>
+            <point x="12896.5" y="8680.5"/>
+            <point x="12905.5" y="8680.5"/>
+            <point x="12910.5" y="8684.5"/>
+            <point x="12914.5" y="8684.5"/>
+            <point x="12916.5" y="8686.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 51 (MiniMap)" width="6">
+        <points>
+            <point x="12938.5" y="8686.5"/>
+            <point x="12922.5" y="8686.5"/>
+            <point x="12920.5" y="8684.5"/>
+            <point x="12918.0" y="8686.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 52 (MiniMap)" width="4">
+        <points>
+            <point x="12916.5" y="8686.5"/>
+            <point x="12925.5" y="8694.5"/>
+            <point x="13077.5" y="8694.5"/>
+            <point x="13079.5" y="8696.5"/>
+            <point x="13082.5" y="8696.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 53 (MiniMap)" width="6">
+        <points>
+            <point x="13198.5" y="8679.5"/>
+            <point x="13169.5" y="8680.5"/>
+            <point x="13165.5" y="8686.5"/>
+            <point x="13087.5" y="8686.5"/>
+            <point x="13086.5" y="8684.5"/>
+            <point x="13079.5" y="8684.5"/>
+            <point x="13078.5" y="8686.5"/>
+            <point x="12938.5" y="8686.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 54 (MiniMap)" width="6">
+        <points>
+            <point x="13165.5" y="8684.5"/>
+            <point x="13169.5" y="8688.5"/>
+            <point x="13198.5" y="8687.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 55 (MiniMap)" width="9">
+        <points>
+            <point x="12288.5" y="8684.5"/>
+            <point x="12290.5" y="8686.5"/>
+            <point x="12292.5" y="8696.5"/>
+            <point x="12290.5" y="8707.5"/>
+            <point x="12290.5" y="8716.5"/>
+            <point x="12292.5" y="8719.5"/>
+            <point x="12292.5" y="8733.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 56 (MiniMap)" width="5">
+        <points>
+            <point x="12515.0" y="8720.5"/>
+            <point x="12518.5" y="8718.5"/>
+            <point x="12519.0" y="8712.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 57 (MiniMap)" width="3">
+        <points>
+            <point x="12518.5" y="8718.5"/>
+            <point x="12518.5" y="8721.5"/>
+            <point x="12528.5" y="8731.5"/>
+            <point x="12529.5" y="8731.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 58 (MiniMap)" width="16">
+        <points>
+            <point x="12529.5" y="8729.5"/>
+            <point x="12530.5" y="8749.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 59 (MiniMap)" width="5">
+        <points>
+            <point x="12551.5" y="8725.5"/>
+            <point x="12547.5" y="8724.5"/>
+            <point x="12535.5" y="8725.5"/>
+            <point x="12531.0" y="8728.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 60 (MiniMap)" width="18">
+        <points>
+            <point x="12533.5" y="8704.0"/>
+            <point x="12553.5" y="8708.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 61 (MiniMap)" width="6">
+        <points>
+            <point x="12551.5" y="8720.5"/>
+            <point x="12551.5" y="8727.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 62 (MiniMap)" width="18">
+        <points>
+            <point x="12563.0" y="8698.5"/>
+            <point x="12553.5" y="8707.5"/>
+            <point x="12551.5" y="8720.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 63 (MiniMap)" width="16">
+        <points>
+            <point x="12588.5" y="8705.5"/>
+            <point x="12580.5" y="8706.0"/>
+            <point x="12578.5" y="8708.0"/>
+            <point x="12577.5" y="8706.5"/>
+            <point x="12567.5" y="8707.0"/>
+            <point x="12564.5" y="8705.5"/>
+            <point x="12563.5" y="8707.5"/>
+            <point x="12561.0" y="8706.0"/>
+            <point x="12557.5" y="8710.0"/>
+            <point x="12557.0" y="8713.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 64 (MiniMap)" width="8">
+        <points>
+            <point x="12556.5" y="8713.5"/>
+            <point x="12557.5" y="8716.5"/>
+            <point x="12568.0" y="8725.0"/>
+            <point x="12576.5" y="8722.5"/>
+            <point x="12580.5" y="8724.5"/>
+            <point x="12589.5" y="8723.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 65 (MiniMap)" width="8">
+        <points>
+            <point x="12589.5" y="8731.5"/>
+            <point x="12589.5" y="8710.5"/>
+            <point x="12588.0" y="8706.5"/>
+            <point x="12588.5" y="8701.5"/>
+            <point x="12590.0" y="8700.5"/>
+            <point x="12590.5" y="8688.5"/>
+            <point x="12593.5" y="8688.5"/>
+            <point x="12599.5" y="8696.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 66 (MiniMap)" width="13">
+        <points>
+            <point x="12667.5" y="8700.5"/>
+            <point x="12667.5" y="8728.5"/>
+            <point x="12666.0" y="8731.0"/>
+            <point x="12667.5" y="8731.5"/>
+            <point x="12667.5" y="8745.5"/>
+            <point x="12665.5" y="8746.5"/>
+            <point x="12665.5" y="8748.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 67 (MiniMap)" width="15">
+        <points>
+            <point x="12693.5" y="8734.5"/>
+            <point x="12698.0" y="8739.0"/>
+            <point x="12701.0" y="8739.0"/>
+            <point x="12705.0" y="8743.5"/>
+            <point x="12708.0" y="8743.5"/>
+            <point x="12707.0" y="8746.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 68 (MiniMap)" width="6">
+        <points>
+            <point x="12775.5" y="8726.0"/>
+            <point x="12748.5" y="8725.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 69 (MiniMap)" width="4">
+        <points>
+            <point x="12767.5" y="8725.5"/>
+            <point x="12767.0" y="8747.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 70 (MiniMap)" width="8">
+        <points>
+            <point x="12799.5" y="8727.5"/>
+            <point x="12799.5" y="8751.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 71 (MiniMap)" width="9">
+        <points>
+            <point x="12851.0" y="8747.0"/>
+            <point x="12856.5" y="8742.5"/>
+            <point x="12855.5" y="8725.5"/>
+            <point x="12804.5" y="8725.5"/>
+            <point x="12803.5" y="8728.5"/>
+            <point x="12796.5" y="8728.5"/>
+            <point x="12795.5" y="8726.5"/>
+            <point x="12775.5" y="8726.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 72 (MiniMap)" width="6">
+        <points>
+            <point x="12842.5" y="8726.5"/>
+            <point x="12842.5" y="8741.0"/>
+            <point x="12849.5" y="8747.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 73 (MiniMap)" width="4">
+        <points>
+            <point x="12913.5" y="8724.5"/>
+            <point x="12908.5" y="8729.5"/>
+            <point x="12897.5" y="8730.5"/>
+            <point x="12897.0" y="8762.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 74 (MiniMap)" width="13">
+        <points>
+            <point x="12918.0" y="8686.0"/>
+            <point x="12914.5" y="8688.5"/>
+            <point x="12915.0" y="8730.5"/>
+            <point x="12917.0" y="8731.5"/>
+            <point x="12917.0" y="8739.5"/>
+            <point x="12915.0" y="8740.5"/>
+            <point x="12915.5" y="8749.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 75 (MiniMap)" width="5">
+        <points>
+            <point x="12292.5" y="8733.5"/>
+            <point x="12292.5" y="8742.5"/>
+            <point x="12285.5" y="8748.5"/>
+            <point x="12284.5" y="8746.5"/>
+            <point x="12275.5" y="8746.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 76 (MiniMap)" width="7">
+        <points>
+            <point x="12530.5" y="8749.0"/>
+            <point x="12533.0" y="8754.5"/>
+            <point x="12558.5" y="8756.5"/>
+            <point x="12576.5" y="8754.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 77 (MiniMap)" width="12">
+        <points>
+            <point x="12576.5" y="8739.5"/>
+            <point x="12576.5" y="8755.0"/>
+            <point x="12578.5" y="8757.5"/>
+            <point x="12578.0" y="8775.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 78 (MiniMap)" width="4">
+        <points>
+            <point x="12598.0" y="8701.5"/>
+            <point x="12598.5" y="8806.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 79 (MiniMap)" width="12">
+        <points>
+            <point x="12696.5" y="8737.5"/>
+            <point x="12695.0" y="8739.0"/>
+            <point x="12693.0" y="8738.0"/>
+            <point x="12692.5" y="8739.5"/>
+            <point x="12683.0" y="8740.0"/>
+            <point x="12679.5" y="8745.5"/>
+            <point x="12681.5" y="8746.5"/>
+            <point x="12681.5" y="8756.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 80 (MiniMap)" width="10">
+        <points>
+            <point x="12748.5" y="8725.0"/>
+            <point x="12735.5" y="8727.5"/>
+            <point x="12735.5" y="8743.0"/>
+            <point x="12740.0" y="8752.0"/>
+            <point x="12750.0" y="8755.5"/>
+            <point x="12760.5" y="8751.5"/>
+            <point x="12773.0" y="8753.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 81 (MiniMap)" width="8">
+        <points>
+            <point x="12707.0" y="8746.0"/>
+            <point x="12708.5" y="8747.5"/>
+            <point x="12710.5" y="8746.5"/>
+            <point x="12711.5" y="8749.5"/>
+            <point x="12719.5" y="8750.5"/>
+            <point x="12722.5" y="8753.5"/>
+            <point x="12732.5" y="8757.5"/>
+            <point x="12752.5" y="8779.5"/>
+            <point x="12752.5" y="8782.0"/>
+            <point x="12756.5" y="8786.5"/>
+            <point x="12756.5" y="8789.5"/>
+            <point x="12759.0" y="8790.5"/>
+            <point x="12759.5" y="8797.5"/>
+            <point x="12757.5" y="8798.5"/>
+            <point x="12757.5" y="8802.0"/>
+            <point x="12760.0" y="8807.0"/>
+            <point x="12764.0" y="8807.0"/>
+            <point x="12764.5" y="8826.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 82 (MiniMap)" width="13">
+        <points>
+            <point x="12776.5" y="8766.5"/>
+            <point x="12754.5" y="8763.5"/>
+            <point x="12752.5" y="8754.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 83 (MiniMap)" width="11">
+        <points>
+            <point x="12767.0" y="8747.5"/>
+            <point x="12764.0" y="8768.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 84 (MiniMap)" width="14">
+        <points>
+            <point x="12783.0" y="8762.5"/>
+            <point x="12795.5" y="8762.5"/>
+            <point x="12804.5" y="8754.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 85 (MiniMap)" width="7">
+        <points>
+            <point x="12808.0" y="8774.5"/>
+            <point x="12808.5" y="8769.5"/>
+            <point x="12805.5" y="8765.5"/>
+            <point x="12805.5" y="8759.5"/>
+            <point x="12797.5" y="8751.5"/>
+            <point x="12792.0" y="8752.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 86 (MiniMap)" width="10">
+        <points>
+            <point x="12804.5" y="8754.0"/>
+            <point x="12807.5" y="8751.5"/>
+            <point x="12830.5" y="8751.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 87 (MiniMap)" width="13">
+        <points>
+            <point x="12830.5" y="8751.5"/>
+            <point x="12845.5" y="8751.5"/>
+            <point x="12851.0" y="8747.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 88 (MiniMap)" width="10">
+        <points>
+            <point x="12915.5" y="8749.5"/>
+            <point x="12917.5" y="8759.5"/>
+            <point x="12915.5" y="8761.5"/>
+            <point x="12913.5" y="8779.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 89 (MiniMap)" width="8">
+        <points>
+            <point x="12916.5" y="8760.5"/>
+            <point x="12920.5" y="8760.5"/>
+            <point x="12921.5" y="8762.0"/>
+            <point x="12941.5" y="8762.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 90 (MiniMap)" width="5">
+        <points>
+            <point x="12941.5" y="8762.5"/>
+            <point x="12949.5" y="8761.0"/>
+            <point x="12950.5" y="8759.0"/>
+            <point x="12966.5" y="8759.5"/>
+            <point x="12970.5" y="8761.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 91 (MiniMap)" width="11">
+        <points>
+            <point x="12971.5" y="8756.5"/>
+            <point x="12971.5" y="8750.5"/>
+            <point x="12983.0" y="8739.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 92 (MiniMap)" width="8">
+        <points>
+            <point x="12983.0" y="8739.0"/>
+            <point x="12986.5" y="8735.5"/>
+            <point x="13024.5" y="8735.5"/>
+            <point x="13043.5" y="8753.5"/>
+            <point x="13045.5" y="8778.5"/>
+            <point x="13042.5" y="8782.5"/>
+            <point x="13042.5" y="8785.5"/>
+            <point x="13040.5" y="8786.5"/>
+            <point x="13040.0" y="8801.0"/>
+            <point x="13024.0" y="8817.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 93 (MiniMap)" width="4">
+        <points>
+            <point x="12300.5" y="8787.5"/>
+            <point x="12282.5" y="8806.5"/>
+            <point x="12266.5" y="8806.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 94 (MiniMap)" width="11">
+        <points>
+            <point x="12287.5" y="8749.5"/>
+            <point x="12291.5" y="8753.5"/>
+            <point x="12291.5" y="8784.5"/>
+            <point x="12275.5" y="8798.5"/>
+            <point x="12266.5" y="8798.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 95 (MiniMap)" width="13">
+        <points>
+            <point x="12583.0" y="8819.5"/>
+            <point x="12584.5" y="8818.5"/>
+            <point x="12585.5" y="8813.5"/>
+            <point x="12590.5" y="8801.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 96 (MiniMap)" width="5">
+        <points>
+            <point x="12598.5" y="8806.5"/>
+            <point x="12598.5" y="8815.5"/>
+            <point x="12593.5" y="8822.5"/>
+            <point x="12593.5" y="8826.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 97 (MiniMap)" width="8">
+        <points>
+            <point x="12697.5" y="8823.5"/>
+            <point x="12694.5" y="8820.5"/>
+            <point x="12684.5" y="8820.5"/>
+            <point x="12681.0" y="8817.0"/>
+            <point x="12678.5" y="8818.5"/>
+            <point x="12674.5" y="8819.5"/>
+            <point x="12673.5" y="8817.5"/>
+            <point x="12666.5" y="8817.5"/>
+            <point x="12665.5" y="8819.5"/>
+            <point x="12662.5" y="8817.5"/>
+            <point x="12661.5" y="8819.5"/>
+            <point x="12624.5" y="8819.0"/>
+            <point x="12619.5" y="8820.5"/>
+            <point x="12596.5" y="8820.5"/>
+            <point x="12586.5" y="8818.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 98 (MiniMap)" width="11">
+        <points>
+            <point x="12669.5" y="8751.5"/>
+            <point x="12668.0" y="8760.5"/>
+            <point x="12668.5" y="8787.5"/>
+            <point x="12666.5" y="8789.5"/>
+            <point x="12667.5" y="8809.5"/>
+            <point x="12666.5" y="8811.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 99 (MiniMap)" width="5">
+        <points>
+            <point x="12663.5" y="8794.5"/>
+            <point x="12668.5" y="8794.5"/>
+            <point x="12667.5" y="8796.5"/>
+            <point x="12671.5" y="8800.5"/>
+            <point x="12672.0" y="8813.0"/>
+            <point x="12673.5" y="8814.5"/>
+            <point x="12676.0" y="8814.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 100 (MiniMap)" width="4">
+        <points>
+            <point x="12682.5" y="8817.5"/>
+            <point x="12687.5" y="8812.5"/>
+            <point x="12701.5" y="8813.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 101 (MiniMap)" width="8">
+        <points>
+            <point x="12764.0" y="8768.5"/>
+            <point x="12765.0" y="8800.0"/>
+            <point x="12761.5" y="8803.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 102 (MiniMap)" width="7">
+        <points>
+            <point x="12786.5" y="8765.5"/>
+            <point x="12788.5" y="8767.5"/>
+            <point x="12787.5" y="8790.5"/>
+            <point x="12791.5" y="8792.5"/>
+            <point x="12789.5" y="8805.5"/>
+            <point x="12789.5" y="8810.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 103 (MiniMap)" width="7">
+        <points>
+            <point x="12792.5" y="8832.5"/>
+            <point x="12791.5" y="8814.5"/>
+            <point x="12789.5" y="8810.0"/>
+            <point x="12784.5" y="8805.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 104 (MiniMap)" width="4">
+        <points>
+            <point x="12819.5" y="8808.5"/>
+            <point x="12802.5" y="8807.5"/>
+            <point x="12797.5" y="8810.0"/>
+            <point x="12791.5" y="8812.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 105 (MiniMap)" width="9">
+        <points>
+            <point x="12790.5" y="8795.5"/>
+            <point x="12805.5" y="8794.5"/>
+            <point x="12808.0" y="8774.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 106 (MiniMap)" width="6">
+        <points>
+            <point x="12913.5" y="8779.5"/>
+            <point x="12913.5" y="8785.5"/>
+            <point x="12915.5" y="8786.5"/>
+            <point x="12915.5" y="8844.5"/>
+            <point x="12914.0" y="8846.0"/>
+            <point x="12916.5" y="8848.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 107 (MiniMap)" width="16">
+        <points>
+            <point x="12951.5" y="8783.5"/>
+            <point x="12935.5" y="8783.5"/>
+            <point x="12928.5" y="8790.5"/>
+            <point x="12914.5" y="8790.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 108 (MiniMap)" width="13">
+        <points>
+            <point x="12970.5" y="8788.5"/>
+            <point x="12958.5" y="8789.5"/>
+            <point x="12951.5" y="8783.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 109 (MiniMap)" width="10">
+        <points>
+            <point x="12960.5" y="8789.5"/>
+            <point x="12961.5" y="8809.5"/>
+            <point x="12963.5" y="8812.5"/>
+            <point x="12963.5" y="8816.5"/>
+            <point x="12966.5" y="8819.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 110 (MiniMap)" width="8">
+        <points>
+            <point x="12971.5" y="8839.5"/>
+            <point x="12972.0" y="8832.5"/>
+            <point x="12975.5" y="8827.0"/>
+            <point x="12974.0" y="8821.0"/>
+            <point x="12972.0" y="8822.0"/>
+            <point x="12970.5" y="8820.5"/>
+            <point x="12971.0" y="8817.5"/>
+            <point x="12973.0" y="8816.5"/>
+            <point x="12974.0" y="8806.5"/>
+            <point x="12972.0" y="8805.5"/>
+            <point x="12972.5" y="8792.5"/>
+            <point x="12970.5" y="8791.5"/>
+            <point x="12970.0" y="8784.5"/>
+            <point x="12972.0" y="8783.5"/>
+            <point x="12972.0" y="8776.5"/>
+            <point x="12973.5" y="8775.5"/>
+            <point x="12971.5" y="8756.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 111 (MiniMap)" width="16">
+        <points>
+            <point x="13064.5" y="8782.5"/>
+            <point x="13060.5" y="8802.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 112 (MiniMap)" width="6">
+        <points>
+            <point x="13084.5" y="8798.5"/>
+            <point x="13086.5" y="8800.5"/>
+            <point x="13102.5" y="8799.5"/>
+            <point x="13105.5" y="8801.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 113 (MiniMap)" width="5">
+        <points>
+            <point x="12321.0" y="8830.5"/>
+            <point x="12321.5" y="8821.5"/>
+            <point x="12319.5" y="8822.5"/>
+            <point x="12322.5" y="8822.0"/>
+            <point x="12328.5" y="8826.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 114 (MiniMap)" width="4">
+        <points>
+            <point x="12328.5" y="8826.0"/>
+            <point x="12332.5" y="8828.5"/>
+            <point x="12333.0" y="8826.5"/>
+            <point x="12327.0" y="8830.5"/>
+            <point x="12328.5" y="8866.5"/>
+            <point x="12326.0" y="8869.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 115 (MiniMap)" width="14">
+        <points>
+            <point x="12341.0" y="8831.0"/>
+            <point x="12345.5" y="8835.5"/>
+            <point x="12346.5" y="8865.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 116 (MiniMap)" width="5">
+        <points>
+            <point x="12356.5" y="8825.5"/>
+            <point x="12356.0" y="8826.5"/>
+            <point x="12358.0" y="8847.0"/>
+            <point x="12360.5" y="8850.5"/>
+            <point x="12360.5" y="8859.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 117 (MiniMap)" width="6">
+        <points>
+            <point x="12580.0" y="8828.5"/>
+            <point x="12581.5" y="8845.5"/>
+            <point x="12580.5" y="8872.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 118 (MiniMap)" width="8">
+        <points>
+            <point x="12593.5" y="8826.5"/>
+            <point x="12590.5" y="8834.5"/>
+            <point x="12590.0" y="8859.5"/>
+            <point x="12593.5" y="8860.5"/>
+            <point x="12589.5" y="8871.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 119 (MiniMap)" width="12">
+        <points>
+            <point x="12601.5" y="8835.0"/>
+            <point x="12601.5" y="8855.5"/>
+            <point x="12606.5" y="8860.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 120 (MiniMap)" width="10">
+        <points>
+            <point x="12640.5" y="8844.5"/>
+            <point x="12639.5" y="8852.5"/>
+            <point x="12630.5" y="8863.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 121 (MiniMap)" width="7">
+        <points>
+            <point x="12664.0" y="8829.5"/>
+            <point x="12688.5" y="8829.5"/>
+            <point x="12694.5" y="8835.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 122 (MiniMap)" width="12">
+        <points>
+            <point x="12701.5" y="8813.5"/>
+            <point x="12702.5" y="8818.5"/>
+            <point x="12697.5" y="8823.5"/>
+            <point x="12699.0" y="8826.5"/>
+            <point x="12699.0" y="8834.0"/>
+            <point x="12696.5" y="8835.5"/>
+            <point x="12697.0" y="8852.0"/>
+            <point x="12699.0" y="8855.5"/>
+            <point x="12698.5" y="8869.5"/>
+            <point x="12696.5" y="8878.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 123 (MiniMap)" width="6">
+        <points>
+            <point x="12764.5" y="8826.5"/>
+            <point x="12764.5" y="8834.5"/>
+            <point x="12762.5" y="8838.5"/>
+            <point x="12759.5" y="8838.5"/>
+            <point x="12759.5" y="8858.5"/>
+            <point x="12757.5" y="8860.5"/>
+            <point x="12758.5" y="8880.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 124 (MiniMap)" width="4">
+        <points>
+            <point x="12763.5" y="8836.5"/>
+            <point x="12768.5" y="8841.5"/>
+            <point x="12807.5" y="8840.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 125 (MiniMap)" width="8">
+        <points>
+            <point x="12864.5" y="8846.5"/>
+            <point x="12861.5" y="8848.0"/>
+            <point x="12860.5" y="8850.5"/>
+            <point x="12811.5" y="8851.0"/>
+            <point x="12810.5" y="8849.5"/>
+            <point x="12764.5" y="8850.0"/>
+            <point x="12763.5" y="8851.5"/>
+            <point x="12760.5" y="8851.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 126 (MiniMap)" width="6">
+        <points>
+            <point x="12819.5" y="8808.5"/>
+            <point x="12822.5" y="8811.5"/>
+            <point x="12822.5" y="8849.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 127 (MiniMap)" width="9">
+        <points>
+            <point x="12807.5" y="8840.5"/>
+            <point x="12844.5" y="8839.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 128 (MiniMap)" width="13">
+        <points>
+            <point x="12844.5" y="8839.5"/>
+            <point x="12857.5" y="8839.5"/>
+            <point x="12863.5" y="8837.5"/>
+            <point x="12864.5" y="8847.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 129 (MiniMap)" width="10">
+        <points>
+            <point x="12893.5" y="8850.5"/>
+            <point x="12868.5" y="8850.5"/>
+            <point x="12867.5" y="8848.0"/>
+            <point x="12864.5" y="8846.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 130 (MiniMap)" width="14">
+        <points>
+            <point x="12955.5" y="8846.5"/>
+            <point x="12955.5" y="8842.5"/>
+            <point x="12957.5" y="8839.5"/>
+            <point x="12957.5" y="8831.5"/>
+            <point x="12963.5" y="8825.5"/>
+            <point x="12963.5" y="8822.5"/>
+            <point x="12966.5" y="8819.5"/>
+            <point x="12969.5" y="8819.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 131 (MiniMap)" width="12">
+        <points>
+            <point x="12977.5" y="8857.5"/>
+            <point x="12972.5" y="8853.5"/>
+            <point x="12972.5" y="8849.5"/>
+            <point x="12970.5" y="8847.5"/>
+            <point x="12971.5" y="8839.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 132 (MiniMap)" width="6">
+        <points>
+            <point x="13024.0" y="8817.5"/>
+            <point x="13016.5" y="8825.5"/>
+            <point x="12977.5" y="8825.5"/>
+            <point x="12976.5" y="8827.5"/>
+            <point x="12974.5" y="8827.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 133 (MiniMap)" width="18">
+        <points>
+            <point x="13060.5" y="8802.5"/>
+            <point x="13060.5" y="8815.5"/>
+            <point x="13056.5" y="8827.5"/>
+            <point x="13035.5" y="8847.5"/>
+            <point x="13033.5" y="8847.5"/>
+            <point x="13030.5" y="8850.5"/>
+            <point x="13002.5" y="8850.5"/>
+            <point x="12992.5" y="8854.5"/>
+            <point x="12989.5" y="8857.5"/>
+            <point x="12977.5" y="8857.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 134 (MiniMap)" width="8">
+        <points>
+            <point x="13084.5" y="8834.5"/>
+            <point x="13117.5" y="8834.5"/>
+            <point x="13119.5" y="8836.5"/>
+            <point x="13118.5" y="8842.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 135 (MiniMap)" width="8">
+        <points>
+            <point x="12337.0" y="8881.5"/>
+            <point x="12279.5" y="8881.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 136 (MiniMap)" width="3">
+        <points>
+            <point x="12336.5" y="8881.5"/>
+            <point x="12347.5" y="8881.5"/>
+            <point x="12348.5" y="8882.5"/>
+            <point x="12349.5" y="8882.5"/>
+            <point x="12350.5" y="8883.5"/>
+            <point x="12352.5" y="8883.5"/>
+            <point x="12353.5" y="8884.5"/>
+            <point x="12354.5" y="8884.5"/>
+            <point x="12355.5" y="8885.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 137 (MiniMap)" width="3">
+        <points>
+            <point x="12360.5" y="8858.5"/>
+            <point x="12360.5" y="8875.5"/>
+            <point x="12363.5" y="8878.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 138 (MiniMap)" width="8">
+        <points>
+            <point x="12363.5" y="8878.5"/>
+            <point x="12465.5" y="8881.5"/>
+            <point x="12482.5" y="8879.5"/>
+            <point x="12524.5" y="8883.5"/>
+            <point x="12525.5" y="8881.5"/>
+            <point x="12565.5" y="8883.5"/>
+            <point x="12566.5" y="8881.5"/>
+            <point x="12590.5" y="8884.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 139 (MiniMap)" width="5">
+        <points>
+            <point x="12505.5" y="8882.5"/>
+            <point x="12505.5" y="8893.5"/>
+            <point x="12516.5" y="8896.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 140 (MiniMap)" width="6">
+        <points>
+            <point x="12582.0" y="8871.5"/>
+            <point x="12500.0" y="8871.5"/>
+            <point x="12498.0" y="8872.5"/>
+            <point x="12484.5" y="8872.5"/>
+            <point x="12478.5" y="8876.5"/>
+            <point x="12468.0" y="8876.0"/>
+            <point x="12469.0" y="8874.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 141 (MiniMap)" width="8">
+        <points>
+            <point x="12590.5" y="8883.5"/>
+            <point x="12590.5" y="8887.5"/>
+            <point x="12596.5" y="8892.5"/>
+            <point x="12596.5" y="8909.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 142 (MiniMap)" width="13">
+        <points>
+            <point x="12618.5" y="8862.0"/>
+            <point x="12604.5" y="8860.0"/>
+            <point x="12592.0" y="8865.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 143 (MiniMap)" width="6">
+        <points>
+            <point x="12618.5" y="8884.5"/>
+            <point x="12613.5" y="8890.5"/>
+            <point x="12600.5" y="8889.5"/>
+            <point x="12596.5" y="8892.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 144 (MiniMap)" width="8">
+        <points>
+            <point x="12674.5" y="8878.5"/>
+            <point x="12671.5" y="8881.5"/>
+            <point x="12654.5" y="8884.0"/>
+            <point x="12621.0" y="8883.0"/>
+            <point x="12616.5" y="8879.5"/>
+            <point x="12593.5" y="8881.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 145 (MiniMap)" width="18">
+        <points>
+            <point x="12660.0" y="8865.5"/>
+            <point x="12624.5" y="8862.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 146 (MiniMap)" width="13">
+        <points>
+            <point x="12648.0" y="8864.5"/>
+            <point x="12649.5" y="8887.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 147 (MiniMap)" width="18">
+        <points>
+            <point x="12678.5" y="8859.5"/>
+            <point x="12678.5" y="8871.5"/>
+            <point x="12674.5" y="8875.5"/>
+            <point x="12674.5" y="8878.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 148 (MiniMap)" width="9">
+        <points>
+            <point x="12689.5" y="8880.5"/>
+            <point x="12689.5" y="8895.5"/>
+            <point x="12686.5" y="8898.5"/>
+            <point x="12686.5" y="8905.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 149 (MiniMap)" width="11">
+        <points>
+            <point x="12706.5" y="8881.5"/>
+            <point x="12701.5" y="8881.5"/>
+            <point x="12696.5" y="8878.5"/>
+            <point x="12692.5" y="8879.5"/>
+            <point x="12691.5" y="8881.5"/>
+            <point x="12684.0" y="8881.0"/>
+            <point x="12680.5" y="8877.5"/>
+            <point x="12681.5" y="8875.5"/>
+            <point x="12678.5" y="8872.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 150 (MiniMap)" width="6">
+        <points>
+            <point x="12835.5" y="8882.5"/>
+            <point x="12835.0" y="8903.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 151 (MiniMap)" width="8">
+        <points>
+            <point x="12916.5" y="8848.5"/>
+            <point x="12913.5" y="8852.5"/>
+            <point x="12917.5" y="8866.0"/>
+            <point x="12913.5" y="8874.5"/>
+            <point x="12914.0" y="8942.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 152 (MiniMap)" width="14">
+        <points>
+            <point x="12954.5" y="8865.5"/>
+            <point x="12916.5" y="8866.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 153 (MiniMap)" width="8">
+        <points>
+            <point x="13083.5" y="8685.5"/>
+            <point x="13083.5" y="8692.5"/>
+            <point x="13082.0" y="8693.5"/>
+            <point x="13081.5" y="8786.5"/>
+            <point x="13083.5" y="8791.5"/>
+            <point x="13083.5" y="8798.5"/>
+            <point x="13081.5" y="8803.5"/>
+            <point x="13081.5" y="8829.5"/>
+            <point x="13083.5" y="8830.5"/>
+            <point x="13083.5" y="8837.5"/>
+            <point x="13081.5" y="8838.5"/>
+            <point x="13081.5" y="8854.0"/>
+            <point x="13072.5" y="8870.5"/>
+            <point x="13066.5" y="8872.5"/>
+            <point x="13060.5" y="8877.5"/>
+            <point x="13054.5" y="8877.0"/>
+            <point x="13051.5" y="8879.5"/>
+            <point x="12982.5" y="8879.5"/>
+            <point x="12981.5" y="8881.5"/>
+            <point x="12706.5" y="8881.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 154 (MiniMap)" width="4">
+        <points>
+            <point x="12999.5" y="8887.5"/>
+            <point x="12993.0" y="8889.0"/>
+            <point x="12993.5" y="8891.5"/>
+            <point x="12991.5" y="8890.5"/>
+            <point x="12986.0" y="8896.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 155 (MiniMap)" width="4">
+        <points>
+            <point x="13043.5" y="8892.5"/>
+            <point x="13043.5" y="8887.5"/>
+            <point x="12999.5" y="8888.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 156 (MiniMap)" width="5">
+        <points>
+            <point x="12300.5" y="8911.5"/>
+            <point x="12304.5" y="8915.5"/>
+            <point x="12305.0" y="8932.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 157 (MiniMap)" width="5">
+        <points>
+            <point x="12356.5" y="8906.5"/>
+            <point x="12353.5" y="8909.5"/>
+            <point x="12327.5" y="8909.5"/>
+            <point x="12325.5" y="8911.5"/>
+            <point x="12303.5" y="8907.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 158 (MiniMap)" width="4">
+        <points>
+            <point x="12327.5" y="8934.0"/>
+            <point x="12345.5" y="8932.5"/>
+            <point x="12354.5" y="8943.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 159 (MiniMap)" width="8">
+        <points>
+            <point x="12363.5" y="8878.5"/>
+            <point x="12355.5" y="8885.5"/>
+            <point x="12357.5" y="8897.5"/>
+            <point x="12358.5" y="8927.5"/>
+            <point x="12362.5" y="8930.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 160 (MiniMap)" width="4">
+        <points>
+            <point x="12373.5" y="8931.5"/>
+            <point x="12373.5" y="8933.5"/>
+            <point x="12365.5" y="8942.5"/>
+            <point x="12365.5" y="8948.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 161 (MiniMap)" width="16">
+        <points>
+            <point x="12394.0" y="8934.0"/>
+            <point x="12369.5" y="8930.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 162 (MiniMap)" width="10">
+        <points>
+            <point x="12389.0" y="8923.5"/>
+            <point x="12385.5" y="8923.5"/>
+            <point x="12378.5" y="8931.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 163 (MiniMap)" width="3">
+        <points>
+            <point x="12388.5" y="8923.5"/>
+            <point x="12388.5" y="8912.5"/>
+            <point x="12389.5" y="8911.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 164 (MiniMap)" width="4">
+        <points>
+            <point x="12390.0" y="8894.5"/>
+            <point x="12389.5" y="8912.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 165 (MiniMap)" width="3">
+        <points>
+            <point x="12405.5" y="8917.5"/>
+            <point x="12405.5" y="8928.5"/>
+            <point x="12404.5" y="8929.5"/>
+            <point x="12404.5" y="8931.5"/>
+            <point x="12403.5" y="8932.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 166 (MiniMap)" width="5">
+        <points>
+            <point x="12440.5" y="8913.5"/>
+            <point x="12430.5" y="8914.5"/>
+            <point x="12427.5" y="8916.5"/>
+            <point x="12404.5" y="8915.5"/>
+            <point x="12404.0" y="8916.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 167 (MiniMap)" width="6">
+        <points>
+            <point x="12428.5" y="8916.5"/>
+            <point x="12429.5" y="8943.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 168 (MiniMap)" width="7">
+        <points>
+            <point x="12561.5" y="8883.5"/>
+            <point x="12561.5" y="8887.5"/>
+            <point x="12557.5" y="8891.5"/>
+            <point x="12557.5" y="8910.5"/>
+            <point x="12562.5" y="8911.5"/>
+            <point x="12570.5" y="8909.5"/>
+            <point x="12571.0" y="8893.0"/>
+            <point x="12569.5" y="8891.5"/>
+            <point x="12565.5" y="8891.5"/>
+            <point x="12562.5" y="8888.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 169 (MiniMap)" width="10">
+        <points>
+            <point x="12596.5" y="8909.5"/>
+            <point x="12592.5" y="8912.0"/>
+            <point x="12582.5" y="8909.5"/>
+            <point x="12582.5" y="8899.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 170 (MiniMap)" width="5">
+        <points>
+            <point x="12596.5" y="8909.5"/>
+            <point x="12602.5" y="8914.5"/>
+            <point x="12648.5" y="8915.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 171 (MiniMap)" width="8">
+        <points>
+            <point x="12650.5" y="8892.5"/>
+            <point x="12649.5" y="8894.0"/>
+            <point x="12651.0" y="8912.5"/>
+            <point x="12650.5" y="8917.5"/>
+            <point x="12649.0" y="8918.5"/>
+            <point x="12650.5" y="8932.0"/>
+            <point x="12650.0" y="8960.5"/>
+            <point x="12651.5" y="8963.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 172 (MiniMap)" width="5">
+        <points>
+            <point x="12649.5" y="8887.5"/>
+            <point x="12652.5" y="8893.5"/>
+            <point x="12657.5" y="8898.5"/>
+            <point x="12657.5" y="8903.5"/>
+            <point x="12656.0" y="8903.0"/>
+            <point x="12649.5" y="8910.5"/>
+            <point x="12652.0" y="8911.0"/>
+            <point x="12645.0" y="8907.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 173 (MiniMap)" width="4">
+        <points>
+            <point x="12686.5" y="8905.5"/>
+            <point x="12685.5" y="8918.5"/>
+            <point x="12687.5" y="8927.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 174 (MiniMap)" width="4">
+        <points>
+            <point x="12720.5" y="8889.5"/>
+            <point x="12720.5" y="8920.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 175 (MiniMap)" width="4">
+        <points>
+            <point x="12804.5" y="8889.5"/>
+            <point x="12804.5" y="8920.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 176 (MiniMap)" width="4">
+        <points>
+            <point x="12809.0" y="8938.5"/>
+            <point x="12811.5" y="8934.5"/>
+            <point x="12815.5" y="8934.5"/>
+            <point x="12823.5" y="8943.5"/>
+            <point x="12833.5" y="8943.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 177 (MiniMap)" width="8">
+        <points>
+            <point x="12835.0" y="8903.5"/>
+            <point x="12835.0" y="8925.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 178 (MiniMap)" width="7">
+        <points>
+            <point x="12824.5" y="8913.5"/>
+            <point x="12828.5" y="8914.5"/>
+            <point x="12834.5" y="8920.5"/>
+            <point x="12840.5" y="8918.5"/>
+            <point x="12846.5" y="8912.5"/>
+            <point x="12853.5" y="8914.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 179 (MiniMap)" width="4">
+        <points>
+            <point x="12912.5" y="8915.5"/>
+            <point x="12906.5" y="8922.5"/>
+            <point x="12906.5" y="8934.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 180 (MiniMap)" width="18">
+        <points>
+            <point x="12986.0" y="8896.0"/>
+            <point x="12976.5" y="8904.5"/>
+            <point x="12972.5" y="8936.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 181 (MiniMap)" width="5">
+        <points>
+            <point x="12998.5" y="8888.5"/>
+            <point x="12998.5" y="8923.5"/>
+            <point x="13003.5" y="8928.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 182 (MiniMap)" width="12">
+        <points>
+            <point x="13004.5" y="8928.5"/>
+            <point x="13008.5" y="8928.5"/>
+            <point x="13009.5" y="8927.0"/>
+            <point x="13040.5" y="8927.0"/>
+            <point x="13047.5" y="8933.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 183 (MiniMap)" width="8">
+        <points>
+            <point x="13046.5" y="8882.5"/>
+            <point x="13046.5" y="8887.5"/>
+            <point x="13043.5" y="8892.5"/>
+            <point x="13043.5" y="8899.5"/>
+            <point x="13046.0" y="8900.5"/>
+            <point x="13045.5" y="8920.5"/>
+            <point x="13043.5" y="8921.5"/>
+            <point x="13043.5" y="8927.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 184 (MiniMap)" width="13">
+        <points>
+            <point x="13155.5" y="8919.5"/>
+            <point x="13154.5" y="8954.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 185 (MiniMap)" width="5">
+        <points>
+            <point x="13174.5" y="8912.5"/>
+            <point x="13163.5" y="8912.5"/>
+            <point x="13155.5" y="8919.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 186 (MiniMap)" width="4">
+        <points>
+            <point x="13172.5" y="8953.5"/>
+            <point x="13177.5" y="8952.5"/>
+            <point x="13177.5" y="8914.5"/>
+            <point x="13176.5" y="8912.5"/>
+            <point x="13174.5" y="8912.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 187 (MiniMap)" width="8">
+        <points>
+            <point x="12280.5" y="8965.5"/>
+            <point x="12311.5" y="8965.5"/>
+            <point x="12313.5" y="8967.5"/>
+            <point x="12319.5" y="8967.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 188 (MiniMap)" width="4">
+        <points>
+            <point x="12300.5" y="8954.5"/>
+            <point x="12304.5" y="8956.5"/>
+            <point x="12316.5" y="8956.5"/>
+            <point x="12320.0" y="8960.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 189 (MiniMap)" width="8">
+        <points>
+            <point x="12320.0" y="8960.0"/>
+            <point x="12319.5" y="8962.0"/>
+            <point x="12321.5" y="8963.5"/>
+            <point x="12339.5" y="8963.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 190 (MiniMap)" width="10">
+        <points>
+            <point x="12339.5" y="8963.5"/>
+            <point x="12352.5" y="8963.5"/>
+            <point x="12354.5" y="8961.5"/>
+            <point x="12359.5" y="8965.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 191 (MiniMap)" width="9">
+        <points>
+            <point x="12369.5" y="8930.5"/>
+            <point x="12362.5" y="8930.5"/>
+            <point x="12358.5" y="8933.5"/>
+            <point x="12357.5" y="8953.5"/>
+            <point x="12355.5" y="8955.5"/>
+            <point x="12355.5" y="8960.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 192 (MiniMap)" width="6">
+        <points>
+            <point x="12356.5" y="8956.5"/>
+            <point x="12377.5" y="8956.5"/>
+            <point x="12382.5" y="8961.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 193 (MiniMap)" width="14">
+        <points>
+            <point x="12403.5" y="8932.5"/>
+            <point x="12401.0" y="8962.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 194 (MiniMap)" width="5">
+        <points>
+            <point x="12409.5" y="8954.5"/>
+            <point x="12416.5" y="8957.0"/>
+            <point x="12430.5" y="8958.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 195 (MiniMap)" width="8">
+        <points>
+            <point x="12359.5" y="8965.0"/>
+            <point x="12382.0" y="8965.0"/>
+            <point x="12382.5" y="8963.5"/>
+            <point x="12399.5" y="8963.5"/>
+            <point x="12401.0" y="8962.0"/>
+            <point x="12404.5" y="8965.5"/>
+            <point x="12517.5" y="8965.5"/>
+            <point x="12523.0" y="8964.0"/>
+            <point x="12528.5" y="8959.0"/>
+            <point x="12526.5" y="8957.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 196 (MiniMap)" width="4">
+        <points>
+            <point x="12430.5" y="8958.0"/>
+            <point x="12465.5" y="8958.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 197 (MiniMap)" width="4">
+        <points>
+            <point x="12476.5" y="8933.5"/>
+            <point x="12473.5" y="8937.5"/>
+            <point x="12474.5" y="8947.5"/>
+            <point x="12477.5" y="8950.5"/>
+            <point x="12477.5" y="8954.5"/>
+            <point x="12474.5" y="8959.5"/>
+            <point x="12474.5" y="8965.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 198 (MiniMap)" width="4">
+        <points>
+            <point x="12481.0" y="8978.5"/>
+            <point x="12481.5" y="8979.5"/>
+            <point x="12484.5" y="8977.5"/>
+            <point x="12483.5" y="8974.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 199 (MiniMap)" width="5">
+        <points>
+            <point x="12522.5" y="8962.5"/>
+            <point x="12515.5" y="8958.5"/>
+            <point x="12512.5" y="8958.5"/>
+            <point x="12511.5" y="8952.5"/>
+            <point x="12509.0" y="8952.5"/>
+            <point x="12510.5" y="8952.0"/>
+            <point x="12505.5" y="8953.5"/>
+            <point x="12505.5" y="8964.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 200 (MiniMap)" width="8">
+        <points>
+            <point x="12550.5" y="8965.0"/>
+            <point x="12525.5" y="8965.5"/>
+            <point x="12522.5" y="8962.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 201 (MiniMap)" width="6">
+        <points>
+            <point x="12648.5" y="8931.5"/>
+            <point x="12641.5" y="8939.5"/>
+            <point x="12641.5" y="8956.5"/>
+            <point x="12637.5" y="8960.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 202 (MiniMap)" width="8">
+        <points>
+            <point x="12789.0" y="8966.5"/>
+            <point x="12654.5" y="8965.5"/>
+            <point x="12651.5" y="8962.5"/>
+            <point x="12638.0" y="8965.0"/>
+            <point x="12621.0" y="8963.0"/>
+            <point x="12615.5" y="8967.5"/>
+            <point x="12569.5" y="8965.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 203 (MiniMap)" width="4">
+        <points>
+            <point x="12687.5" y="8927.5"/>
+            <point x="12687.5" y="8956.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 204 (MiniMap)" width="7">
+        <points>
+            <point x="12763.5" y="8938.5"/>
+            <point x="12763.5" y="8966.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 205 (MiniMap)" width="10">
+        <points>
+            <point x="12830.0" y="8969.5"/>
+            <point x="12822.5" y="8965.5"/>
+            <point x="12801.5" y="8967.5"/>
+            <point x="12801.5" y="8969.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 206 (MiniMap)" width="16">
+        <points>
+            <point x="12835.0" y="8925.5"/>
+            <point x="12837.5" y="8965.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 207 (MiniMap)" width="6">
+        <points>
+            <point x="12862.5" y="8935.5"/>
+            <point x="12863.5" y="8956.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 208 (MiniMap)" width="8">
+        <points>
+            <point x="12893.0" y="8966.5"/>
+            <point x="12836.0" y="8965.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 209 (MiniMap)" width="4">
+        <points>
+            <point x="12851.5" y="8984.5"/>
+            <point x="12851.5" y="8976.5"/>
+            <point x="12853.5" y="8975.5"/>
+            <point x="12860.5" y="8976.5"/>
+            <point x="12870.0" y="8982.5"/>
+            <point x="12876.5" y="8981.5"/>
+            <point x="12883.5" y="8987.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 210 (MiniMap)" width="10">
+        <points>
+            <point x="12889.5" y="8966.5"/>
+            <point x="12889.5" y="8973.5"/>
+            <point x="12884.5" y="8980.5"/>
+            <point x="12884.5" y="8985.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 211 (MiniMap)" width="10">
+        <points>
+            <point x="12914.0" y="8942.0"/>
+            <point x="12913.5" y="8950.0"/>
+            <point x="12909.5" y="8958.5"/>
+            <point x="12903.5" y="8964.5"/>
+            <point x="12893.0" y="8966.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 212 (MiniMap)" width="4">
+        <points>
+            <point x="12955.5" y="8950.0"/>
+            <point x="12926.5" y="8950.5"/>
+            <point x="12918.5" y="8949.5"/>
+            <point x="12916.5" y="8947.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 213 (MiniMap)" width="12">
+        <points>
+            <point x="12972.5" y="8936.5"/>
+            <point x="12960.5" y="8948.5"/>
+            <point x="12955.5" y="8950.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 214 (MiniMap)" width="8">
+        <points>
+            <point x="12906.5" y="8934.5"/>
+            <point x="12906.5" y="8948.5"/>
+            <point x="12915.5" y="8958.5"/>
+            <point x="13102.5" y="8958.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 215 (MiniMap)" width="5">
+        <points>
+            <point x="13003.5" y="8928.5"/>
+            <point x="12998.5" y="8934.5"/>
+            <point x="12998.5" y="8948.0"/>
+            <point x="13000.5" y="8949.5"/>
+            <point x="13032.0" y="8949.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 216 (MiniMap)" width="6">
+        <points>
+            <point x="13032.0" y="8949.0"/>
+            <point x="13050.0" y="8949.0"/>
+            <point x="13056.5" y="8941.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 217 (MiniMap)" width="18">
+        <points>
+            <point x="13057.5" y="8941.5"/>
+            <point x="13078.5" y="8943.0"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 218 (MiniMap)" width="3">
+        <points>
+            <point x="13102.5" y="8958.5"/>
+            <point x="13113.5" y="8958.5"/>
+            <point x="13114.5" y="8957.5"/>
+            <point x="13115.5" y="8957.5"/>
+            <point x="13116.5" y="8956.5"/>
+            <point x="13118.5" y="8956.5"/>
+            <point x="13119.5" y="8955.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 219 (MiniMap)" width="16">
+        <points>
+            <point x="13119.5" y="8955.5"/>
+            <point x="13135.5" y="8956.0"/>
+            <point x="13136.5" y="8954.5"/>
+            <point x="13148.5" y="8955.0"/>
+            <point x="13151.5" y="8956.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 220 (MiniMap)" width="5">
+        <points>
+            <point x="13151.5" y="8956.5"/>
+            <point x="13159.5" y="8956.5"/>
+            <point x="13164.0" y="8953.5"/>
+            <point x="13172.5" y="8953.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 221 (MiniMap)" width="6">
+        <points>
+            <point x="13160.0" y="8987.0"/>
+            <point x="13162.5" y="8984.5"/>
+            <point x="13162.5" y="8959.5"/>
+            <point x="13160.5" y="8957.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 222 (MiniMap)" width="4">
+        <points>
+            <point x="12625.5" y="8973.5"/>
+            <point x="12627.5" y="8978.5"/>
+            <point x="12632.5" y="8983.5"/>
+            <point x="12640.5" y="8987.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 223 (MiniMap)" width="8">
+        <points>
+            <point x="12640.5" y="8987.5"/>
+            <point x="12652.5" y="8992.5"/>
+            <point x="12661.5" y="8992.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 224 (MiniMap)" width="4">
+        <points>
+            <point x="12661.5" y="8992.5"/>
+            <point x="12666.5" y="8992.5"/>
+            <point x="12671.5" y="8988.5"/>
+            <point x="12689.5" y="8986.0"/>
+            <point x="12691.5" y="8987.5"/>
+            <point x="12692.5" y="8985.5"/>
+            <point x="12695.5" y="8985.5"/>
+            <point x="12696.5" y="8988.0"/>
+            <point x="12707.5" y="8988.5"/>
+            <point x="12710.5" y="8985.5"/>
+            <point x="12748.0" y="8986.0"/>
+            <point x="12751.5" y="8981.0"/>
+            <point x="12752.5" y="8981.5"/>
+            <point x="12753.5" y="8973.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 225 (MiniMap)" width="8">
+        <points>
+            <point x="12812.5" y="8993.5"/>
+            <point x="12821.5" y="8993.5"/>
+            <point x="12821.5" y="8989.5"/>
+            <point x="12828.5" y="8989.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 226 (MiniMap)" width="6">
+        <points>
+            <point x="12828.5" y="8989.5"/>
+            <point x="12828.5" y="8994.5"/>
+            <point x="12844.5" y="8994.5"/>
+            <point x="12847.5" y="8996.5"/>
+            <point x="12852.5" y="8996.5"/>
+            <point x="12854.5" y="8993.5"/>
+            <point x="12861.5" y="8987.5"/>
+            <point x="12865.5" y="8979.0"/>
+            <point x="12868.5" y="8978.0"/>
+            <point x="12872.0" y="8980.0"/>
+            <point x="12872.5" y="8986.5"/>
+            <point x="12877.5" y="8991.5"/>
+        </points>
+    </street>
+    <street name="Nekomata Ridge Rd 227 (MiniMap)" width="6">
+        <points>
+            <point x="12884.5" y="8985.5"/>
+            <point x="12883.5" y="8990.5"/>
+            <point x="12877.5" y="8991.5"/>
+            <point x="12875.0" y="8993.5"/>
+            <point x="12868.5" y="8990.5"/>
+        </points>
+    </street>
+</streets>

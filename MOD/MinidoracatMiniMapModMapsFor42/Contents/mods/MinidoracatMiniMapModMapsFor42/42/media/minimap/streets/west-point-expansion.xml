@@ -1,0 +1,21 @@
+<streets version="1">
+    <street name="West Point Expansion Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="12000.0" y="6777.0"/>
+            <point x="12000.0" y="7071.5"/>
+        </points>
+    </street>
+    <street name="West Point Expansion Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="12300.0" y="7216.0"/>
+            <point x="12536.0" y="7216.5"/>
+        </points>
+    </street>
+    <street name="West Point Expansion Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="12536.0" y="7216.5"/>
+            <point x="12602.5" y="7216.0"/>
+            <point x="12602.5" y="7166.0"/>
+        </points>
+    </street>
+</streets>

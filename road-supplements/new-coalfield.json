@@ -1,0 +1,77 @@
+{
+  "dataset": "new-coalfield",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3452917446",
+    "map_mod": "PZKNewCoalfieldTownMap",
+    "map_dir": "pzkNewCoalfield",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "4b41fea0c42ccf23203940022ab6a46308eabbea89eda61efc8aae1ccd36898d",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "新煤田鎮",
+    "cn": "新煤田镇",
+    "en": "New Coalfield",
+    "jp": "ニューコールフィールド"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        3122.5,
+        8459.5,
+        3206,
+        8459.5
+      ],
+      "evidence": {
+        "samples": 84,
+        "on_road": 84
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        3122.5,
+        8394,
+        3122.5,
+        8536
+      ],
+      "evidence": {
+        "samples": 143,
+        "on_road": 143
+      }
+    },
+    {
+      "no": 3,
+      "width": 4,
+      "points": [
+        3206,
+        8459.5,
+        3219.5,
+        8443.5,
+        3254.5,
+        8443.5,
+        3264.5,
+        8454,
+        3264.5,
+        8470,
+        3251.5,
+        8484.5,
+        3229.5,
+        8484.5,
+        3206,
+        8459.5
+      ],
+      "evidence": {
+        "samples": 161,
+        "on_road": 161
+      }
+    }
+  ],
+  "retired": []
+}

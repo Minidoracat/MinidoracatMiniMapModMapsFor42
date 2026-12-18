@@ -1,0 +1,37 @@
+{
+  "dataset": "muldraugh-1993",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3701834205",
+    "map_mod": "muldraugh1993b42",
+    "map_dir": "Muldraugh 1993 B42",
+    "streets_xml_sha256": "e3f45727069940606a52134020b7ab3e3b07bf9665c85522f1236555f54d255c",
+    "upstream_street_count": 1092,
+    "worldmap_xml_sha256": "4779c04c3b4d11f88074f352f2563ead1fbc64b13d709ddf2b4cc34a8c5d19b6",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Muldraugh 1993",
+    "ch": "馬爾德勞 1993",
+    "cn": "马尔德劳 1993",
+    "jp": "マルドロー1993"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        10525,
+        9737,
+        10592,
+        9737
+      ],
+      "evidence": {
+        "samples": 68,
+        "on_road": 68
+      }
+    }
+  ],
+  "retired": []
+}

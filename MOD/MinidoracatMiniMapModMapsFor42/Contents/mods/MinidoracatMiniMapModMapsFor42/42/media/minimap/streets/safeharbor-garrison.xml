@@ -1,0 +1,112 @@
+<streets version="1">
+    <street name="Safeharbor Garrison Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="12171.0" y="11061.5"/>
+            <point x="12111.5" y="11060.5"/>
+            <point x="12062.5" y="11012.5"/>
+            <point x="11773.5" y="11013.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="11774.0" y="11001.5"/>
+            <point x="11773.5" y="11012.0"/>
+            <point x="11775.0" y="11023.0"/>
+            <point x="11774.0" y="11031.5"/>
+            <point x="11776.5" y="11042.5"/>
+            <point x="11776.0" y="11058.0"/>
+            <point x="11774.5" y="11059.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="12595.5" y="10895.5"/>
+            <point x="12595.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="11806.5" y="11013.5"/>
+            <point x="11805.5" y="11170.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 05 (MiniMap)" width="5">
+        <points>
+            <point x="11849.5" y="11072.5"/>
+            <point x="11847.5" y="11078.5"/>
+            <point x="11807.5" y="11078.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 06 (MiniMap)" width="9">
+        <points>
+            <point x="11774.5" y="11056.5"/>
+            <point x="11774.5" y="11158.0"/>
+            <point x="11778.5" y="11166.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 07 (MiniMap)" width="4">
+        <points>
+            <point x="11775.5" y="11125.5"/>
+            <point x="11805.5" y="11125.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 08 (MiniMap)" width="16">
+        <points>
+            <point x="12171.0" y="11060.5"/>
+            <point x="12170.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="11807.5" y="11145.5"/>
+            <point x="11812.5" y="11147.5"/>
+            <point x="11856.5" y="11191.5"/>
+            <point x="11856.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 10 (MiniMap)" width="6">
+        <points>
+            <point x="12172.5" y="11151.5"/>
+            <point x="12219.5" y="11151.5"/>
+            <point x="12237.0" y="11170.0"/>
+            <point x="12237.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 11 (MiniMap)" width="7">
+        <points>
+            <point x="11776.5" y="11160.5"/>
+            <point x="11774.5" y="11162.5"/>
+            <point x="11774.5" y="11170.0"/>
+            <point x="11776.5" y="11175.0"/>
+            <point x="11774.5" y="11184.5"/>
+            <point x="11775.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 12 (MiniMap)" width="15">
+        <points>
+            <point x="11600.0" y="11204.5"/>
+            <point x="12699.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 13 (MiniMap)" width="15">
+        <points>
+            <point x="12021.5" y="11204.5"/>
+            <point x="12021.5" y="11386.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 14 (MiniMap)" width="16">
+        <points>
+            <point x="12171.5" y="11204.5"/>
+            <point x="12171.5" y="11386.5"/>
+        </points>
+    </street>
+    <street name="Safeharbor Garrison Rd 15 (MiniMap)" width="15">
+        <points>
+            <point x="12018.5" y="11496.5"/>
+            <point x="12021.5" y="11496.5"/>
+            <point x="12021.5" y="11386.5"/>
+            <point x="12591.5" y="11386.5"/>
+            <point x="12591.5" y="11212.0"/>
+        </points>
+    </street>
+</streets>

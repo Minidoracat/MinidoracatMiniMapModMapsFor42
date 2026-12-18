@@ -1,0 +1,18 @@
+<streets version="1">
+    <street name="Bunker 42 Rd 01 (MiniMap)" width="4">
+        <points>
+            <point x="11331.0" y="9850.0"/>
+            <point x="11331.0" y="9939.0"/>
+            <point x="11357.0" y="9992.0"/>
+            <point x="11416.0" y="10051.0"/>
+        </points>
+    </street>
+    <street name="Bunker 42 Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="11185.0" y="9997.5"/>
+            <point x="11334.5" y="9997.5"/>
+            <point x="11342.5" y="9989.5"/>
+            <point x="11354.0" y="9989.0"/>
+        </points>
+    </street>
+</streets>

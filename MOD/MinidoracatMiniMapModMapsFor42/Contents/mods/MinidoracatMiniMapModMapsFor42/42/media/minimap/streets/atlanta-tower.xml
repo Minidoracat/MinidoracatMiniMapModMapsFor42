@@ -1,0 +1,62 @@
+<streets version="1">
+    <street name="Atlanta Tower Survival Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="11113.5" y="12619.5"/>
+            <point x="11389.5" y="12619.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="11113.5" y="12687.5"/>
+            <point x="11389.5" y="12687.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 03 (MiniMap)" width="8">
+        <points>
+            <point x="11321.5" y="12602.0"/>
+            <point x="11321.5" y="12823.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 04 (MiniMap)" width="16">
+        <points>
+            <point x="11113.5" y="12612.0"/>
+            <point x="11113.5" y="12887.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="11185.5" y="12602.0"/>
+            <point x="11185.5" y="12896.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="11113.5" y="12755.5"/>
+            <point x="11389.5" y="12755.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 07 (MiniMap)" width="8">
+        <points>
+            <point x="11253.5" y="12602.0"/>
+            <point x="11253.5" y="12896.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 08 (MiniMap)" width="8">
+        <points>
+            <point x="11389.5" y="12602.0"/>
+            <point x="11389.5" y="12896.0"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 09 (MiniMap)" width="8">
+        <points>
+            <point x="11113.5" y="12823.5"/>
+            <point x="11389.5" y="12823.5"/>
+        </points>
+    </street>
+    <street name="Atlanta Tower Survival Rd 10 (MiniMap)" width="5">
+        <points>
+            <point x="11185.5" y="12896.0"/>
+            <point x="11185.5" y="13054.0"/>
+        </points>
+    </street>
+</streets>

@@ -53,11 +53,11 @@ Lua 字串中的非 ASCII 原名以 UTF-8 十進位位元組跳脫，避免 Kahl
 
 ## 補充道路（作者沒放進 streets.xml 的路）
 
-作者的 `worldmap.xml`（遊戲 M 鍵地圖畫路用的那份）常有完整道路多邊形，但導航、路名、
-搜尋只讀 `streets.xml`。`road-supplements/<dataset>.json` 由
-`scripts/derive_road_supplements.py` 從作者道路多邊形骨架化推導（路口接最直的兩段成一條路，
-寬度依原版校準：多邊形寬 − 2），每條路附中線落在實際路面的取樣證據；人看過 `--preview`
-疊圖才 `--write`。`scripts/gen_road_supplements.py` 只編譯：
+作者的 `worldmap.xml`（遊戲 M 鍵地圖畫路用的那份）常有完整道路多邊形，但不能代替導航用的 `streets.xml`。
+`scripts/derive_road_supplements.py` 的骨架是候選線，不是整份 `road-supplements/<dataset>.json` 的重建指令。
+同一份資料也可能有依原版補回的路段、沿實際路面手繪的接線、避障改線和分隔車道。更新時先比對舊號與退役號，
+用實際鋪面核對中線及左右各四分之一路寬、全寬路障，檢查疊圖與雙向導航，不可直接用骨架覆蓋。
+`scripts/gen_road_supplements.py` 只編譯：
 
 1. `media/minimap/streets/<dataset>.xml`（同 `streets.xml` 格式，英文原名）。
 2. `shared/MinidoracatMiniMapModMapsStreetSupplements.lua`；registry 以 `streetSupplement` 引用。
@@ -69,7 +69,11 @@ Lua 字串中的非 ASCII 原名以 UTF-8 十進位位元組跳脫，避免 Kahl
 - 退場：`source.upstream_street_count` 綁定推導當時作者的街道數（沒有檔＝0），主 MOD 數到不同
   就整份停用、改回作者資料；數目相同的內容改動由追蹤器比對 sha256 開 issue。
 - `highway=trail`（土徑）預設不推導：路面訊號弱、過不了九成落在路面的證據門檻。
-- 現有資料：Constown 37 條（作者沒有 `streets.xml`）。其他地圖的缺漏區域之後再補。
+- 補線 `width` 限 1–64 的整數格。座標可含小數；路寬寫小數時遊戲會讀成 5 格，讓窄車道隔欄相接。
+- 德克丹的 `alternate.roads` 只收從 34 起的新線；生成時與 01–33 合成 `dirkerdam-standalone.xml`。
+  主 MOD 確認世界有載入本體、沒有載入 `alternate.absent_map_dir` 指定的 Fix 目錄才選整份替代檔。
+  有載入 Fix 或舊主 MOD 只讀 `dirkerdam.xml` 的 01–33。兩檔不可同掛，既有路號沿用同一組譯名。
+- 各圖目前的道路、來源及補線數量見[道路資料清單](road-data.md)。
 
 ## 來源辨識
 
@@ -128,8 +132,8 @@ Lua 字串中的非 ASCII 原名以 UTF-8 十進位位元組跳脫，避免 Kahl
   「浣熊路／Meadow Way」交錯，三個中文字串都與統一漢化（B42Trans_CN）自帶的
   `Riverside, KY/streets.xml` 一致，推測是那份整包中文街道不受 MOD 地圖裁切（未在遊戲內重現）。
   與官方同名或只差縮寫的沿用 LangFor42 譯名；Muldraugh 1993 與 SecretZ 的同名複本仍顯示原名。
-- 沒有 `streets.xml` 的地圖只有在本包提供補充道路時才有導航道路（目前只有 Constown）；
-  其餘地圖不會因安裝本包就憑空獲得道路。
+- 沒有 `streets.xml` 的地圖也可能有補充道路。各地圖從 01 編號，最少兩位，超過 99、999 繼續編到 100、1000，最高 9999；
+  公共道路只通到園區、基地與私人院落入口，不包含內部車道。
 - Tikitown 的本機多人初始化阻礙與名稱處理無關；離線道路測試不等於伺服器成功啟動或實機駕駛驗收。
 
 ## 維護與驗證

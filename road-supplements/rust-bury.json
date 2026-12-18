@@ -1,0 +1,145 @@
+{
+  "dataset": "rust-bury",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3721711345",
+    "map_mod": "rustbury_2026_b42",
+    "map_dir": "RustBury",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "8539f09d8f522c59954ebec8c5f0fa8704954e69678cb2533f34feff7f8c7ca5",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "鏽堡鎮",
+    "cn": "锈堡镇",
+    "en": "RustBury",
+    "jp": "ラストベリー"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        9004,
+        12645.5,
+        9224,
+        12645.5
+      ],
+      "evidence": {
+        "samples": 221,
+        "on_road": 221
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        9144.5,
+        12708.5,
+        9243.5,
+        12708.5
+      ],
+      "evidence": {
+        "samples": 100,
+        "on_road": 100
+      }
+    },
+    {
+      "no": 3,
+      "width": 8,
+      "points": [
+        9144.5,
+        12645.5,
+        9144.5,
+        12895
+      ],
+      "evidence": {
+        "samples": 250,
+        "on_road": 250
+      }
+    },
+    {
+      "no": 4,
+      "width": 6,
+      "points": [
+        9225.5,
+        12645.5,
+        9225.5,
+        12666,
+        9227,
+        12669,
+        9227,
+        12675,
+        9225.5,
+        12678,
+        9225.5,
+        12724,
+        9224,
+        12727,
+        9224,
+        12732,
+        9225.5,
+        12735,
+        9225.5,
+        12810,
+        9224.5,
+        12813,
+        9224.5,
+        12818,
+        9225.5,
+        12821,
+        9225.5,
+        12895
+      ],
+      "evidence": {
+        "samples": 250,
+        "on_road": 250
+      }
+    },
+    {
+      "no": 5,
+      "width": 8,
+      "points": [
+        9144.5,
+        12803.5,
+        9225.5,
+        12803.5
+      ],
+      "evidence": {
+        "samples": 82,
+        "on_road": 82
+      }
+    },
+    {
+      "no": 6,
+      "width": 8,
+      "points": [
+        9243.5,
+        12708.5,
+        9243.5,
+        12895
+      ],
+      "evidence": {
+        "samples": 187,
+        "on_road": 187
+      }
+    },
+    {
+      "no": 7,
+      "width": 8,
+      "points": [
+        9004,
+        12843.5,
+        9295,
+        12843.5
+      ],
+      "evidence": {
+        "samples": 292,
+        "on_road": 292
+      }
+    }
+  ],
+  "retired": []
+}

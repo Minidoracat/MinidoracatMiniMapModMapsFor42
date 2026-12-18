@@ -1,0 +1,63 @@
+{
+  "dataset": "vault-tec-muldraugh",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3697082724",
+    "map_mod": "VaultTec B42 version",
+    "map_dir": "VaultTec_Muldraugh",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "b1040fd7728544dd02c716bc0d9e11a495a4af8ea13181776aa7ef5bb21cc99c",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "VaultTec 避難所－馬爾德勞",
+    "cn": "VaultTec 避难所－马尔德劳",
+    "en": "VaultTec Vault - Muldraugh",
+    "jp": "VaultTec 避難所（Muldraugh）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 9,
+      "points": [
+        12367.5,
+        9110.5,
+        12367.5,
+        9030,
+        12426.5,
+        9030,
+        12480.5,
+        9084,
+        12533,
+        9084,
+        12533,
+        9182,
+        12557,
+        9206,
+        12557,
+        9273
+      ],
+      "evidence": {
+        "samples": 466,
+        "on_road": 466
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        12300,
+        9110.5,
+        12367.5,
+        9110.5
+      ],
+      "evidence": {
+        "samples": 68,
+        "on_road": 68
+      }
+    }
+  ],
+  "retired": []
+}

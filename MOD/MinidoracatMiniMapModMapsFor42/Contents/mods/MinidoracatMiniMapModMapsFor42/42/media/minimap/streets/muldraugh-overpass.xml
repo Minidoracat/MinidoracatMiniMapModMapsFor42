@@ -1,0 +1,67 @@
+<streets version="1">
+    <street name="Muldraugh Checkpoint - Overpass Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="10800.0"/>
+            <point x="10592.0" y="10898.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Checkpoint - Overpass Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="10790.0" y="10800.0"/>
+            <point x="10790.0" y="10892.0"/>
+            <point x="10784.0" y="10904.0"/>
+            <point x="10774.0" y="10915.0"/>
+            <point x="10768.0" y="10924.0"/>
+            <point x="10768.0" y="10934.0"/>
+            <point x="10774.0" y="10947.0"/>
+            <point x="10782.0" y="10955.0"/>
+            <point x="10793.0" y="10961.0"/>
+            <point x="10800.0" y="10961.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Checkpoint - Overpass Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="10538.5" y="11204.5"/>
+            <point x="10545.5" y="11192.5"/>
+            <point x="10559.5" y="11185.5"/>
+            <point x="10574.5" y="11171.5"/>
+            <point x="10579.5" y="11158.5"/>
+            <point x="10587.5" y="11150.0"/>
+            <point x="10587.5" y="11058.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Checkpoint - Overpass Rd 04 (MiniMap)" width="15">
+        <points>
+            <point x="10500.0" y="11204.5"/>
+            <point x="10800.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Muldraugh Checkpoint - Overpass Rd 05 (MiniMap)" width="4">
+        <points>
+            <point x="10537.5" y="11204.5"/>
+            <point x="10546.5" y="11217.5"/>
+            <point x="10558.5" y="11222.5"/>
+            <point x="10573.5" y="11238.5"/>
+            <point x="10581.5" y="11253.5"/>
+            <point x="10586.5" y="11264.5"/>
+            <point x="10592.0" y="11267.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Checkpoint - Overpass Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="10647.5" y="11204.5"/>
+            <point x="10642.5" y="11215.5"/>
+            <point x="10625.5" y="11224.5"/>
+            <point x="10609.5" y="11240.5"/>
+            <point x="10602.5" y="11255.5"/>
+            <point x="10597.5" y="11264.5"/>
+            <point x="10592.0" y="11267.0"/>
+        </points>
+    </street>
+    <street name="Muldraugh Checkpoint - Overpass Rd 07 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="11267.0"/>
+            <point x="10592.0" y="11400.0"/>
+        </points>
+    </street>
+</streets>

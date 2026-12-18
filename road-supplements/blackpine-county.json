@@ -1,0 +1,79 @@
+{
+  "dataset": "blackpine-county",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3565649631",
+    "map_mod": "BlackpineCounty",
+    "map_dir": "BlackpineCounty",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "5babc5a25f42f37f79717fb2373f81aed6c59a4e46d93b6503826515ab58c3b9",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "黑松郡",
+    "cn": "黑松郡",
+    "en": "Blackpine County",
+    "jp": "ブラックパイン郡"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        10592,
+        14000,
+        10592,
+        14126
+      ],
+      "evidence": {
+        "samples": 127,
+        "on_road": 127
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        9800,
+        14116,
+        10585,
+        14116
+      ],
+      "evidence": {
+        "samples": 786,
+        "on_road": 786
+      }
+    },
+    {
+      "no": 3,
+      "width": 14,
+      "points": [
+        10592,
+        14134,
+        10592,
+        14251
+      ],
+      "evidence": {
+        "samples": 118,
+        "on_road": 118
+      }
+    },
+    {
+      "no": 4,
+      "width": 14,
+      "points": [
+        10592,
+        14251,
+        10592.5,
+        14283.0
+      ],
+      "evidence": {
+        "samples": 33,
+        "on_road": 33
+      }
+    }
+  ],
+  "retired": []
+}

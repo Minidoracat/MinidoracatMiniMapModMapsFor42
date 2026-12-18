@@ -1,0 +1,9 @@
+<streets version="1">
+    <street name="Raccoon City Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="9904.0" y="9800.0"/>
+            <point x="9904.0" y="10549.0"/>
+            <point x="9926.0" y="10593.5"/>
+        </points>
+    </street>
+</streets>

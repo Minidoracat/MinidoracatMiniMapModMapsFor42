@@ -1,0 +1,108 @@
+<streets version="1">
+    <street name="Kingsmouth North Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="962.5" y="4084.5"/>
+            <point x="934.5" y="4086.5"/>
+            <point x="817.5" y="4203.5"/>
+            <point x="816.5" y="4271.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="816.5" y="4271.5"/>
+            <point x="571.5" y="4271.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 03 (MiniMap)" width="8">
+        <points>
+            <point x="852.5" y="4309.5"/>
+            <point x="712.0" y="4310.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="622.5" y="4376.5"/>
+            <point x="852.5" y="4376.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="712.5" y="4222.5"/>
+            <point x="711.5" y="4620.0"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="780.5" y="4376.5"/>
+            <point x="780.5" y="4496.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 07 (MiniMap)" width="6">
+        <points>
+            <point x="712.0" y="4425.5"/>
+            <point x="852.5" y="4425.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 08 (MiniMap)" width="8">
+        <points>
+            <point x="398.5" y="4800.5"/>
+            <point x="398.5" y="4467.5"/>
+            <point x="250.5" y="4466.5"/>
+            <point x="226.5" y="4490.5"/>
+            <point x="226.5" y="4544.5"/>
+            <point x="227.5" y="4547.5"/>
+            <point x="246.5" y="4565.5"/>
+            <point x="398.5" y="4565.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 09 (MiniMap)" width="8">
+        <points>
+            <point x="622.5" y="4271.5"/>
+            <point x="622.5" y="4419.5"/>
+            <point x="623.5" y="4422.5"/>
+            <point x="695.5" y="4494.5"/>
+            <point x="700.5" y="4496.5"/>
+            <point x="852.5" y="4496.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 10 (MiniMap)" width="8">
+        <points>
+            <point x="816.5" y="4271.5"/>
+            <point x="819.5" y="4272.5"/>
+            <point x="848.5" y="4301.5"/>
+            <point x="850.5" y="4308.5"/>
+            <point x="852.5" y="4310.5"/>
+            <point x="852.5" y="4619.5"/>
+            <point x="711.5" y="4620.0"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 11 (MiniMap)" width="8">
+        <points>
+            <point x="711.5" y="4620.0"/>
+            <point x="697.5" y="4635.5"/>
+            <point x="667.5" y="4636.5"/>
+            <point x="662.5" y="4638.5"/>
+            <point x="655.5" y="4648.5"/>
+            <point x="655.5" y="4673.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 12 (MiniMap)" width="8">
+        <points>
+            <point x="578.5" y="4842.5"/>
+            <point x="578.5" y="4666.5"/>
+            <point x="336.5" y="4666.5"/>
+        </points>
+    </street>
+    <street name="Kingsmouth North Rd 13 (MiniMap)" width="8">
+        <points>
+            <point x="655.5" y="4673.5"/>
+            <point x="654.5" y="4842.5"/>
+            <point x="494.5" y="4842.5"/>
+            <point x="451.5" y="4800.5"/>
+            <point x="322.5" y="4800.5"/>
+            <point x="319.5" y="4801.5"/>
+            <point x="289.5" y="4831.5"/>
+            <point x="288.5" y="4839.5"/>
+        </points>
+    </street>
+</streets>

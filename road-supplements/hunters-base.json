@@ -1,0 +1,41 @@
+{
+  "dataset": "hunters-base",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3664225685",
+    "map_mod": "Hunter'sBaseB42",
+    "map_dir": "hunter's_base",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "8b185f034cd5671bcb300b4ae0bd523b26533702d5ef8c4c10bd9bad5e243461",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "獵人基地",
+    "cn": "猎人基地",
+    "en": "Hunter's Base",
+    "jp": "ハンターズベース"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        5940,
+        5836,
+        6152.5,
+        5835.5,
+        6244.5,
+        5789.5,
+        6295,
+        5738
+      ],
+      "evidence": {
+        "samples": 387,
+        "on_road": 387
+      }
+    }
+  ],
+  "retired": []
+}

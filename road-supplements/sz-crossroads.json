@@ -1,0 +1,79 @@
+{
+  "dataset": "sz-crossroads",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_MuldraughCrossroads_Checkpoint",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "5892b0ae9fd0be40add5814bdf880b99c4b017e7cefa53512a22908826804858",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "SecretZ 十字路口檢查站",
+    "cn": "SecretZ 十字路口检查站",
+    "en": "SecretZ Crossroads Checkpoint",
+    "jp": "SecretZ 交差点検問所"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        10525,
+        11040,
+        10525,
+        11113
+      ],
+      "evidence": {
+        "samples": 74,
+        "on_road": 74
+      }
+    },
+    {
+      "no": 2,
+      "width": 14,
+      "points": [
+        10592,
+        11040,
+        10592,
+        11109
+      ],
+      "evidence": {
+        "samples": 70,
+        "on_road": 70
+      }
+    },
+    {
+      "no": 3,
+      "width": 15,
+      "points": [
+        10775,
+        11204.5,
+        10850,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 76,
+        "on_road": 76
+      }
+    },
+    {
+      "no": 4,
+      "width": 14,
+      "points": [
+        10592,
+        11346,
+        10592,
+        11460
+      ],
+      "evidence": {
+        "samples": 115,
+        "on_road": 115
+      }
+    }
+  ],
+  "retired": []
+}

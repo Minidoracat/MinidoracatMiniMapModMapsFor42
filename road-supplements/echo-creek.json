@@ -1,0 +1,37 @@
+{
+  "dataset": "echo-creek",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3476333350",
+    "map_mod": "EchoCreek MilitaryBase",
+    "map_dir": "EchoCreek MilitaryBase回音河 军事基地",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "a60c302c3c314b2811a422570bf55aa78eb3fe73e0f6dc05df11d2c3d8d8726b",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "迴音河軍事基地",
+    "cn": "回音河军事基地",
+    "en": "EchoCreek Military Base",
+    "jp": "エコークリーク軍事基地"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 5,
+      "points": [
+        3056,
+        10200,
+        3056,
+        10800
+      ],
+      "evidence": {
+        "samples": 601,
+        "on_road": 601
+      }
+    }
+  ],
+  "retired": []
+}

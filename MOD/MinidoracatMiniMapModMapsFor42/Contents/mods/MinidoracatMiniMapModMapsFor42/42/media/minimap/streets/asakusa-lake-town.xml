@@ -1,0 +1,39 @@
+<streets version="1">
+    <street name="Asakusa Lake Town Rd 01 (MiniMap)" width="4">
+        <points>
+            <point x="10592.0" y="11509.5"/>
+            <point x="10789.5" y="11509.5"/>
+        </points>
+    </street>
+    <street name="Asakusa Lake Town Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="10592.0" y="11562.0"/>
+            <point x="10787.5" y="11562.0"/>
+        </points>
+    </street>
+    <street name="Asakusa Lake Town Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="10789.5" y="11484.5"/>
+            <point x="10789.5" y="11506.5"/>
+            <point x="10787.5" y="11511.5"/>
+            <point x="10787.5" y="11559.5"/>
+            <point x="10783.5" y="11564.5"/>
+            <point x="10782.5" y="11585.5"/>
+            <point x="10783.5" y="11627.5"/>
+            <point x="10779.5" y="11631.5"/>
+            <point x="10779.5" y="11694.5"/>
+        </points>
+    </street>
+    <street name="Asakusa Lake Town Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="10592.0" y="11627.5"/>
+            <point x="10645.0" y="11627.5"/>
+        </points>
+    </street>
+    <street name="Asakusa Lake Town Rd 05 (MiniMap)" width="14">
+        <points>
+            <point x="10592.0" y="11400.0"/>
+            <point x="10592.0" y="12000.0"/>
+        </points>
+    </street>
+</streets>

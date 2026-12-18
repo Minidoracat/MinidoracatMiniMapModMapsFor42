@@ -27,160 +27,165 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 共 108 個地圖 MOD、141 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
-[*] [b]🛠️[/b]：本包修正或補上了道路資料，見「本包補上的鎮內道路」與兩章「本包修正或補上的道路」。
-[*] [b]沒有標記[/b]：只有地圖圖片，沒有路名、搜尋與導航。
+[*] [b]🛠️[/b]：本包修正或補上了道路。下方列出部分城鎮、封路和改道的例子。
+[*] [b]沒有標記[/b]：本包沒有補線，仍可使用未被地圖蓋住的原版道路。
 [/list]
 [table]
 [tr][th]英文名[/th][th]中文名[/th][th]道路資料[/th][/tr]
-[tr][td]AnruisiTown (Military Bastion)[/td][td]安瑞斯鎮（軍事堡壘）[/td][td]✅ 59 條[/td][/tr]
-[tr][td]Asakusa Lake Town[/td][td]淺草湖畔小鎮[/td][td][/td][/tr]
-[tr][td]Ashenwood[/td][td]灰木鎮[/td][td][/td][/tr]
-[tr][td]Atlanta[/td][td]亞特蘭大[/td][td][/td][/tr]
-[tr][td]Atlanta Safe Zone[/td][td]亞特蘭大安全區（華人社區）[/td][td][/td][/tr]
-[tr][td]Atlanta Tower Survival[/td][td]亞特蘭大大廈生存[/td][td][/td][/tr]
+[tr][td]AnruisiTown (Military Bastion)[/td][td]安瑞斯鎮（軍事堡壘）[/td][td]✅ 59 條 🛠️[/td][/tr]
+[tr][td]Asakusa Lake Town[/td][td]淺草湖畔小鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Ashenwood[/td][td]灰木鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Atlanta[/td][td]亞特蘭大[/td][td]🛠️[/td][/tr]
+[tr][td]Atlanta Safe Zone[/td][td]亞特蘭大安全區（華人社區）[/td][td]🛠️[/td][/tr]
+[tr][td]Atlanta Tower Survival[/td][td]亞特蘭大大廈生存[/td][td]🛠️[/td][/tr]
 [tr][td]Atlas Underground Complex (Surface)[/td][td]阿特拉斯地下複合設施（地表）[/td][td][/td][/tr]
 [tr][td]Basement 06[/td][td]地下室 06[/td][td][/td][/tr]
 [tr][td]Bedford Falls[/td][td]貝德福德瀑布[/td][td]🛠️[/td][/tr]
-[tr][td]Begonia Town[/td][td]海棠鎮[/td][td][/td][/tr]
+[tr][td]Begonia Town[/td][td]海棠鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Big Bear Lake[/td][td]大熊湖[/td][td]✅ 87 條 🛠️[/td][/tr]
 [tr][td]BlackMaze[/td][td]黑迷宮[/td][td]✅ 4 條[/td][/tr]
-[tr][td]Blackpine County[/td][td]黑松郡[/td][td][/td][/tr]
-[tr][td]Bunker 42[/td][td]42 號地堡[/td][td][/td][/tr]
+[tr][td]Blackpine County[/td][td]黑松郡[/td][td]🛠️[/td][/tr]
+[tr][td]Bunker 42[/td][td]42 號地堡[/td][td]🛠️[/td][/tr]
 [tr][td]Bunker: Last Minute Prepper[/td][td]最後一刻末日地堡[/td][td]🛠️[/td][/tr]
 [tr][td]C.O.N. Research & Testing Facility[/td][td]C.O.N. 研究測試設施[/td][td][/td][/tr]
 [tr][td]Camden County[/td][td]卡姆登郡[/td][td]✅ 40 條 🛠️[/td][/tr]
-[tr][td]Cathaya Valley 2.0[/td][td]銀杉谷 2.0[/td][td][/td][/tr]
-[tr][td]Cathaya Valley 2.0 Highway[/td][td]銀杉谷 2.0－公路[/td][td][/td][/tr]
-[tr][td]Chinatown[/td][td]唐人街[/td][td][/td][/tr]
-[tr][td]Chinatown Expansion[/td][td]唐人街擴張區[/td][td][/td][/tr]
+[tr][td]Cathaya Valley 2.0[/td][td]銀杉谷 2.0[/td][td]🛠️[/td][/tr]
+[tr][td]Cathaya Valley 2.0 Highway[/td][td]銀杉谷 2.0－公路[/td][td]🛠️[/td][/tr]
+[tr][td]Chinatown[/td][td]唐人街[/td][td]🛠️[/td][/tr]
+[tr][td]Chinatown Expansion[/td][td]唐人街擴張區[/td][td]🛠️[/td][/tr]
 [tr][td]Clover Lake Farmhouse[/td][td]四葉草湖畔農莊[/td][td]✅ 1 條 🛠️[/td][/tr]
 [tr][td]Clover Lake Highway KY-316[/td][td]四葉草湖 316 號公路[/td][td]✅ 1 條[/td][/tr]
-[tr][td]Community Center[/td][td]社區中心[/td][td]✅ 10 條[/td][/tr]
+[tr][td]Community Center[/td][td]社區中心[/td][td]✅ 10 條 🛠️[/td][/tr]
 [tr][td]Constown, KY[/td][td]康斯鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon[/td][td]科里爾登[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon (2026 port)[/td][td]科里爾登（2026 移植版）[/td][td]🛠️[/td][/tr]
 [tr][td]Daisy County[/td][td]雛菊郡[/td][td]✅ 44 條 🛠️[/td][/tr]
-[tr][td]Dawn Town[/td][td]拂曉鎮[/td][td][/td][/tr]
+[tr][td]Dawn Town[/td][td]拂曉鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Delta Creek Munitions[/td][td]德爾塔溪軍火庫[/td][td]🛠️[/td][/tr]
 [tr][td]Dirkerdam[/td][td]德克丹[/td][td]✅ 696 條（路名來自 Dirkerdam Map Fix）🛠️[/td][/tr]
-[tr][td]DuoDuo City[/td][td]多多市[/td][td][/td][/tr]
-[tr][td]EchoCreek Military Base[/td][td]迴音河軍事基地[/td][td][/td][/tr]
+[tr][td]DuoDuo City[/td][td]多多市[/td][td]🛠️[/td][/tr]
+[tr][td]EchoCreek Military Base[/td][td]迴音河軍事基地[/td][td]🛠️[/td][/tr]
 [tr][td]Ed's Auto Salvage[/td][td]艾德汽車回收場[/td][td]✅ 3 條[/td][/tr]
-[tr][td]Erika's Furniture Store[/td][td]艾莉卡家具店[/td][td][/td][/tr]
-[tr][td]Estate 39[/td][td]Estate 39 莊園[/td][td][/td][/tr]
+[tr][td]Erika's Furniture Store[/td][td]艾莉卡家具店[/td][td]🛠️[/td][/tr]
+[tr][td]Estate 39[/td][td]Estate 39 莊園[/td][td]🛠️[/td][/tr]
 [tr][td]Floatopia[/td][td]漂浮烏托邦[/td][td][/td][/tr]
 [tr][td]Fort Benning[/td][td]班寧堡[/td][td][/td][/tr]
-[tr][td]Fort Boonesborough[/td][td]布恩斯伯勒堡[/td][td][/td][/tr]
-[tr][td]Fort JadeLake[/td][td]翠湖堡[/td][td][/td][/tr]
-[tr][td]Fort Preston[/td][td]普雷斯頓堡[/td][td][/td][/tr]
-[tr][td]Fort Waterfront[/td][td]濱水堡壘[/td][td][/td][/tr]
-[tr][td]Foxtrot Warehouse[/td][td]狐步軍事倉庫[/td][td][/td][/tr]
-[tr][td]Frogtown[/td][td]青蛙鎮[/td][td][/td][/tr]
-[tr][td]Grapeseed[/td][td]葡萄籽鎮[/td][td][/td][/tr]
-[tr][td]Greenleaf[/td][td]綠葉鎮[/td][td][/td][/tr]
+[tr][td]Fort Boonesborough[/td][td]布恩斯伯勒堡[/td][td]🛠️[/td][/tr]
+[tr][td]Fort JadeLake[/td][td]翠湖堡[/td][td]🛠️[/td][/tr]
+[tr][td]Fort Preston[/td][td]普雷斯頓堡[/td][td]🛠️[/td][/tr]
+[tr][td]Fort Waterfront[/td][td]濱水堡壘[/td][td]🛠️[/td][/tr]
+[tr][td]Foxtrot Warehouse[/td][td]狐步軍事倉庫[/td][td]🛠️[/td][/tr]
+[tr][td]Frogtown[/td][td]青蛙鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Grapeseed[/td][td]葡萄籽鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Greenleaf[/td][td]綠葉鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Greenport, KY[/td][td]綠港[/td][td]✅ 15 條[/td][/tr]
-[tr][td]Hartburg, KY[/td][td]哈特堡[/td][td][/td][/tr]
-[tr][td]Haven Fall[/td][td]海文弗爾[/td][td][/td][/tr]
-[tr][td]Hazelnut Manor[/td][td]榛果莊園[/td][td][/td][/tr]
-[tr][td]Hazelnut Manor (Poor)[/td][td]榛果莊園（簡樸版）[/td][td][/td][/tr]
-[tr][td]Hunter's Base[/td][td]獵人基地[/td][td][/td][/tr]
-[tr][td]Hunter's Base (Small)[/td][td]獵人基地（小型版）[/td][td][/td][/tr]
-[tr][td]Iris Eyot[/td][td]鳶尾島[/td][td][/td][/tr]
+[tr][td]Hartburg, KY[/td][td]哈特堡[/td][td]🛠️[/td][/tr]
+[tr][td]Haven Fall[/td][td]海文弗爾[/td][td]🛠️[/td][/tr]
+[tr][td]Hazelnut Manor[/td][td]榛果莊園[/td][td]🛠️[/td][/tr]
+[tr][td]Hazelnut Manor (Poor)[/td][td]榛果莊園（簡樸版）[/td][td]🛠️[/td][/tr]
+[tr][td]Hunter's Base[/td][td]獵人基地[/td][td]🛠️[/td][/tr]
+[tr][td]Hunter's Base (Small)[/td][td]獵人基地（小型版）[/td][td]🛠️[/td][/tr]
+[tr][td]Iris Eyot[/td][td]鳶尾島[/td][td]🛠️[/td][/tr]
 [tr][td]JIB Peanut Butter Factory[/td][td]JIB 花生醬工廠[/td][td]🛠️[/td][/tr]
 [tr][td]Kentucky Center Manor (Renovation)[/td][td]肯塔基中央莊園（翻新）[/td][td]🛠️[/td][/tr]
-[tr][td]KillMingLake[/td][td]落明湖[/td][td][/td][/tr]
-[tr][td]Kingsmouth North[/td][td]金斯茅斯北區[/td][td][/td][/tr]
+[tr][td]KillMingLake[/td][td]落明湖[/td][td]🛠️[/td][/tr]
+[tr][td]Kingsmouth North[/td][td]金斯茅斯北區[/td][td]🛠️[/td][/tr]
 [tr][td]Lake Ivy Township[/td][td]常春藤湖鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Lake Ivy Township (Roof Fix)[/td][td]常春藤湖鎮（屋頂修正版）[/td][td]🛠️[/td][/tr]
 [tr][td]Li Shiya's Safehouse[/td][td]李詩雅的安全屋[/td][td]🛠️[/td][/tr]
 [tr][td]LittleTownship[/td][td]小鎮區[/td][td]✅ 4 條[/td][/tr]
 [tr][td]Louisville Riverboat[/td][td]路易斯維爾河船[/td][td][/td][/tr]
 [tr][td]Louisville Shipping Port[/td][td]路易斯維爾貨運港[/td][td]🛠️[/td][/tr]
-[tr][td]LV International Airport[/td][td]路易斯維爾國際機場[/td][td]✅ 22 條[/td][/tr]
-[tr][td]Macon (TWD)[/td][td]梅肯（陰屍路）[/td][td][/td][/tr]
-[tr][td]Maplewood[/td][td]楓木林鎮[/td][td]✅ 12 條[/td][/tr]
+[tr][td]LV International Airport[/td][td]路易斯維爾國際機場[/td][td]✅ 22 條 🛠️[/td][/tr]
+[tr][td]Macon (TWD)[/td][td]梅肯（陰屍路）[/td][td]🛠️[/td][/tr]
+[tr][td]Maplewood[/td][td]楓木林鎮[/td][td]✅ 12 條 🛠️[/td][/tr]
 [tr][td]March Ridge Expansion[/td][td]三月嶺擴張區[/td][td]🛠️[/td][/tr]
-[tr][td]Megurigaoka, Kanagawa[/td][td]巡之丘市（學園孤島）[/td][td]✅ 2 條[/td][/tr]
+[tr][td]Megurigaoka, Kanagawa[/td][td]巡之丘市（學園孤島）[/td][td]✅ 2 條 🛠️[/td][/tr]
 [tr][td]Moores Mechanic[/td][td]摩爾修車廠[/td][td]🛠️[/td][/tr]
-[tr][td]Mount Crow City[/td][td]烏鴉山市[/td][td]✅ 87 條[/td][/tr]
+[tr][td]Mount Crow City[/td][td]烏鴉山市[/td][td]✅ 87 條 🛠️[/td][/tr]
 [tr][td]Muldraugh 1993[/td][td]馬爾德勞 1993[/td][td]✅ 1092 條 🛠️[/td][/tr]
-[tr][td]Muldraugh Checkpoint - Overpass[/td][td]馬爾德勞軍事檢查站－天橋[/td][td][/td][/tr]
-[tr][td]Muldraugh Fire Dept[/td][td]馬爾德勞消防局[/td][td][/td][/tr]
+[tr][td]Muldraugh Checkpoint - Overpass[/td][td]馬爾德勞軍事檢查站－天橋[/td][td]🛠️[/td][/tr]
+[tr][td]Muldraugh Fire Dept[/td][td]馬爾德勞消防局[/td][td]🛠️[/td][/tr]
 [tr][td]Muldraugh Military Base[/td][td]馬爾德勞軍事基地[/td][td][/td][/tr]
 [/table]
 === 🧰 支援地圖（N–Z）
 標記的意思見「支援地圖（A–M）」。
 [table]
 [tr][th]英文名[/th][th]中文名[/th][th]道路資料[/th][/tr]
-[tr][td]Nekomata Ridge[/td][td]貓又嶺[/td][td][/td][/tr]
-[tr][td]Nellis Air Force Base[/td][td]內利斯空軍基地[/td][td][/td][/tr]
-[tr][td]Nettle Township[/td][td]蕁麻鎮[/td][td][/td][/tr]
-[tr][td]New Coalfield[/td][td]新煤田鎮[/td][td][/td][/tr]
-[tr][td]New Ellroy[/td][td]新艾爾羅伊[/td][td][/td][/tr]
+[tr][td]Nekomata Ridge[/td][td]貓又嶺[/td][td]🛠️[/td][/tr]
+[tr][td]Nellis Air Force Base[/td][td]內利斯空軍基地[/td][td]🛠️[/td][/tr]
+[tr][td]Nettle Township[/td][td]蕁麻鎮[/td][td]🛠️[/td][/tr]
+[tr][td]New Coalfield[/td][td]新煤田鎮[/td][td]🛠️[/td][/tr]
+[tr][td]New Ellroy[/td][td]新艾爾羅伊[/td][td]🛠️[/td][/tr]
 [tr][td]New Hartburg, KY[/td][td]新哈特堡[/td][td]✅ 13 條[/td][/tr]
 [tr][td]Oakshire[/td][td]奧克郡[/td][td]🛠️[/td][/tr]
 [tr][td]Path of Zenith[/td][td]天頂號郵輪[/td][td][/td][/tr]
-[tr][td]Raccoon City[/td][td]浣熊市[/td][td][/td][/tr]
+[tr][td]Raccoon City[/td][td]浣熊市[/td][td]🛠️[/td][/tr]
 [tr][td]Raven Creek[/td][td]渡鴉溪[/td][td]✅ 45 條 🛠️[/td][/tr]
-[tr][td]Raven Creek (Kardinal port)[/td][td]渡鴉溪（Kardinal 移植版）[/td][td]✅ 45 條[/td][/tr]
+[tr][td]Raven Creek (Kardinal port)[/td][td]渡鴉溪（Kardinal 移植版）[/td][td]✅ 45 條 🛠️[/td][/tr]
 [tr][td]Research Facility[/td][td]研究設施[/td][td][/td][/tr]
 [tr][td]Riverside Mansion (Unofficial)[/td][td]河畔豪宅（非官方修改版）[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td]羅斯伍德宅院[/td][td][/td][/tr]
-[tr][td]RustBury[/td][td]鏽堡鎮[/td][td][/td][/tr]
-[tr][td]Safeharbor Garrison[/td][td]安泊戍鎮[/td][td][/td][/tr]
-[tr][td]SafeWayHamlet[/td][td]途安里[/td][td][/td][/tr]
+[tr][td]RustBury[/td][td]鏽堡鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Safeharbor Garrison[/td][td]安泊戍鎮[/td][td]🛠️[/td][/tr]
+[tr][td]SafeWayHamlet[/td][td]途安里[/td][td]🛠️[/td][/tr]
 [tr][td]SecretZ Bunker 3[/td][td]SecretZ 三號地堡[/td][td][/td][/tr]
-[tr][td]SecretZ Checkpoint 1[/td][td]SecretZ 一號檢查站[/td][td][/td][/tr]
-[tr][td]SecretZ Checkpoint 5[/td][td]SecretZ 五號檢查站[/td][td]✅ 1 條[/td][/tr]
-[tr][td]SecretZ Checkpoint 6[/td][td]SecretZ 六號檢查站[/td][td]✅ 4 條[/td][/tr]
-[tr][td]SecretZ Checkpoint 8[/td][td]SecretZ 八號檢查站[/td][td]✅ 2 條[/td][/tr]
-[tr][td]SecretZ Crossroads Checkpoint[/td][td]SecretZ 十字路口檢查站[/td][td][/td][/tr]
+[tr][td]SecretZ Checkpoint 1[/td][td]SecretZ 一號檢查站[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ Checkpoint 5[/td][td]SecretZ 五號檢查站[/td][td]✅ 1 條 🛠️[/td][/tr]
+[tr][td]SecretZ Checkpoint 6[/td][td]SecretZ 六號檢查站[/td][td]✅ 4 條 🛠️[/td][/tr]
+[tr][td]SecretZ Checkpoint 8[/td][td]SecretZ 八號檢查站[/td][td]✅ 2 條 🛠️[/td][/tr]
+[tr][td]SecretZ Crossroads Checkpoint[/td][td]SecretZ 十字路口檢查站[/td][td]🛠️[/td][/tr]
 [tr][td]SecretZ Deerhead Lake Base[/td][td]SecretZ 鹿頭湖基地[/td][td][/td][/tr]
-[tr][td]SecretZ Louisville Military Complex[/td][td]SecretZ 路易斯維爾軍事複合區[/td][td][/td][/tr]
-[tr][td]SecretZ March Ridge Research Facility[/td][td]SecretZ 三月嶺研究設施[/td][td]✅ 2 條[/td][/tr]
-[tr][td]SecretZ North Checkpoint[/td][td]SecretZ 北方檢查站[/td][td][/td][/tr]
-[tr][td]SecretZ Riverside Checkpoint 1[/td][td]SecretZ 河畔鎮一號檢查站[/td][td]✅ 2 條[/td][/tr]
-[tr][td]SecretZ Riverside Checkpoint 2[/td][td]SecretZ 河畔鎮二號檢查站[/td][td]✅ 4 條[/td][/tr]
-[tr][td]SecretZ The Mall[/td][td]SecretZ 購物中心[/td][td][/td][/tr]
-[tr][td]SecretZ Train Depot Refugee Camp[/td][td]SecretZ 火車站難民營[/td][td][/td][/tr]
-[tr][td]SecretZ West Point Bridge Checkpoint[/td][td]SecretZ 西點大橋檢查站[/td][td]✅ 4 條[/td][/tr]
-[tr][td]Shadyside[/td][td]沙德賽德[/td][td][/td][/tr]
+[tr][td]SecretZ Louisville Military Complex[/td][td]SecretZ 路易斯維爾軍事複合區[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ March Ridge Research Facility[/td][td]SecretZ 三月嶺研究設施[/td][td]✅ 2 條 🛠️[/td][/tr]
+[tr][td]SecretZ North Checkpoint[/td][td]SecretZ 北方檢查站[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ Riverside Checkpoint 1[/td][td]SecretZ 河畔鎮一號檢查站[/td][td]✅ 2 條 🛠️[/td][/tr]
+[tr][td]SecretZ Riverside Checkpoint 2[/td][td]SecretZ 河畔鎮二號檢查站[/td][td]✅ 4 條 🛠️[/td][/tr]
+[tr][td]SecretZ The Mall[/td][td]SecretZ 購物中心[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ Train Depot Refugee Camp[/td][td]SecretZ 火車站難民營[/td][td]🛠️[/td][/tr]
+[tr][td]SecretZ West Point Bridge Checkpoint[/td][td]SecretZ 西點大橋檢查站[/td][td]✅ 4 條 🛠️[/td][/tr]
+[tr][td]Shadyside[/td][td]沙德賽德[/td][td]🛠️[/td][/tr]
 [tr][td]Snake Mansion[/td][td]Snake 豪宅[/td][td]✅ 1 條[/td][/tr]
 [tr][td]Snake's Auto Shop - Louisville[/td][td]Snake 修車廠－路易斯維爾[/td][td][/td][/tr]
 [tr][td]Snake's Auto Shop - March Ridge[/td][td]Snake 修車廠－三月嶺[/td][td][/td][/tr]
 [tr][td]Snake's Auto Shop - Valley Station[/td][td]Snake 修車廠－山谷站[/td][td][/td][/tr]
 [tr][td]Snake's Barco Abandonado[/td][td]Snake 廢棄船[/td][td][/td][/tr]
 [tr][td]Snake's Factory[/td][td]Snake 工廠[/td][td]🛠️[/td][/tr]
-[tr][td]Snake's Military Complex[/td][td]Snake 軍事複合區[/td][td][/td][/tr]
+[tr][td]Snake's Military Complex[/td][td]Snake 軍事複合區[/td][td]🛠️[/td][/tr]
 [tr][td]Snake's Numark Complex[/td][td]Snake Numark 複合區[/td][td][/td][/tr]
 [tr][td]SnakeVille (Site 0)[/td][td]SnakeVille 零號區[/td][td]✅ 12 條[/td][/tr]
 [tr][td]SnakeVille (Site 1)[/td][td]SnakeVille 一號區[/td][td]✅ 7 條[/td][/tr]
-[tr][td]Sunset Lake Town[/td][td]日落湖鎮[/td][td][/td][/tr]
-[tr][td]Sunset Tower[/td][td]日落塔（17 層住宅樓）[/td][td][/td][/tr]
+[tr][td]Sunset Lake Town[/td][td]日落湖鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Sunset Tower[/td][td]日落塔（17 層住宅樓）[/td][td]🛠️[/td][/tr]
 [tr][td]Sunshine Farm[/td][td]陽光農場[/td][td][/td][/tr]
-[tr][td]Taibei Road[/td][td]台北路[/td][td][/td][/tr]
-[tr][td]Taylorsville[/td][td]泰勒斯維爾[/td][td][/td][/tr]
+[tr][td]Taibei Road[/td][td]台北路[/td][td]🛠️[/td][/tr]
+[tr][td]Taylorsville[/td][td]泰勒斯維爾[/td][td]🛠️[/td][/tr]
 [tr][td]The Walking Dead Prison[/td][td]陰屍路監獄[/td][td]🛠️[/td][/tr]
-[tr][td]Tikitown & PowerPlant[/td][td]提基鎮＆發電廠[/td][td]✅ 105 條[/td][/tr]
-[tr][td]Trapala Lake Town[/td][td]特拉帕湖鎮[/td][td][/td][/tr]
-[tr][td]Trelai 4x4 (Kardinal port)[/td][td]特雷萊 4x4（Kardinal 移植版）[/td][td][/td][/tr]
-[tr][td]VaultTec Road[/td][td]VaultTec 聯絡道路[/td][td][/td][/tr]
-[tr][td]VaultTec Vault - Louisville[/td][td]VaultTec 避難所－路易斯維爾[/td][td][/td][/tr]
-[tr][td]VaultTec Vault - Muldraugh[/td][td]VaultTec 避難所－馬爾德勞[/td][td][/td][/tr]
-[tr][td]VaultTec Vault - Rosewood[/td][td]VaultTec 避難所－羅斯伍德[/td][td][/td][/tr]
+[tr][td]Tikitown & PowerPlant[/td][td]提基鎮＆發電廠[/td][td]✅ 105 條 🛠️[/td][/tr]
+[tr][td]Trapala Lake Town[/td][td]特拉帕湖鎮[/td][td]🛠️[/td][/tr]
+[tr][td]Trelai 4x4 (Kardinal port)[/td][td]特雷萊 4x4（Kardinal 移植版）[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Road[/td][td]VaultTec 聯絡道路[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Vault - Louisville[/td][td]VaultTec 避難所－路易斯維爾[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Vault - Muldraugh[/td][td]VaultTec 避難所－馬爾德勞[/td][td]🛠️[/td][/tr]
+[tr][td]VaultTec Vault - Rosewood[/td][td]VaultTec 避難所－羅斯伍德[/td][td]🛠️[/td][/tr]
 [tr][td]Vila Z[/td][td]Z 村[/td][td]🛠️[/td][/tr]
-[tr][td]West Point Expansion[/td][td]西點擴張區[/td][td]✅ 18 條[/td][/tr]
+[tr][td]West Point Expansion[/td][td]西點擴張區[/td][td]✅ 18 條 🛠️[/td][/tr]
 [tr][td]West Point: The Bridge Citadel[/td][td]西點橋城[/td][td]✅ 4 條[/td][/tr]
 [tr][td]Wheatfield Town[/td][td]麥田鎮[/td][td]🛠️[/td][/tr]
-[tr][td]White Forest[/td][td]白森林[/td][td][/td][/tr]
-[tr][td]White Forest Ridge[/td][td]白森嶺[/td][td][/td][/tr]
+[tr][td]White Forest[/td][td]白森林[/td][td]🛠️[/td][/tr]
+[tr][td]White Forest Ridge[/td][td]白森嶺[/td][td]🛠️[/td][/tr]
 [tr][td]WILDSTEEL - Fort Spiffo[/td][td]斯皮福堡（WILDSTEEL）[/td][td]✅ 4 條[/td][/tr]
 [tr][td]Willowbrook Bastion 2026[/td][td]柳溪堡壘 2026[/td][td]🛠️[/td][/tr]
-[tr][td]Xixi's Serene Cottage[/td][td]汐汐的靜謐小屋[/td][td][/td][/tr]
-[tr][td]Yanghu Town[/td][td]楊湖鎮[/td][td][/td][/tr]
+[tr][td]Xixi's Serene Cottage[/td][td]汐汐的靜謐小屋[/td][td]🛠️[/td][/tr]
+[tr][td]Yanghu Town[/td][td]楊湖鎮[/td][td]🛠️[/td][/tr]
 [/table]
 === 🧰 本包補上的鎮內道路
 [list]
+[*] 搜尋地圖名稱加路號即可找到本包補線，例如「麥田鎮 02 號路（小地圖補）」。每張地圖各自編號，修線時保留原號。
+[*] 公共道路只補到基地、園區和私人院落入口。遇到鐵門或固定路障，從另一側進入，別把地圖上的路面當成可通行路線。
+[*] VaultTec 避難所－馬爾德勞要在 Map= 同時列入 VaultTec_road（同一個 MOD），才能接回 Tioga Road。
+[*] 唐人街擴張區只在少塞車版補上 Dixie Highway。一般版有障礙物擋住進城路線，請別從這裡穿越。
+[*] 路易斯維爾國際機場 01 號沿東側圍牆外通行，不會帶你穿過跑道或貨運區。
 [*] [b]Constown, KY（康斯鎮）[/b]：原作者沒附道路資料，本包補上 38 條路，可以搜尋與導航。
 [list]
 [*] 路名是「康斯鎮 01 號路（小地圖補）」這種格式。
@@ -209,29 +214,31 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/list]
 === 🧰 本包修正或補上的道路（A–J）
 [list]
-[*] [b]Big Bear Lake（大熊湖）[/b]：Lakeview Dr、Deerhead Road 原作者標的路寬比實際路面寬，自動駕駛靠右時車身會壓進路邊樹叢；路寬改成實際寬度。KY-38 原作者畫的中線偏到路邊、有一段整條畫在路外，自動駕駛靠右時常開出路面；線移到路面中間、路寬改成實際寬度，旁邊的 Standfield Cutoff、Steinbach Rd、Green Valley Lake Dr 路尾跟著延伸到 KY-38 上，照樣接得上（需要小地圖主 MOD 0.47.0 以上）。KY-18 西段中間有分隔帶，原作者只畫一條很寬的線、多半畫在北側車道上，自動駕駛靠右時一邊壓到分隔帶、一邊壓到對向車道；改成北側車道一條線，南側車道的搜尋名稱是「大熊湖 01 號路（小地圖補）」，分隔帶的缺口與 Standfield Cutoff 北端補上短接線（02～06 號），Tofu Rd 路尾延伸到新線上。
-[*] [b]Bunker: Last Minute Prepper（最後一刻末日地堡）[/b]：這張地圖蓋住地堡旁原版 Louisville Road、Corn Road、Cob Road 各一段，那幾段沒有導航資料，沿 Louisville Road 南北走要繞路（約 700 格變成約 1,600 格）；本包沿原版路線補上，搜尋名稱是「最後一刻末日地堡 01 號路（小地圖補）」這種格式。
-[*] [b]Camden County（卡姆登郡）[/b]：
+[*] [b]Big Bear Lake（大熊湖）[/b]：校正 Lakeview Dr 和 Deerhead Road 的路寬，以及 KY-38 的中線。保留 01–06 號，新增道路從 07 號起。KY-18 彎道的導航可能跨過分隔帶，請從實際開口轉彎。
+[*] [b]Bunker: Last Minute Prepper（最後一刻末日地堡）[/b]：Louisville Road 的路障把道路分成南北兩段。01 號到北側，04 號從南側進入，跨區導航會繞行；02、03 號接回 Corn Road 和 Cob Road。
+[*] [b]Camden County（卡姆登郡）[/b]：本包補上部分漏畫的街道，並修正下列路口和路寬。
 [list]
 [*] 3 處原作者的路停在路口前，接上後可以導航到達。
 [*] Brooklawn Blvd 是中間有花台分隔島的雙向林蔭大道，原作者只標了一條車道寬；路寬改成實際寬度，自動駕駛不再壓上中間的花台（需要小地圖主 MOD 0.47.0 以上）。
 [/list]
 [*] [b]Clover Lake Farmhouse（四葉草湖畔農莊）[/b]：這張地圖蓋住原版 KY-163 東端約 300 格，那段沒有導航資料，從湖畔往東要繞一大圈（約 600 格變成約 9,800 格）；本包沿原版路線補上，搜尋名稱是「四葉草湖畔 01 號路（小地圖補）」。
-[*] [b]Coryerdon（科里爾登）[/b]：原作者沒附道路資料，地圖又蓋住幾段原版的路，那幾段沒有導航資料、要繞一大圈（例：沿 Rock Ridge Road 約 600 格的路要繞約 2,300 格）；本包沿原版路線補上，搜尋名稱是「科里爾登 01 號路（小地圖補）」這種格式。
+[*] [b]Coryerdon（科里爾登）[/b]：兩個移植版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
 [list]
 [*] 舊移植版：Rock Ridge Road（01 號）、Crowbar Road（02 號）。
-[*] 2026 移植版：同上兩條，另加 River Walk Road（03 號）、Prewitt Dr（04 號）、Kiss Road（05 號）、Lipstick Road（06 號）。
+[*] 2026 移植版：同上兩條，另加 River Walk Road（03 號）、Prewitt Dr（04 號）、Kiss Road（05 號）和 Lipstick Road（06 號）。05 號在樹林前停止，不能一路往東穿過。
 [/list]
-[*] [b]Daisy County（雛菊郡）[/b]：44 條畫成外框的路改成中心線，路名不再上下各顯示一次。
+[*] [b]Daisy County（雛菊郡）[/b]：44 條街道的名稱不再重複顯示。從 04 號可進入 Weinifan Street；要去路障另一側的 Orchid Court，請選在路障以南的路口。
+[*] [b]Mount Crow City（烏鴉山市）[/b]：Timberline Way 的雙向車道分開導航，不再從西端穿過圍欄。
 [*] [b]Delta Creek Munitions（德爾塔溪軍火庫）[/b]：這張地圖蓋住園區東側原版 Trinca Road、Jasper Road 各一段，那兩段沒有導航資料，沿 Trinca Road 走要繞路（約 600 格變成約 1,400 格），從 Jasper Road 往北更遠（約 700 格變成約 2,800 格）；本包沿原版路線補上，搜尋名稱是「德爾塔溪軍火庫 01 號路（小地圖補）」「德爾塔溪軍火庫 02 號路（小地圖補）」。園區內的道路沒有補。
-[*] [b]Dirkerdam（德克丹）[/b]：路名與道路資料來自 Dirkerdam Map Fix，本包補上與修正：
+[*] [b]Dirkerdam（德克丹）[/b]：請一起更新小地圖與地圖包。兩種模式共用 01–33 號。世界沒載入 Dirkerdam Map Fix 時另有 34–1033 號，可搜尋「德克丹 34 號路」這類路號來導航。園區、基地和私人院落只帶到入口。有載入 Map Fix 時沿用它的街名與道路。以下為部分修正。
 [list]
 [*] Brandenburg 北邊那座接橋：Map Fix 的道路停在橋北端，到原版橋段之間約 290 格沒有導航資料；本包沿實際路面補上（「德克丹 01 號路（小地圖補）」）。
 [*] 東南一帶約 55 條街（Lincoln Ave、Beachway Ave、Garfield Ave 一帶）和主要路網之間有兩處斷點；本包補上 River Road 接 Lincoln Ave（02 號，路口中間堆滿廢棄物，只留一條窄道）與 Garfield Ave 接 Mack Dr（03 號，中間約 30 格是土地）。
 [*] Highway 11 西段、Bristol Pike、Beachway Road、Montgomery Ave、Louise Ave 東段中間有種樹的分隔帶，原作者只畫一條中線、線落在分隔帶上；改成兩側車道各一條線，對向車道的搜尋名稱是「德克丹 04～08 號路（小地圖補）」。
+[*] Bristol Pike 的兩側車道都在圍籬西側停止，西段保留 07 號。
 [*] Stephen Ave、River Road 西端兩處原作者多畫的折返線拿掉，自動駕駛不再原地反覆調頭；Euclid Ave 北端實際上被圍籬擋住，不再接到 Prospect Ave；Cedar Ave 東段是兩排圍籬中間的窄走道，不再接到 Church St；5th Ave 接 Old Turnpike 那段改從路口兩根柱子中間過。
-[*] Mauri Ave 中間有一整排分隔圍籬，Main Ave、Cedar Ave 在地圖上直直穿過去；Cypress Lane 西端畫在 Mauri Ave 南段種樹的分隔帶上。導航不再從圍籬和樹中間穿過（地圖照原樣畫），改走真正通的路口（需要小地圖主 MOD 新版，舊版照舊）。
-[*] 66 條原作者標的路寬比實際路面寬，改成實際寬度，自動駕駛靠右時不再壓出路面；US Highway 13、Newport Road、Colonial Dr 原作者畫的中線偏到路的一邊，線移到路面中間、路寬改成實際寬度（需要小地圖主 MOD 0.47.0 以上）。
+[*] Mauri Ave 在 Main Ave 和 Cedar Ave 的分隔圍籬不能橫越；Cypress Lane 西端也有分隔帶。導航在這幾處會避開錯接（需新版小地圖主 MOD）。沿 Mauri Ave 南北直行仍要留意檢查站。
+[*] 本包調整 66 條街道的路寬，並校正 US Highway 13、Newport Road、Colonial Dr 的中線（需小地圖 0.47.0 以上）。窄路和彎道仍要留意車身是否超出路面。
 [/list]
 [*] [b]JIB Peanut Butter Factory（JIB 花生醬工廠）[/b]：這張地圖蓋住工廠前原版 KY-841（雙向兩條）與 One Horse Road 約 300 格，那幾段沒有導航資料、沿 KY-841 走要繞路（約 600 格變成約 1,500 格）；本包沿原版路線補上，搜尋名稱是「JIB 花生醬工廠 01 號路（小地圖補）」這種格式。
 [/list]
@@ -239,19 +246,20 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [list]
 [*] [b]Kentucky Center Manor（肯塔基中央莊園）[/b]：這張地圖蓋住莊園前原版 KY-163 約 300 格，以及 Old Logging Road 南段與 Angler Road，那幾段沒有導航資料，沿 KY-163 走要繞一大圈（約 700 格變成約 4,700 格）；本包沿原版路線補上，搜尋名稱是「肯塔基中央莊園 01 號路（小地圖補）」這種格式。
 [*] [b]Li Shiya's Safehouse（李詩雅的安全屋）[/b]：這張地圖蓋住原版 Tioga Road 約 300 格，那段沒有導航資料，沿 Tioga Road 走要繞一大圈（約 500 格變成約 4,100 格）；本包沿原版路線補上，搜尋名稱是「李詩雅的安全屋 01 號路（小地圖補）」。安全屋與別墅區內的道路沒有補。
-[*] [b]Louisville Shipping Port（路易斯維爾貨運港）[/b]：這張地圖蓋住原版 Dixie Highway（Route 31W）約 700 格，以及 Bearcamp Road、Tinsley Road、Oliver Road、Appletree Lane 各一段，那幾段沒有導航資料，沿 Dixie Highway 南北走要繞一大圈（約 1,100 格變成約 6,400 格）；本包沿原版路線補上，搜尋名稱是「路易斯維爾貨運港 01 號路（小地圖補）」這種格式。港區內的道路與鐵道沒有補。
-[*] [b]Moores Mechanic（摩爾修車廠）[/b]：這張地圖蓋住院區前原版 Riverside Road 約 300 格，那段沒有導航資料，沿 Riverside Road 走要繞一大圈（約 700 格變成約 5,800 格）；本包沿原版路線補上，搜尋名稱是「摩爾修車廠 01 號路（小地圖補）」。院區內的車道沒有補。
+[*] [b]Louisville Shipping Port（路易斯維爾貨運港）[/b]：Dixie Highway 南段沿用 01 號，北段為 06 號，07 號沿實際彎道避開立柱。02–05 號分別接回 Bearcamp、Tinsley、Oliver 和 Appletree。
+[*] [b]Moores Mechanic（摩爾修車廠）[/b]：Riverside Road 被水泥路障截斷，01 號在東側、02 號在西側。兩邊都能導航到院區外，不能直接穿過路障。
 [*] [b]Raven Creek（渡鴉溪）[/b]：
 [list]
-[*] 原版 KY-79 轉進渡鴉溪的彎道沒有導航資料，導航會繞一大圈；本包補上這段，路名「渡鴉溪 01 號路（小地圖補）」。
-[*] 東入口往西的導航不再穿過中央分隔島樹叢。
+[*] 兩版都保留 KY-79 的 01 號彎道，請擇一載入。原版從 02 號起補鎮內街道。Kardinal 版另有東南側的 11、85、86 號路，封閉城區沒有新增補線。
+[*] 原版的東入口往西導航會避開中央分隔島。兩版的斷橋和軍營都不作為穿越路線。Kardinal 版的北側公路不能進城，請勿沿 Main Street 北段穿林。靠近 Pearl Street 路障時請確認路線起點和終點在正確的一側。
 [/list]
+[*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或 馬爾德勞 1993等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
 [*] [b]Snake's Factory（Snake 工廠）[/b]：這張地圖蓋住原版 KY-60 東端通往工廠的最後約 300 格，那段沒有導航資料，導航會停在工廠前約 300 格；本包沿原版路線補上，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：這張地圖蓋住監獄旁原版 Tioga Road 與 Magazine Road 各一段，那兩段沒有導航資料，沿 Tioga Road 南北走要繞一大圈（約 950 格變成約 5,300 格），也到不了監獄東門；本包沿原版路線補上，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
-[*] [b]Wheatfield Town（麥田鎮）[/b]：這張地圖蓋住鎮南原版 Old Logging Road 約 300 格，那段沒有導航資料，沿 Old Logging Road 走要繞一大圈（約 400 格變成約 4,100 格）；本包沿原版路線補上，搜尋名稱是「麥田鎮 01 號路（小地圖補）」。鎮內的道路沒有補。
-[*] [b]Willowbrook Bastion 2026（柳溪堡壘 2026，完整版與純地圖版）[/b]：本包接回鎮南的 KY-163，以及 Pony Trot Road、Buck Road 通往 KY-163 的路段。沿 KY-163 穿越的路程從約 5,900 格縮短到約 1,700 格。搜尋「柳溪堡壘 2026 01 號路（小地圖補）」至 03 號路即可找到。03 號路沿作者往西移的 Buck Road 路面走，鎮內道路沒有補。
+[*] [b]Wheatfield Town（麥田鎮）[/b]：01 號沿用 Old Logging Road。02 號起可導航進鎮，北側入口停在升降桿前。南口的 07 號穿過 4 格寬的缺口。
+[*] [b]Willowbrook Bastion 2026（柳溪堡壘 2026，完整版與純地圖版）[/b]：兩版的 01–03 號仍為 KY-163、Pony Trot Road、Buck Road。04–54 號是鎮內街道，不穿過院區升降桿。
 [*] [b]Lake Ivy Township（常春藤湖鎮）[/b]：兩版都接回 KY-163、Pony Trot Road 和 Buck Road（01–03 號），另補 95 條鎮內道路（04–98 號）。搜尋「常春藤湖鎮 04 號路（小地圖補）」即可找到從 KY-163 往南進鎮的主路。
-[*] [b]Vila Z（Z 村）[/b]：補回村口 KY-163 東段缺少的 300 格道路，往東不必繞路。單獨載入時可搜尋「Z 村 01 號路（小地圖補）」。
+[*] [b]Vila Z（Z 村）[/b]：01 號接回村口 KY-163 原本中斷的 300 格。02 號起可從幹道導航進村。
 [*] [b]Muldraugh 1993（馬爾德勞 1993）[/b]：和官方地圖完全相同的 913 個重複路名只隱藏顯示，導航不受影響。
 [/list]
 === ⚠️ 衝突與重疊
@@ -270,7 +278,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Community Center[/b]：與 Chinatown、Chinatown Expansion、Fort JadeLake、Muldraugh 1993、Muldraugh Fire Dept 部分地塊重疊，請擇一。
 [*] [b]Rosewood Compound[/b]：與 Fort Preston、Taibei Road 重疊一個地塊，請擇一。
 [*] [b]The Walking Dead Prison[/b]：與 VaultTec Road（含監獄建築北側）、SecretZ Train Depot Refugee Camp、VaultTec Vault - Muldraugh 部分地塊重疊，請擇一。
-[*] [b]Dirkerdam[/b]：與 Riverside Mansion (Unofficial) 重疊兩個地塊，請擇一；Floatopia 與 Riverside Mansion 另有幾個地塊落在德克丹的範圍框內，一起用時那幾格的小地圖圖片以伺服器地圖順序（Map=）在前的那張為準。路名、搜尋與導航來自 Dirkerdam Map Fix；沒裝它時，除了本包補的 7 條路，只有地圖圖片。
+[*] [b]Dirkerdam[/b]：與 Riverside Mansion (Unofficial) 重疊兩個地塊，請擇一；Floatopia 與 Riverside Mansion 另有幾個地塊落在德克丹的範圍框內，一起用時那幾格的小地圖圖片以伺服器地圖順序（Map=）在前的那張為準。伺服器只啟用 Map Fix、沒把它列入 Map= 時，用的是編號道路。
 [*] [b]Snake's ModPack Build 42[/b]：作者目前只支援單人。Military Complex 整張落在 DuoDuo City 裡；SnakeVille 與 Hunter's Base 兩版整格重疊，也和 Tikitown、SecretZ 六號檢查站、SecretZ 河畔鎮二號檢查站部分重疊；Factory 與 SafeWayHamlet 整格重疊，也和 AnruisiTown、Camden County、Safeharbor Garrison 部分重疊；Numark Complex 與 Blackmaze、Snake Mansion 與 Ashenwood／Muldraugh 1993／SecretZ 五號檢查站、Barco Abandonado 與 West Point Expansion、修車廠（路易斯維爾）與 SecretZ 路易斯維爾軍事複合區／VaultTec Vault - Louisville、修車廠（三月嶺）與 Atlas Underground Complex／SecretZ 三月嶺研究設施各有部分重疊，請擇一。SnakeVille 兩區彼此重疊兩個地塊，以地圖順序在前的為準。
 [*] [b]Bedford Falls[/b]：大部分地塊與 Camden County 重疊，另與 Mount Crow City、Nekomata Ridge、AnruisiTown、Atlanta、SafeWayHamlet、Safeharbor Garrison、Snake's Factory、West Point Expansion、SecretZ 一號檢查站、VaultTec Vault - Muldraugh 部分重疊，請擇一。範圍框西側兩欄（x 12032–12544）大多沒有本圖地塊，小地圖在那裡畫的是原版影像：和 The Walking Dead Prison、Begonia Town、VaultTec Road 一起用時，把 Bedford Falls 排在伺服器地圖順序（Map=）的後面，那幾格才會顯示它們的圖。
 [*] [b]Oakshire[/b]：與 Atlanta Safe Zone、Greenport、Ed's Auto Salvage、LittleTownship、Maplewood 部分地塊重疊，請擇一。
@@ -291,7 +299,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/list]
 [h3]為什麼有的地圖沒有路名、不能導航？[/h3]
 [list]
-[*] 清單中沒有 ✅ 的地圖，原作者沒附道路資料。
+[*] 清單中沒有 ✅ 表示作者沒附道路資料。若有 🛠️，請試搜「小地圖補」或地圖名加號碼。沒有對外公路的島嶼和封閉院落不會接上本島路網。
 [*] 多張地圖重疊時，被蓋住的路段也可能搜不到（多人由伺服器的地圖順序決定）。
 [*] 詳細說明：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817841920]小地圖完整說明[/url]
 [/list]

@@ -1,0 +1,71 @@
+{
+  "dataset": "anruisi-town",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3659676359",
+    "map_mod": "AnruisiTown",
+    "map_dir": "AnruisiTown",
+    "streets_xml_sha256": "1874b5881a8d30bf32ca5d4c96aabcd794a9c8cf778bc7b1897381c4e3756ed6",
+    "upstream_street_count": 59,
+    "worldmap_xml_sha256": "7ee13562b25aa2cbd0e00347bc6573d6614fc378d801ddfa6b1baef014bbada5",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "AnruisiTown (Military Bastion)",
+    "ch": "安瑞斯鎮（軍事堡壘）",
+    "cn": "安瑞斯镇（军事堡垒）",
+    "jp": "アンルイスタウン（軍事要塞）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 15,
+      "points": [
+        11900,
+        11204.5,
+        12899.5,
+        11204.5
+      ],
+      "evidence": {
+        "samples": 1000,
+        "on_road": 1000
+      }
+    },
+    {
+      "no": 2,
+      "width": 15,
+      "points": [
+        12021.5,
+        11204.5,
+        12021.5,
+        11386.5
+      ],
+      "evidence": {
+        "samples": 183,
+        "on_road": 183
+      }
+    },
+    {
+      "no": 3,
+      "width": 15,
+      "points": [
+        11900,
+        11496.5,
+        12021.5,
+        11496.5,
+        12021.5,
+        11386.5,
+        12591.5,
+        11386.5,
+        12591.5,
+        11212
+      ],
+      "evidence": {
+        "samples": 976,
+        "on_road": 976
+      }
+    }
+  ],
+  "retired": []
+}

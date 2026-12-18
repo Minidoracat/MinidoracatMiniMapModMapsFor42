@@ -1,0 +1,14 @@
+<streets version="1">
+    <street name="Fort Preston Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="9145.5" y="11124.5"/>
+            <point x="9145.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Fort Preston Rd 02 (MiniMap)" width="15">
+        <points>
+            <point x="8600.0" y="11204.5"/>
+            <point x="9400.0" y="11204.5"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,59 @@
+{
+  "dataset": "nellis-afb",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3783433804",
+    "map_mod": "NellisAFB",
+    "map_dir": "Nellis Air Force Base",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "de2a461171a69dcc5fb1dc26dc07e931e27bf9830ad2260f28d75a310ef96c6c",
+    "captured": "2026-12-18",
+    "method": "worldmap-highway-skeleton-v1"
+  },
+  "label": {
+    "ch": "內利斯空軍基地",
+    "cn": "内利斯空军基地",
+    "en": "Nellis Air Force Base",
+    "jp": "ネリス空軍基地"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        10400,
+        14116,
+        10592,
+        14116
+      ],
+      "evidence": {
+        "samples": 193,
+        "on_road": 193
+      }
+    },
+    {
+      "no": 2,
+      "width": 14,
+      "points": [
+        10592,
+        14000,
+        10592,
+        14107.5,
+        10593,
+        14110,
+        10593,
+        14113,
+        10592,
+        14115.5,
+        10592,
+        14472
+      ],
+      "evidence": {
+        "samples": 471,
+        "on_road": 471
+      }
+    }
+  ],
+  "retired": []
+}

@@ -1,0 +1,913 @@
+<streets version="1">
+    <street name="Nettle Township Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="6657.5" y="9072.5"/>
+            <point x="6657.5" y="9104.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="7055.5" y="8967.0"/>
+            <point x="7055.5" y="9173.0"/>
+            <point x="7060.5" y="9178.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="6500.5" y="9104.5"/>
+            <point x="6663.0" y="9104.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 04 (MiniMap)" width="18">
+        <points>
+            <point x="6785.5" y="9121.5"/>
+            <point x="6794.5" y="9130.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="6883.5" y="9104.5"/>
+            <point x="6883.5" y="9153.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 06 (MiniMap)" width="5">
+        <points>
+            <point x="6875.0" y="9104.5"/>
+            <point x="7053.0" y="9104.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 07 (MiniMap)" width="16">
+        <points>
+            <point x="6977.5" y="9104.5"/>
+            <point x="6977.5" y="9145.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 08 (MiniMap)" width="5">
+        <points>
+            <point x="6621.5" y="9104.5"/>
+            <point x="6621.5" y="9190.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 09 (MiniMap)" width="9">
+        <points>
+            <point x="6657.5" y="9104.5"/>
+            <point x="6658.0" y="9131.5"/>
+            <point x="6656.5" y="9133.5"/>
+            <point x="6658.5" y="9152.5"/>
+            <point x="6700.5" y="9152.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 10 (MiniMap)" width="5">
+        <points>
+            <point x="6677.5" y="9153.5"/>
+            <point x="6677.0" y="9189.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 11 (MiniMap)" width="12">
+        <points>
+            <point x="6700.5" y="9152.5"/>
+            <point x="6714.5" y="9153.0"/>
+            <point x="6718.5" y="9155.5"/>
+            <point x="6720.5" y="9153.5"/>
+            <point x="6753.5" y="9153.5"/>
+            <point x="6755.0" y="9152.0"/>
+            <point x="6756.5" y="9153.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 12 (MiniMap)" width="12">
+        <points>
+            <point x="6733.5" y="9153.5"/>
+            <point x="6736.5" y="9156.5"/>
+            <point x="6736.5" y="9164.5"/>
+            <point x="6742.5" y="9171.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 13 (MiniMap)" width="14">
+        <points>
+            <point x="6753.0" y="9181.5"/>
+            <point x="6758.0" y="9175.0"/>
+            <point x="6758.0" y="9154.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 14 (MiniMap)" width="8">
+        <points>
+            <point x="6794.5" y="9130.5"/>
+            <point x="6794.5" y="9177.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 15 (MiniMap)" width="10">
+        <points>
+            <point x="6920.5" y="9154.5"/>
+            <point x="6914.5" y="9154.5"/>
+            <point x="6912.5" y="9152.5"/>
+            <point x="6868.5" y="9153.0"/>
+            <point x="6785.5" y="9151.0"/>
+            <point x="6784.5" y="9153.0"/>
+            <point x="6765.5" y="9152.0"/>
+            <point x="6755.5" y="9155.5"/>
+            <point x="6742.5" y="9169.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 16 (MiniMap)" width="8">
+        <points>
+            <point x="6918.5" y="9153.5"/>
+            <point x="6916.5" y="9156.5"/>
+            <point x="6916.0" y="9185.5"/>
+            <point x="6917.5" y="9186.5"/>
+            <point x="6917.5" y="9202.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 17 (MiniMap)" width="13">
+        <points>
+            <point x="6975.5" y="9155.5"/>
+            <point x="6973.5" y="9153.5"/>
+            <point x="6939.5" y="9153.0"/>
+            <point x="6920.5" y="9154.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 18 (MiniMap)" width="9">
+        <points>
+            <point x="6976.0" y="9167.5"/>
+            <point x="6975.5" y="9172.5"/>
+            <point x="6968.0" y="9180.0"/>
+            <point x="6962.5" y="9179.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 19 (MiniMap)" width="18">
+        <points>
+            <point x="6977.5" y="9145.5"/>
+            <point x="6976.0" y="9167.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 20 (MiniMap)" width="13">
+        <points>
+            <point x="6976.5" y="9173.5"/>
+            <point x="6978.5" y="9175.5"/>
+            <point x="7002.5" y="9175.5"/>
+            <point x="7005.5" y="9178.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 21 (MiniMap)" width="13">
+        <points>
+            <point x="7009.0" y="9145.5"/>
+            <point x="7002.5" y="9151.5"/>
+            <point x="6978.5" y="9151.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 22 (MiniMap)" width="5">
+        <points>
+            <point x="7055.5" y="9157.5"/>
+            <point x="7076.5" y="9158.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 23 (MiniMap)" width="5">
+        <points>
+            <point x="7078.5" y="9159.5"/>
+            <point x="7078.5" y="9161.5"/>
+            <point x="7080.5" y="9162.5"/>
+            <point x="7080.0" y="9169.5"/>
+            <point x="7082.0" y="9173.5"/>
+            <point x="7081.0" y="9185.5"/>
+            <point x="7078.0" y="9190.5"/>
+            <point x="7076.0" y="9190.0"/>
+            <point x="7074.0" y="9192.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 24 (MiniMap)" width="7">
+        <points>
+            <point x="7076.5" y="9158.0"/>
+            <point x="7077.5" y="9160.0"/>
+            <point x="7091.5" y="9162.0"/>
+            <point x="7097.0" y="9161.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 25 (MiniMap)" width="13">
+        <points>
+            <point x="7097.0" y="9161.0"/>
+            <point x="7128.5" y="9162.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 26 (MiniMap)" width="16">
+        <points>
+            <point x="7128.5" y="9162.0"/>
+            <point x="7139.5" y="9161.5"/>
+            <point x="7142.5" y="9163.5"/>
+            <point x="7151.5" y="9163.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 27 (MiniMap)" width="8">
+        <points>
+            <point x="6677.0" y="9189.5"/>
+            <point x="6676.5" y="9229.5"/>
+            <point x="6669.0" y="9238.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 28 (MiniMap)" width="11">
+        <points>
+            <point x="6716.5" y="9154.5"/>
+            <point x="6715.0" y="9192.5"/>
+            <point x="6715.5" y="9231.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 29 (MiniMap)" width="14">
+        <points>
+            <point x="6747.5" y="9223.5"/>
+            <point x="6737.5" y="9212.5"/>
+            <point x="6738.5" y="9210.5"/>
+            <point x="6737.0" y="9202.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 30 (MiniMap)" width="18">
+        <points>
+            <point x="6737.0" y="9202.0"/>
+            <point x="6738.5" y="9196.5"/>
+            <point x="6753.0" y="9181.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 31 (MiniMap)" width="18">
+        <points>
+            <point x="6742.5" y="9171.5"/>
+            <point x="6742.5" y="9178.5"/>
+            <point x="6754.5" y="9190.5"/>
+            <point x="6756.5" y="9194.5"/>
+            <point x="6756.5" y="9198.5"/>
+            <point x="6757.5" y="9201.0"/>
+            <point x="6757.5" y="9216.0"/>
+            <point x="6756.5" y="9217.5"/>
+            <point x="6751.5" y="9222.5"/>
+            <point x="6747.5" y="9223.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 32 (MiniMap)" width="9">
+        <points>
+            <point x="6774.5" y="9189.5"/>
+            <point x="6775.0" y="9228.5"/>
+            <point x="6777.0" y="9229.5"/>
+            <point x="6777.0" y="9234.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 33 (MiniMap)" width="6">
+        <points>
+            <point x="6794.5" y="9177.5"/>
+            <point x="6794.5" y="9183.5"/>
+            <point x="6793.0" y="9184.5"/>
+            <point x="6793.0" y="9210.5"/>
+            <point x="6794.5" y="9211.5"/>
+            <point x="6794.5" y="9215.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 34 (MiniMap)" width="11">
+        <points>
+            <point x="6862.5" y="9204.5"/>
+            <point x="6854.5" y="9214.5"/>
+            <point x="6846.5" y="9212.5"/>
+            <point x="6843.5" y="9215.5"/>
+            <point x="6839.5" y="9214.5"/>
+            <point x="6835.5" y="9216.5"/>
+            <point x="6829.5" y="9216.5"/>
+            <point x="6828.5" y="9214.5"/>
+            <point x="6826.5" y="9216.5"/>
+            <point x="6795.5" y="9216.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 35 (MiniMap)" width="4">
+        <points>
+            <point x="6858.5" y="9197.5"/>
+            <point x="6856.5" y="9195.5"/>
+            <point x="6835.5" y="9195.5"/>
+            <point x="6833.5" y="9197.5"/>
+            <point x="6833.5" y="9208.5"/>
+            <point x="6838.5" y="9213.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 36 (MiniMap)" width="10">
+        <points>
+            <point x="6953.5" y="9209.5"/>
+            <point x="6945.5" y="9209.5"/>
+            <point x="6942.5" y="9207.5"/>
+            <point x="6917.5" y="9208.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 37 (MiniMap)" width="6">
+        <points>
+            <point x="6962.5" y="9179.5"/>
+            <point x="6950.5" y="9181.5"/>
+            <point x="6946.5" y="9185.5"/>
+            <point x="6946.5" y="9191.5"/>
+            <point x="6951.5" y="9195.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 38 (MiniMap)" width="12">
+        <points>
+            <point x="6961.5" y="9204.5"/>
+            <point x="6965.5" y="9208.5"/>
+            <point x="6980.5" y="9209.5"/>
+            <point x="6982.5" y="9207.5"/>
+            <point x="7007.5" y="9206.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 39 (MiniMap)" width="17">
+        <points>
+            <point x="7005.5" y="9178.5"/>
+            <point x="7008.5" y="9219.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 40 (MiniMap)" width="10">
+        <points>
+            <point x="7060.5" y="9178.0"/>
+            <point x="7055.5" y="9183.5"/>
+            <point x="7056.0" y="9220.5"/>
+            <point x="7054.5" y="9221.5"/>
+            <point x="7054.0" y="9232.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 41 (MiniMap)" width="7">
+        <points>
+            <point x="7155.5" y="9186.5"/>
+            <point x="7151.5" y="9191.0"/>
+            <point x="7150.0" y="9206.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 42 (MiniMap)" width="17">
+        <points>
+            <point x="7150.0" y="9206.0"/>
+            <point x="7148.5" y="9207.5"/>
+            <point x="7154.5" y="9214.5"/>
+            <point x="7159.5" y="9215.5"/>
+            <point x="7164.0" y="9219.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 43 (MiniMap)" width="18">
+        <points>
+            <point x="6633.5" y="9211.5"/>
+            <point x="6634.5" y="9256.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 44 (MiniMap)" width="18">
+        <points>
+            <point x="6655.5" y="9228.5"/>
+            <point x="6634.0" y="9243.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 45 (MiniMap)" width="9">
+        <points>
+            <point x="6669.5" y="9239.0"/>
+            <point x="6662.5" y="9228.5"/>
+            <point x="6655.5" y="9228.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 46 (MiniMap)" width="16">
+        <points>
+            <point x="6666.0" y="9261.0"/>
+            <point x="6670.5" y="9240.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 47 (MiniMap)" width="8">
+        <points>
+            <point x="6710.5" y="9232.5"/>
+            <point x="6675.0" y="9231.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 48 (MiniMap)" width="15">
+        <points>
+            <point x="6669.5" y="9244.0"/>
+            <point x="6695.5" y="9248.5"/>
+            <point x="6706.5" y="9277.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 49 (MiniMap)" width="12">
+        <points>
+            <point x="6731.5" y="9234.5"/>
+            <point x="6716.5" y="9234.5"/>
+            <point x="6710.5" y="9232.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 50 (MiniMap)" width="17">
+        <points>
+            <point x="6747.5" y="9223.5"/>
+            <point x="6736.5" y="9234.5"/>
+            <point x="6731.5" y="9234.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 51 (MiniMap)" width="18">
+        <points>
+            <point x="6752.5" y="9233.5"/>
+            <point x="6748.5" y="9238.5"/>
+            <point x="6748.5" y="9243.5"/>
+            <point x="6744.5" y="9247.5"/>
+            <point x="6746.0" y="9251.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 52 (MiniMap)" width="7">
+        <points>
+            <point x="6746.0" y="9251.0"/>
+            <point x="6747.0" y="9255.5"/>
+            <point x="6745.5" y="9258.5"/>
+            <point x="6769.5" y="9258.5"/>
+            <point x="6770.5" y="9256.5"/>
+            <point x="6776.5" y="9256.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 53 (MiniMap)" width="12">
+        <points>
+            <point x="6777.0" y="9234.5"/>
+            <point x="6777.0" y="9237.5"/>
+            <point x="6775.0" y="9238.5"/>
+            <point x="6775.5" y="9256.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 54 (MiniMap)" width="12">
+        <points>
+            <point x="6777.5" y="9233.5"/>
+            <point x="6797.5" y="9233.5"/>
+            <point x="6803.0" y="9239.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 55 (MiniMap)" width="9">
+        <points>
+            <point x="6780.5" y="9259.5"/>
+            <point x="6792.5" y="9259.5"/>
+            <point x="6796.5" y="9257.5"/>
+            <point x="6808.5" y="9245.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 56 (MiniMap)" width="11">
+        <points>
+            <point x="6807.5" y="9243.5"/>
+            <point x="6822.5" y="9258.5"/>
+            <point x="6843.5" y="9257.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 57 (MiniMap)" width="11">
+        <points>
+            <point x="6843.5" y="9215.5"/>
+            <point x="6845.0" y="9261.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 58 (MiniMap)" width="6">
+        <points>
+            <point x="6845.5" y="9242.5"/>
+            <point x="6861.0" y="9242.0"/>
+            <point x="6866.5" y="9248.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 59 (MiniMap)" width="18">
+        <points>
+            <point x="6864.5" y="9204.5"/>
+            <point x="6865.5" y="9219.5"/>
+            <point x="6867.5" y="9221.5"/>
+            <point x="6866.5" y="9248.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 60 (MiniMap)" width="5">
+        <points>
+            <point x="6917.5" y="9202.5"/>
+            <point x="6917.5" y="9212.5"/>
+            <point x="6915.5" y="9213.5"/>
+            <point x="6916.0" y="9246.5"/>
+            <point x="6914.5" y="9275.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 61 (MiniMap)" width="18">
+        <points>
+            <point x="7008.5" y="9219.5"/>
+            <point x="7005.5" y="9239.5"/>
+            <point x="7011.5" y="9267.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 62 (MiniMap)" width="7">
+        <points>
+            <point x="7056.0" y="9237.5"/>
+            <point x="7056.5" y="9258.5"/>
+            <point x="7052.5" y="9262.5"/>
+            <point x="7050.5" y="9269.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 63 (MiniMap)" width="5">
+        <points>
+            <point x="7086.0" y="9204.0"/>
+            <point x="7082.0" y="9210.0"/>
+            <point x="7082.5" y="9223.5"/>
+            <point x="7080.5" y="9228.5"/>
+            <point x="7080.0" y="9237.0"/>
+            <point x="7081.5" y="9241.5"/>
+            <point x="7084.5" y="9243.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 64 (MiniMap)" width="4">
+        <points>
+            <point x="7083.5" y="9244.5"/>
+            <point x="7082.0" y="9246.0"/>
+            <point x="7083.0" y="9248.0"/>
+            <point x="7081.5" y="9249.5"/>
+            <point x="7081.5" y="9254.5"/>
+            <point x="7080.5" y="9254.0"/>
+            <point x="7083.5" y="9256.5"/>
+            <point x="7111.0" y="9257.0"/>
+            <point x="7115.5" y="9252.5"/>
+            <point x="7117.5" y="9253.5"/>
+            <point x="7120.5" y="9250.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 65 (MiniMap)" width="8">
+        <points>
+            <point x="7107.0" y="9224.0"/>
+            <point x="7108.5" y="9222.5"/>
+            <point x="7110.5" y="9223.5"/>
+            <point x="7112.5" y="9220.5"/>
+            <point x="7123.5" y="9219.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 66 (MiniMap)" width="18">
+        <points>
+            <point x="7164.0" y="9219.5"/>
+            <point x="7171.5" y="9225.5"/>
+            <point x="7171.5" y="9255.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 67 (MiniMap)" width="5">
+        <points>
+            <point x="7105.5" y="9223.0"/>
+            <point x="7138.0" y="9255.5"/>
+            <point x="7265.0" y="9255.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 68 (MiniMap)" width="15">
+        <points>
+            <point x="6634.5" y="9256.5"/>
+            <point x="6621.5" y="9270.5"/>
+            <point x="6621.5" y="9273.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 69 (MiniMap)" width="10">
+        <points>
+            <point x="6646.5" y="9263.5"/>
+            <point x="6663.5" y="9263.5"/>
+            <point x="6666.0" y="9261.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 70 (MiniMap)" width="8">
+        <points>
+            <point x="6845.0" y="9261.5"/>
+            <point x="6846.5" y="9276.5"/>
+            <point x="6979.5" y="9276.5"/>
+            <point x="6980.5" y="9279.5"/>
+            <point x="6987.5" y="9279.5"/>
+            <point x="6990.5" y="9277.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 71 (MiniMap)" width="11">
+        <points>
+            <point x="6990.5" y="9277.0"/>
+            <point x="6994.5" y="9275.5"/>
+            <point x="7002.5" y="9276.5"/>
+            <point x="7011.5" y="9267.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 72 (MiniMap)" width="8">
+        <points>
+            <point x="7050.5" y="9270.5"/>
+            <point x="7056.5" y="9276.5"/>
+            <point x="7146.5" y="9276.0"/>
+            <point x="7149.5" y="9277.5"/>
+            <point x="7151.5" y="9286.5"/>
+            <point x="7151.5" y="9296.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 73 (MiniMap)" width="11">
+        <points>
+            <point x="7161.5" y="9255.5"/>
+            <point x="7161.5" y="9266.5"/>
+            <point x="7163.5" y="9268.5"/>
+            <point x="7163.5" y="9276.5"/>
+            <point x="7165.5" y="9278.5"/>
+            <point x="7190.5" y="9278.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 74 (MiniMap)" width="9">
+        <points>
+            <point x="7150.5" y="9306.5"/>
+            <point x="7146.5" y="9309.5"/>
+            <point x="7132.0" y="9309.5"/>
+            <point x="7131.5" y="9310.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 75 (MiniMap)" width="5">
+        <points>
+            <point x="7140.5" y="9309.5"/>
+            <point x="7146.5" y="9313.5"/>
+            <point x="7146.0" y="9321.0"/>
+            <point x="7143.5" y="9323.0"/>
+            <point x="7133.5" y="9321.5"/>
+            <point x="7133.0" y="9324.0"/>
+            <point x="7137.5" y="9321.5"/>
+            <point x="7142.0" y="9322.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 76 (MiniMap)" width="10">
+        <points>
+            <point x="7149.5" y="9317.5"/>
+            <point x="7149.5" y="9341.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 77 (MiniMap)" width="7">
+        <points>
+            <point x="7151.5" y="9296.5"/>
+            <point x="7149.5" y="9317.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 78 (MiniMap)" width="5">
+        <points>
+            <point x="6621.5" y="9273.5"/>
+            <point x="6621.5" y="9365.5"/>
+            <point x="6633.5" y="9367.5"/>
+            <point x="6633.5" y="9406.5"/>
+            <point x="6636.5" y="9407.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 79 (MiniMap)" width="18">
+        <points>
+            <point x="6941.5" y="9372.5"/>
+            <point x="6923.5" y="9372.5"/>
+            <point x="6921.5" y="9374.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 80 (MiniMap)" width="12">
+        <points>
+            <point x="6947.0" y="9362.0"/>
+            <point x="6943.5" y="9365.5"/>
+            <point x="6942.5" y="9371.5"/>
+            <point x="6948.5" y="9378.5"/>
+            <point x="6961.5" y="9378.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 81 (MiniMap)" width="4">
+        <points>
+            <point x="6962.5" y="9377.5"/>
+            <point x="6962.5" y="9348.5"/>
+            <point x="6955.5" y="9348.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 82 (MiniMap)" width="8">
+        <points>
+            <point x="6984.5" y="9277.5"/>
+            <point x="6984.5" y="9325.5"/>
+            <point x="6982.5" y="9326.5"/>
+            <point x="6982.5" y="9332.5"/>
+            <point x="6984.5" y="9334.5"/>
+            <point x="6984.5" y="9359.5"/>
+            <point x="6986.5" y="9360.5"/>
+            <point x="6986.5" y="9367.5"/>
+            <point x="6984.5" y="9368.5"/>
+            <point x="6984.5" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 83 (MiniMap)" width="8">
+        <points>
+            <point x="6986.5" y="9364.5"/>
+            <point x="7010.5" y="9364.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 84 (MiniMap)" width="5">
+        <points>
+            <point x="6638.5" y="9407.5"/>
+            <point x="6661.5" y="9407.0"/>
+            <point x="6665.5" y="9409.0"/>
+            <point x="6677.5" y="9408.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 85 (MiniMap)" width="4">
+        <points>
+            <point x="6921.5" y="9374.5"/>
+            <point x="6916.5" y="9379.5"/>
+            <point x="6884.5" y="9380.5"/>
+            <point x="6883.5" y="9419.5"/>
+            <point x="6885.0" y="9420.5"/>
+            <point x="6883.5" y="9423.0"/>
+            <point x="6845.5" y="9422.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 86 (MiniMap)" width="5">
+        <points>
+            <point x="6962.5" y="9379.5"/>
+            <point x="6969.5" y="9387.5"/>
+            <point x="6983.5" y="9387.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 87 (MiniMap)" width="8">
+        <points>
+            <point x="7148.0" y="9355.0"/>
+            <point x="7151.5" y="9358.5"/>
+            <point x="7152.0" y="9371.5"/>
+            <point x="7150.5" y="9372.5"/>
+            <point x="7152.5" y="9385.5"/>
+            <point x="7168.5" y="9386.0"/>
+            <point x="7170.5" y="9384.5"/>
+            <point x="7176.5" y="9384.5"/>
+            <point x="7186.5" y="9386.5"/>
+            <point x="7186.5" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 88 (MiniMap)" width="8">
+        <points>
+            <point x="6661.0" y="9449.0"/>
+            <point x="6661.0" y="9457.0"/>
+            <point x="6659.0" y="9459.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 89 (MiniMap)" width="5">
+        <points>
+            <point x="6662.0" y="9407.5"/>
+            <point x="6661.0" y="9449.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 90 (MiniMap)" width="8">
+        <points>
+            <point x="6718.5" y="9446.5"/>
+            <point x="6718.5" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 91 (MiniMap)" width="5">
+        <points>
+            <point x="6845.5" y="9391.5"/>
+            <point x="6847.5" y="9393.5"/>
+            <point x="6847.5" y="9396.5"/>
+            <point x="6844.5" y="9400.5"/>
+            <point x="6844.5" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 92 (MiniMap)" width="4">
+        <points>
+            <point x="6959.5" y="9425.5"/>
+            <point x="6959.5" y="9449.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 93 (MiniMap)" width="6">
+        <points>
+            <point x="6935.5" y="9450.5"/>
+            <point x="6983.5" y="9450.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 94 (MiniMap)" width="11">
+        <points>
+            <point x="6634.0" y="9473.0"/>
+            <point x="6639.5" y="9506.5"/>
+            <point x="6644.0" y="9514.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 95 (MiniMap)" width="4">
+        <points>
+            <point x="6687.5" y="9489.5"/>
+            <point x="6659.5" y="9489.5"/>
+            <point x="6657.5" y="9491.5"/>
+            <point x="6654.5" y="9489.5"/>
+            <point x="6641.5" y="9489.5"/>
+            <point x="6637.0" y="9492.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 96 (MiniMap)" width="6">
+        <points>
+            <point x="6694.5" y="9473.0"/>
+            <point x="6694.5" y="9478.5"/>
+            <point x="6696.5" y="9479.5"/>
+            <point x="6696.5" y="9481.5"/>
+            <point x="6695.5" y="9481.0"/>
+            <point x="6699.5" y="9484.5"/>
+            <point x="6707.5" y="9484.0"/>
+            <point x="6710.5" y="9485.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 97 (MiniMap)" width="8">
+        <points>
+            <point x="6500.0" y="9473.0"/>
+            <point x="7068.0" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 98 (MiniMap)" width="7">
+        <points>
+            <point x="6935.5" y="9473.0"/>
+            <point x="6935.5" y="9457.5"/>
+            <point x="6934.0" y="9450.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 99 (MiniMap)" width="10">
+        <points>
+            <point x="6975.0" y="9485.0"/>
+            <point x="6971.0" y="9485.0"/>
+            <point x="6968.5" y="9487.5"/>
+            <point x="6943.5" y="9488.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 100 (MiniMap)" width="5">
+        <points>
+            <point x="6995.5" y="9485.5"/>
+            <point x="6975.0" y="9485.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 101 (MiniMap)" width="4">
+        <points>
+            <point x="7068.0" y="9473.0"/>
+            <point x="7072.0" y="9470.5"/>
+            <point x="7168.0" y="9470.5"/>
+            <point x="7172.0" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 102 (MiniMap)" width="4">
+        <points>
+            <point x="7172.0" y="9473.0"/>
+            <point x="7168.0" y="9475.5"/>
+            <point x="7072.0" y="9475.5"/>
+            <point x="7068.0" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 103 (MiniMap)" width="10">
+        <points>
+            <point x="7186.5" y="9473.0"/>
+            <point x="7186.5" y="9491.5"/>
+            <point x="7185.0" y="9494.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 104 (MiniMap)" width="8">
+        <points>
+            <point x="7172.0" y="9473.0"/>
+            <point x="7265.0" y="9473.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 105 (MiniMap)" width="9">
+        <points>
+            <point x="6644.0" y="9514.0"/>
+            <point x="6633.5" y="9525.5"/>
+            <point x="6633.5" y="9543.5"/>
+            <point x="6624.0" y="9553.0"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 106 (MiniMap)" width="5">
+        <points>
+            <point x="6687.5" y="9487.5"/>
+            <point x="6687.5" y="9548.5"/>
+            <point x="6707.5" y="9549.5"/>
+            <point x="6712.0" y="9551.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 107 (MiniMap)" width="7">
+        <points>
+            <point x="6768.5" y="9473.0"/>
+            <point x="6769.0" y="9509.5"/>
+            <point x="6767.5" y="9535.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 108 (MiniMap)" width="8">
+        <points>
+            <point x="7019.5" y="9511.5"/>
+            <point x="7021.5" y="9513.5"/>
+            <point x="7048.0" y="9513.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 109 (MiniMap)" width="6">
+        <points>
+            <point x="7185.0" y="9494.0"/>
+            <point x="7184.5" y="9517.5"/>
+            <point x="7186.5" y="9518.5"/>
+            <point x="7186.5" y="9534.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 110 (MiniMap)" width="4">
+        <points>
+            <point x="7048.0" y="9549.5"/>
+            <point x="7078.0" y="9549.5"/>
+            <point x="7081.5" y="9553.0"/>
+            <point x="7081.5" y="9556.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 111 (MiniMap)" width="7">
+        <points>
+            <point x="7151.5" y="9569.0"/>
+            <point x="7164.5" y="9580.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 112 (MiniMap)" width="18">
+        <points>
+            <point x="7184.5" y="9555.5"/>
+            <point x="7184.5" y="9571.5"/>
+            <point x="7176.0" y="9580.0"/>
+            <point x="7175.5" y="9578.5"/>
+            <point x="7167.5" y="9578.5"/>
+            <point x="7166.5" y="9580.5"/>
+            <point x="7164.5" y="9580.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 113 (MiniMap)" width="8">
+        <points>
+            <point x="7186.5" y="9534.5"/>
+            <point x="7186.5" y="9549.5"/>
+            <point x="7184.5" y="9551.5"/>
+            <point x="7184.5" y="9555.5"/>
+        </points>
+    </street>
+    <street name="Nettle Township Rd 114 (MiniMap)" width="8">
+        <points>
+            <point x="7048.0" y="9699.0"/>
+            <point x="7048.0" y="9477.0"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,37 @@
+<streets version="1">
+    <street name="Camden County Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="15308.0" y="9618.5"/>
+            <point x="15314.5" y="9618.5"/>
+            <point x="15331.5" y="9624.5"/>
+            <point x="15421.5" y="9712.5"/>
+            <point x="15425.5" y="9731.5"/>
+            <point x="15425.5" y="9833.5"/>
+            <point x="15426.5" y="9833.5"/>
+            <point x="15426.5" y="9838.5"/>
+        </points>
+    </street>
+    <street name="Camden County Rd 02 (MiniMap)" width="9">
+        <points>
+            <point x="16409.0" y="13346.0"/>
+            <point x="16409.0" y="13348.0"/>
+            <point x="16415.5" y="13352.5"/>
+            <point x="16468.5" y="13352.5"/>
+            <point x="16474.5" y="13352.5"/>
+        </points>
+    </street>
+    <street name="Camden County Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="16760.0" y="12919.0"/>
+            <point x="16760.0" y="12875.0"/>
+            <point x="16879.0" y="12875.0"/>
+            <point x="16879.0" y="12814.5"/>
+        </points>
+    </street>
+    <street name="Camden County Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="16879.0" y="12875.0"/>
+            <point x="16879.0" y="12919.0"/>
+        </points>
+    </street>
+</streets>

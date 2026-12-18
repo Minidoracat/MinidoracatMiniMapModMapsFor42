@@ -164,28 +164,53 @@ def item_dirs(roots: list[Path], workshop_id: str) -> list[Path]:
     return [item for _i, item in found]
 
 
-def find_streets_xml(
-    roots: list[Path], workshop_id: str, map_dir: str
-) -> Path | None:
-    """`<root>/<workshop_id>/mods/*/{common,42*}/media/maps/<map_dir>/streets.xml`。
+@functools.cache
+def _target_minor() -> int:
+    info = (PROJECT_ROOT / _MOD_REL / "42/mod.info").read_text(encoding="utf-8-sig")
+    match = re.search(r"^versionMin=42\.(\d+)", info, re.M)
+    if not match:
+        raise ValueError("無法從地圖包 versionMin 判斷 B42 目標版本")
+    return int(match[1])
 
-    版本目錄優先於 common（B42 專屬圖資勝出）；多個根都有副本時先找最新的（item_dirs）。
-    """
-    if not workshop_id or not map_dir:
-        return None
-    for item in item_dirs(roots, workshop_id):
-        base = item / "mods"
-        if not base.is_dir():
-            continue
-        for mod_dir in sorted(p for p in base.iterdir() if p.is_dir()):
-            buckets = sorted(
-                (p for p in mod_dir.iterdir() if p.is_dir()),
-                key=lambda p: (0 if _VERSION_DIR_RE.match(p.name) else 1, p.name),
-            )
-            for bucket in buckets:
-                cand = bucket / "media" / "maps" / map_dir / "streets.xml"
-                if cand.is_file():
-                    return cand
+
+def road_bases(item: Path, map_mod: str | None = None) -> list[Path]:
+    """依 ZomboidFileSystem.getModVersionDirName 只載入最高相容小版與 common，不混入舊版已刪的道路。"""
+    bases = []
+    mods = sorted(p for p in item.glob("mods/*") if p.is_dir()) or [item]
+    for mod in mods:
+        versions = [p for p in mod.iterdir() if _VERSION_DIR_RE.fullmatch(p.name) and p.is_dir()]
+        common = mod / "common"
+        minors = [(int(p.name.split(".")[1]) if "." in p.name else 0, p) for p in versions]
+        best = max((pair for pair in minors if pair[0] <= _target_minor()), default=None)
+        selected = [best[1]] if best else []
+        if common.is_dir():
+            selected.append(common)
+        elif not versions:
+            selected.append(mod)
+        # 同一工坊項目可能有兩份同名地圖，依引擎優先讀取的 mod.info 區分。
+        if map_mod and len(mods) > 1:
+            info = next((p / "mod.info" for p in selected if (p / "mod.info").is_file()), None)
+            if not info:
+                continue
+            text = info.read_text(encoding="utf-8-sig", errors="replace")
+            if not re.search(rf"^id\s*=\s*{re.escape(map_mod)}\s*$", text, re.M):
+                continue
+        bases.extend(selected)
+    return bases
+
+
+def road_map_dirs(roots: list[Path], workshop_id: str, map_dir: str, map_mod: str | None) -> list[Path]:
+    items = item_dirs(roots, workshop_id)
+    if not items or not map_dir:
+        return []
+    return [base / "media" / "maps" / map_dir for base in road_bases(items[0], map_mod)]
+
+
+def find_map_file(roots: list[Path], workshop_id: str, map_dir: str, name: str, map_mod: str | None) -> Path | None:
+    for folder in road_map_dirs(roots, workshop_id, map_dir, map_mod):
+        path = folder / name
+        if path.is_file():
+            return path
     return None
 
 
@@ -202,8 +227,8 @@ def upstream_names(xml_text: str) -> list[str]:
 def upstream_streets_xml(roots: list[Path], data: dict) -> Path | None:
     """names.json 的 source → 本機上游 streets.xml（找不到副本回 None）。"""
     src = data.get("source") if isinstance(data.get("source"), dict) else {}
-    return find_streets_xml(
-        roots, str(src.get("workshop_id") or ""), str(src.get("map_dir") or "")
+    return find_map_file(
+        roots, str(src.get("workshop_id") or ""), str(src.get("map_dir") or ""), "streets.xml", src.get("map_mod")
     )
 
 

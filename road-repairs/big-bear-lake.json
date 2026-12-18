@@ -652,12 +652,12 @@
         7660.5,
         5824,
         7671.5,
-        5823.5,
+        5824.5,
         8676
       ],
-      "replacementWidth": 8,
+      "replacementWidth": 6,
       "centerShift": {
-        "source": "pzmap road-surfaces --pz-build 42.21（BBL_b42，z=0 地板分類；AutoDrive pm1025 量測 raster bbl-surf.json，2026-10-26）",
+        "source": "42.23.0 BBL_b42 地面鋪面，逐格量測原中心線與修正後左右車道，車身半寬 0.9 格。",
         "sections": [
           {
             "from": [
@@ -742,16 +742,16 @@
         ],
         "lanes": {
           "before": {
-            "samples": 3316,
-            "onRoad": 1893
+            "samples": 7622,
+            "onRoad": 4427
           },
           "after": {
-            "samples": 3326,
-            "onRoad": 3175
+            "samples": 7646,
+            "onRoad": 7643
           }
         }
       },
-      "reason": "center-shift（AutoDrive NewMapsCollide／ModMapsFix §7：KY-38 中線偏、路寬偏寬）：作者標 w15，road-surfaces 實測是 8–10 格的單一路面（少數路口段 11–14），作者線沿路偏 0.5–6.5 格，x 4555–4932 那幾段整條畫在路北側的路面外。逐段量路面中心（每格一個橫剖面、線性擬合）後把 48 點逐點平移（最多 7.2 格、在原路半寬 7.5 內），路寬改 8。靠右落點車身（AutoDrive 靠右＝寬/4、夾在 寬/2−1.9 內、車半寬 0.9，兩向）在路面上 57.1%→95.5%。剩下的出路面集中在最後一段 (5823.5,7671.5)→(5821,8676)：y≈8400 以南路面往西錯 5 格、寬只剩 6，一段直線跟不上（要加點，不是平移）。路寬縮小後 Standfield Cutoff #2、Steinbach Rd #37、Green Valley Lake Dr #78 的端點會落到吸附距離外，三條都用 gap-bridge 接到平移後的線上。"
+      "reason": "center-shift：作者 KY-38 標寬 15，中線偏離實際鋪面，南段 y=8420–8660 路寬從 8 格縮為 6 格。留在作者原半寬內逐點平移，末點改至 (5824.5,8676)，路寬採 6。按前版中線每格取樣、車身半寬 0.9 格計，兩向各 3,823 點，車身越界 313／25 降到 3／0；最後一段兩向各 1,004 點，259／0 降到 0／0。Oak St、Baldwin Rd 以端點延伸接回。"
     },
     {
       "index": 13,
@@ -892,6 +892,54 @@
         "name": "KY-18"
       },
       "reason": "gap-bridge（配合 KY-18 #1 median-split）：Tofu Rd 南端 (4602.5,8376.5) 在 KY-18 北車道的喇叭口邊，原本離寬 15 的 KY-18 13.7 格（吸附 15）；KY-18 改成寬 6 的北車道線後吸附只剩 10.5，沿喇叭口往東南接到新線 (4607.5,8389.5)（1 點、13.9 格、28/28 在路面）。"
+    },
+    {
+      "index": 18,
+      "name": "Oak St",
+      "expectedWidth": 6,
+      "expectedPoints": [
+        4864.0,
+        8399.5,
+        5813.0,
+        8402.0
+      ],
+      "replacementPoints": [
+        4864.0,
+        8399.5,
+        5813.0,
+        8402.0,
+        5824.5,
+        8402.0
+      ],
+      "bridgeTo": {
+        "index": 3,
+        "name": "KY-38"
+      },
+      "reason": "gap-bridge（配合 KY-38 #3 center-shift 路寬 8→6）：末端點離平移後的 KY-38 11.36 格，超過 w6 的吸附距離 10.5（w8 時 11.5 內）；接 1 點 11.4 格到 KY-38 上（12/12 取樣在路面）。"
+    },
+    {
+      "index": 23,
+      "name": "Baldwin Rd",
+      "expectedWidth": 6,
+      "expectedPoints": [
+        5821.5,
+        7531.5,
+        5821.0,
+        6907.5
+      ],
+      "replacementPoints": [
+        5817.5,
+        7542.0,
+        5821.5,
+        7531.5,
+        5821.0,
+        6907.5
+      ],
+      "bridgeTo": {
+        "index": 3,
+        "name": "KY-38"
+      },
+      "reason": "gap-bridge（配合 KY-38 #3 center-shift 路寬 8→6）：起端點離平移後的 KY-38 11.24 格，超過 w6 的吸附距離 10.5（w8 時 11.5 內）；接 1 點 11.2 格到 KY-38 上（12/12 取樣在路面）。"
     },
     {
       "index": 37,

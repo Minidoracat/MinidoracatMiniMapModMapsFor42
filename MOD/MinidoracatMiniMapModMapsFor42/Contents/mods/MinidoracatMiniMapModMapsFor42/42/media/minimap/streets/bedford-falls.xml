@@ -19,8 +19,8 @@
     </street>
     <street name="Bedford Falls Rd 04 (MiniMap)" width="3">
         <points>
-            <point x="13649.5" y="10511.5"/>
-            <point x="13632.5" y="10512.5"/>
+            <point x="13649.5" y="10511.0"/>
+            <point x="13632.5" y="10511.0"/>
             <point x="13632.5" y="10530.5"/>
         </points>
     </street>
@@ -32,9 +32,9 @@
     </street>
     <street name="Bedford Falls Rd 06 (MiniMap)" width="3">
         <points>
-            <point x="13669.5" y="10527.5"/>
-            <point x="13668.5" y="10597.5"/>
-            <point x="13645.5" y="10598.5"/>
+            <point x="13668.5" y="10529.5"/>
+            <point x="13668.5" y="10598.0"/>
+            <point x="13645.5" y="10599.0"/>
         </points>
     </street>
     <street name="Bedford Falls Rd 07 (MiniMap)" width="6">
@@ -95,9 +95,9 @@
             <point x="13618.5" y="10617.5"/>
             <point x="13618.5" y="10640.5"/>
             <point x="13616.5" y="10643.5"/>
-            <point x="13616.5" y="10658.5"/>
-            <point x="13667.5" y="10659.5"/>
-            <point x="13668.5" y="10617.5"/>
+            <point x="13616.5" y="10659.5"/>
+            <point x="13668.0" y="10659.5"/>
+            <point x="13669.0" y="10617.5"/>
         </points>
     </street>
     <street name="Bedford Falls Rd 16 (MiniMap)" width="6">
@@ -219,8 +219,8 @@
     </street>
     <street name="Bedford Falls Rd 33 (MiniMap)" width="12">
         <points>
-            <point x="13606.5" y="10896.5"/>
-            <point x="13615.5" y="10896.5"/>
+            <point x="13606.5" y="10895.5"/>
+            <point x="13615.5" y="10895.5"/>
             <point x="13615.5" y="10912.5"/>
             <point x="13618.5" y="10915.5"/>
             <point x="13618.5" y="11005.5"/>

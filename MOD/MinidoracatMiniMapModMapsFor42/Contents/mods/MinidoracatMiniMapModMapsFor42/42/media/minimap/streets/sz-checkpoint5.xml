@@ -1,0 +1,20 @@
+<streets version="1">
+    <street name="SecretZ Checkpoint 5 Rd 01 (MiniMap)" width="15">
+        <points>
+            <point x="10700.0" y="11204.5"/>
+            <point x="10855.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="SecretZ Checkpoint 5 Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="10855.0" y="11204.0"/>
+            <point x="11083.0" y="11204.0"/>
+        </points>
+    </street>
+    <street name="SecretZ Checkpoint 5 Rd 03 (MiniMap)" width="15">
+        <points>
+            <point x="11083.0" y="11204.5"/>
+            <point x="11200.0" y="11204.5"/>
+        </points>
+    </street>
+</streets>

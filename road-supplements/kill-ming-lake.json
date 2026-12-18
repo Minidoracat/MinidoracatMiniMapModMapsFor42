@@ -1,0 +1,37 @@
+{
+  "dataset": "kill-ming-lake",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3446958402",
+    "map_mod": "KillMingLake",
+    "map_dir": "KillMingLake",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "2692067e573b31d52a6a3542adec67ddc9837ecea0d2f9ff6fdc384f3d1fcf52",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "落明湖",
+    "cn": "落明湖",
+    "en": "KillMingLake",
+    "jp": "落明湖"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        8347,
+        12185.5,
+        8411,
+        12185.5
+      ],
+      "evidence": {
+        "samples": 65,
+        "on_road": 65
+      }
+    }
+  ],
+  "retired": []
+}

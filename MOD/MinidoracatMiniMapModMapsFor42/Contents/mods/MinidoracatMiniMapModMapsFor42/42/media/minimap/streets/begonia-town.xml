@@ -1,0 +1,14 @@
+<streets version="1">
+    <street name="Begonia Town Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="11644.5" y="7899.0"/>
+            <point x="11644.5" y="7400.0"/>
+        </points>
+    </street>
+    <street name="Begonia Town Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="11644.5" y="7795.5"/>
+            <point x="11692.5" y="7795.5"/>
+        </points>
+    </street>
+</streets>

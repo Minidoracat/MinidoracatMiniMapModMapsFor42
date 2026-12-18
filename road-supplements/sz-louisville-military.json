@@ -1,0 +1,59 @@
+{
+  "dataset": "sz-louisville-military",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3494374578",
+    "map_mod": "Secretz42",
+    "map_dir": "SZ_Louisville_Military_Complex",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": null,
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "SecretZ 路易斯維爾軍事複合區",
+    "cn": "SecretZ 路易斯维尔军事复合区",
+    "en": "SecretZ Louisville Military Complex",
+    "jp": "SecretZ ルイビル軍事施設"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        13864,
+        2039,
+        13864,
+        2041,
+        13879,
+        2071,
+        13892,
+        2084,
+        13923,
+        2100,
+        13980,
+        2100
+      ],
+      "evidence": {
+        "samples": 145,
+        "on_road": 145
+      }
+    },
+    {
+      "no": 2,
+      "width": 4,
+      "points": [
+        14491.5,
+        2905,
+        14491.5,
+        3000
+      ],
+      "evidence": {
+        "samples": 96,
+        "on_road": 96
+      }
+    }
+  ],
+  "retired": []
+}

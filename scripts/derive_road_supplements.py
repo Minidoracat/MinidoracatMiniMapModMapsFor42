@@ -65,20 +65,9 @@ MATCH_RATIO = 0.6
 # ============================================================
 # 上游定位
 # ============================================================
-def find_map_dir(roots: list[Path], wid: str, map_dir: str) -> Path | None:
-    """有 lotheader 的地圖目錄；版本資料夾優先於 common、多份副本先找最新的（同 find_streets_xml）。"""
-    for item in gsi.item_dirs(roots, wid):
-        base = item / "mods"
-        if not base.is_dir():
-            continue
-        for mod in sorted(p for p in base.iterdir() if p.is_dir()):
-            buckets = sorted((p for p in mod.iterdir() if p.is_dir()),
-                             key=lambda p: (0 if gsi._VERSION_DIR_RE.match(p.name) else 1, p.name))
-            for bucket in buckets:
-                cand = bucket / "media" / "maps" / map_dir
-                if any(cand.glob("*.lotheader")):
-                    return cand
-    return None
+def find_map_dir(roots: list[Path], wid: str, map_dir: str, map_mod: str) -> Path | None:
+    """目前版本有 lotheader 的地圖目錄。"""
+    return next((d for d in gsi.road_map_dirs(roots, wid, map_dir, map_mod) if any(d.glob("*.lotheader"))), None)
 
 
 def lot_bounds(map_path: Path) -> tuple[int, int, int, int]:
@@ -413,6 +402,11 @@ def main(argv: list[str] | None = None) -> int:
 
     out_path = PROJECT_ROOT / grs.SUPPLEMENTS_DIR_NAME / f"{args.dataset}.json"
     old = json.loads(out_path.read_text(encoding="utf-8")) if out_path.is_file() else None
+    if args.write and old and "alternate" in old:
+        # 重寫只帶 roads／retired：alternate 會被丟掉，它佔的號碼還可能被 assign_numbers 重發
+        print(f"❌ {out_path.name} 有手寫的 alternate（替代補線），不能用推導覆寫；只看 --preview 後手改",
+              file=sys.stderr)
+        return 2
     src_old = (old or {}).get("source", {})
     wid = args.workshop_id or src_old.get("workshop_id")
     map_mod = args.map_mod or src_old.get("map_mod")
@@ -425,16 +419,15 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     roots = gsi.iter_workshop_roots(args.prefer)
-    map_path = find_map_dir(roots, wid, map_dir)
+    map_path = find_map_dir(roots, wid, map_dir, map_mod)
     if map_path is None:
         print(f"❌ 找不到本機上游 {wid}/{map_dir}（--prefer 指向 steamcmd content 根）", file=sys.stderr)
         return 1
-    wm_path = map_path / "worldmap.xml"
-    if not wm_path.is_file():
+    wm_path = gsi.find_map_file(roots, wid, map_dir, "worldmap.xml", map_mod)
+    if wm_path is None:
         print(f"❌ {map_path} 沒有 worldmap.xml，無從推導", file=sys.stderr)
         return 1
-    streets_path = map_path / "streets.xml"
-    streets_path = streets_path if streets_path.is_file() else None
+    streets_path = gsi.find_map_file(roots, wid, map_dir, "streets.xml", map_mod)
     bounds = lot_bounds(map_path)
     x0, y0 = bounds[0], bounds[1]
 

@@ -1,0 +1,27 @@
+<streets version="1">
+    <street name="VaultTec Road Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="12115.0" y="9113.0"/>
+            <point x="12159.5" y="9070.5"/>
+            <point x="12266.5" y="9070.5"/>
+        </points>
+    </street>
+    <street name="VaultTec Road Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="12266.5" y="9111.0"/>
+            <point x="12298.5" y="9111.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Road Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="12266.5" y="8950.0"/>
+            <point x="12266.5" y="9350.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Road Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="12190.0" y="9219.5"/>
+            <point x="12266.5" y="9219.5"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,22 @@
+<streets version="1">
+    <street name="Tikitown &amp; PowerPlant Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="7066.0" y="7365.0"/>
+            <point x="7081.0" y="7365.0"/>
+            <point x="7088.0" y="7372.0"/>
+            <point x="7088.0" y="7383.0"/>
+            <point x="7081.0" y="7390.0"/>
+            <point x="7066.0" y="7390.0"/>
+            <point x="7059.0" y="7383.0"/>
+            <point x="7059.0" y="7372.0"/>
+            <point x="7066.0" y="7365.0"/>
+        </points>
+    </street>
+    <street name="Tikitown &amp; PowerPlant Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="7609.0" y="7707.0"/>
+            <point x="7614.0" y="7712.5"/>
+            <point x="7647.0" y="7712.5"/>
+        </points>
+    </street>
+</streets>

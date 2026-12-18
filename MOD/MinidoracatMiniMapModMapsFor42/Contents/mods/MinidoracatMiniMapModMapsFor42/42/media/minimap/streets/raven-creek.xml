@@ -7,4 +7,888 @@
             <point x="6600.0" y="14607.0"/>
         </points>
     </street>
+    <street name="Raven Creek Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="4346.0" y="15331.0"/>
+            <point x="4344.5" y="15332.5"/>
+            <point x="4343.5" y="15332.5"/>
+            <point x="4277.5" y="15332.5"/>
+            <point x="4271.5" y="15335.0"/>
+            <point x="4261.0" y="15333.0"/>
+            <point x="4256.0" y="15339.5"/>
+            <point x="4256.0" y="15340.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="4389.5" y="15380.5"/>
+            <point x="4389.5" y="15379.5"/>
+            <point x="4389.5" y="15325.5"/>
+            <point x="4350.5" y="15325.5"/>
+            <point x="4344.5" y="15332.5"/>
+            <point x="4343.5" y="15332.5"/>
+            <point x="4341.5" y="15332.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 04 (MiniMap)" width="12">
+        <points>
+            <point x="4564.0" y="15305.0"/>
+            <point x="4562.0" y="15305.0"/>
+            <point x="4554.5" y="15308.5"/>
+            <point x="4554.5" y="15346.5"/>
+            <point x="4554.5" y="15347.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 05 (MiniMap)" width="5">
+        <points>
+            <point x="4346.0" y="15331.0"/>
+            <point x="4344.5" y="15332.5"/>
+            <point x="4344.0" y="15334.0"/>
+            <point x="4349.5" y="15341.5"/>
+            <point x="4349.5" y="15379.5"/>
+            <point x="4349.5" y="15380.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 06 (MiniMap)" width="11">
+        <points>
+            <point x="4432.5" y="15372.5"/>
+            <point x="4433.5" y="15372.5"/>
+            <point x="4549.5" y="15372.5"/>
+            <point x="4552.0" y="15372.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 07 (MiniMap)" width="9">
+        <points>
+            <point x="4554.5" y="15341.5"/>
+            <point x="4553.5" y="15341.5"/>
+            <point x="4517.5" y="15343.5"/>
+            <point x="4517.5" y="15344.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 08 (MiniMap)" width="9">
+        <points>
+            <point x="4554.5" y="15348.5"/>
+            <point x="4555.5" y="15348.5"/>
+            <point x="4610.5" y="15348.5"/>
+            <point x="4611.5" y="15348.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="4330.0" y="15380.5"/>
+            <point x="4330.0" y="15449.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 10 (MiniMap)" width="11">
+        <points>
+            <point x="4328.5" y="15380.5"/>
+            <point x="4402.5" y="15380.5"/>
+            <point x="4408.5" y="15376.5"/>
+            <point x="4414.5" y="15380.5"/>
+            <point x="4430.5" y="15380.5"/>
+            <point x="4432.5" y="15380.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="4517.5" y="15343.5"/>
+            <point x="4517.5" y="15435.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 12 (MiniMap)" width="7">
+        <points>
+            <point x="4611.5" y="15383.5"/>
+            <point x="4612.5" y="15383.5"/>
+            <point x="4647.5" y="15383.5"/>
+            <point x="4653.0" y="15383.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 13 (MiniMap)" width="5">
+        <points>
+            <point x="4430.0" y="15449.5"/>
+            <point x="4429.5" y="15449.5"/>
+            <point x="4331.5" y="15449.5"/>
+            <point x="4328.5" y="15449.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 14 (MiniMap)" width="9">
+        <points>
+            <point x="4464.5" y="15431.0"/>
+            <point x="4463.5" y="15429.5"/>
+            <point x="4462.5" y="15429.5"/>
+            <point x="4457.5" y="15433.5"/>
+            <point x="4433.5" y="15433.5"/>
+            <point x="4432.5" y="15433.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 15 (MiniMap)" width="10">
+        <points>
+            <point x="4494.0" y="15372.5"/>
+            <point x="4494.0" y="15373.5"/>
+            <point x="4494.0" y="15507.5"/>
+            <point x="4493.0" y="15508.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 16 (MiniMap)" width="6">
+        <points>
+            <point x="4461.0" y="15430.5"/>
+            <point x="4462.5" y="15429.5"/>
+            <point x="4463.5" y="15429.5"/>
+            <point x="4467.5" y="15435.0"/>
+            <point x="4551.5" y="15435.0"/>
+            <point x="4552.0" y="15435.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 17 (MiniMap)" width="7">
+        <points>
+            <point x="4554.5" y="15346.5"/>
+            <point x="4552.0" y="15371.5"/>
+            <point x="4552.0" y="15449.5"/>
+            <point x="4559.5" y="15451.0"/>
+            <point x="4610.5" y="15451.0"/>
+            <point x="4611.5" y="15451.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 18 (MiniMap)" width="9">
+        <points>
+            <point x="4611.5" y="15321.5"/>
+            <point x="4611.5" y="15329.5"/>
+            <point x="4611.5" y="15569.5"/>
+            <point x="4607.0" y="15573.0"/>
+            <point x="4605.5" y="15574.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 19 (MiniMap)" width="5">
+        <points>
+            <point x="4898.5" y="15406.5"/>
+            <point x="4898.5" y="15412.5"/>
+            <point x="4898.5" y="15471.5"/>
+            <point x="4898.5" y="15472.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 20 (MiniMap)" width="4">
+        <points>
+            <point x="4898.5" y="15448.5"/>
+            <point x="4932.5" y="15448.5"/>
+            <point x="4937.0" y="15448.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 21 (MiniMap)" width="5">
+        <points>
+            <point x="5009.5" y="15454.5"/>
+            <point x="4983.0" y="15457.0"/>
+            <point x="4979.5" y="15461.5"/>
+            <point x="4979.5" y="15472.5"/>
+            <point x="4979.5" y="15478.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 22 (MiniMap)" width="17">
+        <points>
+            <point x="5033.5" y="15458.0"/>
+            <point x="5030.5" y="15457.5"/>
+            <point x="5009.5" y="15454.5"/>
+            <point x="5008.5" y="15454.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 23 (MiniMap)" width="4">
+        <points>
+            <point x="5035.0" y="15406.5"/>
+            <point x="5035.0" y="15411.5"/>
+            <point x="5035.0" y="15450.5"/>
+            <point x="5035.0" y="15451.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 24 (MiniMap)" width="8">
+        <points>
+            <point x="5096.0" y="15406.0"/>
+            <point x="5096.0" y="15412.5"/>
+            <point x="5096.0" y="15472.5"/>
+            <point x="5096.0" y="15478.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 25 (MiniMap)" width="12">
+        <points>
+            <point x="4378.0" y="15449.5"/>
+            <point x="4378.0" y="15484.5"/>
+            <point x="4374.0" y="15488.5"/>
+            <point x="4378.0" y="15494.5"/>
+            <point x="4378.0" y="15523.5"/>
+            <point x="4378.0" y="15523.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 26 (MiniMap)" width="9">
+        <points>
+            <point x="4432.5" y="15372.5"/>
+            <point x="4432.5" y="15443.5"/>
+            <point x="4433.5" y="15450.5"/>
+            <point x="4433.5" y="15495.5"/>
+            <point x="4431.5" y="15523.5"/>
+            <point x="4432.5" y="15532.5"/>
+            <point x="4432.5" y="15570.5"/>
+            <point x="4429.5" y="15571.5"/>
+            <point x="4427.5" y="15571.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 27 (MiniMap)" width="6">
+        <points>
+            <point x="4433.5" y="15499.0"/>
+            <point x="4561.5" y="15499.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 28 (MiniMap)" width="4">
+        <points>
+            <point x="5035.0" y="15450.5"/>
+            <point x="5031.0" y="15465.0"/>
+            <point x="5031.0" y="15478.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 29 (MiniMap)" width="12">
+        <points>
+            <point x="4431.5" y="15525.0"/>
+            <point x="4430.5" y="15525.0"/>
+            <point x="4392.5" y="15525.0"/>
+            <point x="4378.0" y="15523.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 30 (MiniMap)" width="6">
+        <points>
+            <point x="4521.0" y="15497.0"/>
+            <point x="4521.0" y="15500.5"/>
+            <point x="4521.0" y="15564.5"/>
+            <point x="4521.0" y="15565.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 31 (MiniMap)" width="9">
+        <points>
+            <point x="4561.5" y="15451.0"/>
+            <point x="4561.5" y="15452.5"/>
+            <point x="4561.5" y="15562.5"/>
+            <point x="4585.0" y="15592.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 32 (MiniMap)" width="13">
+        <points>
+            <point x="4671.5" y="15478.5"/>
+            <point x="4671.5" y="15480.5"/>
+            <point x="4673.5" y="15503.5"/>
+            <point x="4670.5" y="15545.0"/>
+            <point x="4674.5" y="15552.5"/>
+            <point x="4674.5" y="15553.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 33 (MiniMap)" width="5">
+        <points>
+            <point x="4898.5" y="15472.5"/>
+            <point x="4859.0" y="15472.5"/>
+            <point x="4859.0" y="15610.5"/>
+            <point x="4859.0" y="15615.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 34 (MiniMap)" width="5">
+        <points>
+            <point x="4859.0" y="15518.5"/>
+            <point x="4860.5" y="15518.5"/>
+            <point x="4930.5" y="15518.5"/>
+            <point x="4937.0" y="15518.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 35 (MiniMap)" width="5">
+        <points>
+            <point x="5095.5" y="15478.5"/>
+            <point x="5095.5" y="15485.5"/>
+            <point x="5095.5" y="15510.5"/>
+            <point x="5088.5" y="15520.5"/>
+            <point x="5089.5" y="15522.0"/>
+            <point x="5091.5" y="15522.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 36 (MiniMap)" width="4">
+        <points>
+            <point x="5089.5" y="15519.0"/>
+            <point x="5088.5" y="15520.5"/>
+            <point x="5089.5" y="15522.0"/>
+            <point x="5134.5" y="15522.0"/>
+            <point x="5140.0" y="15522.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 37 (MiniMap)" width="4">
+        <points>
+            <point x="5158.5" y="15478.5"/>
+            <point x="5158.5" y="15485.5"/>
+            <point x="5161.5" y="15533.5"/>
+            <point x="5212.5" y="15533.5"/>
+            <point x="5218.0" y="15533.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 38 (MiniMap)" width="17">
+        <points>
+            <point x="4327.0" y="15585.5"/>
+            <point x="4330.5" y="15571.5"/>
+            <point x="4429.5" y="15571.5"/>
+            <point x="4432.5" y="15570.5"/>
+            <point x="4432.5" y="15568.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 39 (MiniMap)" width="7">
+        <points>
+            <point x="4561.5" y="15562.5"/>
+            <point x="4560.5" y="15563.5"/>
+            <point x="4555.5" y="15566.0"/>
+            <point x="4521.0" y="15566.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 40 (MiniMap)" width="10">
+        <points>
+            <point x="4671.5" y="15546.5"/>
+            <point x="4670.5" y="15547.0"/>
+            <point x="4613.5" y="15547.0"/>
+            <point x="4611.5" y="15547.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 41 (MiniMap)" width="7">
+        <points>
+            <point x="4674.5" y="15552.5"/>
+            <point x="4674.5" y="15602.5"/>
+            <point x="4674.5" y="15603.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 42 (MiniMap)" width="8">
+        <points>
+            <point x="4859.0" y="15568.0"/>
+            <point x="4860.5" y="15568.0"/>
+            <point x="4930.5" y="15568.0"/>
+            <point x="4937.0" y="15566.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 43 (MiniMap)" width="5">
+        <points>
+            <point x="5091.5" y="15522.0"/>
+            <point x="5089.5" y="15522.0"/>
+            <point x="5087.5" y="15523.0"/>
+            <point x="5095.5" y="15533.5"/>
+            <point x="5095.5" y="15561.5"/>
+            <point x="5095.5" y="15567.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 44 (MiniMap)" width="11">
+        <points>
+            <point x="4255.5" y="15586.5"/>
+            <point x="4327.0" y="15586.5"/>
+            <point x="4327.0" y="15585.5"/>
+            <point x="4330.5" y="15571.5"/>
+            <point x="4332.5" y="15571.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 45 (MiniMap)" width="13">
+        <points>
+            <point x="4511.5" y="15592.5"/>
+            <point x="4562.5" y="15592.5"/>
+            <point x="4563.5" y="15592.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 46 (MiniMap)" width="9">
+        <points>
+            <point x="4562.5" y="15592.5"/>
+            <point x="4581.5" y="15595.0"/>
+            <point x="4584.5" y="15592.0"/>
+            <point x="4596.0" y="15599.5"/>
+            <point x="4597.0" y="15600.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 47 (MiniMap)" width="7">
+        <points>
+            <point x="4611.5" y="15567.5"/>
+            <point x="4611.5" y="15569.5"/>
+            <point x="4605.5" y="15574.5"/>
+            <point x="4600.5" y="15580.5"/>
+            <point x="4600.0" y="15593.5"/>
+            <point x="4595.5" y="15602.5"/>
+            <point x="4595.5" y="15610.0"/>
+            <point x="4599.5" y="15613.5"/>
+            <point x="4716.5" y="15613.5"/>
+            <point x="4722.5" y="15614.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 48 (MiniMap)" width="7">
+        <points>
+            <point x="4595.5" y="15603.5"/>
+            <point x="4598.5" y="15603.5"/>
+            <point x="4717.5" y="15603.5"/>
+            <point x="4724.5" y="15605.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 49 (MiniMap)" width="7">
+        <points>
+            <point x="5053.5" y="15567.0"/>
+            <point x="5053.5" y="15573.5"/>
+            <point x="5053.5" y="15610.5"/>
+            <point x="5053.5" y="15615.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 50 (MiniMap)" width="5">
+        <points>
+            <point x="5102.5" y="15567.0"/>
+            <point x="5102.5" y="15572.5"/>
+            <point x="5102.5" y="15595.5"/>
+            <point x="5103.5" y="15596.5"/>
+            <point x="5105.5" y="15596.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 51 (MiniMap)" width="5">
+        <points>
+            <point x="5102.5" y="15593.5"/>
+            <point x="5102.5" y="15595.5"/>
+            <point x="5103.5" y="15596.5"/>
+            <point x="5119.5" y="15596.5"/>
+            <point x="5120.5" y="15610.5"/>
+            <point x="5120.5" y="15615.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 52 (MiniMap)" width="8">
+        <points>
+            <point x="4671.0" y="15613.5"/>
+            <point x="4671.0" y="15614.5"/>
+            <point x="4671.0" y="15659.0"/>
+            <point x="4666.0" y="15662.5"/>
+            <point x="4665.5" y="15662.0"/>
+            <point x="4663.5" y="15662.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 53 (MiniMap)" width="4">
+        <points>
+            <point x="5246.0" y="15632.0"/>
+            <point x="5246.0" y="15637.5"/>
+            <point x="5246.0" y="15661.5"/>
+            <point x="5246.0" y="15663.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 54 (MiniMap)" width="4">
+        <points>
+            <point x="4721.5" y="15666.0"/>
+            <point x="4727.5" y="15666.0"/>
+            <point x="4807.5" y="15666.0"/>
+            <point x="4810.5" y="15662.5"/>
+            <point x="4811.5" y="15662.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 55 (MiniMap)" width="13">
+        <points>
+            <point x="4810.5" y="15662.5"/>
+            <point x="4963.5" y="15662.5"/>
+            <point x="4972.0" y="15662.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 56 (MiniMap)" width="5">
+        <points>
+            <point x="5093.5" y="15662.0"/>
+            <point x="5125.0" y="15664.5"/>
+            <point x="5125.0" y="15665.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 57 (MiniMap)" width="5">
+        <points>
+            <point x="5126.5" y="15664.5"/>
+            <point x="5126.5" y="15733.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 58 (MiniMap)" width="5">
+        <points>
+            <point x="5140.0" y="15698.5"/>
+            <point x="5218.0" y="15698.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 59 (MiniMap)" width="5">
+        <points>
+            <point x="5218.0" y="15663.0"/>
+            <point x="5223.5" y="15663.0"/>
+            <point x="5261.5" y="15663.0"/>
+            <point x="5264.0" y="15663.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 60 (MiniMap)" width="7">
+        <points>
+            <point x="5264.0" y="15632.0"/>
+            <point x="5264.0" y="15638.5"/>
+            <point x="5264.0" y="15736.0"/>
+            <point x="5263.0" y="15736.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 61 (MiniMap)" width="7">
+        <points>
+            <point x="5093.5" y="15687.5"/>
+            <point x="5092.5" y="15687.5"/>
+            <point x="5058.5" y="15687.5"/>
+            <point x="5058.5" y="15744.5"/>
+            <point x="5066.5" y="15744.5"/>
+            <point x="5066.5" y="15742.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 62 (MiniMap)" width="6">
+        <points>
+            <point x="5058.5" y="15746.5"/>
+            <point x="5093.5" y="15746.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 63 (MiniMap)" width="7">
+        <points>
+            <point x="5093.5" y="15631.5"/>
+            <point x="5093.5" y="15638.5"/>
+            <point x="5093.5" y="15757.5"/>
+            <point x="5088.0" y="15764.0"/>
+            <point x="5087.5" y="15766.5"/>
+            <point x="5088.5" y="15768.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 64 (MiniMap)" width="4">
+        <points>
+            <point x="5140.0" y="15733.0"/>
+            <point x="5134.5" y="15733.0"/>
+            <point x="5094.5" y="15733.0"/>
+            <point x="5093.5" y="15733.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 65 (MiniMap)" width="6">
+        <points>
+            <point x="5140.0" y="15736.0"/>
+            <point x="5145.5" y="15736.0"/>
+            <point x="5212.5" y="15736.0"/>
+            <point x="5217.5" y="15736.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 66 (MiniMap)" width="10">
+        <points>
+            <point x="5264.0" y="15736.0"/>
+            <point x="5223.5" y="15736.0"/>
+            <point x="5217.5" y="15736.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 67 (MiniMap)" width="16">
+        <points>
+            <point x="4721.5" y="15766.0"/>
+            <point x="4732.5" y="15766.0"/>
+            <point x="4962.5" y="15766.0"/>
+            <point x="4972.0" y="15766.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 68 (MiniMap)" width="7">
+        <points>
+            <point x="5089.5" y="15762.5"/>
+            <point x="5088.0" y="15764.0"/>
+            <point x="5087.5" y="15766.5"/>
+            <point x="5093.5" y="15774.5"/>
+            <point x="5093.5" y="15797.5"/>
+            <point x="5096.0" y="15827.5"/>
+            <point x="5093.5" y="15865.5"/>
+            <point x="5093.5" y="15867.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 69 (MiniMap)" width="7">
+        <points>
+            <point x="5094.0" y="15812.5"/>
+            <point x="5094.5" y="15812.5"/>
+            <point x="5134.5" y="15812.5"/>
+            <point x="5140.0" y="15812.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 70 (MiniMap)" width="8">
+        <points>
+            <point x="5008.5" y="15869.0"/>
+            <point x="5014.5" y="15867.0"/>
+            <point x="5134.5" y="15867.0"/>
+            <point x="5140.0" y="15867.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 71 (MiniMap)" width="9">
+        <points>
+            <point x="5767.0" y="15691.5"/>
+            <point x="5767.0" y="16026.5"/>
+            <point x="5762.0" y="16033.5"/>
+            <point x="5760.0" y="16033.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 72 (MiniMap)" width="11">
+        <points>
+            <point x="5140.0" y="15906.5"/>
+            <point x="5148.5" y="15906.5"/>
+            <point x="5210.5" y="15906.5"/>
+            <point x="5217.5" y="15906.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 73 (MiniMap)" width="7">
+        <points>
+            <point x="5325.0" y="15907.5"/>
+            <point x="5325.5" y="15907.5"/>
+            <point x="5358.5" y="15907.5"/>
+            <point x="5360.0" y="15907.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 74 (MiniMap)" width="6">
+        <points>
+            <point x="5217.5" y="15949.0"/>
+            <point x="5223.5" y="15949.0"/>
+            <point x="5360.0" y="15949.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 75 (MiniMap)" width="6">
+        <points>
+            <point x="5325.0" y="15907.5"/>
+            <point x="5325.0" y="16026.5"/>
+            <point x="5325.0" y="16033.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 76 (MiniMap)" width="6">
+        <points>
+            <point x="5360.0" y="15907.5"/>
+            <point x="5360.0" y="16026.5"/>
+            <point x="5360.0" y="16033.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 77 (MiniMap)" width="5">
+        <points>
+            <point x="5293.5" y="15935.5"/>
+            <point x="5293.5" y="16026.5"/>
+            <point x="5293.5" y="16033.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 78 (MiniMap)" width="6">
+        <points>
+            <point x="5217.5" y="15987.0"/>
+            <point x="5223.5" y="15987.0"/>
+            <point x="5379.5" y="15987.0"/>
+            <point x="5382.0" y="15995.5"/>
+            <point x="5380.0" y="16026.5"/>
+            <point x="5380.0" y="16033.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 79 (MiniMap)" width="7">
+        <points>
+            <point x="4770.0" y="15973.5"/>
+            <point x="4764.0" y="15979.5"/>
+            <point x="4763.5" y="15990.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 80 (MiniMap)" width="6">
+        <points>
+            <point x="5101.5" y="16067.0"/>
+            <point x="5344.0" y="16067.0"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 81 (MiniMap)" width="5">
+        <points>
+            <point x="5101.5" y="16033.5"/>
+            <point x="5101.5" y="16040.5"/>
+            <point x="5101.5" y="16191.5"/>
+            <point x="5101.5" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 82 (MiniMap)" width="12">
+        <points>
+            <point x="5139.0" y="16033.5"/>
+            <point x="5139.0" y="16042.5"/>
+            <point x="5139.0" y="16190.5"/>
+            <point x="5139.0" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 83 (MiniMap)" width="4">
+        <points>
+            <point x="5179.0" y="16033.5"/>
+            <point x="5179.0" y="16040.5"/>
+            <point x="5179.0" y="16191.5"/>
+            <point x="5179.0" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 84 (MiniMap)" width="12">
+        <points>
+            <point x="5218.0" y="16067.0"/>
+            <point x="5218.0" y="16190.5"/>
+            <point x="5218.0" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 85 (MiniMap)" width="4">
+        <points>
+            <point x="5249.0" y="16033.5"/>
+            <point x="5249.0" y="16040.5"/>
+            <point x="5249.0" y="16191.5"/>
+            <point x="5249.0" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 86 (MiniMap)" width="5">
+        <points>
+            <point x="5380.5" y="16033.5"/>
+            <point x="5380.5" y="16102.5"/>
+            <point x="5377.5" y="16108.5"/>
+            <point x="5377.5" y="16115.5"/>
+            <point x="5372.5" y="16117.5"/>
+            <point x="5028.5" y="16117.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 87 (MiniMap)" width="6">
+        <points>
+            <point x="5281.5" y="16033.5"/>
+            <point x="5281.5" y="16040.5"/>
+            <point x="5281.5" y="16191.5"/>
+            <point x="5281.5" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 88 (MiniMap)" width="5">
+        <points>
+            <point x="5309.5" y="16033.5"/>
+            <point x="5309.5" y="16040.5"/>
+            <point x="5309.5" y="16191.5"/>
+            <point x="5309.5" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 89 (MiniMap)" width="5">
+        <points>
+            <point x="5344.0" y="16033.5"/>
+            <point x="5344.0" y="16040.5"/>
+            <point x="5344.0" y="16116.5"/>
+            <point x="5340.5" y="16119.5"/>
+            <point x="5340.5" y="16189.5"/>
+            <point x="5337.5" y="16192.5"/>
+            <point x="5336.5" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 90 (MiniMap)" width="9">
+        <points>
+            <point x="5028.5" y="16097.5"/>
+            <point x="5021.5" y="16097.5"/>
+            <point x="4902.5" y="16097.5"/>
+            <point x="4902.5" y="16204.5"/>
+            <point x="4930.5" y="16206.5"/>
+            <point x="4930.5" y="16308.5"/>
+            <point x="4930.5" y="16309.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 91 (MiniMap)" width="9">
+        <points>
+            <point x="4952.5" y="16097.5"/>
+            <point x="4952.5" y="16098.5"/>
+            <point x="4952.5" y="16183.5"/>
+            <point x="4952.5" y="16184.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 92 (MiniMap)" width="9">
+        <points>
+            <point x="4902.5" y="16184.5"/>
+            <point x="4903.5" y="16184.5"/>
+            <point x="5021.5" y="16184.5"/>
+            <point x="5028.5" y="16184.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 93 (MiniMap)" width="9">
+        <points>
+            <point x="5337.5" y="16192.5"/>
+            <point x="5036.5" y="16192.5"/>
+            <point x="5028.5" y="16192.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 94 (MiniMap)" width="9">
+        <points>
+            <point x="4870.5" y="16030.0"/>
+            <point x="4870.5" y="16037.5"/>
+            <point x="4870.5" y="16204.5"/>
+            <point x="4846.5" y="16206.5"/>
+            <point x="4846.5" y="16309.5"/>
+            <point x="5021.5" y="16309.5"/>
+            <point x="5028.5" y="16309.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 95 (MiniMap)" width="10">
+        <points>
+            <point x="5180.5" y="16213.0"/>
+            <point x="5180.5" y="16308.5"/>
+            <point x="5180.5" y="16309.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 96 (MiniMap)" width="9">
+        <points>
+            <point x="5441.5" y="16284.5"/>
+            <point x="5441.5" y="16309.5"/>
+            <point x="5036.5" y="16309.5"/>
+            <point x="5028.5" y="16309.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 97 (MiniMap)" width="9">
+        <points>
+            <point x="5429.5" y="16383.5"/>
+            <point x="5202.5" y="16383.5"/>
+            <point x="5202.0" y="16383.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 98 (MiniMap)" width="9">
+        <points>
+            <point x="5371.5" y="16383.5"/>
+            <point x="5371.5" y="16384.5"/>
+            <point x="5371.5" y="16532.5"/>
+            <point x="5371.5" y="16533.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 99 (MiniMap)" width="9">
+        <points>
+            <point x="5129.5" y="16536.5"/>
+            <point x="5129.5" y="16534.5"/>
+            <point x="5136.5" y="16533.5"/>
+            <point x="5117.0" y="16535.5"/>
+            <point x="5036.5" y="16535.5"/>
+            <point x="5028.5" y="16535.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 100 (MiniMap)" width="9">
+        <points>
+            <point x="5429.5" y="16533.5"/>
+            <point x="5202.0" y="16533.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 101 (MiniMap)" width="9">
+        <points>
+            <point x="5429.5" y="16383.5"/>
+            <point x="5429.5" y="16384.5"/>
+            <point x="5429.5" y="16752.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 102 (MiniMap)" width="9">
+        <points>
+            <point x="5129.5" y="16582.5"/>
+            <point x="5036.5" y="16582.5"/>
+            <point x="5028.5" y="16582.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 103 (MiniMap)" width="9">
+        <points>
+            <point x="5028.5" y="16617.5"/>
+            <point x="5036.5" y="16617.5"/>
+            <point x="5129.5" y="16617.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 104 (MiniMap)" width="9">
+        <points>
+            <point x="5129.5" y="16534.0"/>
+            <point x="5129.5" y="16534.5"/>
+            <point x="5129.5" y="16652.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 105 (MiniMap)" width="9">
+        <points>
+            <point x="5028.5" y="16652.5"/>
+            <point x="5036.5" y="16652.5"/>
+            <point x="5129.5" y="16652.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 106 (MiniMap)" width="9">
+        <points>
+            <point x="5202.0" y="16309.5"/>
+            <point x="5202.0" y="16310.5"/>
+            <point x="5202.0" y="16763.0"/>
+            <point x="5197.5" y="16766.5"/>
+            <point x="5036.5" y="16766.5"/>
+            <point x="5028.5" y="16766.5"/>
+        </points>
+    </street>
+    <street name="Raven Creek Rd 107 (MiniMap)" width="4">
+        <points>
+            <point x="4671.5" y="15480.0"/>
+            <point x="4725.5" y="15480.0"/>
+        </points>
+    </street>
 </streets>

@@ -1,0 +1,799 @@
+<streets version="1">
+    <street name="Frogtown Rd 01 (MiniMap)" width="5">
+        <points>
+            <point x="3328.5" y="6960.5"/>
+            <point x="3328.5" y="6962.5"/>
+            <point x="3330.5" y="6963.5"/>
+            <point x="3330.0" y="6975.0"/>
+            <point x="3332.5" y="6980.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 02 (MiniMap)" width="10">
+        <points>
+            <point x="3335.5" y="6909.5"/>
+            <point x="3334.0" y="6912.5"/>
+            <point x="3334.0" y="6951.5"/>
+            <point x="3337.5" y="6952.5"/>
+            <point x="3337.5" y="6959.5"/>
+            <point x="3335.5" y="6960.5"/>
+            <point x="3333.5" y="6980.5"/>
+            <point x="3334.0" y="7000.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 03 (MiniMap)" width="10">
+        <points>
+            <point x="3336.5" y="6957.5"/>
+            <point x="3573.5" y="6957.5"/>
+            <point x="3576.0" y="6974.5"/>
+            <point x="3574.5" y="6975.5"/>
+            <point x="3576.5" y="6978.5"/>
+            <point x="3576.5" y="7002.5"/>
+            <point x="3574.5" y="7003.5"/>
+            <point x="3574.5" y="7010.5"/>
+            <point x="3576.5" y="7011.5"/>
+            <point x="3576.5" y="7032.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 04 (MiniMap)" width="5">
+        <points>
+            <point x="3581.5" y="6956.5"/>
+            <point x="3581.5" y="6958.5"/>
+            <point x="3579.5" y="6959.5"/>
+            <point x="3580.0" y="6970.0"/>
+            <point x="3577.0" y="6973.0"/>
+            <point x="3578.0" y="6975.0"/>
+            <point x="3576.5" y="6976.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 05 (MiniMap)" width="10">
+        <points>
+            <point x="3182.5" y="6960.5"/>
+            <point x="3179.5" y="6964.5"/>
+            <point x="3179.5" y="6978.5"/>
+            <point x="3178.0" y="6979.5"/>
+            <point x="3178.5" y="7029.5"/>
+            <point x="3175.5" y="7032.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 06 (MiniMap)" width="12">
+        <points>
+            <point x="3334.0" y="7000.5"/>
+            <point x="3334.5" y="7030.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 07 (MiniMap)" width="4">
+        <points>
+            <point x="3399.5" y="6990.5"/>
+            <point x="3391.0" y="7001.5"/>
+            <point x="3390.5" y="7019.5"/>
+            <point x="3392.5" y="7025.5"/>
+            <point x="3392.5" y="7032.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 08 (MiniMap)" width="5">
+        <points>
+            <point x="3685.5" y="6999.5"/>
+            <point x="3685.5" y="7009.0"/>
+            <point x="3690.5" y="7013.5"/>
+            <point x="3707.5" y="7012.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 09 (MiniMap)" width="16">
+        <points>
+            <point x="3708.5" y="7030.5"/>
+            <point x="3708.5" y="7009.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 10 (MiniMap)" width="18">
+        <points>
+            <point x="3708.5" y="7009.5"/>
+            <point x="3710.5" y="6996.0"/>
+            <point x="3726.5" y="6996.0"/>
+            <point x="3731.5" y="7000.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 11 (MiniMap)" width="12">
+        <points>
+            <point x="3127.5" y="7031.0"/>
+            <point x="3124.0" y="7032.5"/>
+            <point x="3102.5" y="7032.0"/>
+            <point x="3099.5" y="7033.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 12 (MiniMap)" width="6">
+        <points>
+            <point x="3139.5" y="7032.5"/>
+            <point x="3137.0" y="7035.0"/>
+            <point x="3135.0" y="7034.0"/>
+            <point x="3133.5" y="7036.5"/>
+            <point x="3127.0" y="7037.0"/>
+            <point x="3124.0" y="7034.0"/>
+            <point x="3122.0" y="7035.0"/>
+            <point x="3120.5" y="7033.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 13 (MiniMap)" width="10">
+        <points>
+            <point x="3146.5" y="7033.5"/>
+            <point x="3139.5" y="7032.5"/>
+            <point x="3137.0" y="7030.0"/>
+            <point x="3136.5" y="7031.5"/>
+            <point x="3127.5" y="7031.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 14 (MiniMap)" width="14">
+        <points>
+            <point x="3340.5" y="7031.5"/>
+            <point x="3307.5" y="7031.5"/>
+            <point x="3298.5" y="7032.5"/>
+            <point x="3291.5" y="7036.0"/>
+            <point x="3290.5" y="7034.5"/>
+            <point x="3277.5" y="7035.0"/>
+            <point x="3274.5" y="7033.0"/>
+            <point x="3146.5" y="7033.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 15 (MiniMap)" width="8">
+        <points>
+            <point x="3293.5" y="7033.5"/>
+            <point x="3290.0" y="7030.0"/>
+            <point x="3283.0" y="7029.0"/>
+            <point x="3281.5" y="7030.5"/>
+            <point x="3279.5" y="7029.5"/>
+            <point x="3274.5" y="7034.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 16 (MiniMap)" width="17">
+        <points>
+            <point x="3409.5" y="7033.0"/>
+            <point x="3400.5" y="7031.5"/>
+            <point x="3398.5" y="7033.5"/>
+            <point x="3346.5" y="7033.5"/>
+            <point x="3344.5" y="7031.5"/>
+            <point x="3340.5" y="7031.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 17 (MiniMap)" width="12">
+        <points>
+            <point x="3547.5" y="7033.5"/>
+            <point x="3545.5" y="7031.5"/>
+            <point x="3538.5" y="7031.5"/>
+            <point x="3537.5" y="7033.0"/>
+            <point x="3504.5" y="7033.0"/>
+            <point x="3503.5" y="7031.5"/>
+            <point x="3494.5" y="7031.5"/>
+            <point x="3493.5" y="7033.0"/>
+            <point x="3409.5" y="7033.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 18 (MiniMap)" width="16">
+        <points>
+            <point x="3698.5" y="7033.0"/>
+            <point x="3689.5" y="7033.5"/>
+            <point x="3688.5" y="7032.0"/>
+            <point x="3645.5" y="7033.5"/>
+            <point x="3547.5" y="7033.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 19 (MiniMap)" width="12">
+        <points>
+            <point x="3629.5" y="7034.5"/>
+            <point x="3629.5" y="7055.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 20 (MiniMap)" width="12">
+        <points>
+            <point x="3754.0" y="7033.5"/>
+            <point x="3703.5" y="7033.5"/>
+            <point x="3698.5" y="7033.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 21 (MiniMap)" width="13">
+        <points>
+            <point x="3398.5" y="7034.5"/>
+            <point x="3400.5" y="7036.5"/>
+            <point x="3400.5" y="7116.5"/>
+            <point x="3395.5" y="7121.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 22 (MiniMap)" width="10">
+        <points>
+            <point x="3546.5" y="7033.5"/>
+            <point x="3543.5" y="7037.5"/>
+            <point x="3542.5" y="7080.5"/>
+            <point x="3544.5" y="7081.5"/>
+            <point x="3545.0" y="7088.5"/>
+            <point x="3543.0" y="7089.5"/>
+            <point x="3543.5" y="7129.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 23 (MiniMap)" width="10">
+        <points>
+            <point x="3544.5" y="7085.5"/>
+            <point x="3559.5" y="7085.5"/>
+            <point x="3560.5" y="7089.0"/>
+            <point x="3563.5" y="7089.5"/>
+            <point x="3565.5" y="7086.5"/>
+            <point x="3594.5" y="7086.5"/>
+            <point x="3597.5" y="7089.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 24 (MiniMap)" width="8">
+        <points>
+            <point x="3627.5" y="7085.5"/>
+            <point x="3603.5" y="7085.5"/>
+            <point x="3599.5" y="7089.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 25 (MiniMap)" width="5">
+        <points>
+            <point x="3630.5" y="7050.5"/>
+            <point x="3632.0" y="7052.0"/>
+            <point x="3631.0" y="7054.0"/>
+            <point x="3632.5" y="7054.5"/>
+            <point x="3633.5" y="7099.5"/>
+            <point x="3635.5" y="7100.5"/>
+            <point x="3635.5" y="7104.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 26 (MiniMap)" width="18">
+        <points>
+            <point x="3371.0" y="7115.0"/>
+            <point x="3365.5" y="7120.5"/>
+            <point x="3365.5" y="7130.5"/>
+            <point x="3374.5" y="7139.5"/>
+            <point x="3374.5" y="7146.5"/>
+            <point x="3380.5" y="7153.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 27 (MiniMap)" width="11">
+        <points>
+            <point x="3388.5" y="7121.5"/>
+            <point x="3382.0" y="7116.0"/>
+            <point x="3372.5" y="7116.5"/>
+            <point x="3371.0" y="7115.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 28 (MiniMap)" width="18">
+        <points>
+            <point x="3450.5" y="7129.5"/>
+            <point x="3444.5" y="7123.5"/>
+            <point x="3389.5" y="7122.5"/>
+            <point x="3384.5" y="7126.5"/>
+            <point x="3383.5" y="7130.5"/>
+            <point x="3374.5" y="7139.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 29 (MiniMap)" width="18">
+        <points>
+            <point x="3475.5" y="7131.5"/>
+            <point x="3468.5" y="7132.5"/>
+            <point x="3460.5" y="7140.5"/>
+            <point x="3457.5" y="7140.5"/>
+            <point x="3454.5" y="7143.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 30 (MiniMap)" width="15">
+        <points>
+            <point x="3647.5" y="7132.5"/>
+            <point x="3609.5" y="7131.0"/>
+            <point x="3566.5" y="7132.0"/>
+            <point x="3545.5" y="7130.5"/>
+            <point x="3475.5" y="7131.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 31 (MiniMap)" width="15">
+        <points>
+            <point x="3562.5" y="7089.5"/>
+            <point x="3562.5" y="7108.5"/>
+            <point x="3564.0" y="7110.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 32 (MiniMap)" width="5">
+        <points>
+            <point x="3564.0" y="7110.0"/>
+            <point x="3568.5" y="7115.0"/>
+            <point x="3576.0" y="7115.0"/>
+            <point x="3578.5" y="7114.5"/>
+            <point x="3583.5" y="7111.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 33 (MiniMap)" width="14">
+        <points>
+            <point x="3583.5" y="7111.5"/>
+            <point x="3593.5" y="7111.5"/>
+            <point x="3598.5" y="7106.5"/>
+            <point x="3598.5" y="7090.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 34 (MiniMap)" width="12">
+        <points>
+            <point x="3629.5" y="7095.5"/>
+            <point x="3629.5" y="7132.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 35 (MiniMap)" width="11">
+        <points>
+            <point x="3656.5" y="7107.5"/>
+            <point x="3651.5" y="7105.5"/>
+            <point x="3630.5" y="7106.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 36 (MiniMap)" width="9">
+        <points>
+            <point x="3677.5" y="7110.5"/>
+            <point x="3665.5" y="7110.5"/>
+            <point x="3660.5" y="7107.5"/>
+            <point x="3656.5" y="7107.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 37 (MiniMap)" width="12">
+        <points>
+            <point x="3693.5" y="7132.5"/>
+            <point x="3647.5" y="7132.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 38 (MiniMap)" width="6">
+        <points>
+            <point x="3698.5" y="7110.5"/>
+            <point x="3677.5" y="7110.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 39 (MiniMap)" width="10">
+        <points>
+            <point x="3754.0" y="7132.5"/>
+            <point x="3723.5" y="7132.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 40 (MiniMap)" width="10">
+        <points>
+            <point x="3148.5" y="7033.5"/>
+            <point x="3146.5" y="7035.5"/>
+            <point x="3146.5" y="7160.5"/>
+            <point x="3148.5" y="7161.5"/>
+            <point x="3148.5" y="7166.5"/>
+            <point x="3145.0" y="7170.5"/>
+            <point x="3145.0" y="7232.5"/>
+            <point x="3148.5" y="7233.5"/>
+            <point x="3148.5" y="7240.5"/>
+            <point x="3145.0" y="7241.5"/>
+            <point x="3144.5" y="7251.5"/>
+            <point x="3146.0" y="7252.5"/>
+            <point x="3144.5" y="7290.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 41 (MiniMap)" width="10">
+        <points>
+            <point x="3182.5" y="7161.5"/>
+            <point x="3180.5" y="7163.5"/>
+            <point x="3175.5" y="7164.5"/>
+            <point x="3147.5" y="7163.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 42 (MiniMap)" width="18">
+        <points>
+            <point x="3213.5" y="7150.5"/>
+            <point x="3211.5" y="7152.5"/>
+            <point x="3187.5" y="7152.5"/>
+            <point x="3183.5" y="7155.5"/>
+            <point x="3183.5" y="7160.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 43 (MiniMap)" width="6">
+        <points>
+            <point x="3211.5" y="7153.5"/>
+            <point x="3219.0" y="7160.0"/>
+            <point x="3226.0" y="7158.5"/>
+            <point x="3225.5" y="7160.5"/>
+            <point x="3225.5" y="7158.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 44 (MiniMap)" width="10">
+        <points>
+            <point x="3225.5" y="7158.5"/>
+            <point x="3226.0" y="7153.0"/>
+            <point x="3221.5" y="7148.0"/>
+            <point x="3215.5" y="7148.5"/>
+            <point x="3213.5" y="7150.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 45 (MiniMap)" width="8">
+        <points>
+            <point x="3336.5" y="7158.5"/>
+            <point x="3306.5" y="7158.5"/>
+            <point x="3304.5" y="7160.5"/>
+            <point x="3300.5" y="7160.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 46 (MiniMap)" width="9">
+        <points>
+            <point x="3355.5" y="7164.5"/>
+            <point x="3351.5" y="7160.5"/>
+            <point x="3345.5" y="7160.5"/>
+            <point x="3344.5" y="7158.5"/>
+            <point x="3336.5" y="7158.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 47 (MiniMap)" width="18">
+        <points>
+            <point x="3364.5" y="7147.5"/>
+            <point x="3360.5" y="7152.5"/>
+            <point x="3360.5" y="7161.5"/>
+            <point x="3357.5" y="7164.5"/>
+            <point x="3355.5" y="7164.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 48 (MiniMap)" width="18">
+        <points>
+            <point x="3380.5" y="7153.0"/>
+            <point x="3386.5" y="7159.5"/>
+            <point x="3386.5" y="7175.5"/>
+            <point x="3379.5" y="7182.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 49 (MiniMap)" width="8">
+        <points>
+            <point x="3492.5" y="7176.5"/>
+            <point x="3485.5" y="7176.5"/>
+            <point x="3484.5" y="7178.5"/>
+            <point x="3472.5" y="7178.5"/>
+            <point x="3465.5" y="7185.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 50 (MiniMap)" width="5">
+        <points>
+            <point x="3518.5" y="7178.0"/>
+            <point x="3510.5" y="7178.0"/>
+            <point x="3509.5" y="7176.0"/>
+            <point x="3492.5" y="7176.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 51 (MiniMap)" width="7">
+        <points>
+            <point x="3560.5" y="7177.5"/>
+            <point x="3518.5" y="7178.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 52 (MiniMap)" width="5">
+        <points>
+            <point x="3563.5" y="7177.5"/>
+            <point x="3559.5" y="7173.5"/>
+            <point x="3559.5" y="7162.5"/>
+            <point x="3563.5" y="7157.5"/>
+            <point x="3563.5" y="7149.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 53 (MiniMap)" width="17">
+        <points>
+            <point x="3579.0" y="7172.0"/>
+            <point x="3571.5" y="7178.5"/>
+            <point x="3560.5" y="7177.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 54 (MiniMap)" width="5">
+        <points>
+            <point x="3629.5" y="7132.5"/>
+            <point x="3629.5" y="7139.5"/>
+            <point x="3631.5" y="7142.0"/>
+            <point x="3630.5" y="7148.5"/>
+            <point x="3632.5" y="7152.5"/>
+            <point x="3633.5" y="7196.5"/>
+            <point x="3635.5" y="7197.5"/>
+            <point x="3635.5" y="7200.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 55 (MiniMap)" width="10">
+        <points>
+            <point x="3183.5" y="7161.5"/>
+            <point x="3185.5" y="7163.5"/>
+            <point x="3185.5" y="7235.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 56 (MiniMap)" width="10">
+        <points>
+            <point x="3296.5" y="7034.5"/>
+            <point x="3298.5" y="7067.5"/>
+            <point x="3297.5" y="7127.5"/>
+            <point x="3298.5" y="7158.5"/>
+            <point x="3300.5" y="7160.5"/>
+            <point x="3298.5" y="7165.5"/>
+            <point x="3297.5" y="7188.5"/>
+            <point x="3299.0" y="7190.5"/>
+            <point x="3298.5" y="7330.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 57 (MiniMap)" width="4">
+        <points>
+            <point x="3454.5" y="7178.5"/>
+            <point x="3461.5" y="7185.5"/>
+            <point x="3465.5" y="7185.5"/>
+            <point x="3468.5" y="7188.5"/>
+            <point x="3475.5" y="7189.5"/>
+            <point x="3479.5" y="7193.5"/>
+            <point x="3484.5" y="7205.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 58 (MiniMap)" width="9">
+        <points>
+            <point x="3546.5" y="7131.5"/>
+            <point x="3543.5" y="7135.5"/>
+            <point x="3543.0" y="7194.5"/>
+            <point x="3545.0" y="7195.5"/>
+            <point x="3544.5" y="7204.5"/>
+            <point x="3542.5" y="7205.5"/>
+            <point x="3542.5" y="7218.5"/>
+            <point x="3541.5" y="7221.5"/>
+            <point x="3528.0" y="7233.5"/>
+            <point x="3526.0" y="7237.0"/>
+            <point x="3526.5" y="7268.5"/>
+            <point x="3528.5" y="7274.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 59 (MiniMap)" width="10">
+        <points>
+            <point x="3544.5" y="7200.5"/>
+            <point x="3565.5" y="7200.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 60 (MiniMap)" width="18">
+        <points>
+            <point x="3565.5" y="7200.5"/>
+            <point x="3570.5" y="7204.5"/>
+            <point x="3586.5" y="7204.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 61 (MiniMap)" width="16">
+        <points>
+            <point x="3586.5" y="7204.5"/>
+            <point x="3594.5" y="7204.5"/>
+            <point x="3600.5" y="7200.5"/>
+            <point x="3607.5" y="7200.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 62 (MiniMap)" width="10">
+        <points>
+            <point x="3607.5" y="7200.5"/>
+            <point x="3626.5" y="7200.5"/>
+            <point x="3628.5" y="7202.5"/>
+            <point x="3643.5" y="7202.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 63 (MiniMap)" width="5">
+        <points>
+            <point x="3623.5" y="7200.5"/>
+            <point x="3623.5" y="7204.5"/>
+            <point x="3625.5" y="7205.5"/>
+            <point x="3625.5" y="7223.5"/>
+            <point x="3628.5" y="7226.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 64 (MiniMap)" width="16">
+        <points>
+            <point x="3643.5" y="7202.0"/>
+            <point x="3649.5" y="7201.5"/>
+            <point x="3661.5" y="7213.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 65 (MiniMap)" width="4">
+        <points>
+            <point x="3663.5" y="7211.5"/>
+            <point x="3676.5" y="7199.5"/>
+            <point x="3695.5" y="7200.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 66 (MiniMap)" width="10">
+        <points>
+            <point x="3707.5" y="7210.5"/>
+            <point x="3708.5" y="7222.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 67 (MiniMap)" width="16">
+        <points>
+            <point x="3754.0" y="6800.0"/>
+            <point x="3754.0" y="7599.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 68 (MiniMap)" width="6">
+        <points>
+            <point x="3192.5" y="7235.5"/>
+            <point x="3154.5" y="7235.5"/>
+            <point x="3153.5" y="7237.5"/>
+            <point x="3146.5" y="7237.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 69 (MiniMap)" width="10">
+        <points>
+            <point x="3297.5" y="7236.5"/>
+            <point x="3213.5" y="7237.0"/>
+            <point x="3212.5" y="7235.5"/>
+            <point x="3192.5" y="7235.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 70 (MiniMap)" width="16">
+        <points>
+            <point x="3568.5" y="7204.5"/>
+            <point x="3567.5" y="7230.5"/>
+            <point x="3565.5" y="7236.5"/>
+            <point x="3560.5" y="7241.5"/>
+            <point x="3559.5" y="7250.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 71 (MiniMap)" width="12">
+        <points>
+            <point x="3597.5" y="7230.5"/>
+            <point x="3592.5" y="7230.5"/>
+            <point x="3590.5" y="7232.0"/>
+            <point x="3568.5" y="7231.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 72 (MiniMap)" width="12">
+        <points>
+            <point x="3628.5" y="7223.5"/>
+            <point x="3629.5" y="7272.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 73 (MiniMap)" width="12">
+        <points>
+            <point x="3662.5" y="7217.0"/>
+            <point x="3646.5" y="7228.5"/>
+            <point x="3645.5" y="7241.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 74 (MiniMap)" width="18">
+        <points>
+            <point x="3685.0" y="7230.0"/>
+            <point x="3681.5" y="7233.5"/>
+            <point x="3671.5" y="7233.5"/>
+            <point x="3669.5" y="7231.5"/>
+            <point x="3669.5" y="7224.5"/>
+            <point x="3662.5" y="7217.5"/>
+            <point x="3661.5" y="7213.5"/>
+            <point x="3663.5" y="7211.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 75 (MiniMap)" width="10">
+        <points>
+            <point x="3680.5" y="7234.5"/>
+            <point x="3680.0" y="7244.5"/>
+            <point x="3678.5" y="7245.5"/>
+            <point x="3678.5" y="7253.5"/>
+            <point x="3680.0" y="7254.5"/>
+            <point x="3679.5" y="7273.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 76 (MiniMap)" width="14">
+        <points>
+            <point x="3704.0" y="7232.0"/>
+            <point x="3698.5" y="7227.5"/>
+            <point x="3696.5" y="7227.5"/>
+            <point x="3695.5" y="7229.5"/>
+            <point x="3685.0" y="7230.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 77 (MiniMap)" width="5">
+        <points>
+            <point x="3708.5" y="7222.5"/>
+            <point x="3710.0" y="7224.0"/>
+            <point x="3710.0" y="7233.5"/>
+            <point x="3704.0" y="7232.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 78 (MiniMap)" width="7">
+        <points>
+            <point x="3219.5" y="7238.5"/>
+            <point x="3219.0" y="7289.5"/>
+            <point x="3232.5" y="7304.5"/>
+            <point x="3235.5" y="7312.5"/>
+            <point x="3232.5" y="7316.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 79 (MiniMap)" width="8">
+        <points>
+            <point x="3611.5" y="7273.5"/>
+            <point x="3529.5" y="7273.0"/>
+            <point x="3525.5" y="7275.5"/>
+            <point x="3517.5" y="7276.0"/>
+            <point x="3514.0" y="7274.5"/>
+            <point x="3503.5" y="7274.5"/>
+            <point x="3502.5" y="7272.5"/>
+            <point x="3472.5" y="7272.5"/>
+            <point x="3471.5" y="7274.5"/>
+            <point x="3449.5" y="7274.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 80 (MiniMap)" width="11">
+        <points>
+            <point x="3648.5" y="7273.5"/>
+            <point x="3634.5" y="7272.5"/>
+            <point x="3611.5" y="7273.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 81 (MiniMap)" width="9">
+        <points>
+            <point x="3754.0" y="7274.5"/>
+            <point x="3648.5" y="7273.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 82 (MiniMap)" width="13">
+        <points>
+            <point x="3794.5" y="7263.5"/>
+            <point x="3789.0" y="7271.0"/>
+            <point x="3782.5" y="7275.5"/>
+            <point x="3754.0" y="7275.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 83 (MiniMap)" width="14">
+        <points>
+            <point x="3803.0" y="7271.0"/>
+            <point x="3805.5" y="7274.0"/>
+            <point x="3830.5" y="7276.5"/>
+            <point x="3844.5" y="7288.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 84 (MiniMap)" width="5">
+        <points>
+            <point x="3232.5" y="7316.5"/>
+            <point x="3230.5" y="7320.0"/>
+            <point x="3227.5" y="7320.5"/>
+            <point x="3223.5" y="7327.5"/>
+            <point x="3224.5" y="7334.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 85 (MiniMap)" width="8">
+        <points>
+            <point x="3298.5" y="7331.5"/>
+            <point x="3300.5" y="7333.5"/>
+            <point x="3389.5" y="7333.0"/>
+            <point x="3397.0" y="7339.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 86 (MiniMap)" width="13">
+        <points>
+            <point x="3224.5" y="7334.5"/>
+            <point x="3222.0" y="7342.0"/>
+            <point x="3223.5" y="7343.5"/>
+            <point x="3217.5" y="7348.5"/>
+            <point x="3212.5" y="7346.5"/>
+            <point x="3211.0" y="7344.0"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 87 (MiniMap)" width="6">
+        <points>
+            <point x="3397.0" y="7339.0"/>
+            <point x="3402.0" y="7345.5"/>
+            <point x="3413.5" y="7354.5"/>
+            <point x="3425.0" y="7367.0"/>
+            <point x="3427.5" y="7372.0"/>
+            <point x="3436.5" y="7378.0"/>
+            <point x="3438.5" y="7377.5"/>
+            <point x="3438.5" y="7379.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 88 (MiniMap)" width="5">
+        <points>
+            <point x="3429.5" y="7372.5"/>
+            <point x="3430.0" y="7375.5"/>
+            <point x="3433.5" y="7378.0"/>
+            <point x="3447.0" y="7380.0"/>
+            <point x="3448.5" y="7382.5"/>
+            <point x="3458.0" y="7383.0"/>
+            <point x="3459.5" y="7381.5"/>
+        </points>
+    </street>
+    <street name="Frogtown Rd 89 (MiniMap)" width="8">
+        <points>
+            <point x="3447.5" y="7380.5"/>
+            <point x="3449.0" y="7379.0"/>
+            <point x="3449.5" y="7380.5"/>
+            <point x="3457.0" y="7379.5"/>
+            <point x="3461.5" y="7381.5"/>
+            <point x="3463.5" y="7379.5"/>
+            <point x="3467.5" y="7381.5"/>
+            <point x="3707.5" y="7381.5"/>
+            <point x="3708.5" y="7379.5"/>
+            <point x="3717.5" y="7379.5"/>
+            <point x="3718.5" y="7381.5"/>
+            <point x="3754.0" y="7381.5"/>
+        </points>
+    </street>
+</streets>

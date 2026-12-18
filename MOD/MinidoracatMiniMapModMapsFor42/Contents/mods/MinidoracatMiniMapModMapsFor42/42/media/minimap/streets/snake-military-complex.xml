@@ -1,0 +1,10 @@
+<streets version="1">
+    <street name="Snake's Military Complex Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="5416.5" y="9295.0"/>
+            <point x="5416.5" y="9616.0"/>
+            <point x="5424.5" y="9626.0"/>
+            <point x="5432.0" y="9633.0"/>
+        </points>
+    </street>
+</streets>

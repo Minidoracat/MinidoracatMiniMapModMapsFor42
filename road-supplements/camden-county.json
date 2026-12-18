@@ -1,0 +1,101 @@
+{
+  "dataset": "camden-county",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3504080284",
+    "map_mod": "CamdenCountyB42",
+    "map_dir": "Camden County B42",
+    "streets_xml_sha256": "d4edc6dfa197913006b9ae02ef228c45bfbba89625d05754349e3d6d54c56b1c",
+    "upstream_street_count": 40,
+    "worldmap_xml_sha256": "8e96854f2f4a4bc336e7c8811e008375b05c36268e03026b7ef4fa4e4f42e722",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Camden County",
+    "ch": "卡姆登郡",
+    "cn": "卡姆登郡",
+    "jp": "カムデン郡"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        15308,
+        9618.5,
+        15314.5,
+        9618.5,
+        15331.5,
+        9624.5,
+        15421.5,
+        9712.5,
+        15425.5,
+        9731.5,
+        15425.5,
+        9833.5,
+        15426.5,
+        9833.5,
+        15426.5,
+        9838.5
+      ],
+      "evidence": {
+        "samples": 277,
+        "on_road": 277
+      }
+    },
+    {
+      "no": 2,
+      "width": 9,
+      "points": [
+        16409,
+        13346,
+        16409,
+        13348,
+        16415.5,
+        13352.5,
+        16468.5,
+        13352.5,
+        16474.5,
+        13352.5
+      ],
+      "evidence": {
+        "samples": 69,
+        "on_road": 69
+      }
+    },
+    {
+      "no": 3,
+      "width": 6,
+      "points": [
+        16760,
+        12919,
+        16760,
+        12875,
+        16879,
+        12875,
+        16879,
+        12814.5
+      ],
+      "evidence": {
+        "samples": 224,
+        "on_road": 224
+      }
+    },
+    {
+      "no": 4,
+      "points": [
+        16879,
+        12875,
+        16879,
+        12919
+      ],
+      "width": 6,
+      "evidence": {
+        "samples": 45,
+        "on_road": 45
+      }
+    }
+  ],
+  "retired": []
+}

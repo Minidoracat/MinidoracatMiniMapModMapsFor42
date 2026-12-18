@@ -8,7 +8,7 @@
     "streets_xml_sha256": null,
     "upstream_street_count": 0,
     "worldmap_xml_sha256": null,
-    "captured": "2026-10-29",
+    "captured": "2026-12-18",
     "method": "vanilla-continuation-v1"
   },
   "label": {
@@ -27,13 +27,11 @@
         13272,
         3608,
         13424,
-        3760,
-        13424,
-        4000
+        3760
       ],
       "evidence": {
-        "samples": 605,
-        "on_road": 605
+        "samples": 365,
+        "on_road": 365
       }
     },
     {
@@ -55,7 +53,7 @@
       "width": 4,
       "points": [
         13466,
-        3681,
+        3686,
         13466,
         3699,
         13481,
@@ -64,8 +62,22 @@
         3714
       ],
       "evidence": {
-        "samples": 121,
-        "on_road": 121
+        "samples": 116,
+        "on_road": 116
+      }
+    },
+    {
+      "no": 4,
+      "width": 6,
+      "points": [
+        13424,
+        3775,
+        13424,
+        4000
+      ],
+      "evidence": {
+        "samples": 226,
+        "on_road": 226
       }
     }
   ],

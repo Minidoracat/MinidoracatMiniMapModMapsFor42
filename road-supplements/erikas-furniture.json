@@ -1,0 +1,51 @@
+{
+  "dataset": "erikas-furniture",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3363546437",
+    "map_mod": "Erikas_Furniture_Store",
+    "map_dir": "Erikas_Furniture_Store",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "2b64fb1f5dfb37751e34087dae6a5d0a6b4ba93f5e4f99e9a17ff578eb780ba0",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "艾莉卡家具店",
+    "cn": "艾莉卡家具店",
+    "en": "Erika's Furniture Store",
+    "jp": "エリカの家具店"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        11644,
+        8000,
+        11644,
+        8445
+      ],
+      "evidence": {
+        "samples": 446,
+        "on_road": 446
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        11300,
+        8328,
+        11770,
+        8328
+      ],
+      "evidence": {
+        "samples": 471,
+        "on_road": 471
+      }
+    }
+  ],
+  "retired": []
+}

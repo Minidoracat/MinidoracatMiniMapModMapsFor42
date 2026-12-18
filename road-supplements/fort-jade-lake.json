@@ -1,0 +1,37 @@
+{
+  "dataset": "fort-jade-lake",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3537326669",
+    "map_mod": "Fort JadeLake",
+    "map_dir": "Fort JadeLake",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "c6ca84b887694b4ae0efcfccde6c0df21cff9882e66ff08214db842d7fd48d36",
+    "captured": "2026-12-18",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "ch": "翠湖堡",
+    "cn": "翠湖堡",
+    "en": "Fort JadeLake",
+    "jp": "フォート・ジェイドレイク"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 14,
+      "points": [
+        11020,
+        8764,
+        11480,
+        8764
+      ],
+      "evidence": {
+        "samples": 461,
+        "on_road": 461
+      }
+    }
+  ],
+  "retired": []
+}

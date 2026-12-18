@@ -1,0 +1,23 @@
+<streets version="1">
+    <street name="AnruisiTown (Military Bastion) Rd 01 (MiniMap)" width="15">
+        <points>
+            <point x="11900.0" y="11204.5"/>
+            <point x="12899.5" y="11204.5"/>
+        </points>
+    </street>
+    <street name="AnruisiTown (Military Bastion) Rd 02 (MiniMap)" width="15">
+        <points>
+            <point x="12021.5" y="11204.5"/>
+            <point x="12021.5" y="11386.5"/>
+        </points>
+    </street>
+    <street name="AnruisiTown (Military Bastion) Rd 03 (MiniMap)" width="15">
+        <points>
+            <point x="11900.0" y="11496.5"/>
+            <point x="12021.5" y="11496.5"/>
+            <point x="12021.5" y="11386.5"/>
+            <point x="12591.5" y="11386.5"/>
+            <point x="12591.5" y="11212.0"/>
+        </points>
+    </street>
+</streets>

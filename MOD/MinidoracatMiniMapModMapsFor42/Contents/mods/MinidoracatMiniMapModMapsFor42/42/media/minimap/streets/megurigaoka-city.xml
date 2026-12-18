@@ -1,0 +1,137 @@
+<streets version="1">
+    <street name="Megurigaoka, Kanagawa Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="770.0" y="3028.0"/>
+            <point x="833.0" y="3028.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="770.0" y="3064.0"/>
+            <point x="833.0" y="3064.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 03 (MiniMap)" width="6">
+        <points>
+            <point x="833.0" y="3145.0"/>
+            <point x="833.0" y="3005.0"/>
+            <point x="895.0" y="3005.0"/>
+            <point x="895.0" y="3339.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 04 (MiniMap)" width="8">
+        <points>
+            <point x="770.0" y="3145.0"/>
+            <point x="895.0" y="3145.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="770.0" y="3203.0"/>
+            <point x="895.0" y="3203.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 06 (MiniMap)" width="6">
+        <points>
+            <point x="770.0" y="3248.0"/>
+            <point x="895.0" y="3248.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 07 (MiniMap)" width="6">
+        <points>
+            <point x="770.0" y="3339.0"/>
+            <point x="895.0" y="3339.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="895.0" y="3395.0"/>
+            <point x="895.0" y="3630.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 09 (MiniMap)" width="4">
+        <points>
+            <point x="770.0" y="3559.0"/>
+            <point x="655.0" y="3559.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 10 (MiniMap)" width="5">
+        <points>
+            <point x="814.0" y="3395.0"/>
+            <point x="814.0" y="3550.0"/>
+            <point x="815.0" y="3553.0"/>
+            <point x="815.0" y="3561.0"/>
+            <point x="814.0" y="3564.0"/>
+            <point x="814.0" y="3593.0"/>
+            <point x="844.0" y="3593.0"/>
+            <point x="844.0" y="3395.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 11 (MiniMap)" width="6">
+        <points>
+            <point x="770.0" y="3630.0"/>
+            <point x="895.0" y="3630.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 12 (MiniMap)" width="6">
+        <points>
+            <point x="818.0" y="3630.0"/>
+            <point x="818.0" y="3825.0"/>
+            <point x="770.0" y="3825.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 13 (MiniMap)" width="6">
+        <points>
+            <point x="818.0" y="3765.0"/>
+            <point x="897.0" y="3765.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 14 (MiniMap)" width="8">
+        <points>
+            <point x="770.0" y="3962.0"/>
+            <point x="897.0" y="3962.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 15 (MiniMap)" width="6">
+        <points>
+            <point x="825.0" y="3962.0"/>
+            <point x="825.0" y="4004.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 16 (MiniMap)" width="5">
+        <points>
+            <point x="825.0" y="4004.5"/>
+            <point x="897.0" y="4004.5"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 17 (MiniMap)" width="6">
+        <points>
+            <point x="854.5" y="4004.0"/>
+            <point x="854.5" y="4281.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 18 (MiniMap)" width="3">
+        <points>
+            <point x="844.0" y="3441.5"/>
+            <point x="895.0" y="3441.5"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 19 (MiniMap)" width="3">
+        <points>
+            <point x="917.5" y="3395.0"/>
+            <point x="917.5" y="3597.0"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 20 (MiniMap)" width="3">
+        <points>
+            <point x="917.5" y="3498.5"/>
+            <point x="988.5" y="3498.5"/>
+        </points>
+    </street>
+    <street name="Megurigaoka, Kanagawa Rd 21 (MiniMap)" width="5">
+        <points>
+            <point x="988.5" y="3395.0"/>
+            <point x="988.5" y="3595.0"/>
+        </points>
+    </street>
+</streets>

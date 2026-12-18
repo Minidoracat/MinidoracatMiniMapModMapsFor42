@@ -1,0 +1,59 @@
+{
+  "dataset": "sunset-tower",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3748141823",
+    "map_mod": "SunsetTower",
+    "map_dir": "Sunset Tower",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": null,
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "ch": "日落塔（17 層住宅樓）",
+    "cn": "日落塔（17 层住宅楼）",
+    "en": "Sunset Tower",
+    "jp": "サンセットタワー（17階住宅）"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        11580,
+        7284,
+        11591,
+        7284,
+        11637,
+        7330,
+        11644.5,
+        7330
+      ],
+      "evidence": {
+        "samples": 84,
+        "on_road": 84
+      }
+    },
+    {
+      "no": 2,
+      "width": 14,
+      "points": [
+        11666.5,
+        7200,
+        11662,
+        7203.5,
+        11644.5,
+        7232,
+        11644.5,
+        7500
+      ],
+      "evidence": {
+        "samples": 307,
+        "on_road": 307
+      }
+    }
+  ],
+  "retired": []
+}

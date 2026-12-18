@@ -1,0 +1,83 @@
+<streets version="1">
+    <street name="Cathaya Valley 2.0 Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="7301.5" y="12630.0"/>
+            <point x="7301.5" y="12724.5"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="7244.5" y="12724.5"/>
+            <point x="7368.5" y="12724.5"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 03 (MiniMap)" width="8">
+        <points>
+            <point x="7368.5" y="12724.5"/>
+            <point x="7368.5" y="12792.5"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="7368.5" y="12792.5"/>
+            <point x="7499.5" y="12792.5"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="7368.5" y="12859.0"/>
+            <point x="7472.5" y="12859.0"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="7244.5" y="12871.5"/>
+            <point x="7368.5" y="12871.5"/>
+            <point x="7368.5" y="12859.0"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 07 (MiniMap)" width="8">
+        <points>
+            <point x="7472.5" y="12792.5"/>
+            <point x="7472.5" y="13004.5"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 08 (MiniMap)" width="8">
+        <points>
+            <point x="7244.5" y="12724.5"/>
+            <point x="7244.5" y="13108.0"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="7343.0" y="12871.5"/>
+            <point x="7343.0" y="12936.0"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 10 (MiniMap)" width="8">
+        <points>
+            <point x="7343.0" y="12936.0"/>
+            <point x="7472.5" y="12936.0"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 11 (MiniMap)" width="8">
+        <points>
+            <point x="7244.5" y="13004.5"/>
+            <point x="7472.5" y="13004.5"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 12 (MiniMap)" width="14">
+        <points>
+            <point x="7205.0" y="13108.0"/>
+            <point x="7492.0" y="13108.0"/>
+        </points>
+    </street>
+    <street name="Cathaya Valley 2.0 Rd 13 (MiniMap)" width="6">
+        <points>
+            <point x="7338.5" y="13108.0"/>
+            <point x="7338.5" y="13158.5"/>
+            <point x="7380.5" y="13158.5"/>
+            <point x="7380.5" y="13108.0"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,14 @@
+<streets version="1">
+    <street name="Erika's Furniture Store Rd 01 (MiniMap)" width="14">
+        <points>
+            <point x="11644.0" y="8000.0"/>
+            <point x="11644.0" y="8445.0"/>
+        </points>
+    </street>
+    <street name="Erika's Furniture Store Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="11300.0" y="8328.0"/>
+            <point x="11770.0" y="8328.0"/>
+        </points>
+    </street>
+</streets>

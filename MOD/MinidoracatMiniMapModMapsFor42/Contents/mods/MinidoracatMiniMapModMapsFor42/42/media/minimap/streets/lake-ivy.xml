@@ -20,8 +20,7 @@
     <street name="Lake Ivy Township Rd 04 (MiniMap)" width="8">
         <points>
             <point x="9302.0" y="9789.0"/>
-            <point x="9302.0" y="10326.0"/>
-            <point x="9301.5" y="10358.0"/>
+            <point x="9302.0" y="10275.0"/>
         </points>
     </street>
     <street name="Lake Ivy Township Rd 05 (MiniMap)" width="6">
@@ -212,9 +211,10 @@
             <point x="9279.5" y="9751.5"/>
         </points>
     </street>
-    <street name="Lake Ivy Township Rd 28 (MiniMap)" width="7">
+    <street name="Lake Ivy Township Rd 28 (MiniMap)" width="5">
         <points>
             <point x="9394.0" y="9763.0"/>
+            <point x="9385.0" y="9766.0"/>
             <point x="9376.0" y="9774.0"/>
             <point x="9373.0" y="9777.0"/>
             <point x="9372.0" y="9789.0"/>
@@ -266,13 +266,12 @@
             <point x="9279.5" y="9846.5"/>
         </points>
     </street>
-    <street name="Lake Ivy Township Rd 35 (MiniMap)" width="6">
+    <street name="Lake Ivy Township Rd 35 (MiniMap)" width="4">
         <points>
             <point x="9280.5" y="9826.5"/>
-            <point x="9287.5" y="9827.5"/>
-            <point x="9290.5" y="9824.5"/>
-            <point x="9290.5" y="9818.5"/>
-            <point x="9301.5" y="9817.5"/>
+            <point x="9288.5" y="9826.0"/>
+            <point x="9290.0" y="9819.0"/>
+            <point x="9302.0" y="9818.0"/>
         </points>
     </street>
     <street name="Lake Ivy Township Rd 36 (MiniMap)" width="7">
@@ -435,20 +434,15 @@
             <point x="9213.0" y="9985.0"/>
             <point x="9200.0" y="9980.0"/>
             <point x="9090.0" y="9980.0"/>
-            <point x="9083.0" y="9983.0"/>
-            <point x="9080.0" y="9986.0"/>
-            <point x="9077.0" y="9990.0"/>
         </points>
     </street>
     <street name="Lake Ivy Township Rd 53 (MiniMap)" width="3">
         <points>
+            <point x="9090.0" y="9980.0"/>
+            <point x="9083.0" y="9983.0"/>
+            <point x="9080.0" y="9986.0"/>
             <point x="9077.0" y="9990.0"/>
-            <point x="9075.5" y="9993.0"/>
-            <point x="9075.5" y="9998.0"/>
-            <point x="9081.0" y="10010.0"/>
-            <point x="9081.0" y="10024.0"/>
-            <point x="9079.0" y="10026.0"/>
-            <point x="9063.0" y="10026.0"/>
+            <point x="9076.0" y="9992.0"/>
         </points>
     </street>
     <street name="Lake Ivy Township Rd 54 (MiniMap)" width="7">
@@ -627,7 +621,7 @@
     </street>
     <street name="Lake Ivy Township Rd 76 (MiniMap)" width="3">
         <points>
-            <point x="9267.5" y="10064.5"/>
+            <point x="9266.0" y="10064.5"/>
             <point x="9266.5" y="10078.5"/>
             <point x="9264.5" y="10081.5"/>
             <point x="9264.5" y="10094.5"/>
@@ -643,7 +637,7 @@
     <street name="Lake Ivy Township Rd 78 (MiniMap)" width="3">
         <points>
             <point x="9384.5" y="10063.5"/>
-            <point x="9396.5" y="10063.5"/>
+            <point x="9389.0" y="10063.5"/>
         </points>
     </street>
     <street name="Lake Ivy Township Rd 79 (MiniMap)" width="3">
@@ -707,7 +701,6 @@
     </street>
     <street name="Lake Ivy Township Rd 87 (MiniMap)" width="5">
         <points>
-            <point x="9275.5" y="10243.5"/>
             <point x="9277.5" y="10241.5"/>
             <point x="9284.5" y="10241.5"/>
             <point x="9288.5" y="10246.5"/>
@@ -819,8 +812,9 @@
     <street name="Lake Ivy Township Rd 98 (MiniMap)" width="4">
         <points>
             <point x="8782.0" y="9962.0"/>
-            <point x="8756.0" y="9937.0"/>
-            <point x="8735.0" y="9937.0"/>
+            <point x="8758.0" y="9939.5"/>
+            <point x="8753.0" y="9939.0"/>
+            <point x="8735.0" y="9939.0"/>
         </points>
     </street>
 </streets>

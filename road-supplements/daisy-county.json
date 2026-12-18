@@ -1,0 +1,97 @@
+{
+  "dataset": "daisy-county",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3390753141",
+    "map_mod": "Daisy County B42 version",
+    "map_dir": "Daisy County",
+    "streets_xml_sha256": "23fe5b4da09a93730c43a7081b31207c93f289462e746c0e3c162bb579aadb00",
+    "upstream_street_count": 44,
+    "worldmap_xml_sha256": "960557adce62ed99490510bfef527468a86ec7b9856091949047c76f89256d9b",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Daisy County",
+    "ch": "雛菊郡",
+    "cn": "雏菊郡",
+    "jp": "デイジー郡"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 3,
+      "points": [
+        10204,
+        7456,
+        10204,
+        7646,
+        10278,
+        7719
+      ],
+      "evidence": {
+        "samples": 294,
+        "on_road": 294
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        10119,
+        7701,
+        10141.5,
+        7726,
+        10172.5,
+        7756.5,
+        10189,
+        7772,
+        10199,
+        7776.5
+      ],
+      "evidence": {
+        "samples": 109,
+        "on_road": 109
+      }
+    },
+    {
+      "no": 3,
+      "width": 4,
+      "points": [
+        9876,
+        7974,
+        9992,
+        7974,
+        10003,
+        7968
+      ],
+      "evidence": {
+        "samples": 129,
+        "on_road": 129
+      }
+    },
+    {
+      "no": 4,
+      "width": 3,
+      "points": [
+        9941.5,
+        7491,
+        9949.5,
+        7477.5,
+        9959.5,
+        7466,
+        9968.5,
+        7459.5,
+        9980,
+        7453,
+        9986,
+        7451
+      ],
+      "evidence": {
+        "samples": 61,
+        "on_road": 61
+      }
+    }
+  ],
+  "retired": []
+}

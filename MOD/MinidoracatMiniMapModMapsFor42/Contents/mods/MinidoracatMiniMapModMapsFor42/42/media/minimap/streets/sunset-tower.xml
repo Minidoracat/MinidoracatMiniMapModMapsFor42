@@ -1,0 +1,18 @@
+<streets version="1">
+    <street name="Sunset Tower Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="11580.0" y="7284.0"/>
+            <point x="11591.0" y="7284.0"/>
+            <point x="11637.0" y="7330.0"/>
+            <point x="11644.5" y="7330.0"/>
+        </points>
+    </street>
+    <street name="Sunset Tower Rd 02 (MiniMap)" width="14">
+        <points>
+            <point x="11666.5" y="7200.0"/>
+            <point x="11662.0" y="7203.5"/>
+            <point x="11644.5" y="7232.0"/>
+            <point x="11644.5" y="7500.0"/>
+        </points>
+    </street>
+</streets>

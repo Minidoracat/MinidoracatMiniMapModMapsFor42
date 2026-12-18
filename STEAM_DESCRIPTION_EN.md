@@ -26,7 +26,8 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 [*] [b]Supported maps[/b]: 108 map mods (141 maps), shown automatically when enabled
 [*] [b]Outlines & map names[/b]: map names in 12 languages; outlines can be toggled and recoloured
 [*] [b]Street-name translations[/b]: street names on 26 maps in Traditional/Simplified Chinese and Japanese; original and translated names are both searchable
-[*] [b]Road data fixes[/b]: roads added or fixed on some maps for more complete street names and navigation
+[*] [b]New roads and fixes[/b]: search by map name and road number, and route around confirmed roadblocks
+[*] [b]Dirkerdam[/b]: navigate by road number even without Map Fix
 [*] [b]Resource points[/b]: pharmacies, police stations and other buildings on supported maps are marked too, sorted the same way as vanilla
 [*] [b]Parking lots & gas pumps[/b]: parking lots and gas pumps on supported maps are marked too, found the same way as on the vanilla map
 [*] [b]Display only[/b]: terrain, buildings and saves are never changed

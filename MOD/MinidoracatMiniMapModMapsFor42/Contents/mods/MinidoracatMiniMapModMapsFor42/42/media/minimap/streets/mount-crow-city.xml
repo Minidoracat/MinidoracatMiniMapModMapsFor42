@@ -1,0 +1,48 @@
+<streets version="1">
+    <street name="Mount Crow City Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="13576.0" y="9686.0"/>
+            <point x="13526.0" y="9741.0"/>
+            <point x="13520.0" y="9758.0"/>
+        </points>
+    </street>
+    <street name="Mount Crow City Rd 02 (MiniMap)" width="5">
+        <points>
+            <point x="13503.0" y="10499.0"/>
+            <point x="13503.5" y="10505.0"/>
+            <point x="13503.5" y="10601.0"/>
+            <point x="13508.0" y="10605.5"/>
+            <point x="13538.5" y="10605.5"/>
+        </points>
+    </street>
+    <street name="Mount Crow City Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="13422.0" y="10648.5"/>
+            <point x="13422.0" y="10712.0"/>
+            <point x="13420.5" y="10716.0"/>
+            <point x="13420.5" y="10729.0"/>
+        </points>
+    </street>
+    <street name="Mount Crow City Rd 04 (MiniMap)" width="5">
+        <points>
+            <point x="13376.0" y="10648.5"/>
+            <point x="13376.0" y="10794.0"/>
+        </points>
+    </street>
+    <street name="Mount Crow City Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="13502.0" y="10730.0"/>
+            <point x="13495.0" y="10729.0"/>
+            <point x="13376.0" y="10729.0"/>
+        </points>
+    </street>
+    <street name="Mount Crow City Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="14102.0" y="10284.0"/>
+            <point x="14243.0" y="10423.0"/>
+            <point x="14244.5" y="10430.0"/>
+            <point x="14244.0" y="10638.5"/>
+            <point x="14247.0" y="10646.0"/>
+        </points>
+    </street>
+</streets>

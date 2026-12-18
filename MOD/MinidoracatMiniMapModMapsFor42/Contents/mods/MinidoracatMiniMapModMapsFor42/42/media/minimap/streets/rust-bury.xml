@@ -1,0 +1,56 @@
+<streets version="1">
+    <street name="RustBury Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="9004.0" y="12645.5"/>
+            <point x="9224.0" y="12645.5"/>
+        </points>
+    </street>
+    <street name="RustBury Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="9144.5" y="12708.5"/>
+            <point x="9243.5" y="12708.5"/>
+        </points>
+    </street>
+    <street name="RustBury Rd 03 (MiniMap)" width="8">
+        <points>
+            <point x="9144.5" y="12645.5"/>
+            <point x="9144.5" y="12895.0"/>
+        </points>
+    </street>
+    <street name="RustBury Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="9225.5" y="12645.5"/>
+            <point x="9225.5" y="12666.0"/>
+            <point x="9227.0" y="12669.0"/>
+            <point x="9227.0" y="12675.0"/>
+            <point x="9225.5" y="12678.0"/>
+            <point x="9225.5" y="12724.0"/>
+            <point x="9224.0" y="12727.0"/>
+            <point x="9224.0" y="12732.0"/>
+            <point x="9225.5" y="12735.0"/>
+            <point x="9225.5" y="12810.0"/>
+            <point x="9224.5" y="12813.0"/>
+            <point x="9224.5" y="12818.0"/>
+            <point x="9225.5" y="12821.0"/>
+            <point x="9225.5" y="12895.0"/>
+        </points>
+    </street>
+    <street name="RustBury Rd 05 (MiniMap)" width="8">
+        <points>
+            <point x="9144.5" y="12803.5"/>
+            <point x="9225.5" y="12803.5"/>
+        </points>
+    </street>
+    <street name="RustBury Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="9243.5" y="12708.5"/>
+            <point x="9243.5" y="12895.0"/>
+        </points>
+    </street>
+    <street name="RustBury Rd 07 (MiniMap)" width="8">
+        <points>
+            <point x="9004.0" y="12843.5"/>
+            <point x="9295.0" y="12843.5"/>
+        </points>
+    </street>
+</streets>

@@ -1,0 +1,140 @@
+<streets version="1">
+    <street name="Haven Fall Rd 01 (MiniMap)" width="6">
+        <points>
+            <point x="4323.5" y="8850.5"/>
+            <point x="4318.5" y="8853.5"/>
+            <point x="4257.5" y="8853.5"/>
+            <point x="4245.5" y="8859.5"/>
+            <point x="4212.0" y="8893.0"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 02 (MiniMap)" width="4">
+        <points>
+            <point x="4267.5" y="8854.5"/>
+            <point x="4267.5" y="9058.0"/>
+            <point x="4266.5" y="9062.0"/>
+            <point x="4266.5" y="9119.5"/>
+            <point x="4313.5" y="9120.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 03 (MiniMap)" width="4">
+        <points>
+            <point x="4355.5" y="8948.5"/>
+            <point x="4355.5" y="8951.5"/>
+            <point x="4353.5" y="8953.5"/>
+            <point x="4353.5" y="8963.5"/>
+            <point x="4357.5" y="8973.5"/>
+            <point x="4358.5" y="9004.5"/>
+            <point x="4356.5" y="9007.5"/>
+            <point x="4356.5" y="9014.5"/>
+            <point x="4358.5" y="9016.5"/>
+            <point x="4358.5" y="9066.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 04 (MiniMap)" width="6">
+        <points>
+            <point x="4358.5" y="9003.0"/>
+            <point x="4446.5" y="9003.0"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="4200.0" y="8893.0"/>
+            <point x="4212.0" y="8893.0"/>
+            <point x="4212.0" y="9193.5"/>
+            <point x="4200.0" y="9205.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 06 (MiniMap)" width="4">
+        <points>
+            <point x="4212.0" y="9058.0"/>
+            <point x="4310.5" y="9057.5"/>
+            <point x="4312.5" y="9068.5"/>
+            <point x="4396.5" y="9067.5"/>
+            <point x="4400.5" y="9064.5"/>
+            <point x="4403.5" y="9064.5"/>
+            <point x="4407.5" y="9068.5"/>
+            <point x="4578.5" y="9069.5"/>
+            <point x="4584.5" y="9063.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 07 (MiniMap)" width="6">
+        <points>
+            <point x="4449.5" y="8961.5"/>
+            <point x="4446.5" y="8975.5"/>
+            <point x="4446.5" y="9224.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="4584.5" y="9063.5"/>
+            <point x="4596.5" y="9063.5"/>
+            <point x="4602.5" y="9069.5"/>
+            <point x="4615.5" y="9069.5"/>
+            <point x="4623.5" y="9075.5"/>
+            <point x="4641.5" y="9093.5"/>
+            <point x="4641.5" y="9095.5"/>
+            <point x="4644.5" y="9098.5"/>
+            <point x="4658.5" y="9098.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 09 (MiniMap)" width="4">
+        <points>
+            <point x="4324.5" y="9042.5"/>
+            <point x="4322.5" y="9042.5"/>
+            <point x="4311.5" y="9053.5"/>
+            <point x="4310.5" y="9056.5"/>
+            <point x="4311.5" y="9112.5"/>
+            <point x="4314.5" y="9115.5"/>
+            <point x="4314.5" y="9121.5"/>
+            <point x="4311.5" y="9125.5"/>
+            <point x="4311.5" y="9161.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 10 (MiniMap)" width="6">
+        <points>
+            <point x="4540.5" y="9069.0"/>
+            <point x="4539.5" y="9105.5"/>
+            <point x="4541.5" y="9142.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 11 (MiniMap)" width="3">
+        <points>
+            <point x="4212.0" y="9193.5"/>
+            <point x="4212.5" y="9218.0"/>
+            <point x="4218.5" y="9224.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 12 (MiniMap)" width="10">
+        <points>
+            <point x="4206.5" y="9233.5"/>
+            <point x="4218.5" y="9224.5"/>
+            <point x="4850.5" y="9224.5"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 13 (MiniMap)" width="5">
+        <points>
+            <point x="4850.5" y="9224.5"/>
+            <point x="4882.5" y="9240.5"/>
+            <point x="4928.5" y="9286.5"/>
+            <point x="4935.0" y="9296.5"/>
+            <point x="4935.0" y="9300.0"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 14 (MiniMap)" width="17">
+        <points>
+            <point x="4200.0" y="9239.0"/>
+            <point x="4206.0" y="9245.0"/>
+            <point x="4233.5" y="9300.0"/>
+        </points>
+    </street>
+    <street name="Haven Fall Rd 15 (MiniMap)" width="6">
+        <points>
+            <point x="4311.5" y="9161.5"/>
+            <point x="4351.0" y="9161.5"/>
+            <point x="4354.5" y="9158.0"/>
+            <point x="4355.5" y="9142.5"/>
+            <point x="4541.5" y="9142.5"/>
+        </points>
+    </street>
+</streets>

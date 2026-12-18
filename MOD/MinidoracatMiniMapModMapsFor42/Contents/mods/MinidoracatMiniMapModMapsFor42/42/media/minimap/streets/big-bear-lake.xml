@@ -28,7 +28,7 @@
     </street>
     <street name="Big Bear Lake Rd 02 (MiniMap)" width="6">
         <points>
-            <point x="5524.0" y="7731.5"/>
+            <point x="5523.5" y="7731.5"/>
             <point x="5522.5" y="7745.0"/>
             <point x="5522.0" y="7761.0"/>
         </points>
@@ -55,6 +55,72 @@
         <points>
             <point x="5142.5" y="8154.5"/>
             <point x="5142.5" y="8163.0"/>
+        </points>
+    </street>
+    <street name="Big Bear Lake Rd 07 (MiniMap)" width="5">
+        <points>
+            <point x="3753.0" y="7222.5"/>
+            <point x="3760.5" y="7222.5"/>
+            <point x="3768.5" y="7227.5"/>
+            <point x="3774.0" y="7236.5"/>
+            <point x="3774.0" y="7264.5"/>
+            <point x="3779.5" y="7274.5"/>
+            <point x="3796.5" y="7288.0"/>
+            <point x="3820.5" y="7290.5"/>
+            <point x="3854.5" y="7313.0"/>
+            <point x="4012.5" y="7313.0"/>
+            <point x="4031.5" y="7327.5"/>
+            <point x="4038.0" y="7340.5"/>
+            <point x="4039.5" y="7360.5"/>
+            <point x="4046.0" y="7372.0"/>
+            <point x="4050.5" y="7373.0"/>
+            <point x="4057.0" y="7373.5"/>
+        </points>
+    </street>
+    <street name="Big Bear Lake Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="4281.0" y="7612.0"/>
+            <point x="4285.0" y="7618.5"/>
+            <point x="4292.5" y="7623.0"/>
+            <point x="4432.5" y="7623.0"/>
+            <point x="4437.5" y="7623.0"/>
+        </points>
+    </street>
+    <street name="Big Bear Lake Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="5504.5" y="8401.0"/>
+            <point x="5504.5" y="8405.5"/>
+            <point x="5499.5" y="8409.5"/>
+            <point x="5497.5" y="8416.5"/>
+            <point x="5497.5" y="8455.5"/>
+            <point x="5497.5" y="8460.5"/>
+        </points>
+    </street>
+    <street name="Big Bear Lake Rd 10 (MiniMap)" width="4">
+        <points>
+            <point x="5594.0" y="8401.5"/>
+            <point x="5594.0" y="8404.0"/>
+            <point x="5587.5" y="8409.5"/>
+            <point x="5589.5" y="8423.5"/>
+            <point x="5587.0" y="8455.5"/>
+            <point x="5587.0" y="8460.5"/>
+        </points>
+    </street>
+    <street name="Big Bear Lake Rd 11 (MiniMap)" width="7">
+        <points>
+            <point x="5476.0" y="8460.5"/>
+            <point x="5476.0" y="8467.5"/>
+            <point x="5476.0" y="8509.5"/>
+            <point x="5476.0" y="8514.5"/>
+        </points>
+    </street>
+    <street name="Big Bear Lake Rd 12 (MiniMap)" width="7">
+        <points>
+            <point x="5790.5" y="8460.5"/>
+            <point x="5792.5" y="8460.5"/>
+            <point x="5798.5" y="8463.5"/>
+            <point x="5798.5" y="8510.5"/>
+            <point x="5798.5" y="8514.5"/>
         </points>
     </street>
 </streets>

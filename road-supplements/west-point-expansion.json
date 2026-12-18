@@ -1,0 +1,67 @@
+{
+  "dataset": "west-point-expansion",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3475754603",
+    "map_mod": "WestPointExpansionB42",
+    "map_dir": "West Point Expansion_B42",
+    "streets_xml_sha256": "eb0e0e20369d1c64f848337c9f1a9a6b827d768ed401193aa9cf491588d13864",
+    "upstream_street_count": 18,
+    "worldmap_xml_sha256": "6d89b614affe4a586b454c1e546d80aa6fd0ad01d20b888265f385261b949dff",
+    "captured": "2026-12-18",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "West Point Expansion",
+    "ch": "西點擴張區",
+    "cn": "西点扩张区",
+    "jp": "ウェストポイント拡張"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        12000,
+        6777,
+        12000,
+        7071.5
+      ],
+      "evidence": {
+        "samples": 295,
+        "on_road": 295
+      }
+    },
+    {
+      "no": 2,
+      "width": 5,
+      "points": [
+        12300,
+        7216,
+        12536,
+        7216.5
+      ],
+      "evidence": {
+        "samples": 237,
+        "on_road": 237
+      }
+    },
+    {
+      "no": 3,
+      "width": 5,
+      "points": [
+        12536,
+        7216.5,
+        12602.5,
+        7216,
+        12602.5,
+        7166
+      ],
+      "evidence": {
+        "samples": 117,
+        "on_road": 117
+      }
+    }
+  ],
+  "retired": []
+}

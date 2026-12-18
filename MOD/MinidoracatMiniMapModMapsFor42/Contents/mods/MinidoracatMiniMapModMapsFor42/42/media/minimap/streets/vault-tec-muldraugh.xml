@@ -1,0 +1,20 @@
+<streets version="1">
+    <street name="VaultTec Vault - Muldraugh Rd 01 (MiniMap)" width="9">
+        <points>
+            <point x="12367.5" y="9110.5"/>
+            <point x="12367.5" y="9030.0"/>
+            <point x="12426.5" y="9030.0"/>
+            <point x="12480.5" y="9084.0"/>
+            <point x="12533.0" y="9084.0"/>
+            <point x="12533.0" y="9182.0"/>
+            <point x="12557.0" y="9206.0"/>
+            <point x="12557.0" y="9273.0"/>
+        </points>
+    </street>
+    <street name="VaultTec Vault - Muldraugh Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="12300.0" y="9110.5"/>
+            <point x="12367.5" y="9110.5"/>
+        </points>
+    </street>
+</streets>
