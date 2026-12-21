@@ -12,7 +12,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [list]
 [*] [b]Required[/b]: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359]Minidoracat MiniMap[/url] (main mod) and its requirement [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789836701]Minidoracat UI Library[/url].
 [*] [b]The map mods you want to play[/b]: this pack only provides images and data, so the maps themselves must be subscribed separately.
-[*] [b]Add/remove mid-save[/b]: safe either way.
+[*] [b]Add/remove mid-save[/b]: safe either way for this pack, which never changes terrain, buildings or saves. For the map mods, follow their authors' notes: removing some maps from an existing save can lock players out of that world.
 [*] [b]Languages[/b]: 繁體中文, 简体中文, English, 日本語, 한국어, Русский, Español, Português, Türkçe, Français, Polski, Deutsch (please report any translation issues).
 [/list]
 Keep every Minidoracat MiniMap series mod up to date and restart the game after updating.
@@ -20,9 +20,13 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 [olist]
 [*] [b]Subscribe[/b]: the main mod and this pack.
 [*] [b]Pick maps[/b]: choose map mods from the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]supported maps collection[/url], then subscribe and enable them.
-[*] [b]In game[/b]: press [b]/[/b] for the minimap or [b]M[/b] for the world map; the map area shows its image, outline and name.
+[*] [b]Multiplayer[/b]: the server owner enables these mods and lists the map folders in the server's [b]Map=[/b] setting. The order matters; see "⚠️ Server map order (Map=)".
+[*] [b]In game[/b]: press [b]/[/b] for the minimap or [b]M[/b] for the world map.
 [/olist]
-{{img:mod-map-outlines.jpg}}
+{{img:mini.gif}}
+[i]Minimap: empty fields at first, then the whole town with this pack, then its street names.[/i]
+{{img:region.gif}}
+[i]World map: every mod map gets an outline and a name, with its town drawn inside.[/i]
 === 🧰 Supported maps (A–M)
 108 map mods, 141 maps. To subscribe to them all at once, use the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]supported maps collection[/url].
 [list]
@@ -188,49 +192,41 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td][b]Total[/b][/td][td][b]106[/b][/td][td][b]4,547[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
-[*] Different versions of the same map count once; length is measured along each road's centre line.
+[*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
 [*] The other 19 maps without road data are underground complexes, bases, farms and similar maps with no public roads, so nothing was added there.
-[*] We also fixed 1,083 spots in the authors' road data on 16 maps (gaps, widths, divided roads and more); see the two "Roads fixed or added by this pack" chapters.
+[*] We also corrected the authors' road data on 16 maps: 170 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
 [h3]Why the roads are numbered[/h3]
 Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, a map shows no street names and you can't search or navigate there.
 We won't make up a story for someone else's town. All we can do is trace each road from the map and name it "<map name> Rd NN (MiniMap)". Numbers start at 01 on each map and stay with a road when we adjust it.
 [h3]For map authors[/h3]
 [list]
-[*] Once your map ships its own road data, this pack switches off its roads for that map and uses your street names. You don't need to tell us.
+[*] Once your map ships its own road data, or the number of roads in it changes, this pack switches off all of its added roads for that map and uses yours. You don't need to tell us.
 [*] The roads we traced are public in the [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/tree/main/road-supplements]road-supplements folder on GitHub[/url]. Feel free to use them as a reference.
 [/list]
 === 🧰 Town roads added by this pack
 [list]
-[*] Search by map name and number, for example "Wheatfield Town Rd 02 (MiniMap)". Numbers are local to each map and stay with a road when its alignment changes.
+[*] Search by map name and number, for example "Wheatfield Town Rd 02 (MiniMap)", and navigate there.
+[*] Numbers are local to each map and stay with a road when its alignment changes.
 [*] Public routes stop at the entrances to bases, compounds and private yards. Gates and fixed barricades can block what looks like a through road. Approach from the open side.
 [*] For VaultTec Vault - Muldraugh, also include VaultTec_road in Map= (same mod) to connect to Tioga Road.
 [*] The Dixie Highway link in Chinatown Expansion is available only in the Less Traffic Jam variant. The regular variant has barricades at the entrances.
 [*] At LV International Airport, Rd 01 follows the outside of the east fence. It does not cross runways or the freight yard.
-[*] [b]Constown, KY[/b]: the author ships no road data, so this pack adds 38 roads; they are searchable and routable.
+[*] [b]Constown, KY[/b]: 38 roads added. Rd 38 is the vanilla Deer Trail Road (the gravel road north of KY-60).
+[*] [b]Bedford Falls[/b]: 74 town roads added.
 [list]
-[*] They are named like "Constown Rd 01 (MiniMap)".
-[*] The game switches to the author's roads if the author adds road data later.
-[*] The vanilla Deer Trail Road stretch the map covers (the gravel road north of KY-60) follows the vanilla route with its real 5-tile width, searchable as "Constown Rd 38 (MiniMap)".
+[*] Rd 75 reconnects the east end of the vanilla KY-60, so you can navigate from KY-60 straight into town.
+[*] The two long roads leading north and south out of town are not added.
 [/list]
-[*] [b]Bedford Falls[/b]: the author ships no road data, so this pack adds 74 town roads from the author's world map; they are searchable and routable.
+[*] [b]Oakshire[/b]: 84 town roads added.
 [list]
-[*] They are named like "Bedford Falls Rd 01 (MiniMap)".
-[*] The game switches to the author's roads if the author adds road data later.
-[*] The map covers the last roughly 300 tiles of the vanilla KY-60 at its east end; this pack adds them along the vanilla route, searchable as "Bedford Falls Rd 75 (MiniMap)", so you can navigate from KY-60 straight into town.
-[*] The two long roads leading north and south out of town are not on the author's world map, so they are not added.
+[*] Roads 01, 42, 76 and 88 reconnect the vanilla River Walk Road, Riverside Road (two stretches) and Riverside Link Road, so you can navigate into town from outside.
+[*] One bend of the vanilla Riverside Road was turned into a lake and woods by the author and is not added.
 [/list]
-[*] [b]Oakshire[/b]: the author ships no road data, so this pack adds 84 town roads from the author's world map; they are searchable and routable.
+[*] [b]March Ridge Expansion[/b]: 6 town roads added.
 [list]
-[*] They are named like "Oakshire Rd 01 (MiniMap)".
-[*] The game switches to the author's roads if the author adds road data later.
-[*] The map covers stretches of the vanilla River Walk Road, Riverside Road (two stretches) and Riverside Link Road next to town, which therefore had no navigation data and needed long detours (e.g. a trip of about 1,200 tiles along River Walk Road north of town took about 9,200); this pack adds them along the vanilla routes (roads 01, 42, 76 and 88), so you can navigate into town from outside. One bend of the vanilla Riverside Road was turned into a lake and woods by the author and is not added.
-[/list]
-[*] [b]March Ridge Expansion[/b]: the author ships no road data, so this pack adds 6 town roads from the author's world map; they are searchable and routable.
-[list]
-[*] They are named like "March Ridge Expansion Rd 01 (MiniMap)".
-[*] The game switches to the author's roads if the author adds road data later.
-[*] The map covers the west ends of the vanilla Folger St and Yorktown St; the added roads join them, so you can navigate from March Ridge into the expansion. Driveways inside C.O.N. Research & Testing Facility are not added.
+[*] They join the vanilla Folger St and Yorktown St, so you can navigate from March Ridge into the expansion.
+[*] Driveways inside C.O.N. Research & Testing Facility are not added.
 [/list]
 [/list]
 === 🧰 Roads fixed or added by this pack (A–J)
@@ -239,10 +235,10 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Bunker: Last Minute Prepper[/b]: Barricades split Louisville Road. Rd 01 approaches from the north and Rd 04 from the south. Through traffic takes a detour. Roads 02 and 03 reconnect Corn Road and Cob Road.
 [*] [b]Camden County[/b]: The pack adds missing streets and adjusts these junctions and road widths.
 [list]
-[*] 3 author roads stopped short of junctions; they now connect, so navigation can reach them.
-[*] Brooklawn Blvd is a two-way boulevard with a planted median, but the author marked it one lane wide; it now has its real width, so AutoDrive no longer runs onto the median planters (needs MiniMap 0.47.0 or later).
+[*] 3 roads that stopped short of junctions now connect, so navigation can reach them.
+[*] Brooklawn Blvd now has its real width, so AutoDrive no longer runs onto the median planters (needs MiniMap 0.47.0 or later).
 [/list]
-[*] [b]Clover Lake Farmhouse[/b]: the map covers the east end of the vanilla KY-163 (about 300 tiles), so routes east from the lake took a long detour (about 600 tiles became about 9,800); added as "Clover Lake Rd 01 (MiniMap)".
+[*] [b]Clover Lake Farmhouse[/b]: reconnects about 300 tiles at the east end of the vanilla KY-163, searchable as "Clover Lake Rd 01 (MiniMap)".
 [*] [b]Coryerdon[/b]: Both ports keep the existing highway numbers and add streets on the island. Routes work within town, but barricades block the west bridge.
 [list]
 [*] Older port: Rock Ridge Road (01) and Crowbar Road (02).
@@ -250,23 +246,25 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [/list]
 [*] [b]Daisy County[/b]: Names on 44 streets no longer appear twice. Take No. 04 to reach Weinifan Street. For Orchid Court, choose a junction south of the barricades.
 [*] [b]Mount Crow City[/b]: Navigation follows the separate carriageways of Timberline Way instead of crossing the fence at the west end.
-[*] [b]Delta Creek Munitions[/b]: the map covers a stretch each of the vanilla Trinca Road and Jasper Road east of the complex, which therefore had no navigation data, so routes along Trinca Road took a detour (about 600 tiles became about 1,400) and routes north from Jasper Road an even longer one (about 700 became about 2,800); this pack adds both along the vanilla routes as "Delta Creek Munitions Rd 01 (MiniMap)" and "Delta Creek Munitions Rd 02 (MiniMap)". The roads inside the complex are not added.
+[*] [b]Delta Creek Munitions[/b]: reconnects a stretch each of the vanilla Trinca Road and Jasper Road east of the complex, searchable as "Delta Creek Munitions Rd 01 (MiniMap)" and "Delta Creek Munitions Rd 02 (MiniMap)". The roads inside the complex are not added.
 [*] [b]Dirkerdam[/b]: Update both MiniMap and this pack. Both modes include Rd 01–33. Without Dirkerdam Map Fix loaded in the world, you also get Rd 34–1033. Search by road number, e.g. "Dirkerdam Rd 34". Routes stop at the entrances to compounds, bases and private yards. With Map Fix loaded, you get its street names and roads instead of Rd 34–1033. Selected changes:
 [list]
-[*] The bridge north of Brandenburg: Map Fix's road stops at its north end, so the roughly 290 tiles to the vanilla stretch of the bridge had no navigation data; this pack adds them along the actual road surface ("Dirkerdam Rd 01 (MiniMap)").
-[*] About 55 streets in the south-east (around Lincoln Ave, Beachway Ave and Garfield Ave) were cut off from the main road network at two gaps; this pack adds River Road to Lincoln Ave (Rd 02; the junction is full of junk and leaves only a narrow lane) and Garfield Ave to Mack Dr (Rd 03; about 30 tiles in the middle are bare ground).
-[*] Highway 11 (west), Bristol Pike, Beachway Road, Montgomery Ave and the east part of Louise Ave have a tree-lined median, but the author drew a single centre line on the median; they now have one line per carriageway, and the opposite carriageways are searchable as "Dirkerdam Rd 04–08 (MiniMap)".
+[*] Rd 01: about 290 tiles between the bridge north of Brandenburg and the vanilla stretch of the bridge.
+[*] Rds 02 and 03 reconnect about 55 streets in the south-east (around Lincoln Ave, Beachway Ave and Garfield Ave) to the main road network. Rd 02 runs from River Road to Lincoln Ave; the junction is full of junk and leaves only a narrow lane. Rd 03 runs from Garfield Ave to Mack Dr; about 30 tiles in the middle are bare ground.
+[*] Rds 04–08: the opposite carriageways of Highway 11 (west), Bristol Pike, Beachway Road, Montgomery Ave and the east part of Louise Ave. These roads have a tree-lined median, and each side is routed separately.
 [*] Both carriageways of Bristol Pike end west of the fence. The western section keeps Rd 07.
-[*] Two places where the author drew a line doubling back (Stephen Ave, west end of River Road) are cleaned up, so AutoDrive no longer turns around on the spot; Euclid Ave no longer connects to Prospect Ave through the fence at its north end, and the east end of Cedar Ave, a narrow walkway between two fences, no longer connects to Church St; the 5th Ave link to Old Turnpike now passes between the two posts in the junction.
+[*] Lines that doubled back on Stephen Ave and at the west end of River Road are gone, so AutoDrive no longer turns around on the spot.
+[*] Places blocked by a fence or too narrow no longer connect: the north end of Euclid Ave to Prospect Ave, and the east end of Cedar Ave to Church St.
+[*] The 5th Ave link to Old Turnpike passes between the two posts in the junction.
 [*] The median fence on Mauri Ave blocks through traffic at Main Ave and Cedar Ave. There is also a median at the west end of Cypress Lane. Routes avoid those false junctions (requires an updated MiniMap). Watch for checkpoints when travelling north or south on Mauri Ave.
 [*] The pack adjusts 66 road widths and realigns US Highway 13, Newport Road and Colonial Dr (MiniMap 0.47.0 or later). Check your clearance on bends and narrow roads.
 [/list]
-[*] [b]JIB Peanut Butter Factory[/b]: the map covers about 300 tiles of the vanilla KY-841 (both carriageways) and One Horse Road in front of the factory, which therefore had no navigation data, so routes along KY-841 took a detour (about 600 tiles became about 1,500); this pack adds them along the vanilla routes, searchable as names like "JIB Peanut Butter Factory Rd 01 (MiniMap)".
+[*] [b]JIB Peanut Butter Factory[/b]: reconnects about 300 tiles of the vanilla KY-841 (both carriageways) and One Horse Road in front of the factory, searchable as names like "JIB Peanut Butter Factory Rd 01 (MiniMap)".
 [/list]
 === 🧰 Roads fixed or added by this pack (K–Z)
 [list]
-[*] [b]Kentucky Center Manor[/b]: the map covers about 300 tiles of the vanilla KY-163 in front of the manor, plus the south end of Old Logging Road and Angler Road, which therefore had no navigation data, so routes along KY-163 took a long detour (about 700 tiles became about 4,700); this pack adds them along the vanilla routes, searchable as names like "Kentucky Center Manor Rd 01 (MiniMap)".
-[*] [b]Li Shiya's Safehouse[/b]: the map covers about 300 tiles of the vanilla Tioga Road, which therefore had no navigation data, so routes along Tioga Road took a long detour (about 500 tiles became about 4,100); this pack adds it along the vanilla route as "Li Shiya's Safehouse Rd 01 (MiniMap)". The roads inside the safehouse and villa compound are not added.
+[*] [b]Kentucky Center Manor[/b]: reconnects about 300 tiles of the vanilla KY-163 in front of the manor, plus the south end of Old Logging Road and Angler Road, searchable as names like "Kentucky Center Manor Rd 01 (MiniMap)".
+[*] [b]Li Shiya's Safehouse[/b]: reconnects about 300 tiles of the vanilla Tioga Road, searchable as "Li Shiya's Safehouse Rd 01 (MiniMap)". The roads inside the safehouse and villa compound are not added.
 [*] [b]Louisville Shipping Port[/b]: Dixie Highway retains Rd 01 in the south. Rd 06 covers the north and Rd 07 follows the bend around the posts. Roads 02–05 reconnect Bearcamp, Tinsley, Oliver and Appletree.
 [*] [b]Moores Mechanic[/b]: Concrete barriers split Riverside Road. Use Rd 01 from the east or Rd 02 from the west. Both sides are reachable, but there is no through route.
 [*] [b]Raven Creek[/b]:
@@ -275,8 +273,8 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] In the original version, westbound routes from the east entrance avoid the median. Neither version routes through the broken bridges or the military compound. The northern highway in the Kardinal port does not lead into town. Do not follow the north leg of Main Street into the woods. Check both ends of the route near the Pearl Street barricade.
 [/list]
 [*] [b]SecretZ[/b]: Use the east side at the West Point bridge checkpoint. At checkpoints 6 and 8, both Riverside checkpoints and the March Ridge research facility, roads may still have labels on both sides of a barricade. Routes stop at the barrier or go around it (MiniMap 0.52.0 or later). Overlapping roads from other maps such as Hunter’s Base, Atlanta or Muldraugh 1993 may still route you through a barricade.
-[*] [b]Snake's Factory[/b]: the map covers the last roughly 300 tiles of the vanilla KY-60 at its east end, the stretch that leads to the factory, which had no navigation data, so routes stopped about 300 tiles short of the factory; this pack adds it along the vanilla route, searchable as "Snake's Factory Rd 01 (MiniMap)".
-[*] [b]The Walking Dead Prison[/b]: the map covers a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, which had no navigation data, so routes along Tioga Road took a long detour (about 950 tiles became about 5,300) and could not reach the prison's east gate; this pack adds both along the vanilla route, searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
+[*] [b]Snake's Factory[/b]: reconnects the last roughly 300 tiles of the vanilla KY-60 leading to the factory, searchable as "Snake's Factory Rd 01 (MiniMap)".
+[*] [b]The Walking Dead Prison[/b]: reconnects a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, so you can navigate to its east gate. Searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
 [*] [b]Wheatfield Town[/b]: Rd 01 remains Old Logging Road. Streets numbered from 02 take you into town. The northern approach stops before the barrier. Rd 07 uses the four-tile opening at the southern entrance.
 [*] [b]Willowbrook Bastion 2026 (Full and Map Only)[/b]: Both versions keep roads 01–03 for KY-163, Pony Trot Road and Buck Road. Roads 04–54 cover town streets without crossing the gates.
 [*] [b]Lake Ivy Township[/b]: both versions restore the missing sections of KY-163, Pony Trot Road and Buck Road (01–03) and add 95 local roads (04–98). Search for "Lake Ivy Township Rd 04 (MiniMap)" to find the main road south from KY-163 into town.
@@ -313,10 +311,43 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]March Ridge Expansion, C.O.N. Research & Testing Facility[/b]: two maps in one subscription that can be enabled separately; the author has only tested single player. They share two cells and also share cells with RustBury and White Forest Ridge, but the contents of the four maps don't overlap, so they can be used together and the mini-map stitches them. The server map order (Map=) doesn't matter; the author suggests listing March Ridge Expansion before the research facility.
 [*] [b]Atlas Underground Complex[/b]: surface imagery only (no underground floors); it partly overlaps several nearby maps, and using them together is not guaranteed.
 [/list]
+=== ⚠️ Server map order (Map=)
+Server won't start and the log shows [b]getZombieIntensityForChunk[/b]? This is a problem in the game itself, not in this pack: with certain maps listed in the wrong order, the server shuts down while starting up. Change Map=, not Mods=.
+[table]
+[tr][th]List first[/th][th]List after it[/th][/tr]
+[tr][td]Taylorsville[/td][td]Coryerdon B42, Coryerdon, Daisy County[/td][/tr]
+[tr][td]Coryerdon B42, Coryerdon[/td][td]Greenport, KY[/td][/tr]
+[tr][td]AnruisiTown[/td][td]Camden County B42, Mount Crow City[/td][/tr]
+[tr][td]Camden County B42[/td][td]Atlanta[/td][/tr]
+[tr][td]RaccoonCity[/td][td]Muldraugh 1993 B42[/td][/tr]
+[tr][td]pzkNewCoalfield (New Coalfield)[/td][td]BBL_b42 (Big Bear Lake)[/td][/tr]
+[/table]
+These are the folder names to use in Map=. The easy way: copy this start, delete the maps you don't use, add your other maps after it, and keep Muldraugh, KY last:
+[code]Map=AnruisiTown;Taylorsville;Coryerdon B42;RaccoonCity;Camden County B42;pzkNewCoalfield;your other maps;Muldraugh, KY[/code]
+[list]
+[*] With the Coryerdon 2026 port, replace Coryerdon B42 with Coryerdon.
+[*] Where the previous chapter says "choose one", you still have to choose one, even in the right order.
+[*] Some pairs don't crash in the wrong order but lose some content. For example, list the airport (lvinternationalairport) before the shipping port (lvharbor). The previous chapter covers these under each map.
+[*] [b]Tested on[/b]: a 42.22.2 dedicated server with Taylorsville and Coryerdon B42: the wrong order crashed, and swapping them fixed it. The other pairs were worked out from the map files with the same rule. That rule is unchanged in 42.23.0, but has not been tested again there.
+[/list]
 === ❓ FAQ
 [h3]Do I need the original map mod?[/h3]
 [list]
 [*] Yes. This pack only shows a map's image while that map mod is enabled.
+[/list]
+[h3]Do I need to enable all of these maps?[/h3]
+[list]
+[*] No, just pick the ones you want.
+[*] Some maps sit on the same land, so you can only use one of them. See "⚠️ Conflicts and overlaps".
+[*] On a server, the maps also have to be in the right order. See "⚠️ Server map order (Map=)".
+[/list]
+[h3]Are street names translated?[/h3]
+{{img:street-names.gif}}
+[i]Tikitown: the original English street names, then the Chinese ones.[/i]
+[list]
+[*] The authors' street names on 26 maps are translated into Traditional Chinese, Simplified Chinese and Japanese. Other maps and languages keep the author's names. The numbered roads we added also have names in those three languages.
+[*] If translated names turn back into English, update MiniMap and this pack, then restart the game.
+[*] You can search by either name.
 [/list]
 [h3]Why do some maps have no street names or navigation?[/h3]
 [list]
@@ -326,8 +357,12 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] Details: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817841972]MiniMap Guide[/url]
 [/list]
 [h3]Can I turn off the outlines or map images?[/h3]
+{{img:town.gif}}
+[i]Turned on one by one: the map image, its outline and name, then street names.[/i]
 [list]
 [*] Yes, in the "Mod maps" category of the minimap gear settings or the ESC mod options; the outlines have separate switches for the minimap and the world map.
+[*] Changing "Show MOD map tiles" updates the minimap at once; the world map changes the next time you load the save. Outlines are not affected.
+[*] The minimap's "Show street names" switch is in the "Base map & text" category.
 [*] Outlines are white by default, and the colour can be changed.
 [*] Servers can turn the outlines off for everyone with the sandbox option "Allow MOD map outlines".
 [/list]

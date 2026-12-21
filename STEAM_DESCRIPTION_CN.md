@@ -1,65 +1,47 @@
-[h1]🗺️ Minidoracat MiniMap - MOD Maps[/h1]
-[h3]By Minidoracat[/h3]
+[b]MOD 地图不再是一片空地：小地图直接画出整座镇和路名。[/b]
+支持 108 个地图 MOD、141 张地图。
 
-[hr][/hr]
+[img]https://images.steamusercontent.com/ugc/16111398378544930528/A111F267916DE32A902B4C46782A2EACB9622C08/[/img]
+[i]同一个地方：原本是空地，装了之后看得到整座镇，再加上路名。[/i]
 
-让地图 MOD 也能在小地图与世界地图上显示真实地图图片、范围框线与地图名称，只画你已启用的地图。
+必装：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359]Minidoracat MiniMap[/url]（小地图）、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789836701]Minidoracat UI Library[/url]｜单人、多人都能用｜本 MOD 中途加入、移除都可以（地图 MOD 看原作者说明）
 
-[h2]📦 需要安装[/h2]
-[list]
-[*] 必装：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359]Minidoracat MiniMap[/url]（主 MOD）与它的前置 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789836701]Minidoracat UI Library[/url]
-[*] 你要玩的地图 MOD：本包只提供图片与数据，地图本身仍要另外订阅
-[*] [b]中途加入／移除：[/b]都可以
-[*] [b]界面语言：[/b]繁體中文、简体中文、English、日本語、한국어、Русский、Español、Português、Türkçe、Français、Polski、Deutsch（翻译有问题请反馈）
-[/list]
-系列 MOD 请都更新到最新版，更新后重新启动游戏。
+[h2]✨ 三个重点[/h2]
+[h3]哪座镇在哪里，看框线就知道[/h3]
+[img]https://images.steamusercontent.com/ugc/12872486537765534737/209399D21BC0507FCBBD818E7653512B502C7AC5/[/img]
+每张 MOD 地图都有框线和名字，小地图和世界地图都看得到。框线可以关掉，也可以换颜色。
 
-[h2]🚀 快速上手[/h2]
+[h3]没有路名的镇，也能搜索和导航[/h3]
+地图作者没附上的路，我们补了 4,547 条，名字像「亚特兰大 01 号路（小地图补）」。导航会避开标出的路障，但和别张地图重叠时仍可能穿过去。
+
+[h3]药房、停车场、加油泵也标出来[/h3]
+MOD 地图里的药房、警局、停车场和加油泵，和原版城镇一样标在图上。
+
+[h2]🚀 怎么开始[/h2]
 [olist]
-[*] 订阅主 MOD 与本包
-[*] 从[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支持地图收藏[/url]挑选想玩的地图 MOD 订阅并启用
-[*] 进游戏按 [b]/[/b] 开小地图、[b]M[/b] 开世界地图，该地图区域会显示图片、框线与名称
+[*] [b]装好：[/b]订阅并启用上面两个必装和本 MOD
+[*] [b]挑地图：[/b]从[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支持地图收藏[/url]挑想玩的，订阅并启用；多人由服主启用，并[b]排好地图顺序[/b]（看完整说明）
+[*] [b]进游戏：[/b]按「/」开小地图，按「M」开世界地图
 [/olist]
 
-[h2]✨ 主要功能[/h2]
-[list]
-[*] [b]支持列表[/b]：108 个地图 MOD、141 张地图，按启用状态自动显示
-[*] [b]框线与地图名称[/b]：地图名称有 12 种语言，框线可开关、可换颜色
-[*] [b]路名翻译[/b]：26 张地图的路名有繁中／简中／日文翻译，原名译名都能搜
-[*] [b]补路与修正[/b]：补上作者没画的 4,547 条路，用地图名称和路号搜索与导航，避开已确认的路障
-[*] [b]德克丹[/b]：没载入 Map Fix 也能用路号导航
-[*] [b]资源点[/b]：收录地图的药房、警局等建筑也会标出，分类和原版相同
-[*] [b]停车场与加油泵[/b]：收录地图的停车场与加油泵也会标出，判定方式和原版相同
-[*] [b]只改显示[/b]：不修改实际地形、建筑或存档
-[/list]
-📖 [b]完整支持列表（含每张地图有没有道路数据）、冲突提醒与许愿：[/b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840347]小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突[/url]（繁体中文）
+[h2]❓ 常被问的[/h2]
+[b]地图这么多，要全开吗？[/b]不用，挑想玩的就好。有些地图盖在同一块地上，只能选一张；哪几张会撞，看完整说明的「衝突與重疊」。
+[b]地图 MOD 要另外订阅吗？[/b]要。本 MOD 只有小地图要用的图片和数据，没有地图本身。
+[b]路名变成英文？[/b]把小地图和本 MOD 都更新到最新版，再重开游戏。作者取的路名有 26 张地图翻成中文；我们补的路都有中文名。
+[b]路名为什么是号码？[/b]镇上的路该由地图作者取名，我们只照地图把路描出来编号。作者之后加了道路，那张图就停用我们补的，改用他的。
+[b]可以加我想玩的地图吗？[/b]到[url=https://steamcommunity.com/workshop/filedetails/discussion/3763914102/568165880361411088/]许愿帖[/url]留言，或填 [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub 表单[/url]（处理最快）。
 
-[h2]🛣️ 补路与流水号路名[/h2]
-收录的 141 张地图里，有 107 张的作者没有附道路数据（streets.xml）。少了它，地图上没有路名，也不能搜索或导航。
-[list]
-[*] 我们照地图画面，替其中 88 张描出 3,339 条路；其余 19 张是地下设施、基地这类没有对外公路的地图
-[*] 作者有附道路数据、但漏掉的路，另补 175 条；德克丹没载入 Map Fix 时，另有 1,033 条编号道路
-[*] 合计 4,547 条、总长约 58 万格，另修正作者道路 1,083 处
-[/list]
-这些路本来应该由地图作者附上：城镇的故事只有作者知道，路名也该由作者来取。我们不替别人的城镇编故事，只能用“地图名＋流水号”命名，例如“亚特兰大 01 号路（小地图补）”。作者日后附上道路数据，本包的补线会自动停用，改用作者的路名。
+[h2]➕ 还有这些[/h2]
+路名用原名或中文都搜得到；地图名称有 12 种语言；修正作者道路 170 处、藏起重复路名 913 个；服主可以替所有人关掉框线；不改地形、建筑和存档。
+📖 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840347]完整说明：支持的地图、补了哪些路、地图冲突与服务器顺序[/url]（繁体中文）
 
-[h2]🔗 Minidoracat 全系列[/h2]
-其他作品都在[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全系列收藏[/url]，按需自选订阅。
-作者的服务器：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]Minidoracat B42 PVE 服务器 MOD 合集[/url]（台湾主机、纯 PVE）。
+[h2]📦 选装与语言[/h2]
+想玩的地图：到[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支持地图收藏[/url]挑。地图本身缺材质或建筑有问题，请找那张地图的作者。
+界面语言：繁體中文、简体中文、English、日本語、한국어、Русский、Español、Português、Türkçe、Français、Polski、Deutsch（翻译有问题请反馈）
 
-[h2]💬 反馈与交流[/h2]
-[list]
-[*] [b]QQ交流群：[/b]1131095572（MOD问题反馈、更新通知）
-[*] [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub Issue 表单[/url]：申请新地图、反馈图片对不上或翻译问题
-[*] 地图本身的问题（缺材质、建筑、地图冲突）请向原地图作者反馈
-[*] [url=https://discord.gg/Gur2V67]Discord[/url]
-[/list]
-
-[h2]☕ 支持作者[/h2]
-MOD 永远免费。喜欢的话可以请我喝杯咖啡，赞助会用在服务器与 MOD 开发上；源代码公开在 GitHub。
-[url=https://ko-fi.com/minidoracat][img]https://raw.githubusercontent.com/Minidoracat/workshop-resources/refs/heads/main/badges/badge_kofi.png[/img][/url] [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42][img]https://raw.githubusercontent.com/Minidoracat/workshop-resources/refs/heads/main/badges/badge_github.png[/img][/url]
-
-[b]#地图 #小地图 #minimap #worldmap #Minidoracat[/b]
+🔗 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全系列合集[/url]｜[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]作者的服务器 MOD 合集[/url]（台湾主机、纯 PVE）
+💬 QQ交流群：1131095572（MOD问题反馈、更新通知）｜[url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues]反馈问题（GitHub）[/url]｜[url=https://discord.gg/Gur2V67]Discord[/url]
+☕ 觉得有帮助，请在这页点个 👍 赞。MOD 永远免费，也可以[url=https://ko-fi.com/minidoracat]请我喝杯咖啡[/url]。
 
 Workshop ID: 3763914102
 Mod ID: MinidoracatMiniMapModMapsFor42

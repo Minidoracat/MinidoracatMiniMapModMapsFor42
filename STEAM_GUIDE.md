@@ -12,7 +12,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [list]
 [*] [b]必裝[/b]：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359]Minidoracat MiniMap[/url]（主 MOD）與它的前置 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789836701]Minidoracat UI Library[/url]。
 [*] [b]你要玩的地圖 MOD[/b]：本包只提供圖片與資料，地圖本身仍要另外訂閱。
-[*] [b]中途加入／移除[/b]：都可以。
+[*] [b]中途加入／移除[/b]：本包都可以，它不改地形、建築和存檔。地圖 MOD 請看原作者說明：從舊存檔移除某些地圖，可能會讓玩家進不了那個世界。
 [*] [b]介面語言[/b]：繁體中文、简体中文、English、日本語、한국어、Русский、Español、Português、Türkçe、Français、Polski、Deutsch（翻譯有問題請回報）。
 [/list]
 系列 MOD 請都更新到最新版，更新後重新啟動遊戲。
@@ -20,9 +20,13 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [olist]
 [*] [b]訂閱[/b]：主 MOD 與本包。
 [*] [b]挑地圖[/b]：從[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]挑選想玩的地圖 MOD，訂閱並啟用。
-[*] [b]進遊戲[/b]：按 [b]/[/b] 開小地圖、[b]M[/b] 開世界地圖，該地圖區域會顯示圖片、框線與名稱。
+[*] [b]多人[/b]：由服主啟用這些 MOD，並把地圖資料夾寫進伺服器設定的 [b]Map=[/b]。順序有規則，見「⚠️ 伺服器地圖順序（Map=）」。
+[*] [b]進遊戲[/b]：按 [b]/[/b] 開小地圖、[b]M[/b] 開世界地圖。
 [/olist]
-{{img:01-mod-map-outlines-zh.jpg}}
+{{img:mini.gif}}
+[i]小地圖：原本是空地，裝了之後看得到整座鎮，再加上路名。[/i]
+{{img:region.gif}}
+[i]世界地圖：每張 MOD 地圖都有框線和名稱，框線裡畫出那座鎮。[/i]
 === 🧰 支援地圖（A–M）
 共 108 個地圖 MOD、141 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
@@ -188,49 +192,41 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,547 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
-[*] 同一張圖的不同版本只算一次；總長是道路中線的長度。
+[*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
 [*] 作者沒附道路資料的 107 張裡，另外 19 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
-[*] 另修正 16 張地圖的作者道路共 1,083 處（斷點、路寬、分隔路等），見「本包修正或補上的道路」兩章。
+[*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
 道路資料（streets.xml）和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，哪條是大街、哪條通往舊工廠，也該由作者來取名。作者沒附時，地圖上沒有路名，也不能搜尋或導航。
 我們不替別人的城鎮編故事，只能照地圖畫面一條條描出道路，用「地圖名 NN 號路（小地圖補）」命名。號碼在每張地圖各自從 01 編起，修線時保留原號。
 [h3]給地圖作者[/h3]
 [list]
-[*] 你的地圖附上道路資料後，本包會自動停用那張圖的補線，改用你的路名，不必另外通知我們。
+[*] 你的地圖附上道路資料，或道路數量有增減，本包就會停用那張圖的整組補線，改用你的道路，不必另外通知我們。
 [*] 我們描的路線公開在 [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/tree/main/road-supplements]GitHub 的 road-supplements 資料夾[/url]，歡迎拿去參考。
 [/list]
 === 🧰 本包補上的鎮內道路
 [list]
-[*] 搜尋地圖名稱加路號即可找到本包補線，例如「麥田鎮 02 號路（小地圖補）」。每張地圖各自編號，修線時保留原號。
+[*] 搜尋地圖名稱加路號即可找到本包補線，例如「麥田鎮 02 號路（小地圖補）」，也能導航過去。
+[*] 每張地圖各自編號，修線時保留原號。
 [*] 公共道路只補到基地、園區和私人院落入口。遇到鐵門或固定路障，從另一側進入，別把地圖上的路面當成可通行路線。
 [*] VaultTec 避難所－馬爾德勞要在 Map= 同時列入 VaultTec_road（同一個 MOD），才能接回 Tioga Road。
 [*] 唐人街擴張區只在少塞車版補上 Dixie Highway。一般版有障礙物擋住進城路線，請別從這裡穿越。
 [*] 路易斯維爾國際機場 01 號沿東側圍牆外通行，不會帶你穿過跑道或貨運區。
-[*] [b]Constown, KY（康斯鎮）[/b]：原作者沒附道路資料，本包補上 38 條路，可以搜尋與導航。
+[*] [b]Constown, KY（康斯鎮）[/b]：補上 38 條路，其中 38 號是原版的 Deer Trail Road（KY-60 往北那段碎石路）。
+[*] [b]Bedford Falls（貝德福德瀑布）[/b]：補上鎮內 74 條路。
 [list]
-[*] 路名是「康斯鎮 01 號路（小地圖補）」這種格式。
-[*] 原作者日後提供道路資料時，自動改用原作者的。
-[*] 地圖蓋住的原版 Deer Trail Road（KY-60 往北那段碎石路）沿原版路線補上，路寬和實際路面一樣是 5 格，搜尋名稱是「康斯鎮 38 號路（小地圖補）」。
+[*] 75 號接回原版 KY-60 東端，從 KY-60 可以一路導航進鎮。
+[*] 鎮外往北、往南的兩條長聯絡道路沒有補。
 [/list]
-[*] [b]Bedford Falls（貝德福德瀑布）[/b]：原作者沒附道路資料，本包依原作者的世界地圖補上鎮內 74 條路，可以搜尋與導航。
+[*] [b]Oakshire（奧克郡）[/b]：補上鎮內 84 條路。
 [list]
-[*] 路名是「貝德福德瀑布 01 號路（小地圖補）」這種格式。
-[*] 原作者日後提供道路資料時，自動改用原作者的。
-[*] 地圖蓋住原版 KY-60 東端最後約 300 格，本包沿原版路線補上，搜尋名稱是「貝德福德瀑布 75 號路（小地圖補）」；從 KY-60 可以一路導航進鎮。
-[*] 鎮外往北、往南的兩條長聯絡道路不在原作者的世界地圖裡，沒有補。
+[*] 01、42、76、88 號接回原版 River Walk Road、Riverside Road（兩段）與 Riverside Link Road，從鎮外可以一路導航進鎮。
+[*] 原版 Riverside Road 有一段彎路被原作者改成湖與樹林，那段沒有補。
 [/list]
-[*] [b]Oakshire（奧克郡）[/b]：原作者沒附道路資料，本包依原作者的世界地圖補上鎮內 84 條路，可以搜尋與導航。
+[*] [b]March Ridge Expansion（三月嶺擴張區）[/b]：補上鎮內 6 條路。
 [list]
-[*] 路名是「奧克郡 01 號路（小地圖補）」這種格式。
-[*] 原作者日後提供道路資料時，自動改用原作者的。
-[*] 地圖蓋住鎮旁原版 River Walk Road、Riverside Road（兩段）與 Riverside Link Road，那幾段沒有導航資料、要繞一大圈（例：沿 River Walk Road 穿過鎮北約 1,200 格的路要繞約 9,200 格）；本包沿原版路線補上（01、42、76、88 號），從鎮外可以一路導航進鎮。原版 Riverside Road 有一段彎路被原作者改成湖與樹林，那段沒有補。
-[/list]
-[*] [b]March Ridge Expansion（三月嶺擴張區）[/b]：原作者沒附道路資料，本包依原作者的世界地圖補上鎮內 6 條路，可以搜尋與導航。
-[list]
-[*] 路名是「三月嶺擴張區 01 號路（小地圖補）」這種格式。
-[*] 原作者日後提供道路資料時，自動改用原作者的。
-[*] 地圖蓋住原版 Folger St、Yorktown St 的西段，補的路和原版接上，從三月嶺可以一路導航進擴張區。研究設施（C.O.N. Research & Testing Facility）園區內的車道沒有補。
+[*] 補的路接上原版 Folger St、Yorktown St，從三月嶺可以一路導航進擴張區。
+[*] 研究設施（C.O.N. Research & Testing Facility）園區內的車道沒有補。
 [/list]
 [/list]
 === 🧰 本包修正或補上的道路（A–J）
@@ -239,10 +235,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Bunker: Last Minute Prepper（最後一刻末日地堡）[/b]：Louisville Road 的路障把道路分成南北兩段。01 號到北側，04 號從南側進入，跨區導航會繞行；02、03 號接回 Corn Road 和 Cob Road。
 [*] [b]Camden County（卡姆登郡）[/b]：本包補上部分漏畫的街道，並修正下列路口和路寬。
 [list]
-[*] 3 處原作者的路停在路口前，接上後可以導航到達。
-[*] Brooklawn Blvd 是中間有花台分隔島的雙向林蔭大道，原作者只標了一條車道寬；路寬改成實際寬度，自動駕駛不再壓上中間的花台（需要小地圖主 MOD 0.47.0 以上）。
+[*] 3 處停在路口前的路已接上，可以導航到達。
+[*] Brooklawn Blvd 的路寬改成實際寬度，自動駕駛不再壓上中間的花台（需要小地圖主 MOD 0.47.0 以上）。
 [/list]
-[*] [b]Clover Lake Farmhouse（四葉草湖畔農莊）[/b]：這張地圖蓋住原版 KY-163 東端約 300 格，那段沒有導航資料，從湖畔往東要繞一大圈（約 600 格變成約 9,800 格）；本包沿原版路線補上，搜尋名稱是「四葉草湖畔 01 號路（小地圖補）」。
+[*] [b]Clover Lake Farmhouse（四葉草湖畔農莊）[/b]：接回原版 KY-163 東端約 300 格，搜尋名稱是「四葉草湖畔 01 號路（小地圖補）」。
 [*] [b]Coryerdon（科里爾登）[/b]：兩個移植版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
 [list]
 [*] 舊移植版：Rock Ridge Road（01 號）、Crowbar Road（02 號）。
@@ -250,23 +246,25 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/list]
 [*] [b]Daisy County（雛菊郡）[/b]：44 條街道的名稱不再重複顯示。從 04 號可進入 Weinifan Street；要去路障另一側的 Orchid Court，請選在路障以南的路口。
 [*] [b]Mount Crow City（烏鴉山市）[/b]：Timberline Way 的雙向車道分開導航，不再從西端穿過圍欄。
-[*] [b]Delta Creek Munitions（德爾塔溪軍火庫）[/b]：這張地圖蓋住園區東側原版 Trinca Road、Jasper Road 各一段，那兩段沒有導航資料，沿 Trinca Road 走要繞路（約 600 格變成約 1,400 格），從 Jasper Road 往北更遠（約 700 格變成約 2,800 格）；本包沿原版路線補上，搜尋名稱是「德爾塔溪軍火庫 01 號路（小地圖補）」「德爾塔溪軍火庫 02 號路（小地圖補）」。園區內的道路沒有補。
+[*] [b]Delta Creek Munitions（德爾塔溪軍火庫）[/b]：接回園區東側原版 Trinca Road、Jasper Road 各一段，搜尋名稱是「德爾塔溪軍火庫 01 號路（小地圖補）」「德爾塔溪軍火庫 02 號路（小地圖補）」。園區內的道路沒有補。
 [*] [b]Dirkerdam（德克丹）[/b]：請一起更新小地圖與地圖包。兩種模式共用 01–33 號。世界沒載入 Dirkerdam Map Fix 時另有 34–1033 號，可搜尋「德克丹 34 號路」這類路號來導航。園區、基地和私人院落只帶到入口。有載入 Map Fix 時沿用它的街名與道路。以下為部分修正。
 [list]
-[*] Brandenburg 北邊那座接橋：Map Fix 的道路停在橋北端，到原版橋段之間約 290 格沒有導航資料；本包沿實際路面補上（「德克丹 01 號路（小地圖補）」）。
-[*] 東南一帶約 55 條街（Lincoln Ave、Beachway Ave、Garfield Ave 一帶）和主要路網之間有兩處斷點；本包補上 River Road 接 Lincoln Ave（02 號，路口中間堆滿廢棄物，只留一條窄道）與 Garfield Ave 接 Mack Dr（03 號，中間約 30 格是土地）。
-[*] Highway 11 西段、Bristol Pike、Beachway Road、Montgomery Ave、Louise Ave 東段中間有種樹的分隔帶，原作者只畫一條中線、線落在分隔帶上；改成兩側車道各一條線，對向車道的搜尋名稱是「德克丹 04～08 號路（小地圖補）」。
+[*] 01 號：Brandenburg 北邊接橋到原版橋段之間約 290 格。
+[*] 02、03 號把東南一帶約 55 條街（Lincoln Ave、Beachway Ave、Garfield Ave 一帶）接回主要路網。02 號是 River Road 接 Lincoln Ave，路口中間堆滿廢棄物，只留一條窄道；03 號是 Garfield Ave 接 Mack Dr，中間約 30 格是土地。
+[*] 04～08 號：Highway 11 西段、Bristol Pike、Beachway Road、Montgomery Ave、Louise Ave 東段的對向車道。這幾條路中間有種樹的分隔帶，兩側車道分開導航。
 [*] Bristol Pike 的兩側車道都在圍籬西側停止，西段保留 07 號。
-[*] Stephen Ave、River Road 西端兩處原作者多畫的折返線拿掉，自動駕駛不再原地反覆調頭；Euclid Ave 北端實際上被圍籬擋住，不再接到 Prospect Ave；Cedar Ave 東段是兩排圍籬中間的窄走道，不再接到 Church St；5th Ave 接 Old Turnpike 那段改從路口兩根柱子中間過。
+[*] Stephen Ave、River Road 西端多畫的折返線已拿掉，自動駕駛不再原地反覆調頭。
+[*] 被圍籬擋住或太窄的地方不再接通：Euclid Ave 北端到 Prospect Ave、Cedar Ave 東段到 Church St。
+[*] 5th Ave 接 Old Turnpike 那段從路口兩根柱子中間過。
 [*] Mauri Ave 在 Main Ave 和 Cedar Ave 的分隔圍籬不能橫越；Cypress Lane 西端也有分隔帶。導航在這幾處會避開錯接（需新版小地圖主 MOD）。沿 Mauri Ave 南北直行仍要留意檢查站。
 [*] 本包調整 66 條街道的路寬，並校正 US Highway 13、Newport Road、Colonial Dr 的中線（需小地圖 0.47.0 以上）。窄路和彎道仍要留意車身是否超出路面。
 [/list]
-[*] [b]JIB Peanut Butter Factory（JIB 花生醬工廠）[/b]：這張地圖蓋住工廠前原版 KY-841（雙向兩條）與 One Horse Road 約 300 格，那幾段沒有導航資料、沿 KY-841 走要繞路（約 600 格變成約 1,500 格）；本包沿原版路線補上，搜尋名稱是「JIB 花生醬工廠 01 號路（小地圖補）」這種格式。
+[*] [b]JIB Peanut Butter Factory（JIB 花生醬工廠）[/b]：接回工廠前原版 KY-841（雙向兩條）與 One Horse Road 約 300 格，搜尋名稱是「JIB 花生醬工廠 01 號路（小地圖補）」這種格式。
 [/list]
 === 🧰 本包修正或補上的道路（K–Z）
 [list]
-[*] [b]Kentucky Center Manor（肯塔基中央莊園）[/b]：這張地圖蓋住莊園前原版 KY-163 約 300 格，以及 Old Logging Road 南段與 Angler Road，那幾段沒有導航資料，沿 KY-163 走要繞一大圈（約 700 格變成約 4,700 格）；本包沿原版路線補上，搜尋名稱是「肯塔基中央莊園 01 號路（小地圖補）」這種格式。
-[*] [b]Li Shiya's Safehouse（李詩雅的安全屋）[/b]：這張地圖蓋住原版 Tioga Road 約 300 格，那段沒有導航資料，沿 Tioga Road 走要繞一大圈（約 500 格變成約 4,100 格）；本包沿原版路線補上，搜尋名稱是「李詩雅的安全屋 01 號路（小地圖補）」。安全屋與別墅區內的道路沒有補。
+[*] [b]Kentucky Center Manor（肯塔基中央莊園）[/b]：接回莊園前原版 KY-163 約 300 格，以及 Old Logging Road 南段與 Angler Road，搜尋名稱是「肯塔基中央莊園 01 號路（小地圖補）」這種格式。
+[*] [b]Li Shiya's Safehouse（李詩雅的安全屋）[/b]：接回原版 Tioga Road 約 300 格，搜尋名稱是「李詩雅的安全屋 01 號路（小地圖補）」。安全屋與別墅區內的道路沒有補。
 [*] [b]Louisville Shipping Port（路易斯維爾貨運港）[/b]：Dixie Highway 南段沿用 01 號，北段為 06 號，07 號沿實際彎道避開立柱。02–05 號分別接回 Bearcamp、Tinsley、Oliver 和 Appletree。
 [*] [b]Moores Mechanic（摩爾修車廠）[/b]：Riverside Road 被水泥路障截斷，01 號在東側、02 號在西側。兩邊都能導航到院區外，不能直接穿過路障。
 [*] [b]Raven Creek（渡鴉溪）[/b]：
@@ -274,9 +272,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 兩版都保留 KY-79 的 01 號彎道，請擇一載入。原版從 02 號起補鎮內街道。Kardinal 版另有東南側的 11、85、86 號路，封閉城區沒有新增補線。
 [*] 原版的東入口往西導航會避開中央分隔島。兩版的斷橋和軍營都不作為穿越路線。Kardinal 版的北側公路不能進城，請勿沿 Main Street 北段穿林。靠近 Pearl Street 路障時請確認路線起點和終點在正確的一側。
 [/list]
-[*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或 馬爾德勞 1993等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
-[*] [b]Snake's Factory（Snake 工廠）[/b]：這張地圖蓋住原版 KY-60 東端通往工廠的最後約 300 格，那段沒有導航資料，導航會停在工廠前約 300 格；本包沿原版路線補上，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
-[*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：這張地圖蓋住監獄旁原版 Tioga Road 與 Magazine Road 各一段，那兩段沒有導航資料，沿 Tioga Road 南北走要繞一大圈（約 950 格變成約 5,300 格），也到不了監獄東門；本包沿原版路線補上，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
+[*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或馬爾德勞 1993 等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
+[*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
+[*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Wheatfield Town（麥田鎮）[/b]：01 號沿用 Old Logging Road。02 號起可導航進鎮，北側入口停在升降桿前。南口的 07 號穿過 4 格寬的缺口。
 [*] [b]Willowbrook Bastion 2026（柳溪堡壘 2026，完整版與純地圖版）[/b]：兩版的 01–03 號仍為 KY-163、Pony Trot Road、Buck Road。04–54 號是鎮內街道，不穿過院區升降桿。
 [*] [b]Lake Ivy Township（常春藤湖鎮）[/b]：兩版都接回 KY-163、Pony Trot Road 和 Buck Road（01–03 號），另補 95 條鎮內道路（04–98 號）。搜尋「常春藤湖鎮 04 號路（小地圖補）」即可找到從 KY-163 往南進鎮的主路。
@@ -313,10 +311,43 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]March Ridge Expansion、C.O.N. Research & Testing Facility[/b]：同一個訂閱裡的兩張圖，可以分開啟用；作者只測過單人。兩張共用兩個地塊，也和 RustBury、White Forest Ridge 同格，但四張的內容互不重疊，可以一起用，小地圖會把它們拼在一起顯示。伺服器地圖順序（Map=）不影響；作者建議三月嶺擴張區排在研究設施前面。
 [*] [b]Atlas Underground Complex[/b]：只有地表圖、沒有地下樓層；和附近多張地圖部分重疊，不保證能一起用。
 [/list]
+=== ⚠️ 伺服器地圖順序（Map=）
+伺服器開不起來，紀錄檔出現 [b]getZombieIntensityForChunk[/b]？這是遊戲本身的問題，和本包無關：某幾張地圖的先後順序放反，伺服器啟動到一半就會關閉。請調整 Map=，不是 Mods=。
+[table]
+[tr][th]要排前面[/th][th]要排後面[/th][/tr]
+[tr][td]Taylorsville[/td][td]Coryerdon B42、Coryerdon、Daisy County[/td][/tr]
+[tr][td]Coryerdon B42、Coryerdon[/td][td]Greenport, KY[/td][/tr]
+[tr][td]AnruisiTown[/td][td]Camden County B42、Mount Crow City[/td][/tr]
+[tr][td]Camden County B42[/td][td]Atlanta[/td][/tr]
+[tr][td]RaccoonCity[/td][td]Muldraugh 1993 B42[/td][/tr]
+[tr][td]pzkNewCoalfield（New Coalfield）[/td][td]BBL_b42（Big Bear Lake）[/td][/tr]
+[/table]
+表裡是 Map= 要寫的資料夾名稱。最省事的做法是照抄這個開頭，刪掉沒用到的，其他地圖接在後面，Muldraugh, KY 放最後：
+[code]Map=AnruisiTown;Taylorsville;Coryerdon B42;RaccoonCity;Camden County B42;pzkNewCoalfield;其他地圖;Muldraugh, KY[/code]
+[list]
+[*] 用 Coryerdon 2026 移植版時，把 Coryerdon B42 換成 Coryerdon。
+[*] 上一章寫「請擇一」的地圖，排對順序也還是只能選一張。
+[*] 有些組合排反不會崩，但會少掉部分內容，例如機場（lvinternationalairport）要排在貨運港（lvharbor）前面。這類寫在上一章各地圖那一條。
+[*] [b]測試版本[/b]：42.22.2 專用伺服器實測過 Taylorsville 與 Coryerdon B42，放反就崩、對調就能開。其他組合是照同一套規則用地圖檔算出來的；42.23.0 的這段規則沒變，還沒重新實測。
+[/list]
 === ❓ 常見問題
 [h3]需要裝原地圖 MOD 嗎？[/h3]
 [list]
 [*] 要。本包只在對應地圖 MOD 啟用時顯示它的圖，沒裝不會畫。
+[/list]
+[h3]地圖這麼多，要全部啟用嗎？[/h3]
+[list]
+[*] 不用，挑想玩的就好。
+[*] 有些地圖蓋在同一塊地上，只能選一張，哪幾張會撞見「⚠️ 衝突與重疊」。
+[*] 開伺服器還要排好地圖順序，見「⚠️ 伺服器地圖順序（Map=）」。
+[/list]
+[h3]路名變成英文，怎麼變回中文？[/h3]
+{{img:street-names.gif}}
+[i]提基鎮：原本的英文路名，換成中文路名。[/i]
+[list]
+[*] 小地圖主 MOD 與本包都更新到最新版，再重新啟動遊戲。
+[*] 作者取的路名，有 26 張地圖翻成繁中、簡中和日文，其他地圖維持原名。本包補上的編號道路都有這三種語言。
+[*] 原名和譯名都搜得到。
 [/list]
 [h3]為什麼有的地圖沒有路名、不能導航？[/h3]
 [list]
@@ -326,8 +357,12 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 詳細說明：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817841920]小地圖完整說明[/url]
 [/list]
 [h3]框線或 MOD 地圖圖片可以關嗎？[/h3]
+{{img:town.gif}}
+[i]依序打開：MOD 地圖圖片、框線與名稱、街名。[/i]
 [list]
 [*] 可以，在小地圖齒輪設定的「MOD 地圖」分類或 ESC 選項裡；框線在小地圖與世界地圖各有一顆開關。
+[*] 開關「顯示 MOD 地圖圖像」後，小地圖立刻更新，世界地圖要下次進入存檔才會變；框線不受影響。
+[*] 小地圖的街名開關「顯示街名」在「底圖與文字」分類。
 [*] 框線預設白色，顏色也能換。
 [*] 伺服器可以用沙盒「允許顯示 MOD 地圖框線」替所有玩家關掉框線。
 [/list]

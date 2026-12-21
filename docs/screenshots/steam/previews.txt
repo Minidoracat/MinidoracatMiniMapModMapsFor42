@@ -1,0 +1,3 @@
+gif/mini.gif
+gif/region.gif
+gif/town.gif

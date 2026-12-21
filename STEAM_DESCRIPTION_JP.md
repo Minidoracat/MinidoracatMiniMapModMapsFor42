@@ -1,64 +1,47 @@
-[h1]🗺️ Minidoracat MiniMap - MOD Maps[/h1]
-[h3]By Minidoracat[/h3]
+[b]MOD マップがもう空き地に見えません。町並みと道路名がミニマップに出ます。[/b]
+マップ MOD 108 個・141 マップに対応しています。
 
-[hr][/hr]
+[img]https://images.steamusercontent.com/ugc/16111398378544930528/A111F267916DE32A902B4C46782A2EACB9622C08/[/img]
+[i]同じ場所での比較：最初は空き地、この MOD を入れると町全体、さらに道路名も表示されます。[/i]
 
-マップ MOD の地域にも、実際の地図画像・範囲枠線・マップ名をミニマップとワールドマップに表示します。有効にしているマップ MOD だけを描画します。
+必須：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359]Minidoracat MiniMap[/url]（ミニマップ）、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789836701]Minidoracat UI Library[/url]｜シングル・マルチ両対応｜この MOD は途中からの追加も削除もできます（マップ MOD は各作者の説明を確認）
 
-[h2]📦 必要なもの[/h2]
-[list]
-[*] 必須：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359]Minidoracat MiniMap[/url]（本体）と、その前提 MOD の [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3789836701]Minidoracat UI Library[/url]
-[*] 遊びたいマップ MOD：本パックは画像とデータだけを提供するため、マップ本体は別途サブスクライブが必要です
-[*] [b]途中追加・削除：[/b]どちらも可能
-[*] [b]対応言語：[/b]繁體中文、简体中文、English、日本語、한국어、Русский、Español、Português、Türkçe、Français、Polski、Deutsch（翻訳の問題はお知らせください）
-[/list]
-シリーズの MOD はすべて最新版に更新し、更新後はゲームを再起動してください。
+[h2]✨ 3つのポイント[/h2]
+[h3]どの町がどこにあるか、枠線でわかる[/h3]
+[img]https://images.steamusercontent.com/ugc/12872486537765534737/209399D21BC0507FCBBD818E7653512B502C7AC5/[/img]
+MOD マップごとに枠線と名前が付き、ミニマップでもワールドマップでも見られます。枠線は消すことも、色を変えることもできます。
 
-[h2]🚀 クイックスタート[/h2]
+[h3]道路名のない町でも検索とナビが使える[/h3]
+マップ作者が入れていない道路を 4,547 本追加しました。名前は「アトランタ 01号線（ミニマップ補完）」のようになります。ナビは確認済みの通行止めを避けますが、マップが重なる場所では通ってしまうことがあります。
+
+[h3]薬局・駐車場・ガスポンプも表示[/h3]
+MOD マップの薬局、警察署、駐車場、ガスポンプも、バニラの町と同じように表示されます。
+
+[h2]🚀 はじめ方[/h2]
 [olist]
-[*] 本体 MOD と本パックをサブスクライブ
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]対応マップコレクション[/url]から遊びたいマップ MOD を選び、サブスクライブして有効化
-[*] ゲーム内で [b]/[/b] でミニマップ、[b]M[/b] でワールドマップを開くと、そのマップの地域に画像・枠線・名前が表示されます
+[*] [b]導入：[/b]上の必須 MOD 2つとこの MOD をサブスクライブして有効化
+[*] [b]マップを選ぶ：[/b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]対応マップコレクション[/url]から遊びたいものをサブスクライブして有効化。マルチではサーバー管理者が有効にし、[b]マップの順番[/b]も設定します（詳しい説明を参照）
+[*] [b]ゲーム内で：[/b]「/」でミニマップ、「M」でワールドマップを開く
 [/olist]
 
-[h2]✨ 主な機能[/h2]
-[list]
-[*] [b]対応マップ[/b]：108 個のマップ MOD・141 マップに対応し、有効なものを自動表示
-[*] [b]枠線とマップ名[/b]：マップ名は 12 言語。枠線は表示切替・色変更ができます
-[*] [b]道路名の翻訳[/b]：26 マップの道路名を繁体字／簡体字／日本語に翻訳。原名でも訳名でも検索できます
-[*] [b]道路の追加と修正[/b]：作者が入れなかった道路を 4,547 本追加。マップ名と番号で検索・ナビでき、通行止めを確認した区間は迂回します
-[*] [b]Dirkerdam[/b]：Map Fix を読み込んでいなくても道路番号でナビを使えます
-[*] [b]資源ポイント[/b]：収録マップの薬局や警察署などの建物も、バニラと同じ分類で表示します
-[*] [b]駐車場とガスポンプ[/b]：収録マップの駐車場とガスポンプも、バニラと同じ判定で表示します
-[*] [b]表示のみ[/b]：実際の地形・建物・セーブは変更しません
-[/list]
-📖 [b]対応マップの全リスト（道路データの有無を含む）、競合の注意、リクエスト：[/b][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide: Supported Maps, Road Fixes & Conflicts[/url]（英語）
+[h2]❓ よくある質問[/h2]
+[b]マップは全部入れるの？[/b]いいえ、遊びたいものだけで大丈夫です。同じ土地に重なるマップは、どれか1つしか選べません。組み合わせは詳しい説明の「Conflicts and overlaps」にあります。
+[b]マップ MOD は別に必要？[/b]必要です。この MOD に入っているのはミニマップ用の画像とデータだけで、マップ本体は含まれません。
+[b]道路名が英語になった？[/b]Minidoracat MiniMap とこの MOD を最新版に更新して、ゲームを再起動してください。作者が付けた道路名は 26 マップで日本語になり、こちらで追加した道路にはすべて日本語名があります。
+[b]道路名が番号なのはなぜ？[/b]町の道路に名前を付けるのはマップ作者なので、こちらでは道をなぞって番号だけ付けています。作者が道路を追加すると、そのマップではこちらの道路を止めて、作者のものを使います。
+[b]マップを追加してもらえる？[/b][url=https://steamcommunity.com/workshop/filedetails/discussion/3763914102/586187095760050601/]リクエスト用スレッド[/url]に書き込むか、[url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub フォーム[/url]（いちばん早い）を使ってください。
 
-[h2]🛣️ 追加した道路と番号の道路名[/h2]
-対応する 141 マップのうち 107 マップは、作者が道路データ（streets.xml）を同梱していません。これがないと道路名が表示されず、検索もナビもできません。
-[list]
-[*] そのうち 88 マップで、マップの画像をなぞって 3,339 本の道路を追加しました。残り 19 マップは地下施設や基地など、外へつながる道路がないマップです
-[*] 道路データはあっても抜けていた道路を 175 本、Map Fix を入れていない Dirkerdam 用に番号付きの道路を 1,033 本追加しました
-[*] 合計 4,547 本・総延長約 58 万マス。ほかに作者の道路データを 1,083 か所修正しています
-[/list]
-これらの道路は本来、マップ作者が用意するものです。町の物語を知っているのは作者だけで、道路名を付けるのも作者であるべきです。ほかの人の町に勝手な物語は付けられないので、私たちは「マップ名＋通し番号」で名前を付けるしかありません（例：「アトランタ 01号線（ミニマップ補完）」）。作者があとから道路データを同梱すると、そのマップの追加道路は自動で無効になり、作者の道路名に切り替わります。
+[h2]➕ ほかにもあります[/h2]
+道路は原名でも日本語名でも検索できる／マップ名は 12 言語に対応／作者の道路を 170 か所修正し、重複する道路名 913 個を非表示／サーバー側で全員の枠線を消せる／地形・建物・セーブは変更しない。
+📖 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]詳しい説明：対応マップ、追加した道路、マップの競合とサーバーでの順番[/url]（英語）
 
-[h2]🔗 Minidoracat の MOD 一覧[/h2]
-すべての MOD を[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全シリーズ コレクション[/url]にまとめています。必要なものを選んでサブスクライブしてください。
-作者のサーバー：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]Minidoracat B42 PVE サーバー MOD コレクション[/url]（台湾ホスト・PVE 専用）。
+[h2]📦 任意MODと対応言語[/h2]
+遊びたいマップ：[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]対応マップコレクション[/url]から選んでください。マップ自体のタイル欠けや建物の不具合は、そのマップの作者へお願いします。
+対応言語：繁體中文、简体中文、English、日本語、한국어、Русский、Español、Português、Türkçe、Français、Polski、Deutsch（翻訳の問題はお知らせください）
 
-[h2]💬 報告・交流[/h2]
-[list]
-[*] [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub Issue フォーム[/url]：マップのリクエスト、画像のずれや翻訳の問題の報告
-[*] マップ自体の問題（タイル欠け・建物・マップ間の競合）は元のマップ作者へご報告ください
-[*] [url=https://discord.gg/Gur2V67]Discord[/url]
-[/list]
-
-[h2]☕ 作者を応援[/h2]
-この MOD は今後もずっと無料です。気に入ったらコーヒーを一杯おごってください。支援はサーバーと MOD 開発に使います。ソースコードは GitHub で公開しています。
-[url=https://ko-fi.com/minidoracat][img]https://raw.githubusercontent.com/Minidoracat/workshop-resources/refs/heads/main/badges/badge_kofi.png[/img][/url] [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42][img]https://raw.githubusercontent.com/Minidoracat/workshop-resources/refs/heads/main/badges/badge_github.png[/img][/url]
-
-[b]#map #minimap #worldmap #Minidoracat[/b]
+🔗 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809297109]Minidoracat 全シリーズ[/url]｜[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855020552]作者のサーバーのMODコレクション[/url]（台湾ホスト・PVE 専用）
+💬 [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues]不具合を報告（GitHub）[/url]｜[url=https://discord.gg/Gur2V67]Discord[/url]
+☕ 役に立ったら、このページで 👍 をお願いします。MODはずっと無料です。[url=https://ko-fi.com/minidoracat]コーヒーをおごる[/url]こともできます。
 
 Workshop ID: 3763914102
 Mod ID: MinidoracatMiniMapModMapsFor42
