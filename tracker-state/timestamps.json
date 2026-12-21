@@ -3,7 +3,7 @@
     "build": "27379912",
     "detected_at": "2026-12-14T23:29:43Z"
   },
-  "generated_at": "2026-12-20T11:11:52Z",
+  "generated_at": "2026-12-21T13:34:21Z",
   "items": {
     "2384329562": {
       "last_result": 1,
@@ -454,9 +454,9 @@
       "title": "Cathaya Valley 2.0 B42 version"
     },
     "3576750203": {
-      "last_result": 1,
-      "removed": false,
-      "removed_at": null,
+      "last_result": 9,
+      "removed": true,
+      "removed_at": "2026-12-21T13:33:25Z",
       "time_updated": 1759095971,
       "title": "Hartburg B42"
     },
