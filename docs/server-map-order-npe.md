@@ -73,6 +73,9 @@ Map=AnruisiTown;Taylorsville;Coryerdon B42;RaccoonCity;Camden County B42;pzkNewC
 
 （用科里爾登 2026 移植版時，`Coryerdon B42` 換成 `Coryerdon`。）
 
+2026-12-22 改寫指南時離線重算收錄的 141 張，沒有新組合，上表不用加。其中 97 張本機沒有地圖檔，以追蹤基準的邊界當成填滿的矩形近似；
+同一個近似法對已知 10 對算出 9 對，漏的是 `Coryerdon B42` → `Greenport, KY`。11-10 之後新收錄的 7 張都用實際檔案算。
+
 - 與 Coryerdon 作者頁面警告「Coryerdon 必須排在 Taylorsville 下面否則 crash」完全一致
   ——社群早就在個案撞過這顆雷。
 - 注意：把某圖提前會改變重疊 cell 的擁有權，可能冒出新的肇事對——**改完必重跑偵測器
