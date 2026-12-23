@@ -25,11 +25,11 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**143** 張
-- 作者附道路資料（Author road data）：**34** 張；沒有 **109** 張
+- 收錄地圖（Maps）：**142** 張
+- 作者附道路資料（Author road data）：**34** 張；沒有 **108** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**16** 張
-- 本包補充道路（Added roads）：**107** 張
+- 本包補充道路（Added roads）：**106** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -111,8 +111,6 @@
   - 補充道路 98 條，可搜尋 `葡萄籽鎮 01 號路（小地圖補）`～`葡萄籽鎮 98 號路（小地圖補）`（英文 `Grapeseed Rd 01 (MiniMap)`～`Grapeseed Rd 98 (MiniMap)`）
 - **綠葉鎮（Greenleaf）**
   - 補充道路 14 條，可搜尋 `綠葉鎮 01 號路（小地圖補）`～`綠葉鎮 14 號路（小地圖補）`（英文 `Greenleaf Rd 01 (MiniMap)`～`Greenleaf Rd 14 (MiniMap)`）
-- **哈特堡（Hartburg, KY）**
-  - 補充道路 12 條，可搜尋 `哈特堡 01 號路（小地圖補）`～`哈特堡 12 號路（小地圖補）`（英文 `Hartburg, KY Rd 01 (MiniMap)`～`Hartburg, KY Rd 12 (MiniMap)`）
 - **獵人基地（Hunter's Base）**
   - 補充道路 1 條，可搜尋 `獵人基地 01 號路（小地圖補）`（英文 `Hunter's Base Rd 01 (MiniMap)`）
 - **獵人基地（小型版）（Hunter's Base (Small)）**
@@ -325,7 +323,6 @@
 | 布恩斯伯勒堡<br>Fort Boonesborough | [2968421358](https://steamcommunity.com/sharedfiles/filedetails/?id=2968421358) | ❌ 無 | — | — | ✅ 1 條 |
 | 葡萄籽鎮<br>Grapeseed | [2463499011](https://steamcommunity.com/sharedfiles/filedetails/?id=2463499011) | ❌ 無 | — | — | ✅ 98 條 |
 | 綠葉鎮<br>Greenleaf | [3602388131](https://steamcommunity.com/sharedfiles/filedetails/?id=3602388131) | ❌ 無 | — | — | ✅ 14 條 |
-| 哈特堡<br>Hartburg, KY | [3576750203](https://steamcommunity.com/sharedfiles/filedetails/?id=3576750203) | ❌ 無 | — | — | ✅ 12 條 |
 | 獵人基地<br>Hunter's Base | [3664225685](https://steamcommunity.com/sharedfiles/filedetails/?id=3664225685) | ❌ 無 | — | — | ✅ 1 條 |
 | 獵人基地（小型版）<br>Hunter's Base (Small) | [3664225685](https://steamcommunity.com/sharedfiles/filedetails/?id=3664225685) | ❌ 無 | — | — | ✅ 1 條 |
 | 榛果莊園<br>Hazelnut Manor | [3495993590](https://steamcommunity.com/sharedfiles/filedetails/?id=3495993590) | ❌ 無 | — | — | ✅ 1 條 |

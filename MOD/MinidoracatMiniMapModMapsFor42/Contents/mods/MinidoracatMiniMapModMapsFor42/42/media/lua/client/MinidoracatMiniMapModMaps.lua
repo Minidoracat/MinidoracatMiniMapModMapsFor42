@@ -196,9 +196,6 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "Greenleaf.pyramid.zip", mapMod = "Greenleaf B42 version",
             mapDir = "Greenleaf", streetSupplement = StreetSupplements["greenleaf"],
             bounds = { 6144, 9984, 6912, 11008 }, nameKey = "UI_MinidoracatMiniMapModMaps_Greenleaf" },
-        { zip = "Hartburg, KY.pyramid.zip", mapMod = "hartburgb42",
-            mapDir = "Hartburg, KY", streetSupplement = StreetSupplements["hartburg"],
-            bounds = { 6400, 11008, 6912, 11776 }, nameKey = "UI_MinidoracatMiniMapModMaps_Hartburg" },
         -- 獵人基地：同 Workshop 兩個 mod ID（完整版／小型版），bounds 相同但 4 個 cell
         -- 檔有 1 個不同（cell 23_22 的 lotheader／lotpack／chunkdata／worldmap 全異）
         -- ⇒ 圖像不同，不能作同 zip alias（會讓裝小型版的玩家看到完整版的建築）
@@ -286,8 +283,7 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "Nettle Township.pyramid.zip", mapMod = "Nettle Township B42 version",
             mapDir = "Nettle Township", streetSupplement = StreetSupplements["nettle-township"],
             bounds = { 6400, 8960, 7424, 9728 }, nameKey = "UI_MinidoracatMiniMapModMaps_NettleTownship" },
-        -- 新哈特堡是哈特堡的重製版（不同 mod、不同地圖目錄，圖像不同）：20 個 cell 全落在葡萄籽鎮範圍內，
-        -- 與哈特堡（6）、SecretZ 八號檢查站（4）、康斯鎮與綠葉鎮（各 3）、SecretZ 三號地堡與 VaultTec 羅斯伍德（各 1）重疊。
+        -- 新哈特堡：20 個 cell 全落在葡萄籽鎮範圍內，與 SecretZ 八號檢查站（4）、康斯鎮與綠葉鎮（各 3）、SecretZ 三號地堡與 VaultTec 羅斯伍德（各 1）重疊。
         { zip = "New Hartburg, KY.pyramid.zip", mapMod = "newhartburg", mapDir = "New Hartburg, KY",
             streetNames = StreetNames["new-hartburg"],
             bounds = { 6144, 10752, 7424, 11776 }, nameKey = "UI_MinidoracatMiniMapModMaps_NewHartburg" },

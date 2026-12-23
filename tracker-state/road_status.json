@@ -200,10 +200,6 @@
       "map_dir": "Greenport, KY",
       "workshop_id": "3747595202"
     },
-    "Hartburg, KY.pyramid.zip": {
-      "map_dir": "Hartburg, KY",
-      "workshop_id": "3576750203"
-    },
     "HavenFall.pyramid.zip": {
       "map_dir": "HavenFall",
       "workshop_id": "3728357493"
@@ -573,7 +569,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-23T15:32:44Z",
+  "generated_at": "2026-12-23T15:58:54Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",

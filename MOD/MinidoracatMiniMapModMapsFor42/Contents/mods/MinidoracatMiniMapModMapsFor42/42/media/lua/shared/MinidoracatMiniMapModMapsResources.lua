@@ -3,7 +3,7 @@
 -- 資料用 bake 重烘，房名別名改 room-aliases.json。分類規則在主 MOD scripts/gen_poi_data.py，
 -- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令），
 -- 加油機判定在主 MOD scripts/gen_pump_data.py（只重算加油機用 pumps 子命令）。
--- 145 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
+-- 144 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
 -- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀），
 -- pumps 條目格式同 MinidoracatMiniMapPumpData（5 起才讀；舊版主 MOD 不讀這兩欄，不會出錯）。
 
@@ -6151,59 +6151,6 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         ["greenportelectronicstorage"] = "electronicsstore",
         ["greenporthippystore"] = "departmentstore",
         ["greenportleroystorebutcher"] = "butcher",
-    },
-})
-
-R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
-    mapMod = "hartburgb42", mapDir = "Hartburg, KY",
-    cells300 = {
-        22, 37, 22, 38,
-    },
-    poi = {
-        { cat = "food", rn = 4, r = { { x = 6737, y = 11169, w = 15, h = 6 }, { x = 6739, y = 11165, w = 7, h = 4 }, { x = 6737, y = 11162, w = 9, h = 3 }, { x = 6746, y = 11167, w = 6, h = 2 } }, b = { x = 6737, y = 11162, w = 15, h = 13 } },
-        { cat = "gas", rn = 1, r = { { x = 6690, y = 11157, w = 8, h = 12 } }, b = { x = 6685, y = 11157, w = 16, h = 12 } },
-        { cat = "grocery", rn = 5, r = { { x = 6634, y = 11236, w = 10, h = 5 }, { x = 6638, y = 11241, w = 6, h = 7 }, { x = 6636, y = 11234, w = 8, h = 2 }, { x = 6639, y = 11248, w = 5, h = 3 }, { x = 6634, y = 11241, w = 4, h = 3 } }, b = { x = 6634, y = 11234, w = 12, h = 25 } },
-        { cat = "gunstore", rn = 2, r = { { x = 6612, y = 11406, w = 7, h = 4 }, { x = 6612, y = 11402, w = 4, h = 4 } }, b = { x = 6610, y = 11402, w = 10, h = 8 } },
-        { cat = "gunstore", rn = 1, r = { { x = 6678, y = 11491, w = 6, h = 20 } }, b = { x = 6678, y = 11491, w = 6, h = 20 } },
-        { cat = "medical", rn = 1, r = { { x = 6754, y = 11274, w = 5, h = 8 } }, b = { x = 6730, y = 11263, w = 78, h = 39 } },
-        { cat = "medical", rn = 1, r = { { x = 6769, y = 11610, w = 13, h = 4 } }, b = { x = 6769, y = 11610, w = 13, h = 4 } },
-        { cat = "military", rn = 5, r = { { x = 6690, y = 11484, w = 11, h = 8 }, { x = 6690, y = 11478, w = 10, h = 6 }, { x = 6690, y = 11492, w = 10, h = 6 }, { x = 6682, y = 11479, w = 8, h = 2 }, { x = 6682, y = 11481, w = 2, h = 2 } }, b = { x = 6682, y = 11478, w = 19, h = 20 } },
-        { cat = "outdoor", rn = 1, r = { { x = 6669, y = 11108, w = 3, h = 3 } }, b = { x = 6664, y = 11108, w = 8, h = 11 } },
-        { cat = "police", rn = 1, r = { { x = 6641, y = 11298, w = 3, h = 7 } }, b = { x = 6635, y = 11288, w = 12, h = 17 } },
-        { cat = "retail", rn = 1, r = { { x = 6658, y = 11631, w = 8, h = 3 } }, b = { x = 6658, y = 11631, w = 8, h = 3 } },
-        { cat = "retail", rn = 1, r = { { x = 6723, y = 11329, w = 27, h = 10 } }, b = { x = 6723, y = 11329, w = 27, h = 10 } },
-        { cat = "retail", rn = 1, r = { { x = 6723, y = 11343, w = 27, h = 10 } }, b = { x = 6723, y = 11343, w = 27, h = 10 } },
-        { cat = "retail", rn = 1, r = { { x = 6723, y = 11357, w = 27, h = 10 } }, b = { x = 6723, y = 11357, w = 27, h = 10 } },
-        { cat = "retail", rn = 1, r = { { x = 6770, y = 11595, w = 8, h = 3 } }, b = { x = 6770, y = 11595, w = 8, h = 3 } },
-        { cat = "retail", rn = 1, r = { { x = 6802, y = 11303, w = 3, h = 8 } }, b = { x = 6802, y = 11303, w = 3, h = 8 } },
-        { cat = "retail", rn = 1, r = { { x = 6838, y = 11282, w = 8, h = 3 } }, b = { x = 6838, y = 11282, w = 8, h = 3 } },
-        { cat = "retail", rn = 1, r = { { x = 6839, y = 11287, w = 8, h = 3 } }, b = { x = 6839, y = 11287, w = 8, h = 3 } },
-        { cat = "retail", rn = 1, r = { { x = 6845, y = 11353, w = 8, h = 3 } }, b = { x = 6845, y = 11353, w = 8, h = 3 } },
-        { cat = "tools", rn = 1, r = { { x = 6626, y = 11625, w = 8, h = 3 } }, b = { x = 6626, y = 11625, w = 8, h = 3 } },
-        { cat = "tools", rn = 1, r = { { x = 6655, y = 11636, w = 8, h = 3 } }, b = { x = 6655, y = 11636, w = 8, h = 3 } },
-        { cat = "tools", rn = 7, r = { { x = 6813, y = 11372, w = 42, h = 7 }, { x = 6813, y = 11379, w = 45, h = 5 }, { x = 6813, y = 11370, w = 45, h = 2 }, { x = 6844, y = 11364, w = 12, h = 6 }, { x = 6835, y = 11384, w = 23, h = 2 }, { x = 6813, y = 11384, w = 12, h = 2 }, { x = 6848, y = 11386, w = 4, h = 3 } }, b = { x = 6813, y = 11364, w = 45, h = 25 } },
-        { cat = "tools", rn = 1, r = { { x = 6834, y = 11359, w = 8, h = 3 } }, b = { x = 6834, y = 11359, w = 8, h = 3 } },
-        { cat = "tools", rn = 2, r = { { x = 6835, y = 11272, w = 15, h = 7 }, { x = 6838, y = 11266, w = 12, h = 6 } }, b = { x = 6835, y = 11266, w = 15, h = 13 } },
-        { cat = "tools", rn = 1, r = { { x = 6838, y = 11297, w = 8, h = 3 } }, b = { x = 6838, y = 11297, w = 8, h = 3 } },
-        count = 25,
-    },
-    parking = {
-        { rn = 1, r = { { x = 6623, y = 11286, w = 5, h = 27 } }, b = { x = 6623, y = 11286, w = 5, h = 27 }, i = 1 },
-        { rn = 1, r = { { x = 6627, y = 11587, w = 21, h = 5 } }, b = { x = 6627, y = 11587, w = 21, h = 5 }, i = 1 },
-        { rn = 3, r = { { x = 6640, y = 11220, w = 5, h = 12 }, { x = 6648, y = 11232, w = 5, h = 27 }, { x = 6660, y = 11220, w = 5, h = 33 } }, b = { x = 6640, y = 11220, w = 25, h = 39 }, i = 1 },
-        { rn = 2, r = { { x = 6668, y = 11162, w = 5, h = 15 }, { x = 6679, y = 11159, w = 5, h = 12 } }, b = { x = 6668, y = 11159, w = 16, h = 18 }, i = 1 },
-        { rn = 1, r = { { x = 6712, y = 11475, w = 5, h = 21 } }, b = { x = 6712, y = 11475, w = 5, h = 21 }, i = 1 },
-        { rn = 1, r = { { x = 6722, y = 11185, w = 39, h = 5 } }, b = { x = 6722, y = 11185, w = 39, h = 5 }, i = 1 },
-        { rn = 1, r = { { x = 6751, y = 11388, w = 33, h = 5 } }, b = { x = 6751, y = 11388, w = 33, h = 5 }, i = 1 },
-        { rn = 1, r = { { x = 6752, y = 11303, w = 30, h = 5 } }, b = { x = 6752, y = 11303, w = 30, h = 5 }, i = 1 },
-        { rn = 2, r = { { x = 6764, y = 11350, w = 36, h = 5 }, { x = 6770, y = 11333, w = 24, h = 10 } }, b = { x = 6764, y = 11333, w = 36, h = 22 }, i = 1 },
-        { rn = 1, r = { { x = 6817, y = 11263, w = 5, h = 39 } }, b = { x = 6817, y = 11263, w = 5, h = 39 }, i = 1 },
-        { rn = 1, r = { { x = 6863, y = 11267, w = 5, h = 33 } }, b = { x = 6863, y = 11267, w = 5, h = 33 }, i = 1 },
-        count = 11,
-    },
-    pumps = {
-        { n = 4, r = { { x = 6690, y = 11180, w = 2, h = 1 }, { x = 6693, y = 11180, w = 2, h = 1 }, { x = 6699, y = 11180, w = 2, h = 1 }, { x = 6702, y = 11180, w = 2, h = 1 } }, b = { x = 6690, y = 11180, w = 14, h = 1 } },
-        count = 1,
     },
 })
 

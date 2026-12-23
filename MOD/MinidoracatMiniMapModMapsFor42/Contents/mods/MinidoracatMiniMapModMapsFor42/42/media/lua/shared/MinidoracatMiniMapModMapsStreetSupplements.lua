@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 108 個 dataset／3800 條補充道路
+-- 107 個 dataset／3788 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -3327,26 +3327,6 @@ Supplements["greenleaf"] = {
         ["Greenleaf Rd 12 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_greenleaf_12",
         ["Greenleaf Rd 13 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_greenleaf_13",
         ["Greenleaf Rd 14 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_greenleaf_14",
-    },
-}
-
--- ==== hartburg (hartburgb42 / Hartburg, KY) ====
-Supplements["hartburg"] = {
-    schemaVersion = 1, mapMod = "hartburgb42", mapDir = "Hartburg, KY",
-    file = "media/minimap/streets/hartburg.xml", upstreamStreetCount = 0, roadCount = 12,
-    names = {
-        ["Hartburg, KY Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_01",
-        ["Hartburg, KY Rd 02 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_02",
-        ["Hartburg, KY Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_03",
-        ["Hartburg, KY Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_04",
-        ["Hartburg, KY Rd 05 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_05",
-        ["Hartburg, KY Rd 06 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_06",
-        ["Hartburg, KY Rd 07 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_07",
-        ["Hartburg, KY Rd 08 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_08",
-        ["Hartburg, KY Rd 09 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_09",
-        ["Hartburg, KY Rd 10 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_10",
-        ["Hartburg, KY Rd 11 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_11",
-        ["Hartburg, KY Rd 12 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_hartburg_12",
     },
 }
 

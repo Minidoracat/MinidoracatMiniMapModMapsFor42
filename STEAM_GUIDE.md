@@ -2,7 +2,7 @@
 <!-- Steam 指南稿源（繁中）：MOD 的完整說明以本指南為準，簡介只放摘要。格式與同步方式見 pz-family-docs/release.md「完整說明：Steam 指南」 -->
 <!-- 支援地圖表來自 docs/road-data.md（road-scan 產生）；新增／移除地圖或道路資料變動時，同步更新本檔與 STEAM_GUIDE_EN.md -->
 <!-- 標題：📖 小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突 -->
-<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 108 個地圖 MOD（143 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
+<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 107 個地圖 MOD（142 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
 === 🚀 快速上手
 [b]English version:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide[/url]
 
@@ -28,7 +28,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 {{img:region.gif}}
 [i]世界地圖：每張 MOD 地圖都有框線和名稱，框線裡畫出那座鎮。[/i]
 === 🧰 支援地圖（A–M）
-共 108 個地圖 MOD、143 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
+共 107 個地圖 MOD、142 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
 [*] [b]🛠️[/b]：本包修正或補上了道路。下方列出部分城鎮、封路和改道的例子。
@@ -83,7 +83,6 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Grapeseed[/td][td]葡萄籽鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Greenleaf[/td][td]綠葉鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Greenport, KY[/td][td]綠港[/td][td]✅ 15 條[/td][/tr]
-[tr][td]Hartburg, KY[/td][td]哈特堡[/td][td]🛠️[/td][/tr]
 [tr][td]Haven Fall[/td][td]海文弗爾[/td][td]🛠️[/td][/tr]
 [tr][td]Hazelnut Manor[/td][td]榛果莊園[/td][td]🛠️[/td][/tr]
 [tr][td]Hazelnut Manor (Poor)[/td][td]榛果莊園（簡樸版）[/td][td]🛠️[/td][/tr]
@@ -188,14 +187,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]88 張（共 109 張）[/td][td]3,339 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]87 張（共 108 張）[/td][td]3,327 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]107 張[/b][/td][td][b]4,551 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,539 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 109 張裡，另外 21 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
+[*] 作者沒附道路資料的 108 張裡，另外 21 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
 [*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
@@ -295,7 +294,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。
 [*] [b]DuoDuo City[/b]：與 Haven Fall、Nettle Township 邊緣地塊重疊，另與 Tikitown、Trelai 4x4 各重疊一個角落地塊，請擇一。
-[*] [b]New Hartburg, KY[/b]：地塊全部落在 Grapeseed 範圍內，也與 Hartburg, KY 重疊（原作者註明與這兩張衝突），請擇一；另與 Constown、Greenleaf、SecretZ 八號檢查站等地圖的邊緣地塊重疊。
+[*] [b]New Hartburg, KY[/b]：地塊全部落在 Grapeseed 範圍內（原作者註明衝突），請擇一；另與 Constown、Greenleaf、SecretZ 八號檢查站等地圖的邊緣地塊重疊。
 [*] [b]Big Bear Lake[/b]：與 DuoDuo City、Frogtown、Haven Fall（原作者註明衝突）、Macon 地塊重疊，請擇一；另與 Fort Benning、SecretZ 北方檢查站、SecretZ 鹿頭湖基地部分重疊。
 [*] [b]Community Center[/b]：與 Chinatown、Chinatown Expansion、Fort JadeLake、Muldraugh 1993、Muldraugh Fire Dept 部分地塊重疊，請擇一。
 [*] [b]Rosewood Compound[/b]：與 Fort Preston、Taibei Road 重疊一個地塊，請擇一。
