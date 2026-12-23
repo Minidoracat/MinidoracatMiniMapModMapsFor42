@@ -277,7 +277,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Wheatfield Town（麥田鎮）[/b]：01 號沿用 Old Logging Road。02 號起可導航進鎮，北側入口停在升降桿前。南口的 07 號穿過 4 格寬的缺口。
-[*] [b]WILDSTEEL - Fort Spiffo（斯皮福堡）[/b]：接回堡外原版 Damon Road、Bearcamp Road、Poorpath Road 和 Jeff Road，從北邊或西邊都能一路導航進堡。搜尋名稱是「斯皮福堡 01 號路（小地圖補）」這種格式。
+[*] [b]WILDSTEEL - Fort Spiffo（斯皮福堡）[/b]：接回堡外原版 Damon Road、Bearcamp Road、Poorpath Road 和 Jeff Road，從北邊或西邊都能一路導航進堡。西門擺了水泥護欄，中間只留約 2 格寬，自動駕駛常會停在門前，請接手慢慢開過去。搜尋名稱是「斯皮福堡 01 號路（小地圖補）」這種格式。
 [*] [b]Willowbrook Bastion 2026（柳溪堡壘 2026，完整版與純地圖版）[/b]：兩版的 01–03 號仍為 KY-163、Pony Trot Road、Buck Road。04–54 號是鎮內街道，不穿過院區升降桿。
 [*] [b]Lake Ivy Township（常春藤湖鎮）[/b]：兩版都接回 KY-163、Pony Trot Road 和 Buck Road（01–03 號），另補 95 條鎮內道路（04–98 號）。搜尋「常春藤湖鎮 04 號路（小地圖補）」即可找到從 KY-163 往南進鎮的主路。
 [*] [b]Vila Z（Z 村）[/b]：01 號接回村口 KY-163 原本中斷的 300 格。02 號起可從幹道導航進村。
