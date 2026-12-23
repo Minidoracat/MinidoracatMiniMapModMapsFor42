@@ -565,7 +565,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-17T22:16:50Z",
+  "generated_at": "2026-12-23T12:44:47Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -843,12 +843,22 @@
       }
     },
     "3485388592": {
-      "checked": "2026-09-27T14:48:47Z",
+      "checked": "2026-12-23T12:44:43Z",
       "maps": {
+        "RMSafeHouseEmpty": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "fc1ec3af6ebf84ea870aa3a497aa37f1f415ae6df94fa22e46acf69c9e9ade4b"
+        },
         "RMSafeHouseUnofficial": {
           "street_count": 0,
           "streets_sha256": null,
-          "worldmap_sha256": "9ffd55dd2ffb2e6213c7a87d78033dfa8ca1a1ad7a8f8b22f74800c78e74c08c"
+          "worldmap_sha256": "fc1ec3af6ebf84ea870aa3a497aa37f1f415ae6df94fa22e46acf69c9e9ade4b"
+        },
+        "RMSafeHouseWoodEmpty": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "fc1ec3af6ebf84ea870aa3a497aa37f1f415ae6df94fa22e46acf69c9e9ade4b"
         }
       }
     },
