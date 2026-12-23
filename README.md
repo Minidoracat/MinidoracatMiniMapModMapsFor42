@@ -33,7 +33,7 @@
 
 **補路**：收錄的 143 張地圖裡，109 張的作者沒附道路資料（`streets.xml`），地圖上就沒有路名，也不能搜尋或導航。
 本包照地圖畫面替其中 88 張描出 3,339 條路（其餘 21 張是地下設施、基地這類沒有對外公路的地圖），
-另補作者資料漏掉的 175 條（17 張）與德克丹沒載入 Map Fix 時的 1,033 條，合計 **4,547 條、總長約 58 萬格**
+另補作者資料漏掉的 179 條（18 張）與德克丹沒載入 Map Fix 時的 1,033 條，合計 **4,551 條、總長約 58 萬格**
 （同一張圖的不同版本只算一次）；另修正 16 張地圖的作者道路共 1,083 處。
 道路資料和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，路名也該由作者來取。
 我們不替別人的城鎮編故事，只能用「地圖名 NN 號路（小地圖補）」命名；作者日後附上道路資料，該圖補線會自動停用，改用作者的路名。
@@ -216,7 +216,7 @@
 
 ### 新增地圖的限制與衝突
 
-- [WILDSTEEL - FORT SPIFFO](https://steamcommunity.com/sharedfiles/filedetails/?id=3691773420)：和 SecretZ 購物中心共用 2 個地塊（x 14080–14336、y 5632–6144）。兩邊在那裡都是原版同一片工地，建築相同、只有草地略有不同，可以一起用。
+- [WILDSTEEL - FORT SPIFFO](https://steamcommunity.com/sharedfiles/filedetails/?id=3691773420)：和 SecretZ 購物中心共用 2 個地塊（x 14080–14336、y 5632–6144）。兩邊在那裡都是原版同一片工地，建築相同、只有草地略有不同，可以一起用。作者的 `streets.xml` 只有堡內 4 條街，沿原版補回被裁的 Damon Road、Bearcamp Road、Poorpath Road、Jeff Road。
 - [Foxtrot Warehouse](https://steamcommunity.com/sharedfiles/filedetails/?id=3600377019)（原作者 Caçador）：4 個地塊全部與 Atlanta 重疊，請二選一；本包收錄圖片不代表兩張原地圖可共用。
 - [Atlas Underground Complex](https://steamcommunity.com/sharedfiles/filedetails/?id=3717208771)（原作者 SD JUAN）：**只提供地表頂視圖，不提供地下樓層平面圖**。實際地塊與淺草湖畔小鎮、Atlanta、馬爾德勞軍事檢查站－天橋、日落湖鎮、SecretZ 三月嶺研究設施及十字路口檢查站部分重疊；不保證混用相容。
 - 兩張圖都沒有上游 `streets.xml`，本次不新增街名翻譯或導航路網；亦不自動加入全地圖測試組合，避免與既有地圖同時載入。

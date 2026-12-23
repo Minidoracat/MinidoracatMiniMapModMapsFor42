@@ -417,7 +417,7 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             streetSupplement = StreetSupplements["west-point-expansion"],
             bounds = { 11776, 6400, 13312, 7680 }, nameKey = "UI_MinidoracatMiniMapModMaps_WestPointExpansion" },
         { zip = "WILDSTEEL.pyramid.zip", mapMod = "WILDSTEEL", mapDir = "WILDSTEEL",
-            streetNames = StreetNames["wildsteel"],
+            streetNames = StreetNames["wildsteel"], streetSupplement = StreetSupplements["wildsteel"],
             bounds = { 14080, 5632, 14848, 6144 }, nameKey = "UI_MinidoracatMiniMapModMaps_FortSpiffo" },
         { zip = "Willowbrook Bastion! 2026.pyramid.zip", mapMod = "Willowbrook Bastion! 2",
             mapDir = "Willowbrook Bastion! 2026", streetSupplement = StreetSupplements["willowbrook-bastion-2026"],

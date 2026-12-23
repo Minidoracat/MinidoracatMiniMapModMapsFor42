@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 107 個 dataset／3796 條補充道路
+-- 108 個 dataset／3800 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -5486,6 +5486,18 @@ Supplements["white-forest-ridge"] = {
         ["White Forest Ridge Rd 44 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_white-forest-ridge_44",
         ["White Forest Ridge Rd 45 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_white-forest-ridge_45",
         ["White Forest Ridge Rd 46 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_white-forest-ridge_46",
+    },
+}
+
+-- ==== wildsteel (WILDSTEEL / WILDSTEEL) ====
+Supplements["wildsteel"] = {
+    schemaVersion = 1, mapMod = "WILDSTEEL", mapDir = "WILDSTEEL",
+    file = "media/minimap/streets/wildsteel.xml", upstreamStreetCount = 4, roadCount = 4,
+    names = {
+        ["Fort Spiffo Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_wildsteel_01",
+        ["Fort Spiffo Rd 02 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_wildsteel_02",
+        ["Fort Spiffo Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_wildsteel_03",
+        ["Fort Spiffo Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_wildsteel_04",
     },
 }
 

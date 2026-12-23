@@ -180,7 +180,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td]Wheatfield Town[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest Ridge[/td][td]🛠️[/td][/tr]
-[tr][td]WILDSTEEL - Fort Spiffo[/td][td]✅ 4 streets[/td][/tr]
+[tr][td]WILDSTEEL - Fort Spiffo[/td][td]✅ 4 streets 🛠️[/td][/tr]
 [tr][td]Willowbrook Bastion 2026[/td][td]🛠️[/td][/tr]
 [tr][td]Xixi's Serene Cottage[/td][td]🛠️[/td][/tr]
 [tr][td]Yanghu Town[/td][td]🛠️[/td][/tr]
@@ -189,9 +189,9 @@ For what the marks mean, see "Supported maps (A–M)".
 [table]
 [tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
 [tr][td]No road data from the author[/td][td]88 (of 109)[/td][td]3,339[/td][td]about 360,000 tiles[/td][/tr]
-[tr][td]Author road data with gaps[/td][td]17[/td][td]175[/td][td]about 32,000 tiles[/td][/tr]
+[tr][td]Author road data with gaps[/td][td]18[/td][td]179[/td][td]about 33,000 tiles[/td][/tr]
 [tr][td]Dirkerdam (without Map Fix)[/td][td]1[/td][td]1,033[/td][td]about 187,000 tiles[/td][/tr]
-[tr][td][b]Total[/b][/td][td][b]106[/b][/td][td][b]4,547[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]107[/b][/td][td][b]4,551[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
@@ -278,6 +278,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Snake's Factory[/b]: reconnects the last roughly 300 tiles of the vanilla KY-60 leading to the factory, searchable as "Snake's Factory Rd 01 (MiniMap)".
 [*] [b]The Walking Dead Prison[/b]: reconnects a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, so you can navigate to its east gate. Searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
 [*] [b]Wheatfield Town[/b]: Rd 01 remains Old Logging Road. Streets numbered from 02 take you into town. The northern approach stops before the barrier. Rd 07 uses the four-tile opening at the southern entrance.
+[*] [b]WILDSTEEL - Fort Spiffo[/b]: reconnects the vanilla Damon Road, Bearcamp Road, Poorpath Road and Jeff Road outside the fort, so you can navigate in from the north or the west. Search for names like "Fort Spiffo Rd 01 (MiniMap)".
 [*] [b]Willowbrook Bastion 2026 (Full and Map Only)[/b]: Both versions keep roads 01–03 for KY-163, Pony Trot Road and Buck Road. Roads 04–54 cover town streets without crossing the gates.
 [*] [b]Lake Ivy Township[/b]: both versions restore the missing sections of KY-163, Pony Trot Road and Buck Road (01–03) and add 95 local roads (04–98). Search for "Lake Ivy Township Rd 04 (MiniMap)" to find the main road south from KY-163 into town.
 [*] [b]Vila Z[/b]: Rd 01 restores 300 missing tiles of KY-163 at the entrance. Use roads numbered from 02 to reach the village.

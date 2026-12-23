@@ -180,7 +180,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Wheatfield Town[/td][td]麥田鎮[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest[/td][td]白森林[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest Ridge[/td][td]白森嶺[/td][td]🛠️[/td][/tr]
-[tr][td]WILDSTEEL - Fort Spiffo[/td][td]斯皮福堡（WILDSTEEL）[/td][td]✅ 4 條[/td][/tr]
+[tr][td]WILDSTEEL - Fort Spiffo[/td][td]斯皮福堡（WILDSTEEL）[/td][td]✅ 4 條 🛠️[/td][/tr]
 [tr][td]Willowbrook Bastion 2026[/td][td]柳溪堡壘 2026[/td][td]🛠️[/td][/tr]
 [tr][td]Xixi's Serene Cottage[/td][td]汐汐的靜謐小屋[/td][td]🛠️[/td][/tr]
 [tr][td]Yanghu Town[/td][td]楊湖鎮[/td][td]🛠️[/td][/tr]
@@ -189,9 +189,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
 [tr][td]作者沒附道路資料[/td][td]88 張（共 109 張）[/td][td]3,339 條[/td][td]約 36 萬格[/td][/tr]
-[tr][td]作者有附、但漏了路[/td][td]17 張[/td][td]175 條[/td][td]約 3.2 萬格[/td][/tr]
+[tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,547 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]107 張[/b][/td][td][b]4,551 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
@@ -278,6 +278,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Wheatfield Town（麥田鎮）[/b]：01 號沿用 Old Logging Road。02 號起可導航進鎮，北側入口停在升降桿前。南口的 07 號穿過 4 格寬的缺口。
+[*] [b]WILDSTEEL - Fort Spiffo（斯皮福堡）[/b]：接回堡外原版 Damon Road、Bearcamp Road、Poorpath Road 和 Jeff Road，從北邊或西邊都能一路導航進堡。搜尋名稱是「斯皮福堡 01 號路（小地圖補）」這種格式。
 [*] [b]Willowbrook Bastion 2026（柳溪堡壘 2026，完整版與純地圖版）[/b]：兩版的 01–03 號仍為 KY-163、Pony Trot Road、Buck Road。04–54 號是鎮內街道，不穿過院區升降桿。
 [*] [b]Lake Ivy Township（常春藤湖鎮）[/b]：兩版都接回 KY-163、Pony Trot Road 和 Buck Road（01–03 號），另補 95 條鎮內道路（04–98 號）。搜尋「常春藤湖鎮 04 號路（小地圖補）」即可找到從 KY-163 往南進鎮的主路。
 [*] [b]Vila Z（Z 村）[/b]：01 號接回村口 KY-163 原本中斷的 300 格。02 號起可從幹道導航進村。

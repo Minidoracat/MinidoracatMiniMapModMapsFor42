@@ -29,7 +29,7 @@
 - 作者附道路資料（Author road data）：**34** 張；沒有 **109** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**16** 張
-- 本包補充道路（Added roads）：**106** 張
+- 本包補充道路（Added roads）：**107** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -219,6 +219,8 @@
   - 補充道路 8 條，可搜尋 `Z 村 01 號路（小地圖補）`～`Z 村 08 號路（小地圖補）`（英文 `Vila Z Rd 01 (MiniMap)`～`Vila Z Rd 08 (MiniMap)`）
 - **西點擴張區（West Point Expansion）**
   - 補充道路 3 條，可搜尋 `西點擴張區 01 號路（小地圖補）`～`西點擴張區 03 號路（小地圖補）`（英文 `West Point Expansion Rd 01 (MiniMap)`～`West Point Expansion Rd 03 (MiniMap)`）
+- **斯皮福堡（WILDSTEEL）（WILDSTEEL - Fort Spiffo）**
+  - 補充道路 4 條，可搜尋 `斯皮福堡 01 號路（小地圖補）`～`斯皮福堡 04 號路（小地圖補）`（英文 `Fort Spiffo Rd 01 (MiniMap)`～`Fort Spiffo Rd 04 (MiniMap)`）
 - **柳溪堡壘 2026（Willowbrook Bastion 2026）**
   - `Willowbrook Bastion! 2`：補充道路 54 條，可搜尋 `柳溪堡壘 2026 01 號路（小地圖補）`～`柳溪堡壘 2026 54 號路（小地圖補）`（英文 `Willowbrook Bastion 2026 Rd 01 (MiniMap)`～`Willowbrook Bastion 2026 Rd 54 (MiniMap)`）
   - `Willowbrook Bastion! MO`：補充道路 54 條，可搜尋 `柳溪堡壘 2026 01 號路（小地圖補）`～`柳溪堡壘 2026 54 號路（小地圖補）`（英文 `Willowbrook Bastion 2026 Rd 01 (MiniMap)`～`Willowbrook Bastion 2026 Rd 54 (MiniMap)`）
@@ -382,7 +384,7 @@
 | 特雷萊 4x4（Kardinal 移植版）<br>Trelai 4x4 (Kardinal port) | [3768876083](https://steamcommunity.com/sharedfiles/filedetails/?id=3768876083) | ❌ 無 | — | — | ✅ 265 條 |
 | Z 村<br>Vila Z | [3524981481](https://steamcommunity.com/sharedfiles/filedetails/?id=3524981481) | ❌ 無 | — | — | ✅ 8 條 |
 | 西點擴張區<br>West Point Expansion | [3475754603](https://steamcommunity.com/sharedfiles/filedetails/?id=3475754603) | ✅ 18 條 | ✅ 18 條 | — | ✅ 3 條 |
-| 斯皮福堡（WILDSTEEL）<br>WILDSTEEL - Fort Spiffo | [3691773420](https://steamcommunity.com/sharedfiles/filedetails/?id=3691773420) | ✅ 4 條 | ✅ 4 條 | — | — |
+| 斯皮福堡（WILDSTEEL）<br>WILDSTEEL - Fort Spiffo | [3691773420](https://steamcommunity.com/sharedfiles/filedetails/?id=3691773420) | ✅ 4 條 | ✅ 4 條 | — | ✅ 4 條 |
 | 柳溪堡壘 2026<br>Willowbrook Bastion 2026 | [3479667649](https://steamcommunity.com/sharedfiles/filedetails/?id=3479667649) | ❌ 無 | — | — | ✅ `Willowbrook Bastion! 2`：54 條<br>✅ `Willowbrook Bastion! MO`：54 條 |
 | 四葉草湖畔農莊<br>Clover Lake Farmhouse | [3759558202](https://steamcommunity.com/sharedfiles/filedetails/?id=3759558202) | ✅ 1 條 | ✅ 1 條 | — | ✅ 1 條 |
 | 四葉草湖 316 號公路<br>Clover Lake Highway KY-316 | [3759558202](https://steamcommunity.com/sharedfiles/filedetails/?id=3759558202) | ✅ 1 條 | ✅ 1 條 | — | — |

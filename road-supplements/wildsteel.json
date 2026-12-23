@@ -1,0 +1,96 @@
+{
+  "dataset": "wildsteel",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3691773420",
+    "map_mod": "WILDSTEEL",
+    "map_dir": "WILDSTEEL",
+    "streets_xml_sha256": "19f25595f44a62c666ca681196199e84b6fed9d53dbd02da199556d6c94e4c6c",
+    "upstream_street_count": 4,
+    "worldmap_xml_sha256": "0a30340fcf063e9623b7660cda6e938bb765ca5ba37c42ccc57cf6a8456cf49e",
+    "captured": "2026-12-24",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "en": "Fort Spiffo",
+    "ch": "斯皮福堡",
+    "cn": "斯皮福堡",
+    "jp": "フォート・スピッフォ"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 5,
+      "points": [
+        14394.75,
+        5600,
+        14395,
+        5926.5
+      ],
+      "evidence": {
+        "samples": 327,
+        "on_road": 321
+      }
+    },
+    {
+      "no": 2,
+      "width": 7,
+      "points": [
+        14000,
+        5985.875,
+        14177,
+        5986,
+        14177,
+        5930.5,
+        14398,
+        5930
+      ],
+      "evidence": {
+        "samples": 454,
+        "on_road": 454
+      }
+    },
+    {
+      "no": 3,
+      "width": 5,
+      "points": [
+        14181,
+        5927,
+        14158.5,
+        5904,
+        14159,
+        5698.5
+      ],
+      "evidence": {
+        "samples": 238,
+        "on_road": 238
+      }
+    },
+    {
+      "no": 4,
+      "width": 7,
+      "points": [
+        14161,
+        5854,
+        14185,
+        5847,
+        14210.5,
+        5840,
+        14215,
+        5834,
+        14226.5,
+        5831.5,
+        14237.5,
+        5820,
+        14237.5,
+        5699
+      ],
+      "evidence": {
+        "samples": 206,
+        "on_road": 160,
+        "dirt": 46
+      }
+    }
+  ],
+  "retired": []
+}
