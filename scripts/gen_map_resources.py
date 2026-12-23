@@ -53,6 +53,7 @@ MAIN_SCRIPTS = PROJECT_ROOT.parent / "MinidoracatMiniMapFor42" / "scripts"
 RES_DIR_NAME = "map-resources"
 ALIASES_NAME = "room-aliases.json"
 LUA_REL = gsi.STREET_TABLE_REL.with_name("MinidoracatMiniMapModMapsResources.lua")
+STREET_ONLY_DIRS = {"Dirkerdam Integrated B42 Fix"}  # 只帶街道、沒有地塊的伴隨目錄：共用本體 zip，不必有資源點
 POI_TEMP = PROJECT_ROOT / "temp" / "map-resources"
 RESOURCE_API_VERSION = 2
 CONTEXT_CHARS = 1500  # candidates 每個名字給審查者看的 Lua 片段上限
@@ -323,11 +324,13 @@ def check(root: Path, poi) -> list[str]:
     errors = validate_aliases(aliases_doc, zips, category_rooms(poi))
     if not isinstance(aliases_doc, dict):
         return errors
+    baked: dict[str, str] = {}
     for p in sorted((root / RES_DIR_NAME).glob("*.json")):
         rel = f"{RES_DIR_NAME}/{p.name}"
         try:
             doc = json.loads(p.read_text(encoding="utf-8"))
             zip_name, applied = doc["zip"], doc["aliases"]
+            baked[zip_name] = doc["mapDir"]
         except (OSError, ValueError, KeyError, TypeError) as error:
             errors.append(f"{rel} 讀取失敗：{error}")
             continue
@@ -336,6 +339,11 @@ def check(root: Path, poi) -> list[str]:
         want = (aliases_doc.get(zip_name) or {}).get("aliases", {})
         if applied != want:
             errors.append(f'{rel} 烘焙時的別名與 {ALIASES_NAME} 不同，重跑 bake --only "{stem(zip_name)}"')
+    # render 會略過目錄對不上的註冊：有地塊的目錄被略過＝玩家啟用那一版時沒有資源點
+    errors += [f"{e['mapMod']} 的目錄 {e['mapDir']} 沒有資源點（{e['zip']} 烘的是 {baked[e['zip']]}）："
+               "有地塊就另給一顆 zip，只帶街道才列入 STREET_ONLY_DIRS"
+               for e in registry if e["mapDir"] and e["zip"] in baked
+               and e["mapDir"] != baked[e["zip"]] and e["mapDir"] not in STREET_ONLY_DIRS]
     if errors:
         return errors
     lua = root / LUA_REL
@@ -666,7 +674,7 @@ def cmd_selftest() -> int:
         reg = root / gsi.REGISTRY_REL
         reg.parent.mkdir(parents=True)
         reg.write_text(_reg_text([("A.pyramid.zip", "ModA2", None), ("A.pyramid.zip", "ModA", None),
-                                  ("A.pyramid.zip", "ModAFix", "A Fix"),
+                                  ("A.pyramid.zip", "ModAFix", "Dirkerdam Integrated B42 Fix"),
                                   ("hunter's_base.pyramid.zip", "Hunter'sBase", "回音河 base"),
                                   ("C.pyramid.zip", "ModC", None)]), encoding="utf-8")
         (root / ALIASES_NAME).write_text("{}", encoding="utf-8")
@@ -713,6 +721,11 @@ def cmd_selftest() -> int:
         first, _ = render(root, poi.render_entry)
         (root / LUA_REL).write_bytes(first)
         ok("check 通過剛 render 的狀態", check(root, poi) == [], check(root, poi))
+        reg_text = reg.read_text(encoding="utf-8")
+        reg.write_text(reg_text.replace("Dirkerdam Integrated B42 Fix", "A Twin"), encoding="utf-8")
+        errs = check(root, poi)
+        ok("check 抓到共用 zip、目錄不同而沒有資源點的註冊", len(errs) == 1 and "A Twin" in errs[0], errs)
+        reg.write_text(reg_text, encoding="utf-8")
         (root / ALIASES_NAME).write_text(json.dumps({"A.pyramid.zip": {"aliases": {"FooRoom": "grocery"}}}),
                                          encoding="utf-8")
         errs = check(root, poi)

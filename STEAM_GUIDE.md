@@ -2,7 +2,7 @@
 <!-- Steam 指南稿源（繁中）：MOD 的完整說明以本指南為準，簡介只放摘要。格式與同步方式見 pz-family-docs/release.md「完整說明：Steam 指南」 -->
 <!-- 支援地圖表來自 docs/road-data.md（road-scan 產生）；新增／移除地圖或道路資料變動時，同步更新本檔與 STEAM_GUIDE_EN.md -->
 <!-- 標題：📖 小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突 -->
-<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 108 個地圖 MOD（141 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
+<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 108 個地圖 MOD（143 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
 === 🚀 快速上手
 [b]English version:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide[/url]
 
@@ -28,7 +28,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 {{img:region.gif}}
 [i]世界地圖：每張 MOD 地圖都有框線和名稱，框線裡畫出那座鎮。[/i]
 === 🧰 支援地圖（A–M）
-共 108 個地圖 MOD、141 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
+共 108 個地圖 MOD、143 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
 [*] [b]🛠️[/b]：本包修正或補上了道路。下方列出部分城鎮、封路和改道的例子。
@@ -129,6 +129,8 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Raven Creek (Kardinal port)[/td][td]渡鴉溪（Kardinal 移植版）[/td][td]✅ 45 條 🛠️[/td][/tr]
 [tr][td]Research Facility[/td][td]研究設施[/td][td][/td][/tr]
 [tr][td]Riverside Mansion (Unofficial)[/td][td]河畔豪宅（非官方修改版）[/td][td][/td][/tr]
+[tr][td]Riverside Mansion (Unofficial, Empty Start)[/td][td]河畔豪宅（非官方空物資版）[/td][td][/td][/tr]
+[tr][td]Riverside Mansion (Unofficial, Wooden Fence)[/td][td]河畔豪宅（非官方木圍欄版）[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td]羅斯伍德宅院[/td][td][/td][/tr]
 [tr][td]RustBury[/td][td]鏽堡鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Safeharbor Garrison[/td][td]安泊戍鎮[/td][td]🛠️[/td][/tr]
@@ -186,14 +188,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]88 張（共 107 張）[/td][td]3,339 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]88 張（共 109 張）[/td][td]3,339 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]17 張[/td][td]175 條[/td][td]約 3.2 萬格[/td][/tr]
 [tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
 [tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,547 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 107 張裡，另外 19 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
+[*] 作者沒附道路資料的 109 張裡，另外 21 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
 [*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
@@ -297,7 +299,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Community Center[/b]：與 Chinatown、Chinatown Expansion、Fort JadeLake、Muldraugh 1993、Muldraugh Fire Dept 部分地塊重疊，請擇一。
 [*] [b]Rosewood Compound[/b]：與 Fort Preston、Taibei Road 重疊一個地塊，請擇一。
 [*] [b]The Walking Dead Prison[/b]：與 VaultTec Road（含監獄建築北側）、SecretZ Train Depot Refugee Camp、VaultTec Vault - Muldraugh 部分地塊重疊，請擇一。
-[*] [b]Dirkerdam[/b]：與 Riverside Mansion (Unofficial) 重疊兩個地塊，請擇一；Floatopia 與 Riverside Mansion 另有幾個地塊落在德克丹的範圍框內，一起用時那幾格的小地圖圖片以伺服器地圖順序（Map=）在前的那張為準。伺服器只啟用 Map Fix、沒把它列入 Map= 時，用的是編號道路。
+[*] [b]Dirkerdam[/b]：Floatopia 與 Riverside Mansion 各版有幾個地塊落在德克丹的範圍框內，一起用時那幾格的小地圖圖片以伺服器地圖順序（Map=）在前的那張為準；要看到這兩張圖，就把它們排在德克丹前面。伺服器只啟用 Map Fix、沒把它列入 Map= 時，用的是編號道路。
+[*] [b]Riverside Mansion[/b]：一般版、空物資版、木圍欄版只能選一個；木圍欄版同樣是空物資。
+[*] [b]WILDSTEEL - Fort Spiffo[/b]：與 SecretZ The Mall 共用兩個地塊，兩邊在那裡都是原版同一片工地，可以一起用。
 [*] [b]Snake's ModPack Build 42[/b]：作者目前只支援單人。Military Complex 整張落在 DuoDuo City 裡；SnakeVille 與 Hunter's Base 兩版整格重疊，也和 Tikitown、SecretZ 六號檢查站、SecretZ 河畔鎮二號檢查站部分重疊；Factory 與 SafeWayHamlet 整格重疊，也和 AnruisiTown、Camden County、Safeharbor Garrison 部分重疊；Numark Complex 與 Blackmaze、Snake Mansion 與 Ashenwood／Muldraugh 1993／SecretZ 五號檢查站、Barco Abandonado 與 West Point Expansion、修車廠（路易斯維爾）與 SecretZ 路易斯維爾軍事複合區／VaultTec Vault - Louisville、修車廠（三月嶺）與 Atlas Underground Complex／SecretZ 三月嶺研究設施各有部分重疊，請擇一。SnakeVille 兩區彼此重疊兩個地塊，以地圖順序在前的為準。
 [*] [b]Bedford Falls[/b]：大部分地塊與 Camden County 重疊，另與 Mount Crow City、Nekomata Ridge、AnruisiTown、Atlanta、SafeWayHamlet、Safeharbor Garrison、Snake's Factory、West Point Expansion、SecretZ 一號檢查站、VaultTec Vault - Muldraugh 部分重疊，請擇一。範圍框西側兩欄（x 12032–12544）大多沒有本圖地塊，小地圖在那裡畫的是原版影像：和 The Walking Dead Prison、Begonia Town、VaultTec Road 一起用時，把 Bedford Falls 排在伺服器地圖順序（Map=）的後面，那幾格才會顯示它們的圖。
 [*] [b]Oakshire[/b]：與 Atlanta Safe Zone、Greenport、Ed's Auto Salvage、LittleTownship、Maplewood 部分地塊重疊，請擇一。

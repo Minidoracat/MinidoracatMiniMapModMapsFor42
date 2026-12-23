@@ -3,7 +3,7 @@
 -- 資料用 bake 重烘，房名別名改 room-aliases.json。分類規則在主 MOD scripts/gen_poi_data.py，
 -- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令），
 -- 加油機判定在主 MOD scripts/gen_pump_data.py（只重算加油機用 pumps 子命令）。
--- 143 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
+-- 145 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
 -- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀），
 -- pumps 條目格式同 MinidoracatMiniMapPumpData（5 起才讀；舊版主 MOD 不讀這兩欄，不會出錯）。
 
@@ -9557,9 +9557,34 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "RMSafeHouseEmpty", mapDir = "RMSafeHouseEmpty",
+    cells300 = {
+    },
+    poi = {
+        { cat = "farm", rn = 1, r = { { x = 5553, y = 5313, w = 6, h = 12 } }, b = { x = 5553, y = 5313, w = 6, h = 12 } },
+        { cat = "farm", rn = 1, r = { { x = 5620, y = 5273, w = 3, h = 3 } }, b = { x = 5620, y = 5273, w = 3, h = 3 } },
+        { cat = "medical", rn = 1, r = { { x = 5545, y = 5277, w = 7, h = 6 } }, b = { x = 5531, y = 5267, w = 38, h = 38 } },
+        { cat = "tools", rn = 1, r = { { x = 5588, y = 5268, w = 5, h = 5 } }, b = { x = 5588, y = 5268, w = 5, h = 5 } },
+        count = 4,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     mapMod = "RMSafeHouseUnofficial", mapDir = "RMSafeHouseUnofficial",
     cells300 = {
-        18, 17,
+    },
+    poi = {
+        { cat = "farm", rn = 1, r = { { x = 5553, y = 5313, w = 6, h = 12 } }, b = { x = 5553, y = 5313, w = 6, h = 12 } },
+        { cat = "farm", rn = 1, r = { { x = 5620, y = 5273, w = 3, h = 3 } }, b = { x = 5620, y = 5273, w = 3, h = 3 } },
+        { cat = "medical", rn = 1, r = { { x = 5545, y = 5277, w = 7, h = 6 } }, b = { x = 5531, y = 5267, w = 38, h = 38 } },
+        { cat = "tools", rn = 1, r = { { x = 5588, y = 5268, w = 5, h = 5 } }, b = { x = 5588, y = 5268, w = 5, h = 5 } },
+        count = 4,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "RMSafeHouseWoodEmpty", mapDir = "RMSafeHouseWoodEmpty",
+    cells300 = {
     },
     poi = {
         { cat = "farm", rn = 1, r = { { x = 5553, y = 5313, w = 6, h = 12 } }, b = { x = 5553, y = 5313, w = 6, h = 12 } },
@@ -13051,7 +13076,7 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     mapMod = "WILDSTEEL", mapDir = "WILDSTEEL",
     cells300 = {
-        48, 19,
+        47, 19, 48, 19,
     },
     poi = {
         { cat = "books", rn = 2, r = { { x = 14569, y = 5768, w = 12, h = 9 }, { x = 14575, y = 5777, w = 6, h = 5 } }, b = { x = 14557, y = 5768, w = 24, h = 14 } },
@@ -13083,6 +13108,23 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "gunstore", rn = 2, r = { { x = 14672, y = 5809, w = 7, h = 4 }, { x = 14675, y = 5813, w = 4, h = 7 } }, b = { x = 14672, y = 5809, w = 7, h = 11 } },
         { cat = "gunstore", rn = 3, r = { { x = 14686, y = 5894, w = 11, h = 6 }, { x = 14689, y = 5900, w = 5, h = 1 }, { x = 14690, y = 5901, w = 3, h = 1 } }, b = { x = 14686, y = 5894, w = 11, h = 8 } },
         { cat = "gunstore", rn = 1, r = { { x = 14694, y = 5815, w = 3, h = 5 } }, b = { x = 14694, y = 5815, w = 3, h = 5 } },
+        { cat = "industry", rn = 10, r = { { x = 14133, y = 5821, w = 9, h = 2 }, { x = 14138, y = 5818, w = 6, h = 3 }, { x = 14133, y = 5816, w = 3, h = 4 }, { x = 14136, y = 5816, w = 3, h = 2 }, { x = 14133, y = 5820, w = 5, h = 1 }, { x = 14139, y = 5817, w = 5, h = 1 }, { x = 14136, y = 5818, w = 2, h = 2 }, { x = 14139, y = 5816, w = 4, h = 1 }, { x = 14142, y = 5821, w = 2, h = 1 }, { x = 14142, y = 5822, w = 1, h = 1 } }, b = { x = 14133, y = 5816, w = 11, h = 7 } },
+        { cat = "industry", rn = 5, r = { { x = 14135, y = 5723, w = 7, h = 8 }, { x = 14135, y = 5717, w = 5, h = 4 }, { x = 14135, y = 5721, w = 9, h = 2 }, { x = 14140, y = 5718, w = 4, h = 3 }, { x = 14140, y = 5717, w = 2, h = 1 } }, b = { x = 14135, y = 5717, w = 9, h = 14 } },
+        { cat = "industry", rn = 6, r = { { x = 14135, y = 5756, w = 5, h = 6 }, { x = 14134, y = 5753, w = 8, h = 3 }, { x = 14140, y = 5756, w = 4, h = 4 }, { x = 14134, y = 5752, w = 7, h = 1 }, { x = 14135, y = 5751, w = 6, h = 1 }, { x = 14141, y = 5751, w = 1, h = 2 } }, b = { x = 14134, y = 5751, w = 10, h = 11 } },
+        { cat = "industry", rn = 4, r = { { x = 14135, y = 5783, w = 7, h = 6 }, { x = 14137, y = 5790, w = 7, h = 5 }, { x = 14135, y = 5789, w = 2, h = 5 }, { x = 14137, y = 5789, w = 5, h = 1 } }, b = { x = 14135, y = 5783, w = 9, h = 12 } },
+        { cat = "industry", rn = 4, r = { { x = 14135, y = 5843, w = 9, h = 4 }, { x = 14137, y = 5849, w = 5, h = 6 }, { x = 14135, y = 5847, w = 7, h = 2 }, { x = 14135, y = 5849, w = 2, h = 5 } }, b = { x = 14135, y = 5843, w = 9, h = 12 } },
+        { cat = "industry", rn = 5, r = { { x = 14194, y = 5902, w = 9, h = 9 }, { x = 14189, y = 5897, w = 14, h = 5 }, { x = 14189, y = 5902, w = 5, h = 10 }, { x = 14194, y = 5911, w = 6, h = 2 }, { x = 14200, y = 5911, w = 3, h = 1 } }, b = { x = 14189, y = 5897, w = 14, h = 16 } },
+        { cat = "industry", rn = 2, r = { { x = 14194, y = 5951, w = 9, h = 17 }, { x = 14189, y = 5960, w = 5, h = 8 } }, b = { x = 14189, y = 5951, w = 14, h = 17 } },
+        { cat = "industry", rn = 4, r = { { x = 14220, y = 5897, w = 8, h = 9 }, { x = 14220, y = 5906, w = 6, h = 7 }, { x = 14228, y = 5897, w = 5, h = 6 }, { x = 14226, y = 5906, w = 2, h = 4 } }, b = { x = 14220, y = 5897, w = 13, h = 16 } },
+        { cat = "industry", rn = 8, r = { { x = 14225, y = 5952, w = 8, h = 8 }, { x = 14220, y = 5960, w = 9, h = 3 }, { x = 14229, y = 5960, w = 4, h = 5 }, { x = 14220, y = 5957, w = 5, h = 3 }, { x = 14220, y = 5963, w = 5, h = 2 }, { x = 14225, y = 5963, w = 3, h = 3 }, { x = 14229, y = 5951, w = 3, h = 1 }, { x = 14228, y = 5963, w = 1, h = 2 } }, b = { x = 14220, y = 5950, w = 13, h = 16 } },
+        { cat = "industry", rn = 6, r = { { x = 14249, y = 5960, w = 11, h = 8 }, { x = 14249, y = 5952, w = 5, h = 8 }, { x = 14260, y = 5961, w = 4, h = 7 }, { x = 14254, y = 5957, w = 3, h = 3 }, { x = 14262, y = 5957, w = 2, h = 4 }, { x = 14260, y = 5959, w = 2, h = 2 } }, b = { x = 14249, y = 5952, w = 15, h = 16 } },
+        { cat = "industry", rn = 4, r = { { x = 14250, y = 5899, w = 14, h = 6 }, { x = 14250, y = 5905, w = 9, h = 6 }, { x = 14259, y = 5905, w = 5, h = 2 }, { x = 14259, y = 5907, w = 1, h = 2 } }, b = { x = 14250, y = 5899, w = 14, h = 14 } },
+        { cat = "industry", rn = 2, r = { { x = 14281, y = 5896, w = 9, h = 17 }, { x = 14290, y = 5896, w = 5, h = 8 } }, b = { x = 14281, y = 5896, w = 14, h = 17 } },
+        { cat = "industry", rn = 4, r = { { x = 14313, y = 5960, w = 14, h = 6 }, { x = 14318, y = 5954, w = 9, h = 6 }, { x = 14313, y = 5958, w = 5, h = 2 }, { x = 14317, y = 5956, w = 1, h = 2 } }, b = { x = 14313, y = 5952, w = 14, h = 14 } },
+        { cat = "industry", rn = 6, r = { { x = 14316, y = 5898, w = 11, h = 8 }, { x = 14322, y = 5906, w = 5, h = 8 }, { x = 14312, y = 5898, w = 4, h = 7 }, { x = 14319, y = 5906, w = 3, h = 3 }, { x = 14312, y = 5905, w = 2, h = 4 }, { x = 14314, y = 5905, w = 2, h = 2 } }, b = { x = 14312, y = 5898, w = 15, h = 16 } },
+        { cat = "industry", rn = 3, r = { { x = 14331, y = 5767, w = 11, h = 5 }, { x = 14331, y = 5763, w = 9, h = 4 }, { x = 14331, y = 5772, w = 9, h = 2 } }, b = { x = 14331, y = 5763, w = 11, h = 11 } },
+        { cat = "industry", rn = 4, r = { { x = 14350, y = 5959, w = 8, h = 9 }, { x = 14352, y = 5952, w = 6, h = 7 }, { x = 14345, y = 5962, w = 5, h = 6 }, { x = 14350, y = 5955, w = 2, h = 4 } }, b = { x = 14345, y = 5952, w = 13, h = 16 } },
+        { cat = "industry", rn = 1, r = { { x = 14353, y = 5730, w = 7, h = 11 } }, b = { x = 14353, y = 5730, w = 7, h = 11 } },
         { cat = "medical", rn = 1, r = { { x = 14415, y = 5849, w = 16, h = 3 } }, b = { x = 14414, y = 5849, w = 17, h = 11 } },
         { cat = "medical", rn = 1, r = { { x = 14430, y = 5884, w = 6, h = 8 } }, b = { x = 14430, y = 5884, w = 6, h = 8 } },
         { cat = "medical", rn = 1, r = { { x = 14451, y = 5853, w = 6, h = 8 } }, b = { x = 14451, y = 5853, w = 6, h = 8 } },
@@ -13116,7 +13158,7 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "tools", rn = 1, r = { { x = 14414, y = 5986, w = 3, h = 6 } }, b = { x = 14414, y = 5986, w = 3, h = 6 } },
         { cat = "tools", rn = 1, r = { { x = 14415, y = 5796, w = 1, h = 1 } }, b = { x = 14415, y = 5796, w = 1, h = 1 } },
         { cat = "tools", rn = 4, r = { { x = 14528, y = 5857, w = 15, h = 9 }, { x = 14532, y = 5866, w = 11, h = 5 }, { x = 14530, y = 5871, w = 13, h = 1 }, { x = 14528, y = 5866, w = 2, h = 2 } }, b = { x = 14528, y = 5857, w = 15, h = 15 } },
-        count = 62,
+        count = 79,
     },
     parking = {
         { rn = 1, r = { { x = 14508, y = 5796, w = 11, h = 11 } }, b = { x = 14508, y = 5796, w = 11, h = 11 }, i = 1 },

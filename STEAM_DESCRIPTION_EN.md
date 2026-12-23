@@ -1,5 +1,5 @@
 [b]Mod maps are no longer blank on your minimap: see the whole town and its street names.[/b]
-Supports 108 map mods (141 maps).
+Supports 108 map mods (143 maps).
 
 [img]https://images.steamusercontent.com/ugc/16111398378544930528/A111F267916DE32A902B4C46782A2EACB9622C08/[/img]
 [i]The same spot: empty fields at first, then the whole town with this mod, then its street names.[/i]

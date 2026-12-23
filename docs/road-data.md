@@ -25,8 +25,8 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**141** 張
-- 作者附道路資料（Author road data）：**34** 張；沒有 **107** 張
+- 收錄地圖（Maps）：**143** 張
+- 作者附道路資料（Author road data）：**34** 張；沒有 **109** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**16** 張
 - 本包補充道路（Added roads）：**106** 張
@@ -352,6 +352,8 @@
 | 渡鴉溪<br>Raven Creek | [3484263516](https://steamcommunity.com/sharedfiles/filedetails/?id=3484263516) | ✅ 45 條 | ✅ 21 條 | 移除多餘轉折點 1 處、封路或錯位路段 2 條 | ✅ 107 條 |
 | 渡鴉溪（Kardinal 移植版）<br>Raven Creek (Kardinal port) | [3769577696](https://steamcommunity.com/sharedfiles/filedetails/?id=3769577696) | ✅ 45 條 | ✅ 44 條 | 封路或錯位路段 5 條 | ✅ 4 條 |
 | 河畔豪宅（非官方修改版）<br>Riverside Mansion (Unofficial) | [3485388592](https://steamcommunity.com/sharedfiles/filedetails/?id=3485388592) | ❌ 無 | — | — | — |
+| 河畔豪宅（非官方空物資版）<br>Riverside Mansion (Unofficial, Empty Start) | [3485388592](https://steamcommunity.com/sharedfiles/filedetails/?id=3485388592) | ❌ 無 | — | — | — |
+| 河畔豪宅（非官方木圍欄版）<br>Riverside Mansion (Unofficial, Wooden Fence) | [3485388592](https://steamcommunity.com/sharedfiles/filedetails/?id=3485388592) | ❌ 無 | — | — | — |
 | 鏽堡鎮<br>RustBury | [3721711345](https://steamcommunity.com/sharedfiles/filedetails/?id=3721711345) | ❌ 無 | — | — | ✅ 7 條 |
 | 安泊戍鎮<br>Safeharbor Garrison | [3522517059](https://steamcommunity.com/sharedfiles/filedetails/?id=3522517059) | ❌ 無 | — | — | ✅ 15 條 |
 | 途安里<br>SafeWayHamlet | [3533315055](https://steamcommunity.com/sharedfiles/filedetails/?id=3533315055) | ❌ 無 | — | — | ✅ 6 條 |

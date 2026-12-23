@@ -332,8 +332,16 @@
       "map_dir": "Path of Zenith, Louisville",
       "workshop_id": "3589905072"
     },
+    "RMSafeHouseEmpty.pyramid.zip": {
+      "map_dir": "RMSafeHouseEmpty",
+      "workshop_id": "3485388592"
+    },
     "RMSafeHouseUnofficial.pyramid.zip": {
       "map_dir": "RMSafeHouseUnofficial",
+      "workshop_id": "3485388592"
+    },
+    "RMSafeHouseWoodEmpty.pyramid.zip": {
+      "map_dir": "RMSafeHouseWoodEmpty",
       "workshop_id": "3485388592"
     },
     "RaccoonCity.pyramid.zip": {
@@ -565,7 +573,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-23T12:44:47Z",
+  "generated_at": "2026-12-23T15:32:44Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",

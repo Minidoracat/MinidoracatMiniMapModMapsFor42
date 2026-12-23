@@ -139,8 +139,8 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             mapDir = "DawnTown", streetSupplement = StreetSupplements["dawn-town"],
             bounds = { 2816, 7936, 3328, 8448 }, nameKey = "UI_MinidoracatMiniMapModMaps_DawnTown" },
         -- 德克丹 440 cell（x 5–40、y 7–21），其中 54 個與原版同座標、整格重畫（含 Riverside 東 28,21／29,20／30,20
-        -- 與 Brandenburg 北 5,20／5,21 兩座接橋）；與河畔豪宅地塊重疊 2 cell＝事實上互斥，各自依啟用 mod 顯示。
-        -- 外框內另有 90 個本圖沒有的原版 cell 照原版畫進 zip：漂浮烏托邦（2 cell）、河畔豪宅（另 4 cell）排在本圖
+        -- 與 Brandenburg 北 5,20／5,21 兩座接橋）。
+        -- 外框內另有 90 個本圖沒有的原版 cell 照原版畫進 zip：漂浮烏托邦（2 cell）、河畔豪宅（3 cell）排在本圖
         -- 後面時，那幾格會被本圖的原版影像蓋住。
         -- 補充道路掛本體（本體沒有 streets.xml＝0 條）：Map Fix 的 Village Dr 停在 Brandenburg 北接橋北端，
         -- 01 號補橋面接原版橋；02／03 號補兩個斷點；04–08 號補分隔路的對向車道。掛 Fix 的話 Fix 每次改街道數都會停用。
@@ -310,8 +310,13 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             streetSupplement = StreetSupplements["raven-creek-kardinal"],
             streetRepairs = StreetRepairs["raven-creek-kardinal"],
             bounds = { 4096, 14336, 7168, 18176 }, nameKey = "UI_MinidoracatMiniMapModMaps_RavenCreekKardinal" },
-        { zip = "RMSafeHouseUnofficial.pyramid.zip", mapMod = "RMSafeHouseUnofficial",
-            bounds = { 5376, 4864, 5888, 5632 }, nameKey = "UI_MinidoracatMiniMapModMaps_RiversideMansion" },
+        -- 河畔豪宅三版互斥（mod.info incompatible=）：空物資版畫面和一般版相同，但資源點與道路追蹤依地圖目錄登記，仍各給一顆 zip。
+        { zip = "RMSafeHouseUnofficial.pyramid.zip", mapMod = "RMSafeHouseUnofficial", mapDir = "RMSafeHouseUnofficial",
+            bounds = { 5376, 5120, 5888, 5632 }, nameKey = "UI_MinidoracatMiniMapModMaps_RiversideMansion" },
+        { zip = "RMSafeHouseEmpty.pyramid.zip", mapMod = "RMSafeHouseEmpty", mapDir = "RMSafeHouseEmpty",
+            bounds = { 5376, 5120, 5888, 5632 }, nameKey = "UI_MinidoracatMiniMapModMaps_RiversideMansionEmpty" },
+        { zip = "RMSafeHouseWoodEmpty.pyramid.zip", mapMod = "RMSafeHouseWoodEmpty", mapDir = "RMSafeHouseWoodEmpty",
+            bounds = { 5376, 5120, 5888, 5632 }, nameKey = "UI_MinidoracatMiniMapModMaps_RiversideMansionWood" },
         { zip = "RustBury.pyramid.zip", mapMod = "rustbury_2026_b42", mapDir = "RustBury",
             streetSupplement = StreetSupplements["rust-bury"],
             bounds = { 8960, 12544, 9472, 13056 }, nameKey = "UI_MinidoracatMiniMapModMaps_RustBury" },
@@ -413,7 +418,7 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             bounds = { 11776, 6400, 13312, 7680 }, nameKey = "UI_MinidoracatMiniMapModMaps_WestPointExpansion" },
         { zip = "WILDSTEEL.pyramid.zip", mapMod = "WILDSTEEL", mapDir = "WILDSTEEL",
             streetNames = StreetNames["wildsteel"],
-            bounds = { 14336, 5632, 14848, 6144 }, nameKey = "UI_MinidoracatMiniMapModMaps_FortSpiffo" },
+            bounds = { 14080, 5632, 14848, 6144 }, nameKey = "UI_MinidoracatMiniMapModMaps_FortSpiffo" },
         { zip = "Willowbrook Bastion! 2026.pyramid.zip", mapMod = "Willowbrook Bastion! 2",
             mapDir = "Willowbrook Bastion! 2026", streetSupplement = StreetSupplements["willowbrook-bastion-2026"],
             bounds = { 8448, 9472, 9728, 10240 }, nameKey = "UI_MinidoracatMiniMapModMaps_WillowbrookBastion2026" },

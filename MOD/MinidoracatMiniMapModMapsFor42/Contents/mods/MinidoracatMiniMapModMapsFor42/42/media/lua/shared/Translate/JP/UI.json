@@ -64,6 +64,8 @@
     "UI_MinidoracatMiniMapModMaps_RavenCreek": "レイヴンクリーク",
     "UI_MinidoracatMiniMapModMaps_RavenCreekKardinal": "レイヴンクリーク（Kardinal 移植版）",
     "UI_MinidoracatMiniMapModMaps_RiversideMansion": "リバーサイド邸（非公式）",
+    "UI_MinidoracatMiniMapModMaps_RiversideMansionEmpty": "リバーサイド邸（非公式・物資なし版）",
+    "UI_MinidoracatMiniMapModMaps_RiversideMansionWood": "リバーサイド邸（非公式・木製フェンス版）",
     "UI_MinidoracatMiniMapModMaps_RustBury": "ラストベリー",
     "UI_MinidoracatMiniMapModMaps_SafeharborGarrison": "セーフハーバー駐屯地",
     "UI_MinidoracatMiniMapModMaps_SafeWayHamlet": "途安里",

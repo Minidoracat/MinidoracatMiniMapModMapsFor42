@@ -19,7 +19,7 @@
 
 ## 收錄地圖
 
-共 **141 張**（108 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **143 張**（108 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
 **街名翻譯**：下列 **26 組**地圖資料提供繁中／簡中／
@@ -31,8 +31,8 @@
 其餘地圖多半**上游本來就沒有路名資料**（如浣熊市），不是翻譯缺漏——每張地圖有沒有作者道路資料、
 本包有沒有翻譯／修正／補充道路，見 [道路資料清單](docs/road-data.md)（追蹤器每日隨作者更新自動維護）。
 
-**補路**：收錄的 141 張地圖裡，107 張的作者沒附道路資料（`streets.xml`），地圖上就沒有路名，也不能搜尋或導航。
-本包照地圖畫面替其中 88 張描出 3,339 條路（其餘 19 張是地下設施、基地這類沒有對外公路的地圖），
+**補路**：收錄的 143 張地圖裡，109 張的作者沒附道路資料（`streets.xml`），地圖上就沒有路名，也不能搜尋或導航。
+本包照地圖畫面替其中 88 張描出 3,339 條路（其餘 21 張是地下設施、基地這類沒有對外公路的地圖），
 另補作者資料漏掉的 175 條（17 張）與德克丹沒載入 Map Fix 時的 1,033 條，合計 **4,547 條、總長約 58 萬格**
 （同一張圖的不同版本只算一次）；另修正 16 張地圖的作者道路共 1,083 處。
 道路資料和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，路名也該由作者來取。
@@ -134,7 +134,9 @@
 | 浣熊市 | `RaccoonCityB42` | 9728,9728 – 10496,10752 |
 | 渡鴉溪 | `RavenCreekB42` | 4096,14336 – 6656,17920 |
 | 渡鴉溪（Kardinal 移植版） | `kardinal_ravencreek_B42` | 4096,14336 – 7168,18176 |
-| 河畔豪宅（非官方修改版） | `RMSafeHouseUnofficial` | 5376,4864 – 5888,5632 |
+| 河畔豪宅（非官方修改版） | `RMSafeHouseUnofficial`，三版擇一 | 5376,5120 – 5888,5632 |
+| 河畔豪宅（非官方空物資版） | `RMSafeHouseEmpty`，三版擇一 | 5376,5120 – 5888,5632 |
+| 河畔豪宅（非官方木圍欄版） | `RMSafeHouseWoodEmpty`（同樣是空物資），三版擇一 | 5376,5120 – 5888,5632 |
 | 鏽堡鎮 | `rustbury_2026_b42` | 8960,12544 – 9472,13056 |
 | 安泊戍鎮 | `modid`（上游作者未改佔位符，非錯誤） | 11520,10496 – 12800,11520 |
 | 途安里 | `SafeWayHamlet` | 12544,10752 – 13056,11520 |
@@ -163,7 +165,7 @@
 | 特雷萊 4x4（Kardinal 移植版） | `Trelai_B42` | 6400,6400 – 7936,7936 |
 | Z 村 | `VilaZMap` | 9472,9472 – 9984,9984 |
 | 西點擴張區 | `WestPointExpansionB42` | 11776,6400 – 13312,7680 |
-| 斯皮福堡（WILDSTEEL） | `WILDSTEEL` | 14336,5632 – 14848,6144 |
+| 斯皮福堡（WILDSTEEL） | `WILDSTEEL` | 14080,5632 – 14848,6144 |
 | 柳溪堡壘 2026 | `Willowbrook Bastion! 2`（完整版）、`Willowbrook Bastion! MO`（純地圖版），兩者擇一 | 8448,9472 – 9728,10240 |
 | 四葉草湖畔農莊 | `Clover Lake` | 9472,8960 – 9984,9984 |
 | 四葉草湖 316 號公路 | `Clover Lake Highway KY-316`（與上者同 Workshop 項目，接四葉草湖、Sleeper Road 與 Riverside Road，兩張共用兩個地塊） | 9472,7936 – 10752,9216 |
@@ -214,6 +216,7 @@
 
 ### 新增地圖的限制與衝突
 
+- [WILDSTEEL - FORT SPIFFO](https://steamcommunity.com/sharedfiles/filedetails/?id=3691773420)：和 SecretZ 購物中心共用 2 個地塊（x 14080–14336、y 5632–6144）。兩邊在那裡都是原版同一片工地，建築相同、只有草地略有不同，可以一起用。
 - [Foxtrot Warehouse](https://steamcommunity.com/sharedfiles/filedetails/?id=3600377019)（原作者 Caçador）：4 個地塊全部與 Atlanta 重疊，請二選一；本包收錄圖片不代表兩張原地圖可共用。
 - [Atlas Underground Complex](https://steamcommunity.com/sharedfiles/filedetails/?id=3717208771)（原作者 SD JUAN）：**只提供地表頂視圖，不提供地下樓層平面圖**。實際地塊與淺草湖畔小鎮、Atlanta、馬爾德勞軍事檢查站－天橋、日落湖鎮、SecretZ 三月嶺研究設施及十字路口檢查站部分重疊；不保證混用相容。
 - 兩張圖都沒有上游 `streets.xml`，本次不新增街名翻譯或導航路網；亦不自動加入全地圖測試組合，避免與既有地圖同時載入。

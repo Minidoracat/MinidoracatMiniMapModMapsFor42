@@ -64,6 +64,8 @@
     "UI_MinidoracatMiniMapModMaps_RavenCreek": "Raven Creek",
     "UI_MinidoracatMiniMapModMaps_RavenCreekKardinal": "Raven Creek (Kardinal-Portierung)",
     "UI_MinidoracatMiniMapModMaps_RiversideMansion": "Riverside Mansion (inoffiziell)",
+    "UI_MinidoracatMiniMapModMaps_RiversideMansionEmpty": "Riverside Mansion (inoffiziell, ohne Beute)",
+    "UI_MinidoracatMiniMapModMaps_RiversideMansionWood": "Riverside Mansion (inoffiziell, Holzzaun)",
     "UI_MinidoracatMiniMapModMaps_RustBury": "RustBury",
     "UI_MinidoracatMiniMapModMaps_SafeharborGarrison": "Safeharbor Garrison",
     "UI_MinidoracatMiniMapModMaps_SafeWayHamlet": "SafeWayHamlet",

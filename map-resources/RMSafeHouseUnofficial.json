@@ -3,7 +3,7 @@
   "mapDir": "RMSafeHouseUnofficial",
   "rawRecords": 5,
   "aliases": {},
-  "cells300": [[18, 17]],
+  "cells300": [],
   "entries": [
     {"cat": "farm", "rects": [[5553, 5313, 6, 12]], "bbox": [5553, 5313, 6, 12], "underground": false},
     {"cat": "farm", "rects": [[5620, 5273, 3, 3]], "bbox": [5620, 5273, 3, 3], "underground": false},

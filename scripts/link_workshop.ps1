@@ -108,6 +108,8 @@ $MapModExclude = @(
     # Willowbrook Bastion! MO：柳溪堡壘 2026 的純地圖版，與 2026 版同 mapDir、圖資相同、mod.info 互斥；
     # 兩個都進 Mods= 會讓同路徑的 loot lua 互相覆蓋。同樣取本體，MO 的掛載用 E2E 單圖變體驗。
     'Willowbrook Bastion! MO',
+    # 河畔豪宅的空物資版與木圍欄版：和一般版 mod.info 互斥、同座標，取本體；掛載用 E2E 單圖變體驗。
+    'RMSafeHouseEmpty', 'RMSafeHouseWoodEmpty',
     # Snake's ModPack Build 42：作者只支援單人（Workshop 簡介「MP compatibility coming soon」），
     # 且多張與已在 maptest 的地圖整格重疊（Military Complex 落在 DuoDuoCity 裡、SnakeVille 與 hunter's base）。
     # 掛載用 E2E 單機情境 snake-sp 驗。
