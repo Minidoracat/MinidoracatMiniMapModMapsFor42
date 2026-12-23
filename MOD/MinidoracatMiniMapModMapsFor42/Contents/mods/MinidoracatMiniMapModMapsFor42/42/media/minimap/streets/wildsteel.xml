@@ -15,20 +15,20 @@
     </street>
     <street name="Fort Spiffo Rd 03 (MiniMap)" width="5">
         <points>
-            <point x="14181.0" y="5927.0"/>
-            <point x="14158.5" y="5904.0"/>
             <point x="14159.0" y="5698.5"/>
+            <point x="14158.5" y="5904.0"/>
+            <point x="14181.0" y="5927.0"/>
         </points>
     </street>
     <street name="Fort Spiffo Rd 04 (MiniMap)" width="7">
         <points>
-            <point x="14161.0" y="5854.0"/>
-            <point x="14185.0" y="5847.0"/>
-            <point x="14210.5" y="5840.0"/>
-            <point x="14215.0" y="5834.0"/>
-            <point x="14226.5" y="5831.5"/>
-            <point x="14237.5" y="5820.0"/>
             <point x="14237.5" y="5699.0"/>
+            <point x="14237.5" y="5820.0"/>
+            <point x="14226.5" y="5831.5"/>
+            <point x="14215.0" y="5834.0"/>
+            <point x="14210.5" y="5840.0"/>
+            <point x="14185.0" y="5847.0"/>
+            <point x="14161.0" y="5854.0"/>
         </points>
     </street>
 </streets>
