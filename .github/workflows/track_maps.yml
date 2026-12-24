@@ -46,7 +46,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.sha }} # 三 job 釘同一 snapshot（觸發時的 default branch tip），中途 push 不會造成跨版本 producer/consumer
           persist-credentials: false # dry-run 不推送，不留憑證
@@ -63,7 +63,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.sha }} # 三 job 釘同一 snapshot（觸發時的 default branch tip），中途 push 不會造成跨版本 producer/consumer
           persist-credentials: false
@@ -87,7 +87,7 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.sha }} # 三 job 釘同一 snapshot（觸發時的 default branch tip），中途 push 不會造成跨版本 producer/consumer
           persist-credentials: false
@@ -118,7 +118,7 @@ jobs:
       issues: write
       contents: write
     steps:
-      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.sha }} # 三 job 釘同一 snapshot（觸發時的 default branch tip），中途 push 不會造成跨版本 producer/consumer
           fetch-depth: 0 # rebase onto origin 需完整歷史
