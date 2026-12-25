@@ -205,7 +205,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [*] We also corrected the authors' road data on 16 maps: 170 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
 [h3]Why the roads are numbered[/h3]
-Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, a map shows no street names and you can't search or navigate there.
+Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, the roads a map adds have no names and you can't search for them or navigate along them.
 We won't make up a story for someone else's town. All we can do is trace each road from the map and name it "<map name> Rd NN (MiniMap)". Numbers start at 01 on each map and stay with a road when we adjust it.
 [h3]For map authors[/h3]
 [list]
@@ -297,10 +297,11 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Foxtrot Warehouse[/b]: fully overlaps Atlanta; choose one.
 [*] [b]Raven Creek[/b]: the original and its Kardinal port are either-or.
 [*] [b]Willowbrook Bastion[/b]: choose either the full 2026 version or 2026 Map Only. The author removed the original version. Do not switch an existing save from the original to either remake.
-[*] [b]Coryerdon[/b]: the older port, the 2026 port and the 42.22 port (by three different authors) cover the same area; choose one. The first two share the same mod ID, so the minimap shows the matching image based on which map folder the server loads (Coryerdon B42 or Coryerdon). The 42.22 port has no added roads yet.
-[*] [b]Uncle Red's Bunker[/b]: choose one of the original, Remaster and Redux versions. It partly overlaps SecretZ Crossroads Checkpoint; choose one. It shares cells with Muldraugh 1993, Muldraugh Checkpoint - Overpass, SecretZ Checkpoint 5 and Snake Mansion, but the contents don't overlap, so they can be used together.
-[*] [b]Rosewood VHS & Gun Stores[/b]: shares cells with KillMingLake and Trapala Lake Town, but the contents don't overlap, so they can be used together. The author stopped at 42.19. Rosewood Road in the current game is about 64 tiles further east, so the road at this map's north edge no longer lines up and you have to cross a strip of grass.
-[*] [b]Westpoint Fire and Mall[/b]: shares a cell with Sunset Tower, but the contents don't overlap, so they can be used together. The part of the vanilla Main St inside this map has no street name or navigation; we haven't added it yet.
+[*] [b]Coryerdon[/b]: the older port, the 2026 port and the 42.22 port (by three different authors) cover the same area; choose one. The first two share the same mod ID, so the minimap shows the matching image based on which map folder the server loads (Coryerdon B42 or Coryerdon). The 42.22 port has no navigation in town yet. All three partly overlap Taylorsville; choose one.
+[*] [b]Uncle Red's Bunker[/b]: choose one of the original, Remaster and Redux versions. Partly overlaps SecretZ Crossroads Checkpoint; choose one. Fine with any one of Muldraugh 1993, Muldraugh Checkpoint - Overpass, SecretZ Checkpoint 5 or Snake Mansion (no real overlap).
+[*] [b]Rosewood VHS & Gun Stores[/b]: fine with KillMingLake or Trapala Lake Town (no real overlap). Made for 42.19; Rosewood Road has since moved. Navigation and AutoDrive still follow vanilla roads, which partly run through grass and trees here, so steer by eye.
+[*] [b]Westpoint Fire and Mall[/b]: fine with Sunset Tower (no real overlap). Main St, River Walk Road and Carlow Road have no name or navigation inside this map yet, so routes from the west detour a lot. 16 nearby vanilla houses lose their room data, so their loot may be wrong. It uses tile packs it doesn't list, so some objects may be missing.
+[*] [b]Louisville Mall Base[/b]: no overlaps. It includes parking data for the whole older game map, so more vehicles may spawn everywhere. Conflicts with Project Indiana Expansion (author's note).
 [*] [b]Nellis Air Force Base[/b]: overlaps Blackpine County and Atlanta; choose one.
 [*] [b]Mount Crow City[/b]: mostly overlaps Camden County and slightly overlaps SafeWayHamlet and AnruisiTown; choose one.
 [*] [b]DuoDuo City[/b]: overlaps the edge cells of Haven Fall and Nettle Township, and one corner cell each of Tikitown and Trelai 4x4; choose one.

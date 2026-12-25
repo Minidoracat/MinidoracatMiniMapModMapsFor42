@@ -111,9 +111,9 @@ def loot_files(name: str, lua_texts: dict[str, str]) -> list[str]:
 
 def own_areas(areas: list[dict], cells: set[tuple[int, int]]) -> list[dict]:
     """只留碰到本圖地塊的停車區：有作者把整份原版 objects.lua 帶進來（Louisville Mall Base 575 區有 574 區在地塊外）。"""
-    return [a for a in areas if any((cx, cy) in cells
-                                    for cx in range(a["box"][0] // 256, a["box"][2] // 256 + 1)
-                                    for cy in range(a["box"][1] // 256, a["box"][3] // 256 + 1))]
+    return [a for a in areas if any((cx, cy) in cells for x, y, w, h in a["rects"]
+                                    for cx in range(x // 256, (x + w - 1) // 256 + 1)
+                                    for cy in range(y // 256, (y + h - 1) // 256 + 1))]
 
 
 def _loot_rank(rel: str, text: str) -> int:
@@ -414,7 +414,9 @@ def mod_lua_texts(mod_root: Path) -> dict[str, str]:
 def bake_parking(hit: dict) -> tuple[list[dict], dict]:
     # 地圖 MOD 的 worldmap.xml 把停車場也畫成道路，不做貼路排除（見主 MOD gen_parking_data.py 檔頭）
     areas, stats = _parking().bake(hit["path"], rp.PZMAP, use_roads=False)
-    own = own_areas(areas, {tuple(map(int, p.stem.split("_"))) for p in hit["path"].glob("[0-9]*_[0-9]*.lotheader")})
+    # 同 MOD 的地圖資料夾一起載入，合起來算：snakeville_0 的 objects.lua 寫了 snakeville_1 的停車場
+    own = own_areas(areas, {tuple(map(int, p.stem.split("_")))
+                            for p in hit["path"].parent.glob("*/[0-9]*_[0-9]*.lotheader")})
     return own, {**stats, "kept": len(own)}
 
 
@@ -661,9 +663,11 @@ def cmd_selftest() -> int:
             "rooms": [{"name": "NoLoot", "level": 0, "rects": [[50, 50, 4, 4]]},
                       {"name": "FooRoom", "level": 0, "rects": [[50, 50, 2, 2]]}]}]
     park = [{"rects": [(0, 0, 6, 5)], "box": (0, 0, 5, 4), "cap": 2, "icon": True}]  # gen_parking_data.bake 的一區
-    edge = {**park[0], "box": (250, 0, 257, 4)}
-    ok("停車區只留碰到本圖地塊的（跨界留、地塊外丟）",
-       own_areas([park[0], edge, {**park[0], "box": (512, 0, 517, 4)}], {(1, 0)}) == [edge])
+    # 地塊 (1,1)＝256–511：從左上、右下跨進來的留；貼邊不進來的、外框碰到但停車格沒進來的 L 形丟
+    keep = [{"rects": [(250, 250, 7, 7)]}, {"rects": [(511, 511, 6, 15)]}]
+    drop = [{"rects": [(250, 256, 6, 15)]}, {"rects": [(256, 250, 15, 6)]}, {"rects": [(512, 256, 6, 5)]},
+            {"rects": [(249, 256, 6, 15), (256, 240, 6, 15)]}]
+    ok("停車區只留停車格碰到本圖地塊的", own_areas(keep + drop, {(1, 1)}) == keep)
     # gen_pump_data.bake 的一處（兩台）經 pump_rows
     pumps = pump_rows([{"rects": [(10, 20, 1, 2), (13, 20, 1, 2)], "box": (10, 20, 13, 21)}])
     scans = [{"zip": "A.pyramid.zip", "mapDir": "Town A", "raw": raw, "lua": texts, "cells300": [(1, 2)],

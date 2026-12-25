@@ -205,7 +205,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
-道路資料（streets.xml）和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，哪條是大街、哪條通往舊工廠，也該由作者來取名。作者沒附時，地圖上沒有路名，也不能搜尋或導航。
+道路資料（streets.xml）和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，哪條是大街、哪條通往舊工廠，也該由作者來取名。作者沒附時，作者新增的路在地圖上沒有路名，也不能搜尋或導航。
 我們不替別人的城鎮編故事，只能照地圖畫面一條條描出道路，用「地圖名 NN 號路（小地圖補）」命名。號碼在每張地圖各自從 01 編起，修線時保留原號。
 [h3]給地圖作者[/h3]
 [list]
@@ -297,10 +297,11 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Foxtrot Warehouse[/b]：全部地塊與 Atlanta 重疊，請二選一。
 [*] [b]Raven Creek[/b]：原版與 Kardinal 移植版二選一。
 [*] [b]Willowbrook Bastion[/b]：2026 完整版與純地圖版（Map Only）二選一。作者已移除原版，請勿在原版存檔直接切換到 2026 版。
-[*] [b]Coryerdon[/b]：舊移植版、2026 移植版與 42.22 移植版（三位不同的作者）整張重疊，只能選一個。前兩版的 mod id 相同，小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。42.22 移植版還沒有補充道路。
-[*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 同格但內容不重疊，可以一起用。
-[*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，現在的原版 Rosewood Road 往東移了約 64 格，這張圖北邊的路接不上，要開過一小段草地。
-[*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。原版 Main St 在這張圖範圍內的路段沒有路名與導航，還沒補。
+[*] [b]Coryerdon[/b]：舊移植版、2026 移植版與 42.22 移植版（三位不同的作者）整張重疊，只能選一個。前兩版的 mod id 相同，小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。42.22 移植版還沒有補充道路，鎮內不能導航；西橋同樣被路障封死，開車進不了鎮。三版都和 Taylorsville 部分重疊，建議擇一。
+[*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 分別搭配時內容不重疊，可以一起用。
+[*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，現在的原版 Rosewood Road 往東移了約 64 格，這張圖北邊的路接不上，要開過一小段草地。導航與自動駕駛仍沿原版路線走，在這張圖裡有一段是草地和樹，附近請自己看路開。
+[*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。原版 Main St、River Walk Road、Carlow Road 在這張圖範圍內的路段沒有路名與導航，還沒補，從西邊過去導航會繞一大圈。附近 16 棟原版房屋外觀還在，但會少掉房間資料，裡面的物資可能不正常。作者用了好幾個材質包卻沒寫在需求裡，沒裝的話部分物件會消失。
+[*] [b]Louisville Mall Base[/b]：和收錄的地圖都不重疊。作者的檔案帶了整份舊版地圖的停車格資料，啟用後全地圖的車可能變多。作者提醒和 Project Indiana Expansion（未收錄）衝突。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。
 [*] [b]DuoDuo City[/b]：與 Haven Fall、Nettle Township 邊緣地塊重疊，另與 Tikitown、Trelai 4x4 各重疊一個角落地塊，請擇一。

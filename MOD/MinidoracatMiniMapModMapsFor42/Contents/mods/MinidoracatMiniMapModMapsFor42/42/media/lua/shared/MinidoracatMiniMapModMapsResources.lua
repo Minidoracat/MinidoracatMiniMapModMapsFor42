@@ -11297,10 +11297,6 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { cat = "storage", rn = 2, r = { { x = 11887, y = 9788, w = 20, h = 22 }, { x = 11887, y = 9810, w = 7, h = 3 } }, b = { x = 11878, y = 9788, w = 29, h = 36 } },
         count = 23,
     },
-    parking = {
-        { rn = 1, r = { { x = 10828, y = 10026, w = 5, h = 18 } }, b = { x = 10828, y = 10026, w = 5, h = 18 }, i = 1 },
-        count = 1,
-    },
     aliases = {
         ["laboratorybunker"] = "medicalstorage",
     },
@@ -11422,7 +11418,6 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         count = 33,
     },
     parking = {
-        { rn = 2, r = { { x = 13529, y = 5735, w = 5, h = 54 }, { x = 13541, y = 5743, w = 10, h = 36 } }, b = { x = 13529, y = 5735, w = 22, h = 54 }, i = 1 },
         { rn = 1, r = { { x = 13569, y = 5844, w = 63, h = 5 } }, b = { x = 13569, y = 5844, w = 63, h = 5 }, i = 1 },
         { rn = 1, r = { { x = 13574, y = 5823, w = 48, h = 10 } }, b = { x = 13574, y = 5823, w = 48, h = 10 }, i = 1 },
         { rn = 1, r = { { x = 13587, y = 5922, w = 42, h = 5 } }, b = { x = 13587, y = 5922, w = 42, h = 5 }, i = 1 },
@@ -11449,7 +11444,7 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
         { rn = 1, r = { { x = 13960, y = 5971, w = 87, h = 5 } }, b = { x = 13960, y = 5971, w = 87, h = 5 }, i = 1 },
         { rn = 3, r = { { x = 13982, y = 5918, w = 4, h = 3 }, { x = 13987, y = 5913, w = 4, h = 3 }, { x = 13987, y = 5923, w = 4, h = 3 } }, b = { x = 13982, y = 5913, w = 9, h = 13 }, i = 1 },
         { rn = 2, r = { { x = 14011, y = 5870, w = 10, h = 60 }, { x = 14029, y = 5871, w = 10, h = 60 } }, b = { x = 14011, y = 5870, w = 28, h = 61 }, i = 1 },
-        count = 27,
+        count = 26,
     },
     pumps = {
         { n = 4, r = { { x = 13730, y = 5664, w = 1, h = 2 }, { x = 13730, y = 5668, w = 1, h = 2 }, { x = 13744, y = 5664, w = 1, h = 2 }, { x = 13744, y = 5668, w = 1, h = 2 } }, b = { x = 13730, y = 5664, w = 15, h = 6 } },
