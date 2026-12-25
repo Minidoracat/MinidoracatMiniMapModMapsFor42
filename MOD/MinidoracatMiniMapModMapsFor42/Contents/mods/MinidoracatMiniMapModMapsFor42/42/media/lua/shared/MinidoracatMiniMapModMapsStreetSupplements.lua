@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 107 個 dataset／3788 條補充道路
+-- 108 個 dataset／3789 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -2377,6 +2377,15 @@ Supplements["dirkerdam"] = {
             ["Dirkerdam Rd 1032 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_dirkerdam_1032",
             ["Dirkerdam Rd 1033 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_dirkerdam_1033",
         },
+    },
+}
+
+-- ==== dirkerdam-map-fix (DirkerdamMapFix / Dirkerdam Integrated B42 Fix) ====
+Supplements["dirkerdam-map-fix"] = {
+    schemaVersion = 1, mapMod = "DirkerdamMapFix", mapDir = "Dirkerdam Integrated B42 Fix",
+    file = "media/minimap/streets/dirkerdam-map-fix.xml", upstreamStreetCount = 696, roadCount = 1,
+    names = {
+        ["Dirkerdam Rd 1034 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_dirkerdam-map-fix_1034",
     },
 }
 

@@ -189,13 +189,14 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
 [tr][td]No road data from the author[/td][td]87 (of 108)[/td][td]3,327[/td][td]about 360,000 tiles[/td][/tr]
 [tr][td]Author road data with gaps[/td][td]18[/td][td]179[/td][td]about 33,000 tiles[/td][/tr]
-[tr][td]Dirkerdam (without Map Fix)[/td][td]1[/td][td]1,033[/td][td]about 187,000 tiles[/td][/tr]
-[tr][td][b]Total[/b][/td][td][b]106[/b][/td][td][b]4,539[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[tr][td]Dirkerdam[/td][td]1[/td][td]1,034[/td][td]about 187,000 tiles[/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]106[/b][/td][td][b]4,540[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
 [*] The other 21 maps without road data are underground complexes, bases, farms and similar maps with no public roads, so nothing was added there.
-[*] We also corrected the authors' road data on 16 maps: 170 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
+[*] Dirkerdam uses 1,033 of these roads without Map Fix. With Map Fix loaded it uses 34 (Rd 01–33 and the checkpoint lane, Rd 1034) and takes the rest from Map Fix.
+[*] We also corrected the authors' road data on 16 maps: 182 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
 [h3]Why the roads are numbered[/h3]
 Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, a map shows no street names and you can't search or navigate there.
@@ -248,16 +249,18 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Daisy County[/b]: Names on 44 streets no longer appear twice. Take No. 04 to reach Weinifan Street. For Orchid Court, choose a junction south of the barricades.
 [*] [b]Mount Crow City[/b]: Navigation follows the separate carriageways of Timberline Way instead of crossing the fence at the west end.
 [*] [b]Delta Creek Munitions[/b]: reconnects a stretch each of the vanilla Trinca Road and Jasper Road east of the complex, searchable as "Delta Creek Munitions Rd 01 (MiniMap)" and "Delta Creek Munitions Rd 02 (MiniMap)". The roads inside the complex are not added.
-[*] [b]Dirkerdam[/b]: Update both MiniMap and this pack. Both modes include Rd 01–33. Without Dirkerdam Map Fix loaded in the world, you also get Rd 34–1033. Search by road number, e.g. "Dirkerdam Rd 34". Routes stop at the entrances to compounds, bases and private yards. With Map Fix loaded, you get its street names and roads instead of Rd 34–1033. Selected changes:
+[*] [b]Dirkerdam[/b]: Update both MiniMap and this pack. Both modes include Rd 01–33. Without Dirkerdam Map Fix loaded in the world, you also get Rd 34–1033. Search by road number, e.g. "Dirkerdam Rd 34". Routes stop at the entrances to compounds, bases and private yards. With Map Fix loaded, you get its street names and roads instead of Rd 34–1033, plus Rd 1034 at a checkpoint. Selected changes:
 [list]
 [*] Rd 01: about 290 tiles between the bridge north of Brandenburg and the vanilla stretch of the bridge.
 [*] Rds 02 and 03 reconnect about 55 streets in the south-east (around Lincoln Ave, Beachway Ave and Garfield Ave) to the main road network. Rd 02 runs from River Road to Lincoln Ave; the junction is full of junk and leaves only a narrow lane. Rd 03 runs from Garfield Ave to Mack Dr; about 30 tiles in the middle are bare ground.
 [*] Rds 04–08: the opposite carriageways of Highway 11 (west), Bristol Pike, Beachway Road, Montgomery Ave and the east part of Louise Ave. These roads have a tree-lined median, and each side is routed separately.
 [*] Both carriageways of Bristol Pike end west of the fence. The western section keeps Rd 07.
 [*] Lines that doubled back on Stephen Ave and at the west end of River Road are gone, so AutoDrive no longer turns around on the spot.
-[*] Places blocked by a fence or too narrow no longer connect: the north end of Euclid Ave to Prospect Ave, and the east end of Cedar Ave to Church St.
+[*] Places blocked by a fence or too narrow no longer connect: the north ends of Euclid Ave and Quarry Road to Prospect Ave, and the east end of Cedar Ave to Church St. With Map Fix loaded, the south end of Dogwood Lane and the gap on Euclid Ave east of Spring Ave are only two tiles wide, so routes take Willow Ave instead.
+[*] With Map Fix loaded (MiniMap 0.52.0 or later): two tall fences have no opening; one runs along Prospect Ave, the other crosses Emily Ave. The canal bridges on Dolores Lane and New York Ave and the gates on Karen Ave are sealed as well. Routes go around them, so a place just across the fence can mean an extra 0.9–1.9 km.
 [*] The 5th Ave link to Old Turnpike passes between the two posts in the junction.
-[*] The median fence on Mauri Ave blocks through traffic at Main Ave and Cedar Ave. There is also a median at the west end of Cypress Lane. Routes avoid those false junctions (requires an updated MiniMap). Watch for checkpoints when travelling north or south on Mauri Ave.
+[*] The median fence on Mauri Ave blocks through traffic at Main Ave and Cedar Ave. There is also a median at the west end of Cypress Lane. Routes avoid those false junctions (requires an updated MiniMap).
+[*] With Map Fix loaded (MiniMap 0.52.0 or later): the north end of Mauri Ave is a checkpoint, and routes follow its actual lane (Rd 1034). Its three gates are unlocked, but you have to get out and open them. AutoDrive cannot get through them and takes a long detour, so drive through the checkpoint yourself, then start it.
 [*] The pack adjusts 66 road widths and realigns US Highway 13, Newport Road and Colonial Dr (MiniMap 0.47.0 or later). Check your clearance on bends and narrow roads.
 [/list]
 [*] [b]JIB Peanut Butter Factory[/b]: reconnects about 300 tiles of the vanilla KY-841 (both carriageways) and One Horse Road in front of the factory, searchable as names like "JIB Peanut Butter Factory Rd 01 (MiniMap)".

@@ -86,11 +86,13 @@
   - 路寬校正 66 條：作者標的路寬和實際路面不符（例如有分隔島的林蔭大道只標一條車道，或標得比路面寬），自動駕駛的靠右位置會落到分隔島或路邊；改成實際路面寬後靠右行駛落在車道上
   - 道路中線平移到路面中心 3 條：作者畫的道路中線偏到路邊（甚至畫在路外），路寬也標得比路面寬，自動駕駛靠右行駛時車身會壓出路面、擦路邊；把線逐點平移到實際路面中心並改成實際路寬後，靠右落在車道上
   - 分隔路拆成兩條車道線 5 條：作者把有中央分隔帶的路只畫一條中線、線落在分隔帶上或其中一側車道上；改成兩側車道各一條線（對向車道由本包補充道路提供），自動駕駛不再沿分隔帶的樹走、也不再壓到對向車道
-  - 穿過圍籬的路口斷開 2 處：作者的路尾穿過圍籬接到隔壁路，導航以為相通、實際過不去；把路尾退回圍籬前，導航改走真正的路口
+  - 穿過圍籬的路口斷開 3 處：作者的路尾穿過圍籬接到隔壁路，導航以為相通、實際過不去；把路尾退回圍籬前，導航改走真正的路口
   - 穿過分隔圍籬的路段從導航拿掉 2 處：作者的路直直穿過另一條路的中央分隔圍籬，導航把它當成可以穿越的路口；地圖照原樣畫，導航不再從圍籬穿過去（需要主 MOD 新版）
-  - 隔著圍籬／分隔帶的兩條路不連 2 條：兩條路在地圖上交叉或碰在一起，中間其實隔著圍籬或種樹的分隔帶；地圖照原樣畫，導航不再把它們當成路口（需要主 MOD 新版）
-  - 補充道路 33 條，可搜尋 `德克丹 01 號路（小地圖補）`～`德克丹 33 號路（小地圖補）`（英文 `Dirkerdam Rd 01 (MiniMap)`～`Dirkerdam Rd 33 (MiniMap)`）
-  - 世界沒有載入 `Dirkerdam Integrated B42 Fix` 時，改用獨立的完整補線 1033 條（上一行的 33 條之外再補 1000 條），可搜尋 `德克丹 01 號路（小地圖補）`～`德克丹 1033 號路（小地圖補）`（英文 `Dirkerdam Rd 01 (MiniMap)`～`Dirkerdam Rd 1033 (MiniMap)`）
+  - 隔著圍籬／分隔帶的兩條路不連 1 條：兩條路在地圖上交叉或碰在一起，中間其實隔著圍籬或種樹的分隔帶；地圖照原樣畫，導航不再把它們當成路口（需要主 MOD 新版）
+  - 封路或錯位路段 12 條：導航略過有固定障礙、穿水或離開路面的路段，地圖仍保留作者的街名；請從可通行的一側進入
+  - `DirkerdamIntegratedB42`：補充道路 33 條，可搜尋 `德克丹 01 號路（小地圖補）`～`德克丹 33 號路（小地圖補）`（英文 `Dirkerdam Rd 01 (MiniMap)`～`Dirkerdam Rd 33 (MiniMap)`）
+  - `DirkerdamIntegratedB42`：世界沒有載入 `Dirkerdam Integrated B42 Fix` 時，改用獨立的完整補線 1033 條（上一行的 33 條之外再補 1000 條），可搜尋 `德克丹 01 號路（小地圖補）`～`德克丹 1033 號路（小地圖補）`（英文 `Dirkerdam Rd 01 (MiniMap)`～`Dirkerdam Rd 1033 (MiniMap)`）
+  - `DirkerdamMapFix`：補充道路 1 條，可搜尋 `德克丹 1034 號路（小地圖補）`（英文 `Dirkerdam Rd 1034 (MiniMap)`）
 - **多多市（DuoDuo City）**
   - 補充道路 643 條，可搜尋 `多多市 01 號路（小地圖補）`～`多多市 643 號路（小地圖補）`（英文 `DuoDuo City Rd 01 (MiniMap)`～`DuoDuo City Rd 643 (MiniMap)`）
 - **迴音河軍事基地（EchoCreek Military Base）**
@@ -309,7 +311,7 @@
 | 科里爾登（2026 移植版）<br>Coryerdon (2026 port) | [3821470553](https://steamcommunity.com/sharedfiles/filedetails/?id=3821470553) | ❌ 無 | — | — | ✅ 103 條 |
 | 雛菊郡<br>Daisy County | [3390753141](https://steamcommunity.com/sharedfiles/filedetails/?id=3390753141) | ✅ 44 條 | ✅ 44 條 | 輪廓道路改中心線 37 條、封路或錯位路段 7 條 | ✅ 4 條 |
 | 拂曉鎮<br>Dawn Town | [3666180085](https://steamcommunity.com/sharedfiles/filedetails/?id=3666180085) | ❌ 無 | — | — | ✅ 1 條 |
-| 德克丹<br>Dirkerdam | [3818766091](https://steamcommunity.com/sharedfiles/filedetails/?id=3818766091) | ✅ 696 條（[3821109144](https://steamcommunity.com/sharedfiles/filedetails/?id=3821109144)） | ✅ 221 條 | 移除多餘轉折點 3 處、路寬校正 66 條、道路中線平移到路面中心 3 條、分隔路拆成兩條車道線 5 條、穿過圍籬的路口斷開 2 處、穿過分隔圍籬的路段從導航拿掉 2 處、隔著圍籬／分隔帶的兩條路不連 2 條 | ✅ 33 條；未載 `Dirkerdam Integrated B42 Fix` 時 1033 條 |
+| 德克丹<br>Dirkerdam | [3818766091](https://steamcommunity.com/sharedfiles/filedetails/?id=3818766091) | ✅ 696 條（[3821109144](https://steamcommunity.com/sharedfiles/filedetails/?id=3821109144)） | ✅ 221 條 | 移除多餘轉折點 3 處、路寬校正 66 條、道路中線平移到路面中心 3 條、分隔路拆成兩條車道線 5 條、穿過圍籬的路口斷開 3 處、穿過分隔圍籬的路段從導航拿掉 2 處、隔著圍籬／分隔帶的兩條路不連 1 條、封路或錯位路段 12 條 | ✅ `DirkerdamIntegratedB42`：33 條；未載 `Dirkerdam Integrated B42 Fix` 時 1033 條<br>✅ `DirkerdamMapFix`：1 條 |
 | 多多市<br>DuoDuo City | [3710155331](https://steamcommunity.com/sharedfiles/filedetails/?id=3710155331) | ❌ 無 | — | — | ✅ 643 條 |
 | 迴音河軍事基地<br>EchoCreek Military Base | [3476333350](https://steamcommunity.com/sharedfiles/filedetails/?id=3476333350) | ❌ 無 | — | — | ✅ 1 條 |
 | 艾德汽車回收場<br>Ed's Auto Salvage | [3478900814](https://steamcommunity.com/sharedfiles/filedetails/?id=3478900814) | ✅ 3 條 | ✅ 3 條 | — | — |

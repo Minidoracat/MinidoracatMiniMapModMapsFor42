@@ -70,7 +70,8 @@ Lua 字串中的非 ASCII 原名以 UTF-8 十進位位元組跳脫，避免 Kahl
   就整份停用、改回作者資料；數目相同的內容改動由追蹤器比對 sha256 開 issue。
 - `highway=trail`（土徑）預設不推導：路面訊號弱、過不了九成落在路面的證據門檻。
 - 補線 `width` 限 1–64 的整數格。座標可含小數；路寬寫小數時遊戲會讀成 5 格，讓窄車道隔欄相接。
-- 德克丹的 `alternate.roads` 只收從 34 起的新線；生成時與 01–33 合成 `dirkerdam-standalone.xml`。
+- 德克丹的 `alternate.roads` 只收 34–1033 的新線；生成時與 01–33 合成 `dirkerdam-standalone.xml`。
+  1034 號（Mauri Ave 檢查站車道）另成 `dirkerdam-map-fix`，掛在 Map Fix 的地圖目錄，沒載 Fix 就不會載入。
   主 MOD 確認世界有載入本體、沒有載入 `alternate.absent_map_dir` 指定的 Fix 目錄才選整份替代檔。
   有載入 Fix 或舊主 MOD 只讀 `dirkerdam.xml` 的 01–33。兩檔不可同掛，既有路號沿用同一組譯名。
 - 各圖目前的道路、來源及補線數量見[道路資料清單](road-data.md)。

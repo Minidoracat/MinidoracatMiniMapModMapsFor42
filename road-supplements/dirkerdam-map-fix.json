@@ -1,0 +1,50 @@
+{
+  "dataset": "dirkerdam-map-fix",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3821109144",
+    "map_mod": "DirkerdamMapFix",
+    "map_dir": "Dirkerdam Integrated B42 Fix",
+    "streets_xml_sha256": "9a619079639d0e99e0712eb323d1dfc1b54385ecb5976fddca4b791e078b6758",
+    "upstream_street_count": 696,
+    "worldmap_xml_sha256": "df63b5693ac531e18869d70a0bcff6972bcc39e7c34fb696316619e35a0f64be",
+    "captured": "2026-12-25",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Dirkerdam",
+    "ch": "德克丹",
+    "cn": "德克丹",
+    "jp": "ダーカーダム"
+  },
+  "retired": [],
+  "roads": [
+    {
+      "no": 1034,
+      "width": 2,
+      "points": [
+        6863,
+        2702,
+        6863,
+        2712.60009765625,
+        6841,
+        2712.60009765625,
+        6841,
+        2749.5,
+        6845.60009765625,
+        2755.5,
+        6846.2001953125,
+        2761.5,
+        6843.5,
+        2767.5,
+        6836.5,
+        2790
+      ],
+      "evidence": {
+        "samples": 111,
+        "on_road": 98,
+        "dirt": 13
+      }
+    }
+  ]
+}

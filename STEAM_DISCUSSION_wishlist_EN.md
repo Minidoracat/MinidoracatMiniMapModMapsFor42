@@ -11,7 +11,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392
 Want a map mod supported? Comment below, or use the [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub issue form[/url] (it goes straight into the dev backlog — fastest).
 
 [h2]🛣️ Maps without road data[/h2]
-108 of the 142 supported maps ship without road data from their authors. We have traced 3,327 roads on 87 of them, and 4,539 roads across all maps. Street names should come from the authors, who know their town's story, so we can only number our roads by map name. If a requested map has no road data either, we add roads when we support it; if an author adds road data later, this pack switches to the author's names automatically. Numbers and details: the "🛣️ How many roads we added" chapter of the guide.
+108 of the 142 supported maps ship without road data from their authors. We have traced 3,327 roads on 87 of them, and 4,540 roads across all maps. Street names should come from the authors, who know their town's story, so we can only number our roads by map name. If a requested map has no road data either, we add roads when we support it; if an author adds road data later, this pack switches to the author's names automatically. Numbers and details: the "🛣️ How many roads we added" chapter of the guide.
 
 [h2]📝 How to request[/h2]
 [list]

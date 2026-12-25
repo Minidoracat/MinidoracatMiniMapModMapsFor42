@@ -708,7 +708,7 @@ KIND_APPROACH = "checkpoint"
 # 同一地圖有成對修正，整組比對，不能只收其中一半。只在重新勘驗後更新。
 _SURVEY_SHA = {
     "daisy-county": "243698689e6e108a009feb9a1974d73661ab82e4d522a43aa956441be78eeb3c",
-    "dirkerdam": "5d61c6803a310a7a016d2ff0c55c09e0e3a876eaf9c95462b0b1533c5fb0cdc2",
+    "dirkerdam": "14a4b278272890716ee229b020da6805575fc3fc9885a9d133ba28962ea26345",
     "megurigaoka-city": "d7ac0f2dfbb59145dad9619ecca2a2ed3a0c0fb74228a9066b566b966682325c",
     "mount-crow-city": "418b05706262c479f9b17b458ab037998d5c28ae1df3fb7c6ab19e8ee1a5f9ef",
     "raven-creek": "21893852a94f7dad20a654d6f90f4d87ae4da4647bb68f6fd0c709206202459e",

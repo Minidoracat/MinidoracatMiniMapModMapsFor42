@@ -150,9 +150,11 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             bounds = { 1280, 1792, 10496, 5632 }, nameKey = "UI_MinidoracatMiniMapModMaps_Dirkerdam" },
         -- Dirkerdam Map Fix（另一位作者）沒有 cell，只帶修好的世界地圖資料與 streets.xml，Map= 規定排在本體正前方。
         -- 街名翻譯要有明寫 mapDir 的來源條目 ⇒ 同 zip/bounds 作 alias（主 MOD 掛載去重）；資源點只由本體條目註冊。
+        -- 補充道路 1034 號（Mauri Ave 檢查站車道）掛 Fix：它和 Mauri 切段是一組，沒載 Fix 的世界不能有。
         -- 必須排在本體條目之後：rebuild_pyramids 等工具同 zip 取第一條可解析的條目渲染
         { zip = "Dirkerdam Integrated B42.pyramid.zip", mapMod = "DirkerdamMapFix", mapDir = "Dirkerdam Integrated B42 Fix",
             streetNames = StreetNames["dirkerdam"], streetRepairs = StreetRepairs["dirkerdam"],
+            streetSupplement = StreetSupplements["dirkerdam-map-fix"],
             bounds = { 1280, 1792, 10496, 5632 }, nameKey = "UI_MinidoracatMiniMapModMaps_Dirkerdam" },
         -- 與海文弗爾（4 cell）、蕁麻鎮（2 cell）、提基鎮與特雷萊 4x4（各 1 cell）地塊重疊＝事實上互斥，各自依啟用 mod 顯示。
         { zip = "DuoDuoCity.pyramid.zip", mapMod = "DuoDuoCity",

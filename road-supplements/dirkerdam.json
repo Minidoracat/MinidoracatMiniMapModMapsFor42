@@ -646,7 +646,9 @@
       }
     }
   ],
-  "retired": [],
+  "retired": [
+    1034
+  ],
   "alternate": {
     "absent_map_dir": "Dirkerdam Integrated B42 Fix",
     "roads": [

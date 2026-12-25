@@ -189,13 +189,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
 [tr][td]作者沒附道路資料[/td][td]87 張（共 108 張）[/td][td]3,327 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
-[tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,539 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td]德克丹[/td][td]1 張[/td][td]1,034 條[/td][td]約 18.7 萬格[/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,540 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
 [*] 作者沒附道路資料的 108 張裡，另外 21 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
-[*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
+[*] 德克丹沒載入 Map Fix 時用 1,033 條；有載入時用 34 條（01–33 號和檢查站的 1034 號），其餘沿用 Map Fix 的道路。
+[*] 另外修正 16 張地圖的作者道路：182 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
 道路資料（streets.xml）和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，哪條是大街、哪條通往舊工廠，也該由作者來取名。作者沒附時，地圖上沒有路名，也不能搜尋或導航。
@@ -248,16 +249,18 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Daisy County（雛菊郡）[/b]：44 條街道的名稱不再重複顯示。從 04 號可進入 Weinifan Street；要去路障另一側的 Orchid Court，請選在路障以南的路口。
 [*] [b]Mount Crow City（烏鴉山市）[/b]：Timberline Way 的雙向車道分開導航，不再從西端穿過圍欄。
 [*] [b]Delta Creek Munitions（德爾塔溪軍火庫）[/b]：接回園區東側原版 Trinca Road、Jasper Road 各一段，搜尋名稱是「德爾塔溪軍火庫 01 號路（小地圖補）」「德爾塔溪軍火庫 02 號路（小地圖補）」。園區內的道路沒有補。
-[*] [b]Dirkerdam（德克丹）[/b]：請一起更新小地圖與地圖包。兩種模式共用 01–33 號。世界沒載入 Dirkerdam Map Fix 時另有 34–1033 號，可搜尋「德克丹 34 號路」這類路號來導航。園區、基地和私人院落只帶到入口。有載入 Map Fix 時沿用它的街名與道路。以下為部分修正。
+[*] [b]Dirkerdam（德克丹）[/b]：請一起更新小地圖與地圖包。兩種模式共用 01–33 號。世界沒載入 Dirkerdam Map Fix 時另有 34–1033 號，可搜尋「德克丹 34 號路」這類路號來導航。園區、基地和私人院落只帶到入口。有載入 Map Fix 時沿用它的街名與道路，另有檢查站的 1034 號。以下為部分修正。
 [list]
 [*] 01 號：Brandenburg 北邊接橋到原版橋段之間約 290 格。
 [*] 02、03 號把東南一帶約 55 條街（Lincoln Ave、Beachway Ave、Garfield Ave 一帶）接回主要路網。02 號是 River Road 接 Lincoln Ave，路口中間堆滿廢棄物，只留一條窄道；03 號是 Garfield Ave 接 Mack Dr，中間約 30 格是土地。
 [*] 04～08 號：Highway 11 西段、Bristol Pike、Beachway Road、Montgomery Ave、Louise Ave 東段的對向車道。這幾條路中間有種樹的分隔帶，兩側車道分開導航。
 [*] Bristol Pike 的兩側車道都在圍籬西側停止，西段保留 07 號。
 [*] Stephen Ave、River Road 西端多畫的折返線已拿掉，自動駕駛不再原地反覆調頭。
-[*] 被圍籬擋住或太窄的地方不再接通：Euclid Ave 北端到 Prospect Ave、Cedar Ave 東段到 Church St。
+[*] 被圍籬擋住或太窄的地方不再接通：Euclid Ave 與 Quarry Road 北端到 Prospect Ave、Cedar Ave 東段到 Church St。有載入 Map Fix 時，Dogwood Lane 南端和 Euclid Ave 在 Spring Ave 東邊的缺口也只有兩格寬，導航改走 Willow Ave。
+[*] 有載入 Map Fix 時（需小地圖 0.52.0 以上）：有兩道高圍籬沒有開口，一道沿著 Prospect Ave，一道橫跨 Emily Ave。Dolores Lane 和 New York Ave 的運河橋、Karen Ave 的關卡也都封死了。導航會繞開，圍籬對面的地點可能要多開約 0.9–1.9 公里。
 [*] 5th Ave 接 Old Turnpike 那段從路口兩根柱子中間過。
-[*] Mauri Ave 在 Main Ave 和 Cedar Ave 的分隔圍籬不能橫越；Cypress Lane 西端也有分隔帶。導航在這幾處會避開錯接（需新版小地圖主 MOD）。沿 Mauri Ave 南北直行仍要留意檢查站。
+[*] Mauri Ave 在 Main Ave 和 Cedar Ave 的分隔圍籬不能橫越；Cypress Lane 西端也有分隔帶。導航在這幾處會避開錯接（需新版小地圖主 MOD）。
+[*] 有載入 Map Fix 時（需小地圖 0.52.0 以上）：Mauri Ave 北端是檢查站，導航走它的實際車道（1034 號）。三道門都沒上鎖，要自己下車打開。自動駕駛開不過這三道門，會改走遠路；請自己開過檢查站再啟動。
 [*] 本包調整 66 條街道的路寬，並校正 US Highway 13、Newport Road、Colonial Dr 的中線（需小地圖 0.47.0 以上）。窄路和彎道仍要留意車身是否超出路面。
 [/list]
 [*] [b]JIB Peanut Butter Factory（JIB 花生醬工廠）[/b]：接回工廠前原版 KY-841（雙向兩條）與 One Horse Road 約 300 格，搜尋名稱是「JIB 花生醬工廠 01 號路（小地圖補）」這種格式。
