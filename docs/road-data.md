@@ -25,8 +25,8 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**142** 張
-- 作者附道路資料（Author road data）：**34** 張；沒有 **108** 張
+- 收錄地圖（Maps）：**149** 張
+- 作者附道路資料（Author road data）：**37** 張；沒有 **112** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**16** 張
 - 本包補充道路（Added roads）：**106** 張
@@ -307,6 +307,7 @@
 | 康斯鎮<br>Constown, KY | [3480990544](https://steamcommunity.com/sharedfiles/filedetails/?id=3480990544) | ❌ 無 | — | — | ✅ 38 條 |
 | 科里爾登<br>Coryerdon | [3502623745](https://steamcommunity.com/sharedfiles/filedetails/?id=3502623745) | ❌ 無 | — | — | ✅ 95 條 |
 | 科里爾登（2026 移植版）<br>Coryerdon (2026 port) | [3821470553](https://steamcommunity.com/sharedfiles/filedetails/?id=3821470553) | ❌ 無 | — | — | ✅ 103 條 |
+| 科里爾登（42.22 移植版）<br>Coryerdon (42.22 port) | [3856103098](https://steamcommunity.com/sharedfiles/filedetails/?id=3856103098) | ❌ 無 | — | — | — |
 | 雛菊郡<br>Daisy County | [3390753141](https://steamcommunity.com/sharedfiles/filedetails/?id=3390753141) | ✅ 44 條 | ✅ 44 條 | 輪廓道路改中心線 37 條、封路或錯位路段 7 條 | ✅ 4 條 |
 | 拂曉鎮<br>Dawn Town | [3666180085](https://steamcommunity.com/sharedfiles/filedetails/?id=3666180085) | ❌ 無 | — | — | ✅ 1 條 |
 | 德克丹<br>Dirkerdam | [3818766091](https://steamcommunity.com/sharedfiles/filedetails/?id=3818766091) | ✅ 696 條（[3821109144](https://steamcommunity.com/sharedfiles/filedetails/?id=3821109144)） | ✅ 221 條 | 移除多餘轉折點 3 處、路寬校正 66 條、道路中線平移到路面中心 3 條、分隔路拆成兩條車道線 5 條、穿過圍籬的路口斷開 2 處、穿過分隔圍籬的路段從導航拿掉 2 處、隔著圍籬／分隔帶的兩條路不連 2 條 | ✅ 33 條；未載 `Dirkerdam Integrated B42 Fix` 時 1033 條 |
@@ -429,3 +430,9 @@
 | 陽光農場<br>Sunshine Farm | [3569932518](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518) | ❌ 無 | — | — | — |
 | 常春藤湖鎮<br>Lake Ivy Township | [3840538897](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897) | ❌ 無 | — | — | ✅ 98 條 |
 | 常春藤湖鎮（屋頂修正版）<br>Lake Ivy Township (Roof Fix) | [3840538897](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897) | ❌ 無 | — | — | ✅ 98 條 |
+| 瑞德叔叔的地堡<br>Uncle Red's Bunker | [3636964628](https://steamcommunity.com/sharedfiles/filedetails/?id=3636964628) | ✅ 1 條 | — | — | — |
+| 瑞德叔叔的地堡（重製版）<br>Uncle Red's Bunker (Remaster) | [3636964628](https://steamcommunity.com/sharedfiles/filedetails/?id=3636964628) | ✅ 1 條 | — | — | — |
+| 瑞德叔叔的地堡（Redux 版）<br>Uncle Red's Bunker (Redux) | [3636964628](https://steamcommunity.com/sharedfiles/filedetails/?id=3636964628) | ✅ 1 條 | — | — | — |
+| 路易斯維爾購物中心基地<br>Louisville Mall Base | [3540209438](https://steamcommunity.com/sharedfiles/filedetails/?id=3540209438) | ❌ 無 | — | — | — |
+| 羅斯伍德錄影帶店與槍店<br>Rosewood VHS & Gun Stores | [3756111134](https://steamcommunity.com/sharedfiles/filedetails/?id=3756111134) | ❌ 無 | — | — | — |
+| 西點消防局與商場<br>Westpoint Fire and Mall | [3673217333](https://steamcommunity.com/sharedfiles/filedetails/?id=3673217333) | ❌ 無 | — | — | — |

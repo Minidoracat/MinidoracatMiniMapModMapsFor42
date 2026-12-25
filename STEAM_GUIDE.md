@@ -2,7 +2,7 @@
 <!-- Steam 指南稿源（繁中）：MOD 的完整說明以本指南為準，簡介只放摘要。格式與同步方式見 pz-family-docs/release.md「完整說明：Steam 指南」 -->
 <!-- 支援地圖表來自 docs/road-data.md（road-scan 產生）；新增／移除地圖或道路資料變動時，同步更新本檔與 STEAM_GUIDE_EN.md -->
 <!-- 標題：📖 小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突 -->
-<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 107 個地圖 MOD（142 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
+<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 112 個地圖 MOD（149 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
 === 🚀 快速上手
 [b]English version:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide[/url]
 
@@ -28,7 +28,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 {{img:region.gif}}
 [i]世界地圖：每張 MOD 地圖都有框線和名稱，框線裡畫出那座鎮。[/i]
 === 🧰 支援地圖（A–M）
-共 107 個地圖 MOD、142 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
+共 112 個地圖 MOD、149 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
 [*] [b]🛠️[/b]：本包修正或補上了道路。下方列出部分城鎮、封路和改道的例子。
@@ -63,6 +63,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Constown, KY[/td][td]康斯鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon[/td][td]科里爾登[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon (2026 port)[/td][td]科里爾登（2026 移植版）[/td][td]🛠️[/td][/tr]
+[tr][td]Coryerdon (42.22 port)[/td][td]科里爾登（42.22 移植版）[/td][td][/td][/tr]
 [tr][td]Daisy County[/td][td]雛菊郡[/td][td]✅ 44 條 🛠️[/td][/tr]
 [tr][td]Dawn Town[/td][td]拂曉鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Delta Creek Munitions[/td][td]德爾塔溪軍火庫[/td][td]🛠️[/td][/tr]
@@ -97,6 +98,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Lake Ivy Township (Roof Fix)[/td][td]常春藤湖鎮（屋頂修正版）[/td][td]🛠️[/td][/tr]
 [tr][td]Li Shiya's Safehouse[/td][td]李詩雅的安全屋[/td][td]🛠️[/td][/tr]
 [tr][td]LittleTownship[/td][td]小鎮區[/td][td]✅ 4 條[/td][/tr]
+[tr][td]Louisville Mall Base[/td][td]路易斯維爾購物中心基地[/td][td][/td][/tr]
 [tr][td]Louisville Riverboat[/td][td]路易斯維爾河船[/td][td][/td][/tr]
 [tr][td]Louisville Shipping Port[/td][td]路易斯維爾貨運港[/td][td]🛠️[/td][/tr]
 [tr][td]LV International Airport[/td][td]路易斯維爾國際機場[/td][td]✅ 22 條 🛠️[/td][/tr]
@@ -131,6 +133,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Riverside Mansion (Unofficial, Empty Start)[/td][td]河畔豪宅（非官方空物資版）[/td][td][/td][/tr]
 [tr][td]Riverside Mansion (Unofficial, Wooden Fence)[/td][td]河畔豪宅（非官方木圍欄版）[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td]羅斯伍德宅院[/td][td][/td][/tr]
+[tr][td]Rosewood VHS & Gun Stores[/td][td]羅斯伍德錄影帶店與槍店[/td][td][/td][/tr]
 [tr][td]RustBury[/td][td]鏽堡鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Safeharbor Garrison[/td][td]安泊戍鎮[/td][td]🛠️[/td][/tr]
 [tr][td]SafeWayHamlet[/td][td]途安里[/td][td]🛠️[/td][/tr]
@@ -169,6 +172,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Tikitown & PowerPlant[/td][td]提基鎮＆發電廠[/td][td]✅ 105 條 🛠️[/td][/tr]
 [tr][td]Trapala Lake Town[/td][td]特拉帕湖鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Trelai 4x4 (Kardinal port)[/td][td]特雷萊 4x4（Kardinal 移植版）[/td][td]🛠️[/td][/tr]
+[tr][td]Uncle Red's Bunker[/td][td]瑞德叔叔的地堡[/td][td]✅ 1 條[/td][/tr]
+[tr][td]Uncle Red's Bunker (Remaster)[/td][td]瑞德叔叔的地堡（重製版）[/td][td]✅ 1 條[/td][/tr]
+[tr][td]Uncle Red's Bunker (Redux)[/td][td]瑞德叔叔的地堡（Redux 版）[/td][td]✅ 1 條[/td][/tr]
 [tr][td]VaultTec Road[/td][td]VaultTec 聯絡道路[/td][td]🛠️[/td][/tr]
 [tr][td]VaultTec Vault - Louisville[/td][td]VaultTec 避難所－路易斯維爾[/td][td]🛠️[/td][/tr]
 [tr][td]VaultTec Vault - Muldraugh[/td][td]VaultTec 避難所－馬爾德勞[/td][td]🛠️[/td][/tr]
@@ -176,6 +182,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Vila Z[/td][td]Z 村[/td][td]🛠️[/td][/tr]
 [tr][td]West Point Expansion[/td][td]西點擴張區[/td][td]✅ 18 條 🛠️[/td][/tr]
 [tr][td]West Point: The Bridge Citadel[/td][td]西點橋城[/td][td]✅ 4 條[/td][/tr]
+[tr][td]Westpoint Fire and Mall[/td][td]西點消防局與商場[/td][td][/td][/tr]
 [tr][td]Wheatfield Town[/td][td]麥田鎮[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest[/td][td]白森林[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest Ridge[/td][td]白森嶺[/td][td]🛠️[/td][/tr]
@@ -187,14 +194,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]87 張（共 108 張）[/td][td]3,327 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]87 張（共 112 張）[/td][td]3,327 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
 [tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,539 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 108 張裡，另外 21 張是地下設施、基地、農場這類沒有對外公路的地圖，沒有補。
+[*] 作者沒附道路資料的 112 張裡，另外 25 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
 [*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
@@ -240,7 +247,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] Brooklawn Blvd 的路寬改成實際寬度，自動駕駛不再壓上中間的花台（需要小地圖主 MOD 0.47.0 以上）。
 [/list]
 [*] [b]Clover Lake Farmhouse（四葉草湖畔農莊）[/b]：接回原版 KY-163 東端約 300 格，搜尋名稱是「四葉草湖畔 01 號路（小地圖補）」。
-[*] [b]Coryerdon（科里爾登）[/b]：兩個移植版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
+[*] [b]Coryerdon（科里爾登，舊移植版與 2026 移植版）[/b]：兩版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
 [list]
 [*] 舊移植版：Rock Ridge Road（01 號）、Crowbar Road（02 號）。
 [*] 2026 移植版：同上兩條，另加 River Walk Road（03 號）、Prewitt Dr（04 號）、Kiss Road（05 號）和 Lipstick Road（06 號）。05 號在樹林前停止，不能一路往東穿過。
@@ -290,7 +297,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Foxtrot Warehouse[/b]：全部地塊與 Atlanta 重疊，請二選一。
 [*] [b]Raven Creek[/b]：原版與 Kardinal 移植版二選一。
 [*] [b]Willowbrook Bastion[/b]：2026 完整版與純地圖版（Map Only）二選一。作者已移除原版，請勿在原版存檔直接切換到 2026 版。
-[*] [b]Coryerdon[/b]：舊移植版與 2026 移植版（另一位作者）的 mod id 相同，二選一；小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。
+[*] [b]Coryerdon[/b]：舊移植版、2026 移植版與 42.22 移植版（三位不同的作者）整張重疊，只能選一個。前兩版的 mod id 相同，小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。42.22 移植版還沒有補充道路。
+[*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 同格但內容不重疊，可以一起用。
+[*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，現在的原版 Rosewood Road 往東移了約 64 格，這張圖北邊的路接不上，要開過一小段草地。
+[*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。原版 Main St 在這張圖範圍內的路段沒有路名與導航，還沒補。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。
 [*] [b]DuoDuo City[/b]：與 Haven Fall、Nettle Township 邊緣地塊重疊，另與 Tikitown、Trelai 4x4 各重疊一個角落地塊，請擇一。
@@ -319,8 +329,8 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 伺服器開不起來，紀錄檔出現 [b]getZombieIntensityForChunk[/b]？這是遊戲本身的問題，和本包無關：某幾張地圖的先後順序放反，伺服器啟動到一半就會關閉。請調整 Map=，不是 Mods=。
 [table]
 [tr][th]要排前面[/th][th]要排後面[/th][/tr]
-[tr][td]Taylorsville[/td][td]Coryerdon B42、Coryerdon、Daisy County[/td][/tr]
-[tr][td]Coryerdon B42、Coryerdon[/td][td]Greenport, KY[/td][/tr]
+[tr][td]Taylorsville[/td][td]Coryerdon B42、Coryerdon、Coryerdon 42.22、Daisy County[/td][/tr]
+[tr][td]Coryerdon B42、Coryerdon、Coryerdon 42.22[/td][td]Greenport, KY[/td][/tr]
 [tr][td]AnruisiTown[/td][td]Camden County B42、Mount Crow City[/td][/tr]
 [tr][td]Camden County B42[/td][td]Atlanta[/td][/tr]
 [tr][td]RaccoonCity[/td][td]Muldraugh 1993 B42[/td][/tr]
@@ -329,7 +339,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 表裡是 Map= 要寫的資料夾名稱。最省事的做法是照抄這個開頭，刪掉沒用到的，其他地圖接在後面，Muldraugh, KY 放最後：
 [code]Map=AnruisiTown;Taylorsville;Coryerdon B42;RaccoonCity;Camden County B42;pzkNewCoalfield;其他地圖;Muldraugh, KY[/code]
 [list]
-[*] 用 Coryerdon 2026 移植版時，把 Coryerdon B42 換成 Coryerdon。
+[*] 用 Coryerdon 2026 移植版時，把 Coryerdon B42 換成 Coryerdon；用 42.22 移植版時換成 Coryerdon 42.22。
 [*] 上一章寫「請擇一」的地圖，排對順序也還是只能選一張。
 [*] 有些組合排反不會崩，但會少掉部分內容，例如機場（lvinternationalairport）要排在貨運港（lvharbor）前面。這類寫在上一章各地圖那一條。
 [*] [b]測試版本[/b]：42.22.2 專用伺服器實測過 Taylorsville 與 Coryerdon B42，放反就崩、對調就能開。其他組合是照同一套規則用地圖檔算出來的；42.23.0 的這段規則沒變，還沒重新實測。

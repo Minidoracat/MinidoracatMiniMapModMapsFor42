@@ -3,7 +3,7 @@
     "build": "27379912",
     "detected_at": "2026-12-14T23:29:43Z"
   },
-  "generated_at": "2026-12-23T12:44:47Z",
+  "generated_at": "2026-12-25T18:39:58Z",
   "items": {
     "2384329562": {
       "last_result": 1,
@@ -425,6 +425,13 @@
       "time_updated": 1755900145,
       "title": "Fort JadeLake"
     },
+    "3540209438": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1791103031,
+      "title": "Louisville Mall Base (B42.20)"
+    },
     "3545473388": {
       "last_result": 1,
       "removed": false,
@@ -523,6 +530,13 @@
       "time_updated": 1784356533,
       "title": "Community Tile Pack"
     },
+    "3636964628": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1788433716,
+      "title": "Uncle Red's Bunker B42"
+    },
     "3638880637": {
       "last_result": 1,
       "removed": false,
@@ -578,6 +592,13 @@
       "removed_at": null,
       "time_updated": 1771088504,
       "title": "[B42 SP/MP]Dawn Town"
+    },
+    "3673217333": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1772018721,
+      "title": "Westpoint Fire and Mall B42"
     },
     "3677600363": {
       "last_result": 1,
@@ -761,6 +782,13 @@
       "time_updated": 1790454203,
       "title": "[B42] Dylan's tiles"
     },
+    "3756111134": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1783251511,
+      "title": "Rosewood VHS & Gun Stores [B42.19]"
+    },
     "3759558202": {
       "last_result": 1,
       "removed": false,
@@ -900,6 +928,13 @@
       "removed_at": null,
       "time_updated": 1796414326,
       "title": "March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.23)"
+    },
+    "3856103098": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1797250425,
+      "title": "Coryerdon [42.22]"
     }
   }
 }

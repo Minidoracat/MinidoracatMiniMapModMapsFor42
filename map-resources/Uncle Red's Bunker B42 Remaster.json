@@ -1,0 +1,13 @@
+{
+  "zip": "Uncle Red's Bunker B42 Remaster.pyramid.zip",
+  "mapDir": "Uncle Red's Bunker B42 Remaster",
+  "rawRecords": 6,
+  "aliases": {},
+  "cells300": [[36, 36]],
+  "entries": [
+    {"cat": "farm", "rects": [[10924, 10858, 12, 18]], "bbox": [10924, 10858, 12, 18], "underground": false},
+    {"cat": "farm", "rects": [[10955, 10860, 11, 9], [10966, 10862, 2, 5]], "bbox": [10955, 10860, 13, 9], "underground": false}
+  ],
+  "parking": [],
+  "pumps": []
+}

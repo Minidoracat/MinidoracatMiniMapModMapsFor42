@@ -54,12 +54,12 @@ Muldraugh 1993 的 cell 41,39，被 RaccoonCity 的 bg300 外溢誤傷）。地�
 掃描只往「低優先」方向走 → **把肇事圖排在 `Map=` 最前面（優先序最高）**，任何 cell 的
 掃描都不會經過它們，會一路落到有正確 lotheader 的目錄（通常是 vanilla）安全返回。
 
-本包收錄的地圖兩兩枚舉（2026-11-10），會崩的先後關係共 10 對，前者必須排在後者前面：
+本包收錄的地圖兩兩枚舉（2026-11-10 的 10 對，2026-12-26 加上科里爾登 42.22 移植版的 2 對），會崩的先後關係共 12 對，前者必須排在後者前面：
 
 | 要排前面 | 要排後面 |
 |---|---|
-| `Taylorsville` | `Coryerdon B42`、`Coryerdon`、`Daisy County` |
-| `Coryerdon B42`、`Coryerdon` | `Greenport, KY` |
+| `Taylorsville` | `Coryerdon B42`、`Coryerdon`、`Coryerdon 42.22`、`Daisy County` |
+| `Coryerdon B42`、`Coryerdon`、`Coryerdon 42.22` | `Greenport, KY` |
 | `AnruisiTown` | `Camden County B42`、`Mount Crow City` |
 | `Camden County B42` | `Atlanta` |
 | `RaccoonCity` | `Muldraugh 1993 B42` |
@@ -71,10 +71,13 @@ Muldraugh 1993 的 cell 41,39，被 RaccoonCity 的 bg300 外溢誤傷）。地�
 Map=AnruisiTown;Taylorsville;Coryerdon B42;RaccoonCity;Camden County B42;pzkNewCoalfield;<其餘任意序>;Muldraugh, KY
 ```
 
-（用科里爾登 2026 移植版時，`Coryerdon B42` 換成 `Coryerdon`。）
+（用科里爾登 2026 移植版時，`Coryerdon B42` 換成 `Coryerdon`；42.22 移植版換成 `Coryerdon 42.22`。）
 
 2026-12-22 改寫指南時離線重算收錄的 141 張，沒有新組合，上表不用加。其中 97 張本機沒有地圖檔，以追蹤基準的邊界當成填滿的矩形近似；
 同一個近似法對已知 10 對算出 9 對，漏的是 `Coryerdon B42` → `Greenport, KY`。11-10 之後新收錄的 7 張都用實際檔案算。
+
+2026-12-26 新收 7 張（科里爾登 42.22、瑞德叔叔的地堡三版、路易斯維爾購物中心基地、羅斯伍德錄影帶店與槍店、西點消防局與商場）
+都用實際檔案，和 2 個 cell 以內的每張收錄圖兩種順序各跑一次 `check_map_conflicts.ps1`：只有上表科里爾登 42.22 那 2 對會崩。
 
 - 與 Coryerdon 作者頁面警告「Coryerdon 必須排在 Taylorsville 下面否則 crash」完全一致
   ——社群早就在個案撞過這顆雷。

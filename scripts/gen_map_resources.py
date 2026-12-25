@@ -109,6 +109,13 @@ def loot_files(name: str, lua_texts: dict[str, str]) -> list[str]:
     return sorted(hits, key=lambda rel: (_loot_rank(rel, lua_texts[rel]), rel))
 
 
+def own_areas(areas: list[dict], cells: set[tuple[int, int]]) -> list[dict]:
+    """只留碰到本圖地塊的停車區：有作者把整份原版 objects.lua 帶進來（Louisville Mall Base 575 區有 574 區在地塊外）。"""
+    return [a for a in areas if any((cx, cy) in cells
+                                    for cx in range(a["box"][0] // 256, a["box"][2] // 256 + 1)
+                                    for cy in range(a["box"][1] // 256, a["box"][3] // 256 + 1))]
+
+
 def _loot_rank(rel: str, text: str) -> int:
     if "distribut" in rel.lower():
         return 0
@@ -404,6 +411,13 @@ def mod_lua_texts(mod_root: Path) -> dict[str, str]:
     return _lua_cache[mod_root]
 
 
+def bake_parking(hit: dict) -> tuple[list[dict], dict]:
+    # 地圖 MOD 的 worldmap.xml 把停車場也畫成道路，不做貼路排除（見主 MOD gen_parking_data.py 檔頭）
+    areas, stats = _parking().bake(hit["path"], rp.PZMAP, use_roads=False)
+    own = own_areas(areas, {tuple(map(int, p.stem.split("_"))) for p in hit["path"].glob("[0-9]*_[0-9]*.lotheader")})
+    return own, {**stats, "kept": len(own)}
+
+
 def scan(hit: dict, poi) -> dict:
     POI_TEMP.mkdir(parents=True, exist_ok=True)
     out = POI_TEMP / f"{stem(hit['zip'])}.poi.json"
@@ -414,8 +428,7 @@ def scan(hit: dict, poi) -> dict:
     pumps, pump_info = bake_pumps(hit)
     return {**hit, "raw": json.loads(out.read_text(encoding="utf-8")),
             "lua": mod_lua_texts(hit["root"]), "cells300": poi.cells300(hit["path"]),
-            # 地圖 MOD 的 worldmap.xml 把停車場也畫成道路，不做貼路排除（見主 MOD gen_parking_data.py 檔頭）
-            "parking": _parking().bake(hit["path"], rp.PZMAP, use_roads=False)[0],
+            "parking": bake_parking(hit)[0],
             "pumps": pumps, "pumpError": None if pumps is not None else pump_info}
 
 
@@ -510,7 +523,6 @@ def cmd_bake(args) -> int:
 
 def cmd_parking(args) -> int:
     """只重算停車場：選到的地圖跑主 MOD gen_parking_data.bake，寫回既有 json 的 parking，資源點不動。"""
-    parking = _parking()
     hits, missing = locate(load_registry(PROJECT_ROOT), args.only, args.prefer)
     if not hits and not missing:
         raise SystemExit(f"❌ 沒有 zip 名含 {args.only!r} 的註冊條目")
@@ -521,7 +533,7 @@ def cmd_parking(args) -> int:
         if doc is None:
             no_doc.append(hit["zip"])
             continue
-        areas, stats = parking.bake(hit["path"], rp.PZMAP, use_roads=False)
+        areas, stats = bake_parking(hit)
         doc["parking"] = parking_rows(areas)
         gsi.write_bytes_atomic(PROJECT_ROOT / RES_DIR_NAME / f"{stem(hit['zip'])}.json",
                                dump_resource(doc).encode("utf-8"))
@@ -649,6 +661,9 @@ def cmd_selftest() -> int:
             "rooms": [{"name": "NoLoot", "level": 0, "rects": [[50, 50, 4, 4]]},
                       {"name": "FooRoom", "level": 0, "rects": [[50, 50, 2, 2]]}]}]
     park = [{"rects": [(0, 0, 6, 5)], "box": (0, 0, 5, 4), "cap": 2, "icon": True}]  # gen_parking_data.bake 的一區
+    edge = {**park[0], "box": (250, 0, 257, 4)}
+    ok("停車區只留碰到本圖地塊的（跨界留、地塊外丟）",
+       own_areas([park[0], edge, {**park[0], "box": (512, 0, 517, 4)}], {(1, 0)}) == [edge])
     # gen_pump_data.bake 的一處（兩台）經 pump_rows
     pumps = pump_rows([{"rects": [(10, 20, 1, 2), (13, 20, 1, 2)], "box": (10, 20, 13, 21)}])
     scans = [{"zip": "A.pyramid.zip", "mapDir": "Town A", "raw": raw, "lua": texts, "cells300": [(1, 2)],

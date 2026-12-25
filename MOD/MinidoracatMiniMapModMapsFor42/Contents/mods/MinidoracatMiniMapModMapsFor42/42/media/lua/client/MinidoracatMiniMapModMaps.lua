@@ -129,6 +129,10 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "Coryerdon.pyramid.zip", mapMod = "CoryerdonB42", mapDir = "Coryerdon",
             streetSupplement = StreetSupplements["coryerdon-2026"],
             bounds = { 7168, 5632, 10752, 7424 }, nameKey = "UI_MinidoracatMiniMapModMaps_Coryerdon2026" },
+        -- 42.22 移植（3856103098，第三位作者）：拿舊移植改的，61 個 cell 相同，差在缺圖的地面換成現有圖磚、少數家具。
+        -- mod id 與地圖資料夾都是自己的；和上面兩版整張重疊，三版擇一。補充道路還沒做（同樣裁掉 Rock Ridge、Crowbar 兩段）
+        { zip = "Coryerdon 42.22.pyramid.zip", mapMod = "Coryerdon4222", mapDir = "Coryerdon 42.22",
+            bounds = { 7168, 5632, 10752, 7424 }, nameKey = "UI_MinidoracatMiniMapModMaps_Coryerdon4222" },
         -- 上游把 44/44 條街全畫成輪廓矩形（width 已表達寬度 ⇒ 重複表達）：引擎在兩條
         -- 長邊各畫一次路名，修正壓成中心線；另於全幅封鎖處切斷導航
         { zip = "Daisy County.pyramid.zip", mapMod = "Daisy County B42 version", mapDir = "Daisy County",
@@ -610,6 +614,26 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "ARC_li_township Roof Fix.pyramid.zip", mapMod = "ARC_LakeIvyTownship_B42",
             mapDir = "ARC_li_township Roof Fix", streetSupplement = StreetSupplements["lake-ivy-roof-fix"],
             bounds = { 8448, 9472, 9728, 10752 }, nameKey = "UI_MinidoracatMiniMapModMaps_LakeIvyTownshipRoofFix" },
+        -- Uncle Red's Bunker（3636964628）：同一 Workshop 項目三個 mod，同一塊地的三種蓋法，建築都不同 ⇒ 各自一顆 zip、三版擇一。
+        -- 內容恰好佔滿 300 格 (36,36)：和 SecretZ 十字路口檢查站真重疊（19,136 格，擇一）；和馬爾德勞 1993、馬爾德勞軍事檢查站－天橋、
+        -- SecretZ 五號檢查站、Snake 豪宅共用 cell 但逐格重疊 0，彼此有內容的範圍是透明的（rebuild_pyramids.py CLEAR）
+        { zip = "Uncle Red's Bunker B42.pyramid.zip", mapMod = "Uncleredsbunkerb42", mapDir = "Uncle Red's Bunker B42",
+            bounds = { 10752, 10752, 11264, 11264 }, nameKey = "UI_MinidoracatMiniMapModMaps_UncleRedsBunker" },
+        { zip = "Uncle Red's Bunker B42 Remaster.pyramid.zip", mapMod = "Uncleredsbunkerb42remaster", mapDir = "Uncle Red's Bunker B42 Remaster",
+            bounds = { 10752, 10752, 11264, 11264 }, nameKey = "UI_MinidoracatMiniMapModMaps_UncleRedsBunkerRemaster" },
+        { zip = "Uncle Red's Bunker Redux B42.pyramid.zip", mapMod = "UncleRedsBunkerRedux", mapDir = "Uncle Red's Bunker Redux B42",
+            bounds = { 10752, 10752, 11264, 11264 }, nameKey = "UI_MinidoracatMiniMapModMaps_UncleRedsBunkerRedux" },
+        -- Louisville Mall Base（3540209438）：4 cell（53–55,4 與 55,5），外框裡的 53_5、54_5 沒有地塊、畫原版；和已支援地圖都不重疊
+        { zip = "Louisville Mall Base (Build 42).pyramid.zip", mapMod = "Louisville Mall Base (Build 42)",
+            mapDir = "Louisville Mall Base (Build 42)",
+            bounds = { 13568, 1024, 14336, 1536 }, nameKey = "UI_MinidoracatMiniMapModMaps_LouisvilleMallBase" },
+        -- Rosewood VHS & Gun Stores（3756111134）：和落明湖、特拉帕湖鎮共用 cell，逐格重疊 0（本圖 x<8400、它們 x≥8400），CLEAR 同上
+        { zip = "RosewoodVhsAndGunStores.pyramid.zip", mapMod = "RosewoodVhsAndGunStoresB42", mapDir = "RosewoodVhsAndGunStores",
+            bounds = { 8192, 11776, 8448, 12288 }, nameKey = "UI_MinidoracatMiniMapModMaps_RosewoodVhsGunStores" },
+        -- Westpoint Fire and Mall（3673217333）：和日落塔共用 cell 44_28，逐格重疊 0，CLEAR 同上。作者沒有 streets.xml，
+        -- 裁掉原版 Main St、River Walk Road、Carlow Road 在 300 格 (36,23)、(37,23) 的路段，補充道路還沒做
+        { zip = "WestPoint-Fire.pyramid.zip", mapMod = "Westpoint-Fire", mapDir = "WestPoint-Fire",
+            bounds = { 10752, 6656, 11520, 7424 }, nameKey = "UI_MinidoracatMiniMapModMaps_WestpointFireMall" },
     })
 else
     print("[MinidoracatMiniMapModMaps] main MOD API (MinidoracatMiniMapAPI) not found -- install and enable the Minidoracat MiniMap for B42 main MOD")

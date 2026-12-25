@@ -34,6 +34,10 @@ IVY_TOWN = (8700, 9600, 9600, 10500)
 IVY_NEIGHBORS = [(8448, 9900, 8700, 10200), (8700, 9472, 9600, 9600),
                  (9600, 9472, 9728, 9900), (9600, 10200, 9728, 10500)]
 KY316_EAST = (9472, 8960, 10752, 9000)
+# 瑞德叔叔的地堡三版佔滿 300 格 (36,36)；四個鄰圖依序是馬爾德勞 1993、天橋、SecretZ 五號檢查站、Snake 豪宅
+UNCLE_RED = (10800, 10800, 11100, 11100)
+UNCLE_RED_NEIGHBORS = [(10752, 10752, 11100, 10800), (10752, 10800, 10758, 11264),
+                       (10800, 11100, 11100, 11264), (11100, 10800, 11264, 11100)]
 CLEAR = {
     # 常春藤湖鎮兩版：只處理互補的邊界，不挖掉與柳溪堡壘、台北路實際重疊的城鎮。
     "ARC_li_township.pyramid.zip": IVY_NEIGHBORS,
@@ -47,7 +51,24 @@ CLEAR = {
     "Clover Lake Highway KY-316.pyramid.zip": [(9728, 7936, 10752, 8960),
                                               (9472, 9000, 9900, 9216), (10500, 9000, 10752, 9216)],
     "Muldraugh_FireDept.pyramid.zip": [KY316_EAST],
-    "Muldraugh 1993 B42.pyramid.zip": [KY316_EAST],
+    "Muldraugh 1993 B42.pyramid.zip": [KY316_EAST, UNCLE_RED],
+    "Uncle Red's Bunker B42.pyramid.zip": UNCLE_RED_NEIGHBORS,
+    "Uncle Red's Bunker B42 Remaster.pyramid.zip": UNCLE_RED_NEIGHBORS,
+    "Uncle Red's Bunker Redux B42.pyramid.zip": UNCLE_RED_NEIGHBORS,
+    "Muldraugh-SouthernCheckpoint.pyramid.zip": [UNCLE_RED],
+    "SZ_Checkpoint5.pyramid.zip": [UNCLE_RED],
+    "SnakeMansion.pyramid.zip": [UNCLE_RED],
+    # 羅斯伍德錄影帶店與槍店 x<8400；落明湖、特拉帕湖鎮 x≥8400，以 y 12000 為界
+    "RosewoodVhsAndGunStores.pyramid.zip": [(8400, 11776, 8448, 12288)],
+    "KillMingLake.pyramid.zip": [(8192, 12000, 8400, 12288)],
+    "Trapalaketown.pyramid.zip": [(8192, 12000, 8400, 12032)],
+    # 西點消防局與商場只碰到日落塔的西緣（反方向只有 7 格，不處理）
+    "WestPoint-Fire.pyramid.zip": [(11400, 7200, 11520, 7424)],
+    # 科里爾登 42.22 的外框蓋到提基鎮／特雷萊 4x4、綠港、雛菊郡（和泰勒斯維爾真重疊，不處理）
+    "Coryerdon 42.22.pyramid.zip": [(7168, 6600, 7800, 7424), (8100, 7200, 8700, 7424), (9900, 7200, 10500, 7424)],
+    "Tikitown.pyramid.zip": [(7800, 6656, 7936, 6900)],
+    "Trelai_4x4.pyramid.zip": [(7800, 6400, 7936, 6900)],
+    "Greenport, KY.pyramid.zip": [(8400, 7168, 8704, 7200)],
     # 路易斯維爾貨運港 × LV 國際機場（共用 49_17、49_18、50_18；港口的外框還含它沒有的 50_17）
     "lvharbor.pyramid.zip": [(12600, 4352, 13056, 4800)],
     "lvinternationalairport.pyramid.zip": [(12544, 4352, 12600, 4864), (12600, 4800, 13056, 4864)],

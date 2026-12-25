@@ -108,6 +108,10 @@
       "map_dir": "Constown, KY",
       "workshop_id": "3480990544"
     },
+    "Coryerdon 42.22.pyramid.zip": {
+      "map_dir": "Coryerdon 42.22",
+      "workshop_id": "3856103098"
+    },
     "Coryerdon B42.pyramid.zip": {
       "map_dir": "Coryerdon B42",
       "workshop_id": "3502623745"
@@ -248,6 +252,10 @@
       "map_dir": "LittleTownshipB42",
       "workshop_id": "3477336014"
     },
+    "Louisville Mall Base (Build 42).pyramid.zip": {
+      "map_dir": "Louisville Mall Base (Build 42)",
+      "workshop_id": "3540209438"
+    },
     "Louisville_Riverboat.pyramid.zip": {
       "map_dir": "Louisville_Riverboat",
       "workshop_id": "2963883586"
@@ -351,6 +359,10 @@
     "ResearchFacilityB42Test.pyramid.zip": {
       "map_dir": "ResearchFacilityB42Test",
       "workshop_id": "3826245228"
+    },
+    "RosewoodVhsAndGunStores.pyramid.zip": {
+      "map_dir": "RosewoodVhsAndGunStores",
+      "workshop_id": "3756111134"
     },
     "RustBury.pyramid.zip": {
       "map_dir": "RustBury",
@@ -460,6 +472,18 @@
       "map_dir": "Trelai_4x4",
       "workshop_id": "3768876083"
     },
+    "Uncle Red's Bunker B42 Remaster.pyramid.zip": {
+      "map_dir": "Uncle Red's Bunker B42 Remaster",
+      "workshop_id": "3636964628"
+    },
+    "Uncle Red's Bunker B42.pyramid.zip": {
+      "map_dir": "Uncle Red's Bunker B42",
+      "workshop_id": "3636964628"
+    },
+    "Uncle Red's Bunker Redux B42.pyramid.zip": {
+      "map_dir": "Uncle Red's Bunker Redux B42",
+      "workshop_id": "3636964628"
+    },
     "VaultTec_Louisville.pyramid.zip": {
       "map_dir": "VaultTec_Louisville",
       "workshop_id": "3697082724"
@@ -483,6 +507,10 @@
     "West Point Expansion_B42.pyramid.zip": {
       "map_dir": "West Point Expansion_B42",
       "workshop_id": "3475754603"
+    },
+    "WestPoint-Fire.pyramid.zip": {
+      "map_dir": "WestPoint-Fire",
+      "workshop_id": "3673217333"
     },
     "WheatfieldTown.pyramid.zip": {
       "map_dir": "WheatfieldTown",
@@ -569,7 +597,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-23T15:58:54Z",
+  "generated_at": "2026-12-25T18:39:45Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -1141,6 +1169,16 @@
         }
       }
     },
+    "3540209438": {
+      "checked": "2026-12-25T18:39:40Z",
+      "maps": {
+        "Louisville Mall Base (Build 42)": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "d018cadb627829aa965280c176e7f851894f6543f5d66c2bc2f34845bae74918"
+        }
+      }
+    },
     "3545473388": {
       "checked": "2026-09-27T14:48:47Z",
       "maps": {
@@ -1286,6 +1324,26 @@
         }
       }
     },
+    "3636964628": {
+      "checked": "2026-12-25T18:39:38Z",
+      "maps": {
+        "Uncle Red's Bunker B42": {
+          "street_count": 1,
+          "streets_sha256": "aa3b46de073843a6252f1a2abf2e7073abfa7ed7eeaa3162877bab12845c84a0",
+          "worldmap_sha256": "1daaf5b6d662da518e3bacdaac10e3ecf9f6b0df4cba91dbf80b9fee3f9badca"
+        },
+        "Uncle Red's Bunker B42 Remaster": {
+          "street_count": 1,
+          "streets_sha256": "aa3b46de073843a6252f1a2abf2e7073abfa7ed7eeaa3162877bab12845c84a0",
+          "worldmap_sha256": "7c037e8bda08951e4123ad8b6c3a096efa9fb17646a20cbb631e7749caa8671f"
+        },
+        "Uncle Red's Bunker Redux B42": {
+          "street_count": 1,
+          "streets_sha256": "aa3b46de073843a6252f1a2abf2e7073abfa7ed7eeaa3162877bab12845c84a0",
+          "worldmap_sha256": "0e85b94e40fb7ed75a6bc5002ea2890234a076ff59432b6cc0927ec59b241396"
+        }
+      }
+    },
     "3638880637": {
       "checked": "2026-09-27T14:48:47Z",
       "maps": {
@@ -1358,6 +1416,16 @@
           "street_count": 0,
           "streets_sha256": null,
           "worldmap_sha256": "7630e9ece1ded33bd1a596b8881a242643fb6f749d7fb6ae40fe40eeaa279323"
+        }
+      }
+    },
+    "3673217333": {
+      "checked": "2026-12-25T18:39:45Z",
+      "maps": {
+        "WestPoint-Fire": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "54f7a7185e54bf923db22df24c15b23ac938f52812ad2fe21df78677067d0509"
         }
       }
     },
@@ -1608,6 +1676,16 @@
           "street_count": 0,
           "streets_sha256": null,
           "worldmap_sha256": "d0cb57a41f598089053875ed119021898035f0c9b98b012ac83084f700a0d82d"
+        }
+      }
+    },
+    "3756111134": {
+      "checked": "2026-12-25T18:39:42Z",
+      "maps": {
+        "RosewoodVhsAndGunStores": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "c7ab947b6e8b789681dcb99037ce94d5f8f8da702b3486fce1d22cfa0c5b024d"
         }
       }
     },
@@ -1888,6 +1966,16 @@
           "street_count": 0,
           "streets_sha256": null,
           "worldmap_sha256": "dec5f6d1607f8fd796e92a9ccfea3e3ce9eac72955fb95e9163f38afed8f6e96"
+        }
+      }
+    },
+    "3856103098": {
+      "checked": "2026-12-25T18:39:35Z",
+      "maps": {
+        "Coryerdon 42.22": {
+          "street_count": 0,
+          "streets_sha256": "e63287e7fadf1249acd8e5b2a2cd7fc37cace4d2cb068f530d42c69eed0d5f78",
+          "worldmap_sha256": "7ce8d73f8c3211eca78701fe403ea0589a2ecca47e61f78fc580cbb8d670b4cf"
         }
       }
     }

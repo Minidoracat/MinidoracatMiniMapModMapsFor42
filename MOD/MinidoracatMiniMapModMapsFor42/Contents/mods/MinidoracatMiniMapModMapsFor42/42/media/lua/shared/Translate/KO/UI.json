@@ -140,5 +140,12 @@
     "UI_MinidoracatMiniMapModMaps_CONResearchFacility": "C.O.N. 연구 시험 시설",
     "UI_MinidoracatMiniMapModMaps_LakeIvyTownship": "아이비 호수 마을",
     "UI_MinidoracatMiniMapModMaps_LakeIvyTownshipRoofFix": "아이비 호수 마을 (지붕 수정판)",
-    "UI_MinidoracatMiniMapModMaps_SunshineFarm": "선샤인 농장"
+    "UI_MinidoracatMiniMapModMaps_SunshineFarm": "선샤인 농장",
+    "UI_MinidoracatMiniMapModMaps_Coryerdon4222": "코리어던 (42.22 이식판)",
+    "UI_MinidoracatMiniMapModMaps_UncleRedsBunker": "엉클 레드의 벙커",
+    "UI_MinidoracatMiniMapModMaps_UncleRedsBunkerRemaster": "엉클 레드의 벙커 (리마스터)",
+    "UI_MinidoracatMiniMapModMaps_UncleRedsBunkerRedux": "엉클 레드의 벙커 (Redux)",
+    "UI_MinidoracatMiniMapModMaps_LouisvilleMallBase": "루이빌 쇼핑몰 기지",
+    "UI_MinidoracatMiniMapModMaps_RosewoodVhsGunStores": "로즈우드 비디오 가게와 총포상",
+    "UI_MinidoracatMiniMapModMaps_WestpointFireMall": "웨스트 포인트 소방서와 쇼핑몰"
 }

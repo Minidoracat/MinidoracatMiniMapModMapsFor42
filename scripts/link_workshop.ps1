@@ -55,10 +55,10 @@ $LuaRegistry = Join-Path $ModContent "42\media\lua\client\MinidoracatMiniMapModM
 # 「聲稱」蓋到鄰圖的 cell 卻拿不出 lotheader → NPE 崩服。排在最前面＝優先序最高，
 # 掃描（只往低優先方向走）就永遠不會經過它們。新增地圖後重跑 check_map_conflicts.ps1 驗證。
 # 這份清單要涵蓋 check_map_conflicts 找得到的每一對（culprit 排在 owner 前）：危險組合一個就崩，不必有建築踩到，
-# 其餘地圖照加入先後或字母序排，哪一對沒列到就看運氣。2026-11-10 兩兩枚舉全部註冊地圖共 10 對：
-# Taylorsville 在科里爾登兩版與 Daisy County 前、科里爾登兩版在 Greenport 前、AnruisiTown 在 Camden 與 Mount Crow 前、
+# 其餘地圖照加入先後或字母序排，哪一對沒列到就看運氣。2026-11-10 兩兩枚舉全部註冊地圖，加 2026-12-26 新收的科里爾登 42.22，共 12 對：
+# Taylorsville 在科里爾登三版與 Daisy County 前、科里爾登三版在 Greenport 前、AnruisiTown 在 Camden 與 Mount Crow 前、
 # Camden 在 Atlanta 前、RaccoonCity 在 Muldraugh 1993 前、pzkNewCoalfield 在 BBL_b42 前——列表順序即滿足
-$MapOrderFirst = @('AnruisiTown', 'Taylorsville', 'Coryerdon B42', 'Coryerdon', 'RaccoonCity', 'Camden County B42', 'pzkNewCoalfield', 'Clover Lake')  # Clover Lake：作者要求優先（歷史：曾因 Sector-7 公路 basement 衝突；Sector-7 已下架移除）
+$MapOrderFirst = @('AnruisiTown', 'Taylorsville', 'Coryerdon B42', 'Coryerdon', 'Coryerdon 42.22', 'RaccoonCity', 'Camden County B42', 'pzkNewCoalfield', 'Clover Lake')  # Clover Lake：作者要求優先（歷史：曾因 Sector-7 公路 basement 衝突；Sector-7 已下架移除）
 
 # 翻譯 MOD 必須排在 Mods= 最後：PZ 的 Mods= 順序＝載入序，**後載入者覆蓋先載入者**
 # （log 的 mod "X" overrides ... 就是這個機制）。翻譯包排前面會被後面的 MOD 蓋掉。
@@ -136,7 +136,11 @@ $MapModExclude = @(
     # （港口排前時引擎丟掉機場 4 棟建築的房間定義）。掛載、順序與補充道路用 E2E 情境 wheat-rf-lvport-mp 驗。
     'SimonMDLVHarbor',
     # Lake Ivy Township：原目錄與 Roof Fix 不能同開，且與柳溪堡壘、台北路重疊。分開用隔離世界驗。
-    'ARC_LakeIvyTownship_B42'
+    'ARC_LakeIvyTownship_B42',
+    # 科里爾登 42.22 移植版：和已在 maptest 的科里爾登整張重疊，mod.info 也標互斥。掛載用 E2E 單圖變體驗。
+    'Coryerdon4222',
+    # 瑞德叔叔的地堡：三版互斥，又和已在 maptest 的 SecretZ 十字路口檢查站重疊。掛載用 E2E 單圖變體驗。
+    'Uncleredsbunkerb42', 'Uncleredsbunkerb42remaster', 'UncleRedsBunkerRedux'
 )
 
 # 資料夾層排除：個別 mod 內不該上 B42 伺服器的地圖資料夾（加入時過濾＋自癒拔除）

@@ -1,5 +1,30 @@
 # Changelog
 
+## [Unreleased]
+
+### 新增
+
+- **新增支援五個玩家許願的地圖 MOD，共七張圖**：啟用後小地圖會顯示它們的圖片、框線與名稱，也會標出資源點、停車場與加油機（地圖裡有的話）。
+  - **科里爾登 42.22 移植版（Coryerdon [42.22]）**：和另外兩個科里爾登移植版只能選一個。伺服器地圖順序（Map=）要排在 Taylorsville 後面、Greenport, KY 前面，排反會開不了服。
+  - **瑞德叔叔的地堡（Uncle Red's Bunker）**：一般版、重製版、Redux 版各有自己的圖，只能選一個。和 SecretZ 十字路口檢查站部分重疊，請擇一。
+  - **路易斯維爾購物中心基地（Louisville Mall Base）**
+  - **羅斯伍德錄影帶店與槍店（Rosewood VHS & Gun Stores）**：作者只做到 42.19，現在的原版道路已經改位置，這張圖北邊的路接不上，要開過一小段草地。
+  - **西點消防局與商場（Westpoint Fire and Mall）**
+- 這五個 MOD 裡，只有瑞德叔叔的地堡附了道路資料。科里爾登 42.22 移植版與西點消防局與商場範圍內的路，目前沒有路名，也不能導航。
+
+### 變更
+
+- **九張相鄰的地圖不會蓋住新地圖**：一起使用時，小地圖會同時畫出兩邊。單獨使用這九張時畫面不變。
+  - 瑞德叔叔的地堡：馬爾德勞 1993、馬爾德勞軍事檢查站－天橋、SecretZ 五號檢查站、Snake 豪宅。
+  - 羅斯伍德錄影帶店與槍店：落明湖、特拉帕湖鎮。
+  - 科里爾登 42.22 移植版：提基鎮、特雷萊 4x4、綠港。
+
+### 備註
+
+- 更新後請重新啟動遊戲。
+
+> 技術要點：新增 7 顆 pyramid zip（3856103098、3636964628 三個 mod、3540209438、3756111134、3673217333），註冊條目 145→152、張數 142→149。與鄰圖共用 cell 但內容互補的組合，在 `rebuild_pyramids.py` 的 `CLEAR` 兩邊都把沒動過的地面設成透明：新圖 6 顆渲染時處理，既有 9 顆（Muldraugh 1993 B42、Muldraugh-SouthernCheckpoint、SZ_Checkpoint5、SnakeMansion、KillMingLake、Trapalaketown、Tikitown、Trelai_4x4、Greenport, KY）用 `--clear-only` 重寫。兩種 `Map=` 順序逐對跑 `check_map_conflicts.ps1`：只有科里爾登 42.22 有會崩的順序（排在 Taylorsville 前危險 2、排在 Greenport, KY 後危險 1）。`gen_map_resources.py` 新增 `own_areas`：地圖作者帶了整份原版 `objects.lua` 時，只留碰到這張圖自己地塊的停車區（Louisville Mall Base 575→1）。Uncle Red's Bunker 作者的 `streets.xml` 只有和原版同名的 Lizard Road，不建翻譯資料。
+
 ## [42.23.0-0.36.0] - 2026-12-24
 
 ### 新增

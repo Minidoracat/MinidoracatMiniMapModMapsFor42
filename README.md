@@ -19,7 +19,7 @@
 
 ## 收錄地圖
 
-共 **142 張**（107 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **149 張**（112 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
 **街名翻譯**：下列 **26 組**地圖資料提供繁中／簡中／
@@ -31,8 +31,8 @@
 其餘地圖多半**上游本來就沒有路名資料**（如浣熊市），不是翻譯缺漏——每張地圖有沒有作者道路資料、
 本包有沒有翻譯／修正／補充道路，見 [道路資料清單](docs/road-data.md)（追蹤器每日隨作者更新自動維護）。
 
-**補路**：收錄的 142 張地圖裡，108 張的作者沒附道路資料（`streets.xml`），地圖上就沒有路名，也不能搜尋或導航。
-本包照地圖畫面替其中 87 張描出 3,327 條路（其餘 21 張是地下設施、基地這類沒有對外公路的地圖），
+**補路**：收錄的 149 張地圖裡，112 張的作者沒附道路資料（`streets.xml`），地圖上就沒有路名，也不能搜尋或導航。
+本包照地圖畫面替其中 87 張描出 3,327 條路（其餘 25 張多是地下設施、基地這類沒有對外公路的地圖；科里爾登 42.22 移植版、西點消防局與商場還沒補），
 另補作者資料漏掉的 179 條（18 張）與德克丹沒載入 Map Fix 時的 1,033 條，合計 **4,539 條、總長約 58 萬格**
 （同一張圖的不同版本只算一次）；另修正 16 張地圖的作者道路共 1,083 處。
 道路資料和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，路名也該由作者來取。
@@ -90,6 +90,7 @@
 | 康斯鎮 | `Constown42` | 4864,10752 – 6400,11520 |
 | 科里爾登 | `CoryerdonB42`（地圖資料夾 `Coryerdon B42`） | 7168,5632 – 10752,7424 |
 | 科里爾登（2026 移植版） | `CoryerdonB42`（與上者同 mod id、另一位作者的新移植；地圖資料夾 `Coryerdon`，需要 Melos Tiles for Miles） | 7168,5632 – 10752,7424 |
+| 科里爾登（42.22 移植版） | `Coryerdon4222`（第三位作者，改自最上面那版；地圖資料夾 `Coryerdon 42.22`） | 7168,5632 – 10752,7424 |
 | 雛菊郡 | `Daisy County B42 version` | 9728,7168 – 10752,8192 |
 | 拂曉鎮 | `dawn_town` | 2816,7936 – 3328,8448 |
 | 德克丹 | `DirkerdamIntegratedB42`（原街名需 `DirkerdamMapFix`，未載入時用路號） | 1280,1792 – 10496,5632 |
@@ -212,6 +213,12 @@
 | 陽光農場 | `Sunshine Farm` | 4352,13824 – 4608,14080 |
 | 常春藤湖鎮 | `ARC_LakeIvyTownship_B42`（地圖目錄 `ARC_li_township`） | 8448,9472 – 9728,10752 |
 | 常春藤湖鎮（屋頂修正版） | `ARC_LakeIvyTownship_B42`（地圖目錄 `ARC_li_township Roof Fix`，限新世界） | 8448,9472 – 9728,10752 |
+| 瑞德叔叔的地堡 | `Uncleredsbunkerb42` | 10752,10752 – 11264,11264 |
+| 瑞德叔叔的地堡（重製版） | `Uncleredsbunkerb42remaster` | 10752,10752 – 11264,11264 |
+| 瑞德叔叔的地堡（Redux 版） | `UncleRedsBunkerRedux` | 10752,10752 – 11264,11264 |
+| 路易斯維爾購物中心基地 | `Louisville Mall Base (Build 42)` | 13568,1024 – 14336,1536 |
+| 羅斯伍德錄影帶店與槍店 | `RosewoodVhsAndGunStoresB42` | 8192,11776 – 8448,12288 |
+| 西點消防局與商場 | `Westpoint-Fire` | 10752,6656 – 11520,7424 |
 
 ### 新增地圖的限制與衝突
 
@@ -235,6 +242,11 @@
 - [March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.22)](https://steamcommunity.com/sharedfiles/filedetails/?id=3846974567)（Zanthyn 移植，原作 Nerd）：一個 Workshop 項目含兩張圖，三月嶺擴張區（`MRE`）與 C.O.N. 研究測試設施（`CONRTF`），可以分開啟用；作者只測過單人。兩張共用 2 個地塊（37_49、37_50），研究設施又和鏽堡鎮（36_49、36_50）、白森嶺（36_49、37_49）同格、擴張區和白森嶺同格（37_49）。四張的內容照 300 格切開、逐格互不重疊（y 12600–12899 由西到東是鏽堡鎮 x 9000–9299、研究設施 x 9300–9599、擴張區 x 9600–9899，白森嶺在 y 12600 以北），四張可以一起用；四顆 zip 在別張有內容的範圍是透明的（`CLEAR`），小地圖任何順序都拼得起來。`Map=` 順序不影響房間與街道（`check_map_conflicts.ps1` 兩種順序都 0 危險），作者建議擴張區排在研究設施前。擴張區作者沒附 `streets.xml`，鎮內 6 條路由本包依作者世界地圖補上，含被裁的原版 Folger St、Yorktown St 西段；研究設施園區內道路不補。不加入全地圖測試組合，掛載與補充道路用 E2E 情境 `march-ridge-mp` 驗。
 - [Sunshine Farm](https://steamcommunity.com/sharedfiles/filedetails/?id=3569932518)（原作者 AromiaFlyce）：和已收錄地圖都不重疊；南邊隔一個地塊是渡鴉溪兩版，`Map=` 兩種順序都不會崩服（`check_map_conflicts.ps1` 0 危險）。作者沒附 `streets.xml`，世界地圖也沒有道路；只佔一個地塊，沒有原版道路被裁，農場內車道不補。
 - [Lake Ivy Township \[B42\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3840538897)（Midgar 移植，原作 [D-FENS]）：兩個目錄只能選一個。既有存檔請沿用 `ARC_li_township`；新世界可選 `ARC_li_township Roof Fix`，修正餐廳跨地塊的房間歸屬。兩版俯視圖相同，資源點依目錄分開。請照作者說明選用 Arcadia Atlas 或 Foundations。與柳溪堡壘各版、台北路有實際重疊，請勿混用。與 Estate 39、楊湖鎮、四葉草湖畔農莊、Z 村、馬爾德勞軍事基地則各自共用部分地塊但內容互補，可分別搭配。兩版補路編號相同：01–03 號接回 KY-163、Pony Trot Road、Buck Road，04–98 號為鎮內道路。
+- [Coryerdon \[42.22\]](https://steamcommunity.com/sharedfiles/filedetails/?id=3856103098)（whymonty 移植）：和另外兩個科里爾登移植版整張重疊，三版擇一（作者在 mod.info 也標了和 `CoryerdonB42` 不相容）。`Map=` 要排在泰勒斯維爾後面、綠港前面，排反開服會崩；和提基鎮、特雷萊 4x4、綠港、雛菊郡的內容不重疊，可以一起用。地塊和最早那版相同，差在 42.22 缺圖的地面換成了現有圖磚。作者沒附道路資料，補充道路還沒做。
+- [Uncle Red's Bunker B42](https://steamcommunity.com/sharedfiles/filedetails/?id=3636964628)（原作者 dragonsher0）：一個 Workshop 項目含三個 mod，是同一塊地的三種蓋法，只能選一個。和 SecretZ 十字路口檢查站重疊（x 10800–11008、y 11008–11100），請擇一；和馬爾德勞 1993、馬爾德勞軍事檢查站－天橋、SecretZ 五號檢查站、Snake 豪宅共用地塊但內容不重疊，可以一起用，`Map=` 順序不拘。一般版車庫屋頂有 22×8 格用了遊戲已經沒有的圖磚，小地圖在那裡露出原版底圖。
+- [Louisville Mall Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3540209438)：和已收錄地圖都不重疊，`Map=` 順序不拘。作者頁提醒和 Project Indiana Expansion（本包未收錄）衝突。作者沒附道路資料，沒有原版道路被裁。
+- [Rosewood VHS & Gun Stores](https://steamcommunity.com/sharedfiles/filedetails/?id=3756111134)：和落明湖、特拉帕湖鎮共用地塊但內容不重疊，可以一起用，`Map=` 順序不拘。作者說明只做到 42.19：現在的原版把 Rosewood Road 往東移了約 64 格，這張圖北邊（y 12000）的路接不上原版，要開過一小段草地；導航沿的仍是原版路線。
+- [Westpoint Fire and Mall](https://steamcommunity.com/sharedfiles/filedetails/?id=3673217333)：和日落塔共用一個地塊但內容不重疊，可以一起用，`Map=` 順序不拘；和西點擴張區不重疊。用到多個材質包的圖磚（渲染時 298 種找不到），但 mod.info 沒有宣告 `require=`，本包照 mod.info 渲染。作者沒附 `streets.xml`，原版 Main St、River Walk Road、Carlow Road 在這張圖範圍內的路段會沒有路名與導航，補充道路還沒做。
 
 ### 已下架地圖與版本
 

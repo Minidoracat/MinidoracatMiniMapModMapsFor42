@@ -1,0 +1,15 @@
+{
+  "zip": "Louisville Mall Base (Build 42).pyramid.zip",
+  "mapDir": "Louisville Mall Base (Build 42)",
+  "rawRecords": 3,
+  "aliases": {},
+  "cells300": [],
+  "entries": [
+    {"cat": "grocery", "rects": [[13812, 1216, 8, 7]], "bbox": [13800, 1216, 50, 30], "underground": false},
+    {"cat": "medical", "rects": [[13819, 1216, 12, 5]], "bbox": [13809, 1207, 55, 40], "underground": true}
+  ],
+  "parking": [
+    {"rects": [[13774, 1218, 5, 30]], "box": [13774, 1218, 13778, 1247], "icon": true}
+  ],
+  "pumps": []
+}

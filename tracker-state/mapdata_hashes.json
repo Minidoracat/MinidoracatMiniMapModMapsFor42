@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:44:47Z",
+  "generated_at": "2026-12-25T18:39:58Z",
   "items": {
     "2384329562": {
       "assets": "64012b95cae93375667707ef603dbf894ead7e8c7fa022aa100a1ac6c6675c4f",
@@ -1103,6 +1103,25 @@
         ]
       }
     },
+    "3540209438": {
+      "assets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "maps": {
+        "Louisville Mall Base (Build 42)": {
+          "bounds": [
+            13568,
+            1024,
+            14336,
+            1536
+          ],
+          "hash": "4133192d26f28c3129cb6e9fcf877d8c0904bf4c9342005a55a5e4aae5568dd3"
+        }
+      },
+      "mods": {
+        "Louisville Mall Base (Build 42)": [
+          "Louisville Mall Base (Build 42)"
+        ]
+      }
+    },
     "3545473388": {
       "assets": "4882e6bd4c2988abae17c6f0aab68ed3933ae344f8e43a46f5f117b2c53558e4",
       "maps": {
@@ -1379,6 +1398,49 @@
       "maps": {},
       "mods": {}
     },
+    "3636964628": {
+      "assets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "maps": {
+        "Uncle Red's Bunker B42": {
+          "bounds": [
+            10752,
+            10752,
+            11264,
+            11264
+          ],
+          "hash": "aa60cf32ba7e68b3eba91bfe5e5341fac841c7e61d3b0a64d676f3b928abf4d0"
+        },
+        "Uncle Red's Bunker B42 Remaster": {
+          "bounds": [
+            10752,
+            10752,
+            11264,
+            11264
+          ],
+          "hash": "9bd1a53dd69064d4fc369b81174dc77d988af926251e690b73938b00eac1a250"
+        },
+        "Uncle Red's Bunker Redux B42": {
+          "bounds": [
+            10752,
+            10752,
+            11264,
+            11264
+          ],
+          "hash": "6ca6edd82b21813cb543c2522823f5b9310bfb9021a7ac55bf5247440ed68180"
+        }
+      },
+      "mods": {
+        "UncleRedsBunkerRedux": [
+          "Uncle Red's Bunker Redux B42"
+        ],
+        "Uncleredsbunkerb42": [
+          "Uncle Red's Bunker B42"
+        ],
+        "Uncleredsbunkerb42remaster": [
+          "Uncle Red's Bunker B42 Remaster"
+        ]
+      }
+    },
     "3638880637": {
       "assets": "51e1f5e21d1001939f403f129834ff502b85fb8fa83a30d974145c1a131aac06",
       "maps": {
@@ -1526,6 +1588,25 @@
       "mods": {
         "dawn_town": [
           "DawnTown"
+        ]
+      }
+    },
+    "3673217333": {
+      "assets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "maps": {
+        "WestPoint-Fire": {
+          "bounds": [
+            10752,
+            6656,
+            11520,
+            7424
+          ],
+          "hash": "5899d2c8a35c77f411993081869f196b7e1b179fb00bf571999fc92269bb0325"
+        }
+      },
+      "mods": {
+        "Westpoint-Fire": [
+          "WestPoint-Fire"
         ]
       }
     },
@@ -2023,6 +2104,25 @@
       "assets": "c6ce584023e69d806caa84c70ce0d93078f9b667366c696802f3a6c57d0a4524",
       "maps": {},
       "mods": {}
+    },
+    "3756111134": {
+      "assets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "maps": {
+        "RosewoodVhsAndGunStores": {
+          "bounds": [
+            8192,
+            11776,
+            8448,
+            12288
+          ],
+          "hash": "f19687897d3ac3fc592b0138ed1a437bff1777f487d81ab9e9cf69b382770c31"
+        }
+      },
+      "mods": {
+        "RosewoodVhsAndGunStoresB42": [
+          "RosewoodVhsAndGunStores"
+        ]
+      }
     },
     "3759558202": {
       "assets": "cc70fe705b9851ce4fe084f67a75ba270d29c4da9500e0558ce248998000bed6",
@@ -2532,6 +2632,25 @@
         ],
         "MRE": [
           "MarcH RiDge ExPansion"
+        ]
+      }
+    },
+    "3856103098": {
+      "assets": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "maps": {
+        "Coryerdon 42.22": {
+          "bounds": [
+            7168,
+            5632,
+            10752,
+            7424
+          ],
+          "hash": "7fbee9d14a9b91eeb14ee1088c3493aa35cab29588286b2d3855aaecc1d6e142"
+        }
+      },
+      "mods": {
+        "Coryerdon4222": [
+          "Coryerdon 42.22"
         ]
       }
     }
