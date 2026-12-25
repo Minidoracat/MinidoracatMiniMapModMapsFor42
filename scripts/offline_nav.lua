@@ -1,13 +1,14 @@
 -- 離線導航：照 Map= 順序載入地圖目錄的 streets.xml，套本包道路修正、加上本包補充道路，用主 MOD 的 NavCore 與 cell 覆蓋規則（makeWinnerOf）算路線。
 -- 寫 E2E 情境前，先用它算預期值（可搜名稱數、補前／補後路線長度），不要猜。
 -- 用法（repo 根目錄；主 MOD 預設在 ../MinidoracatMiniMapFor42，--main 可換成別的 checkout／worktree）：
---   lua scripts/offline_nav.lua [--main <主 MOD repo 根或 NavRoute.lua>] --map "<地圖目錄>" [--map ...] [--sup <dataset>]... [--legacy-sup] [--route sx sy tx ty]... [--dump]
+--   lua scripts/offline_nav.lua [--main <主 MOD repo 根或 NavRoute.lua>] --map "<地圖目錄>" [--map ...] [--sup <dataset>]... [--legacy-sup] [--drive] [--route sx sy tx ty]... [--dump]
 --   --main   主 MOD repo 或 MinidoracatMiniMap_NavRoute.lua；單給 Lua 時，原版道路補丁沿用本機主 MOD。
 --   --map    地圖目錄的完整路徑（含 X_Y.lotheader 的那層），照 Map= 順序、第一個優先；原版 Muldraugh, KY 自動補在最後
 --   --sup    指定補線；依註冊清單核對上游 mod.info 的 ID、地圖目錄、作者與補線條數後再套用。補線帶 alternate 時
 --            照 --map 自動選：沒載 alternate.absentMapDir 就整份改用獨立完整檔，載了用預設（同新主 MOD，不混用）
 --   --legacy-sup 照不認得 alternate 的舊主 MOD 一律用預設補線（不從 --main 路徑猜版本）
 --   --route  起點與終點；有 --sup 或該目錄有本包道路修正時印補前（作者原始資料）、補後（套修正＋補充道路）兩組
+--   --drive  照開車查路（端點權重 12，主 MOD 0.67.0 起會守住分隔道路的車道）；不加＝走路（權重 3）
 --   --dump   印出路線的每個點（判斷有沒有跨過某座橋、某條線）
 -- 道路修正讀生成的 shared 表（MinidoracatMiniMapModMapsStreetRepairs.lua），照主 MOD 規則逐筆比對 expectedWidth／
 -- expectedPoints，相符才換 replacementPoints／replacementWidth，並和主 MOD 抽取一樣帶上 repairIndex／noJunction、
@@ -39,6 +40,7 @@ local function base(path)
 end
 
 local maps, sups, routes, dump, legacySup = {}, {}, {}, false, false
+local approachWeight = 3
 local i = 1
 while arg[i] do
     local a = arg[i]
@@ -61,6 +63,9 @@ while arg[i] do
         i = i + 5
     elseif a == "--dump" then
         dump = true
+        i = i + 1
+    elseif a == "--drive" then
+        approachWeight = 12
         i = i + 1
     elseif a == "--legacy-sup" then
         legacySup = true
@@ -249,7 +254,7 @@ local function build(streets)
 end
 
 local function show(tag, g, r)
-    local route = NavCore.findRoute(g, r[1], r[2], r[3], r[4])
+    local route = NavCore.findRoute(g, r[1], r[2], r[3], r[4], nil, nil, nil, approachWeight)
     if not route then
         print("  " .. tag .. " noroad")
         return
