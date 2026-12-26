@@ -10,7 +10,7 @@
   - **路易斯維爾購物中心基地（Louisville Mall Base）**：作者的檔案帶了整份舊版地圖的停車格資料，啟用後全地圖的車可能變多。
   - **羅斯伍德錄影帶店與槍店（Rosewood VHS & Gun Stores）**：作者只做到 42.19，現在的原版道路已經改位置，這張圖北邊的路接不上。導航與自動駕駛仍沿原版路線走，有一段是草地和樹，附近請自己看路開。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際已經不在。
   - **西點消防局與商場（Westpoint Fire and Mall）**：附近 16 棟原版房屋外觀還在，但會少掉房間資料，裡面的物資可能不正常。
-- 這五個 MOD 裡，只有瑞德叔叔的地堡附了道路資料。科里爾登 42.22 移植版與西點消防局與商場範圍內的路，目前沒有路名，也不能導航；從西邊去西點消防局與商場，導航會繞一大圈。
+- **補上兩張新地圖的路**：科里爾登 42.22 移植版補了 95 條鎮內街道與幹道，西點消防局與商場接回被切斷的原版 Main St、River Walk Road、Carlow Road，都能搜尋與導航。科里爾登的西橋被路障封死，開車進不了鎮。
 
 ### 變更
 
@@ -24,6 +24,8 @@
 - 更新後請重新啟動遊戲。
 
 > 技術要點：新增 7 顆 pyramid zip（3856103098、3636964628 三個 mod、3540209438、3756111134、3673217333），註冊條目 145→152、張數 142→149。與鄰圖共用 cell 但內容互補的組合，在 `rebuild_pyramids.py` 的 `CLEAR` 兩邊都把沒動過的地面設成透明：新圖 6 顆渲染時處理，既有 9 顆（Muldraugh 1993 B42、Muldraugh-SouthernCheckpoint、SZ_Checkpoint5、SnakeMansion、KillMingLake、Trapalaketown、Tikitown、Trelai_4x4、Greenport, KY）用 `--clear-only` 重寫。兩種 `Map=` 順序逐對跑 `check_map_conflicts.ps1`：只有科里爾登 42.22 有會崩的順序（排在 Taylorsville 前危險 2、排在 Greenport, KY 後危險 1）。`gen_map_resources.py` 新增 `own_areas`：地圖作者帶了整份原版 `objects.lua` 時，只留碰到這張圖自己地塊的停車區（同 MOD 的地圖資料夾合起來算；Louisville Mall Base 575→1，SZ_The_Mall 與 SZ_Muldraugh_Traindepot_Refugee 各少 1 個和原版圖層重複的，畫面不變）。Uncle Red's Bunker 作者的 `streets.xml` 只有和原版同名的 Lizard Road，不建翻譯資料。
+
+> 技術要點（補充道路）：`coryerdon-4222`（95 條）點列逐條照 `coryerdon`：兩版 `worldmap.xml`、`streets.xml`（0 條）sha256 相同，主 MOD 要求 `streetSupplement.mapMod` 等於條目 `mapMod`，所以各自一份；對 42.22 移植版重新取樣 27,137/27,137 在路面。西橋 (7504,5733–5739) 的斷口照舊，鎮內是獨立路網，鎮外設目標回 `noroad`，和前兩版相同。`westpoint-fire`（3 條，`vanilla-continuation-v1`）：01 Main St、02 River Walk Road、03 Carlow Road，取樣 1,252/1,256；03 點序和原版相反（同簽章會被去重、連帶關掉原版道路修正），斜線段往西移 4 格到柏油中線。離線導航（42.23.0、主 MOD 0.67.0）：西點 (10500,7000)→商場 (11128,6947) 走路 5,802→613、開車 641；科里爾登鎮內 (8300,6100)→(8605,6585) 終點離目標 799→20.5 格。
 
 ## [42.23.0-0.36.0] - 2026-12-24
 

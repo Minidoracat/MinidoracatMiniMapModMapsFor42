@@ -63,7 +63,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Constown, KY[/td][td]康斯鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon[/td][td]科里爾登[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon (2026 port)[/td][td]科里爾登（2026 移植版）[/td][td]🛠️[/td][/tr]
-[tr][td]Coryerdon (42.22 port)[/td][td]科里爾登（42.22 移植版）[/td][td][/td][/tr]
+[tr][td]Coryerdon (42.22 port)[/td][td]科里爾登（42.22 移植版）[/td][td]🛠️[/td][/tr]
 [tr][td]Daisy County[/td][td]雛菊郡[/td][td]✅ 44 條 🛠️[/td][/tr]
 [tr][td]Dawn Town[/td][td]拂曉鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Delta Creek Munitions[/td][td]德爾塔溪軍火庫[/td][td]🛠️[/td][/tr]
@@ -182,7 +182,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Vila Z[/td][td]Z 村[/td][td]🛠️[/td][/tr]
 [tr][td]West Point Expansion[/td][td]西點擴張區[/td][td]✅ 18 條 🛠️[/td][/tr]
 [tr][td]West Point: The Bridge Citadel[/td][td]西點橋城[/td][td]✅ 4 條[/td][/tr]
-[tr][td]Westpoint Fire and Mall[/td][td]西點消防局與商場[/td][td][/td][/tr]
+[tr][td]Westpoint Fire and Mall[/td][td]西點消防局與商場[/td][td]🛠️[/td][/tr]
 [tr][td]Wheatfield Town[/td][td]麥田鎮[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest[/td][td]白森林[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest Ridge[/td][td]白森嶺[/td][td]🛠️[/td][/tr]
@@ -194,14 +194,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]87 張（共 112 張）[/td][td]3,327 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]89 張（共 112 張）[/td][td]3,330 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹（沒載入 Map Fix 時）[/td][td]1 張[/td][td]1,033 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]106 張[/b][/td][td][b]4,539 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]108 張[/b][/td][td][b]4,542 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 112 張裡，另外 25 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
+[*] 作者沒附道路資料的 112 張裡，另外 23 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
 [*] 另外修正 16 張地圖的作者道路：170 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
@@ -247,7 +247,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] Brooklawn Blvd 的路寬改成實際寬度，自動駕駛不再壓上中間的花台（需要小地圖主 MOD 0.47.0 以上）。
 [/list]
 [*] [b]Clover Lake Farmhouse（四葉草湖畔農莊）[/b]：接回原版 KY-163 東端約 300 格，搜尋名稱是「四葉草湖畔 01 號路（小地圖補）」。
-[*] [b]Coryerdon（科里爾登，舊移植版與 2026 移植版）[/b]：兩版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
+[*] [b]Coryerdon（科里爾登，三個移植版）[/b]：三版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
 [list]
 [*] 舊移植版：Rock Ridge Road（01 號）、Crowbar Road（02 號）。
 [*] 2026 移植版：同上兩條，另加 River Walk Road（03 號）、Prewitt Dr（04 號）、Kiss Road（05 號）和 Lipstick Road（06 號）。05 號在樹林前停止，不能一路往東穿過。
@@ -283,6 +283,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或馬爾德勞 1993 等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
 [*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
+[*] [b]Westpoint Fire and Mall（西點消防局與商場）[/b]：接回原版 Main St、River Walk Road、Carlow Road（01–03 號），從西邊可以一路導航到商場外。作者新畫的院內車道沒有補。
 [*] [b]Wheatfield Town（麥田鎮）[/b]：01 號沿用 Old Logging Road。02 號起可導航進鎮，北側入口停在升降桿前。南口的 07 號穿過 4 格寬的缺口。
 [*] [b]WILDSTEEL - Fort Spiffo（斯皮福堡）[/b]：接回堡外原版 Damon Road、Bearcamp Road、Poorpath Road 和 Jeff Road，從北邊或西邊都能一路導航進堡。西門擺了水泥護欄，中間只留約 2 格寬，自動駕駛常會停在門前，請接手慢慢開過去。搜尋名稱是「斯皮福堡 01 號路（小地圖補）」這種格式。
 [*] [b]Willowbrook Bastion 2026（柳溪堡壘 2026，完整版與純地圖版）[/b]：兩版的 01–03 號仍為 KY-163、Pony Trot Road、Buck Road。04–54 號是鎮內街道，不穿過院區升降桿。
@@ -297,10 +298,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Foxtrot Warehouse[/b]：全部地塊與 Atlanta 重疊，請二選一。
 [*] [b]Raven Creek[/b]：原版與 Kardinal 移植版二選一。
 [*] [b]Willowbrook Bastion[/b]：2026 完整版與純地圖版（Map Only）二選一。作者已移除原版，請勿在原版存檔直接切換到 2026 版。
-[*] [b]Coryerdon[/b]：舊移植版、2026 移植版與 42.22 移植版（三位不同的作者）整張重疊，只能選一個。前兩版的 mod id 相同，小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。42.22 移植版還沒有補充道路，鎮內不能導航；西橋同樣被路障封死，開車進不了鎮。三版都和 Taylorsville 部分重疊，建議擇一。
+[*] [b]Coryerdon[/b]：舊移植版、2026 移植版與 42.22 移植版（三位不同的作者）整張重疊，只能選一個。前兩版的 mod id 相同，小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。三版都和 Taylorsville 部分重疊，建議擇一。
 [*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 分別搭配時內容不重疊，可以一起用。
 [*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，現在的原版 Rosewood Road 往東移了約 64 格，北邊的路接不上，要開過一小段草地。導航與自動駕駛沿原版路線走，有一段是草地和樹，請自己看路開。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際不在。
-[*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。原版 Main St、River Walk Road、Carlow Road 在這張圖內沒有路名與導航，還沒補，從西邊過去導航會繞一大圈。附近 16 棟原版房屋外觀還在，但會少掉房間資料，物資可能不正常。作者用了好幾個材質包卻沒寫在需求裡，沒裝的話部分物件會消失。
+[*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。附近 16 棟原版房屋外觀還在，但會少掉房間資料，物資可能不正常。作者用了好幾個材質包卻沒寫在需求裡，沒裝的話部分物件會消失。
 [*] [b]Louisville Mall Base[/b]：和收錄的地圖都不重疊。作者的檔案帶了整份舊版地圖的停車格資料，啟用後全地圖的車可能變多。作者提醒和 Project Indiana Expansion（未收錄）衝突。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。

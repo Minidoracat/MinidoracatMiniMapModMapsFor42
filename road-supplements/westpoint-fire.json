@@ -1,0 +1,85 @@
+{
+  "dataset": "westpoint-fire",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3673217333",
+    "map_mod": "Westpoint-Fire",
+    "map_dir": "WestPoint-Fire",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "54f7a7185e54bf923db22df24c15b23ac938f52812ad2fe21df78677067d0509",
+    "captured": "2026-12-26",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "en": "Westpoint Fire and Mall",
+    "ch": "西點消防局與商場",
+    "cn": "西点消防局与商场",
+    "jp": "ウェストポイント消防署とモール"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        10732,
+        7048,
+        10849,
+        7048,
+        10855,
+        7045,
+        10861,
+        7039,
+        10865,
+        7032,
+        10865,
+        6926,
+        10872,
+        6913,
+        10882,
+        6904,
+        10891,
+        6900,
+        11500,
+        6900
+      ],
+      "evidence": {
+        "samples": 891,
+        "on_road": 891
+      }
+    },
+    {
+      "no": 2,
+      "width": 6,
+      "points": [
+        10700,
+        6928,
+        10860,
+        6928
+      ],
+      "evidence": {
+        "samples": 161,
+        "on_road": 161
+      }
+    },
+    {
+      "no": 3,
+      "width": 5,
+      "points": [
+        10900,
+        7127,
+        10793.5,
+        7126.5,
+        10764,
+        7097,
+        10708,
+        7097
+      ],
+      "evidence": {
+        "samples": 204,
+        "on_road": 200
+      }
+    }
+  ],
+  "retired": []
+}

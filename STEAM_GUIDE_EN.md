@@ -63,7 +63,7 @@ Keep every Minidoracat MiniMap series mod up to date and restart the game after 
 [tr][td]Constown, KY[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon[/td][td]🛠️[/td][/tr]
 [tr][td]Coryerdon (2026 port)[/td][td]🛠️[/td][/tr]
-[tr][td]Coryerdon (42.22 port)[/td][td][/td][/tr]
+[tr][td]Coryerdon (42.22 port)[/td][td]🛠️[/td][/tr]
 [tr][td]Daisy County[/td][td]✅ 44 streets 🛠️[/td][/tr]
 [tr][td]Dawn Town[/td][td]🛠️[/td][/tr]
 [tr][td]Delta Creek Munitions[/td][td]🛠️[/td][/tr]
@@ -182,7 +182,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td]Vila Z[/td][td]🛠️[/td][/tr]
 [tr][td]West Point Expansion[/td][td]✅ 18 streets 🛠️[/td][/tr]
 [tr][td]West Point: The Bridge Citadel[/td][td]✅ 4 streets[/td][/tr]
-[tr][td]Westpoint Fire and Mall[/td][td][/td][/tr]
+[tr][td]Westpoint Fire and Mall[/td][td]🛠️[/td][/tr]
 [tr][td]Wheatfield Town[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest[/td][td]🛠️[/td][/tr]
 [tr][td]White Forest Ridge[/td][td]🛠️[/td][/tr]
@@ -194,14 +194,14 @@ For what the marks mean, see "Supported maps (A–M)".
 === 🛣️ How many roads we added
 [table]
 [tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
-[tr][td]No road data from the author[/td][td]87 (of 112)[/td][td]3,327[/td][td]about 360,000 tiles[/td][/tr]
+[tr][td]No road data from the author[/td][td]89 (of 112)[/td][td]3,330[/td][td]about 360,000 tiles[/td][/tr]
 [tr][td]Author road data with gaps[/td][td]18[/td][td]179[/td][td]about 33,000 tiles[/td][/tr]
 [tr][td]Dirkerdam (without Map Fix)[/td][td]1[/td][td]1,033[/td][td]about 187,000 tiles[/td][/tr]
-[tr][td][b]Total[/b][/td][td][b]106[/b][/td][td][b]4,539[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]108[/b][/td][td][b]4,542[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
-[*] The other 25 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
+[*] The other 23 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
 [*] We also corrected the authors' road data on 16 maps: 170 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
 [h3]Why the roads are numbered[/h3]
@@ -247,7 +247,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] Brooklawn Blvd now has its real width, so AutoDrive no longer runs onto the median planters (needs MiniMap 0.47.0 or later).
 [/list]
 [*] [b]Clover Lake Farmhouse[/b]: reconnects about 300 tiles at the east end of the vanilla KY-163, searchable as "Clover Lake Rd 01 (MiniMap)".
-[*] [b]Coryerdon[/b] (older and 2026 ports): Both ports keep the existing highway numbers and add streets on the island. Routes work within town, but barricades block the west bridge.
+[*] [b]Coryerdon[/b] (all three ports): They keep the existing highway numbers and add streets on the island. Routes work within town, but barricades block the west bridge.
 [list]
 [*] Older port: Rock Ridge Road (01) and Crowbar Road (02).
 [*] 2026 port: the same two roads plus River Walk Road (03), Prewitt Dr (04), Kiss Road (05) and Lipstick Road (06). Rd 05 stops before the forest. There is no through road to the east.
@@ -283,6 +283,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]SecretZ[/b]: Use the east side at the West Point bridge checkpoint. At checkpoints 6 and 8, both Riverside checkpoints and the March Ridge research facility, roads may still have labels on both sides of a barricade. Routes stop at the barrier or go around it (MiniMap 0.52.0 or later). Overlapping roads from other maps such as Hunter’s Base, Atlanta or Muldraugh 1993 may still route you through a barricade.
 [*] [b]Snake's Factory[/b]: reconnects the last roughly 300 tiles of the vanilla KY-60 leading to the factory, searchable as "Snake's Factory Rd 01 (MiniMap)".
 [*] [b]The Walking Dead Prison[/b]: reconnects a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, so you can navigate to its east gate. Searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
+[*] [b]Westpoint Fire and Mall[/b]: reconnects the vanilla Main St, River Walk Road and Carlow Road (01–03), so you can navigate from the west to the mall. Driveways added by the author are not covered.
 [*] [b]Wheatfield Town[/b]: Rd 01 remains Old Logging Road. Streets numbered from 02 take you into town. The northern approach stops before the barrier. Rd 07 uses the four-tile opening at the southern entrance.
 [*] [b]WILDSTEEL - Fort Spiffo[/b]: reconnects the vanilla Damon Road, Bearcamp Road, Poorpath Road and Jeff Road outside the fort, so you can navigate in from the north or the west. The west gate has concrete barriers with a gap about 2 tiles wide, so auto drive often stops in front of it. Take over and drive through slowly. Search for names like "Fort Spiffo Rd 01 (MiniMap)".
 [*] [b]Willowbrook Bastion 2026 (Full and Map Only)[/b]: Both versions keep roads 01–03 for KY-163, Pony Trot Road and Buck Road. Roads 04–54 cover town streets without crossing the gates.
@@ -297,10 +298,10 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Foxtrot Warehouse[/b]: fully overlaps Atlanta; choose one.
 [*] [b]Raven Creek[/b]: the original and its Kardinal port are either-or.
 [*] [b]Willowbrook Bastion[/b]: choose either the full 2026 version or 2026 Map Only. The author removed the original version. Do not switch an existing save from the original to either remake.
-[*] [b]Coryerdon[/b]: the older port, the 2026 port and the 42.22 port (by three different authors) cover the same area; choose one. The first two share the same mod ID, so the minimap shows the matching image based on which map folder the server loads (Coryerdon B42 or Coryerdon). The 42.22 port has no navigation in town yet. All three partly overlap Taylorsville; choose one.
+[*] [b]Coryerdon[/b]: the older port, the 2026 port and the 42.22 port (by three different authors) cover the same area; choose one. The first two share the same mod ID, so the minimap shows the matching image based on which map folder the server loads (Coryerdon B42 or Coryerdon). All three partly overlap Taylorsville; choose one.
 [*] [b]Uncle Red's Bunker[/b]: choose one of the original, Remaster and Redux versions. Partly overlaps SecretZ Crossroads Checkpoint; choose one. Fine with any one of Muldraugh 1993, Muldraugh Checkpoint - Overpass, SecretZ Checkpoint 5 or Snake Mansion (no real overlap).
 [*] [b]Rosewood VHS & Gun Stores[/b]: fine with KillMingLake or Trapala Lake Town (no real overlap). Made for 42.19; Rosewood Road has since moved. Navigation and AutoDrive follow vanilla roads, partly grass and trees here; steer by eye. One restaurant and one gas station icon have no building.
-[*] [b]Westpoint Fire and Mall[/b]: fine with Sunset Tower (no real overlap). Main St, River Walk Road and Carlow Road have no name or navigation inside this map yet, so routes from the west detour a lot. 16 nearby vanilla houses lose their room data, so their loot may be wrong. It uses tile packs it doesn't list, so some objects may be missing.
+[*] [b]Westpoint Fire and Mall[/b]: fine with Sunset Tower (no real overlap). 16 nearby vanilla houses lose their room data, so their loot may be wrong. It uses tile packs it doesn't list, so some objects may be missing.
 [*] [b]Louisville Mall Base[/b]: no overlaps. It includes parking data for the whole older game map, so more vehicles may spawn everywhere. Conflicts with Project Indiana Expansion (author's note).
 [*] [b]Nellis Air Force Base[/b]: overlaps Blackpine County and Atlanta; choose one.
 [*] [b]Mount Crow City[/b]: mostly overlaps Camden County and slightly overlaps SafeWayHamlet and AnruisiTown; choose one.

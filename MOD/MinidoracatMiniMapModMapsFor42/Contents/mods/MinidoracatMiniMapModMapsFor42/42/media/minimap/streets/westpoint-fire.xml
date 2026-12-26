@@ -1,0 +1,30 @@
+<streets version="1">
+    <street name="Westpoint Fire and Mall Rd 01 (MiniMap)" width="8">
+        <points>
+            <point x="10732.0" y="7048.0"/>
+            <point x="10849.0" y="7048.0"/>
+            <point x="10855.0" y="7045.0"/>
+            <point x="10861.0" y="7039.0"/>
+            <point x="10865.0" y="7032.0"/>
+            <point x="10865.0" y="6926.0"/>
+            <point x="10872.0" y="6913.0"/>
+            <point x="10882.0" y="6904.0"/>
+            <point x="10891.0" y="6900.0"/>
+            <point x="11500.0" y="6900.0"/>
+        </points>
+    </street>
+    <street name="Westpoint Fire and Mall Rd 02 (MiniMap)" width="6">
+        <points>
+            <point x="10700.0" y="6928.0"/>
+            <point x="10860.0" y="6928.0"/>
+        </points>
+    </street>
+    <street name="Westpoint Fire and Mall Rd 03 (MiniMap)" width="5">
+        <points>
+            <point x="10900.0" y="7127.0"/>
+            <point x="10793.5" y="7126.5"/>
+            <point x="10764.0" y="7097.0"/>
+            <point x="10708.0" y="7097.0"/>
+        </points>
+    </street>
+</streets>

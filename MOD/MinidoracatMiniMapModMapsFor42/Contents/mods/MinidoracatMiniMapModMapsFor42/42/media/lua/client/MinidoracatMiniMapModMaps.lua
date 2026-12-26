@@ -130,8 +130,9 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             streetSupplement = StreetSupplements["coryerdon-2026"],
             bounds = { 7168, 5632, 10752, 7424 }, nameKey = "UI_MinidoracatMiniMapModMaps_Coryerdon2026" },
         -- 42.22 移植（3856103098，第三位作者）：拿舊移植改的，61 個 cell 相同，差在缺圖的地面換成現有圖磚、少數家具。
-        -- mod id 與地圖資料夾都是自己的；和上面兩版整張重疊，三版擇一。補充道路還沒做（同樣裁掉 Rock Ridge、Crowbar 兩段）
+        -- mod id 與地圖資料夾都是自己的；和上面兩版整張重疊，三版擇一。補充道路點列與舊移植相同（主 MOD 照 mapMod 掛，要自己一份），改一份要同步另一份
         { zip = "Coryerdon 42.22.pyramid.zip", mapMod = "Coryerdon4222", mapDir = "Coryerdon 42.22",
+            streetSupplement = StreetSupplements["coryerdon-4222"],
             bounds = { 7168, 5632, 10752, 7424 }, nameKey = "UI_MinidoracatMiniMapModMaps_Coryerdon4222" },
         -- 上游把 44/44 條街全畫成輪廓矩形（width 已表達寬度 ⇒ 重複表達）：引擎在兩條
         -- 長邊各畫一次路名，修正壓成中心線；另於全幅封鎖處切斷導航
@@ -631,8 +632,9 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "RosewoodVhsAndGunStores.pyramid.zip", mapMod = "RosewoodVhsAndGunStoresB42", mapDir = "RosewoodVhsAndGunStores",
             bounds = { 8192, 11776, 8448, 12288 }, nameKey = "UI_MinidoracatMiniMapModMaps_RosewoodVhsGunStores" },
         -- Westpoint Fire and Mall（3673217333）：和日落塔共用 cell 44_28，逐格重疊 0，CLEAR 同上。作者沒有 streets.xml，
-        -- 裁掉原版 Main St、River Walk Road、Carlow Road 在 300 格 (36,23)、(37,23) 的路段，補充道路還沒做
+        -- 裁掉原版 Main St、River Walk Road、Carlow Road 在 300 格 (36,23)、(37,23) 的路段，補充道路 01–03 號沿原版接回
         { zip = "WestPoint-Fire.pyramid.zip", mapMod = "Westpoint-Fire", mapDir = "WestPoint-Fire",
+            streetSupplement = StreetSupplements["westpoint-fire"],
             bounds = { 10752, 6656, 11520, 7424 }, nameKey = "UI_MinidoracatMiniMapModMaps_WestpointFireMall" },
     })
 else
