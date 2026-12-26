@@ -249,7 +249,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Clover Lake Farmhouse（四葉草湖畔農莊）[/b]：接回原版 KY-163 東端約 300 格，搜尋名稱是「四葉草湖畔 01 號路（小地圖補）」。
 [*] [b]Coryerdon（科里爾登，三個移植版）[/b]：三版都保留原來的幹道編號，並補上島內街道。西橋被路障封死，島內可以導航，不能沿橋直接開進城。
 [list]
-[*] 舊移植版：Rock Ridge Road（01 號）、Crowbar Road（02 號）。
+[*] 舊移植版與 42.22 移植版：Rock Ridge Road（01 號）、Crowbar Road（02 號）。
 [*] 2026 移植版：同上兩條，另加 River Walk Road（03 號）、Prewitt Dr（04 號）、Kiss Road（05 號）和 Lipstick Road（06 號）。05 號在樹林前停止，不能一路往東穿過。
 [/list]
 [*] [b]Daisy County（雛菊郡）[/b]：44 條街道的名稱不再重複顯示。從 04 號可進入 Weinifan Street；要去路障另一側的 Orchid Court，請選在路障以南的路口。

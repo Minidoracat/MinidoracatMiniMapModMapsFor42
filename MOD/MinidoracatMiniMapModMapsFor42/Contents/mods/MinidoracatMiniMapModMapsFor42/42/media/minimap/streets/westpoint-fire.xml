@@ -22,9 +22,7 @@
     <street name="Westpoint Fire and Mall Rd 03 (MiniMap)" width="5">
         <points>
             <point x="10900.0" y="7127.0"/>
-            <point x="10793.5" y="7126.5"/>
-            <point x="10764.0" y="7097.0"/>
-            <point x="10708.0" y="7097.0"/>
+            <point x="10797.5" y="7126.5"/>
         </points>
     </street>
 </streets>

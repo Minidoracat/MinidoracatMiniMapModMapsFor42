@@ -249,7 +249,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Clover Lake Farmhouse[/b]: reconnects about 300 tiles at the east end of the vanilla KY-163, searchable as "Clover Lake Rd 01 (MiniMap)".
 [*] [b]Coryerdon[/b] (all three ports): They keep the existing highway numbers and add streets on the island. Routes work within town, but barricades block the west bridge.
 [list]
-[*] Older port: Rock Ridge Road (01) and Crowbar Road (02).
+[*] Older and 42.22 ports: Rock Ridge Road (01) and Crowbar Road (02).
 [*] 2026 port: the same two roads plus River Walk Road (03), Prewitt Dr (04), Kiss Road (05) and Lipstick Road (06). Rd 05 stops before the forest. There is no through road to the east.
 [/list]
 [*] [b]Daisy County[/b]: Names on 44 streets no longer appear twice. Take No. 04 to reach Weinifan Street. For Orchid Court, choose a junction south of the barricades.
