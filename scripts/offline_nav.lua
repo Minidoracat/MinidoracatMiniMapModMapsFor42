@@ -16,7 +16,9 @@
 -- hideLabel 只影響顯示，這裡不管。
 -- 例：lua scripts/offline_nav.lua --map "D:/SteamCMD/steamapps/workshop/content/108600/3821470553/mods/Coryerdon/common/media/maps/Coryerdon" \
 --       --sup coryerdon-2026 --route 7300 5500 7422 6000
--- ponytail: 不重做主 MOD 的跨目錄重複街道去重（seenSig），重複的街只會多一份同樣的邊，路線長度不變。
+-- ponytail: 不重做主 MOD 的跨目錄重複街道去重（seenSig），重複的街通常只會多一份同樣的邊，路線長度不變。
+-- 例外：同時載入「自帶整份原版道路的地圖」（馬爾德勞 1993）和裁到原版道路的地圖時，實機只留原版那條、會被裁掉，
+-- 這裡還留著複本，路線會算得太短（2026-12-26 西點消防局與商場：這裡 641，實機 2,000）。這種組合以實機為準。
 local MAIN_REL = "MOD/MinidoracatMiniMapFor42/Contents/mods/MinidoracatMiniMapFor42/42/media/lua/client/MinidoracatMiniMap_NavRoute.lua"
 local mainRoot = "../MinidoracatMiniMapFor42"
 local MAIN = mainRoot .. "/" .. MAIN_REL
