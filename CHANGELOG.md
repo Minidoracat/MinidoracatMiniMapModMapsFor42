@@ -21,6 +21,7 @@
 
 ### 修正
 
+- **科里爾登的西橋（兩個舊移植版）**：西橋被路障封死，但從橋邊導航到對岸時，路線會直接穿過路障。現在會顯示找不到道路，鎮內的路線不變。
 - **小地圖不再畫出已經拆掉的原版房子**：地圖作者拆掉或挖空的地方，小地圖原本還畫著原版的屋頂、電線或草地。這次修好 87 張地圖，變最多的是亞特蘭大（下沉的馬路現在看得到了）、馬爾德勞 1993 和貝德福德瀑布。
 
 ### 備註
@@ -29,7 +30,7 @@
 
 > 技術要點：新增 7 顆 pyramid zip（3856103098、3636964628 三個 mod、3540209438、3756111134、3673217333），註冊條目 145→152、張數 142→149。與鄰圖共用 cell 但內容互補的組合，在 `rebuild_pyramids.py` 的 `CLEAR` 兩邊都把沒動過的地面設成透明：新圖 6 顆渲染時處理，既有 9 顆（Muldraugh 1993 B42、Muldraugh-SouthernCheckpoint、SZ_Checkpoint5、SnakeMansion、KillMingLake、Trapalaketown、Tikitown、Trelai_4x4、Greenport, KY）用 `--clear-only` 重寫。兩種 `Map=` 順序逐對跑 `check_map_conflicts.ps1`：只有科里爾登 42.22 有會崩的順序（排在 Taylorsville 前危險 2、排在 Greenport, KY 後危險 1）。`gen_map_resources.py` 新增 `own_areas`：地圖作者帶了整份原版 `objects.lua` 時，只留碰到這張圖自己地塊的停車區（同 MOD 的地圖資料夾合起來算；Louisville Mall Base 575→1，SZ_The_Mall 與 SZ_Muldraugh_Traindepot_Refugee 各少 1 個和原版圖層重複的，畫面不變）。Uncle Red's Bunker 作者的 `streets.xml` 只有和原版同名的 Lizard Road，不建翻譯資料。Louisville Mall Base 的車數：42.23.0 單機新世界、CarSpawnRate 3、有裝沒裝各 5 個世界 × 50 個地點，合計 503→733 輛（重複停車格最密的 14 處 1.82 倍、無重複的 8 處 1.04 倍）；全地圖照 `IsoChunk.AddVehicles` 模擬 4,032→5,999。
 
-> 技術要點（補充道路）：`coryerdon-4222`（95 條）路線逐條照 `coryerdon`（只有 03、04 在西橋斷口兩側各多一個同線頂點，避免主 MOD 起終點的第二個候選落到對岸、路線跨過路障）：兩版 `worldmap.xml`、`streets.xml`（0 條）sha256 相同，主 MOD 要求 `streetSupplement.mapMod` 等於條目 `mapMod`，所以各自一份；對 42.22 移植版重新取樣 27,137/27,137 在路面。西橋 (7504,5733–5739) 的斷口照舊，鎮內是獨立路網，鎮外與橋對岸設目標都回 `noroad`。`westpoint-fire`（3 條，`vanilla-continuation-v1`）：01 Main St、02 River Walk Road、03 Carlow Road，取樣 1,155/1,155；03 只補被裁的 x 10800–10900，西端接在主 MOD 修正過的斜線頂點。離線導航（42.23.0、主 MOD 0.67.0）：西點 (10500,7000)→商場 (11128,6947) 走路 5,802→613、開車 641；科里爾登鎮內 (8300,6100)→(8605,6585) 終點離目標 799→20.5 格。
+> 技術要點（補充道路）：`coryerdon-4222`（95 條）路線逐條照 `coryerdon`。三個移植版的西橋幹道（`coryerdon`、`coryerdon-4222` 的 03、04，`coryerdon-2026` 的 07、08）在斷口兩側各加兩個同線頂點（x 7484、7495.5 與 7514.5、7526，y 5736.5）：主 MOD 起終點各取最近 2 段路，斷口每側只有 1 段時第二個會落到對岸、路線跨過路障；緊貼斷口的那一點管站在路障正前方的情況。`coryerdon-4222` 另存一份的原因：兩版 `worldmap.xml`、`streets.xml`（0 條）sha256 相同，主 MOD 要求 `streetSupplement.mapMod` 等於條目 `mapMod`，所以各自一份；對 42.22 移植版重新取樣 27,137/27,137 在路面。西橋 (7504,5733–5739) 的斷口照舊，鎮內是獨立路網，鎮外與橋對岸設目標都回 `noroad`。`westpoint-fire`（3 條，`vanilla-continuation-v1`）：01 Main St、02 River Walk Road、03 Carlow Road，取樣 1,155/1,155；03 只補被裁的 x 10800–10900，西端接在主 MOD 修正過的斜線頂點。離線導航（42.23.0、主 MOD 0.67.0）：西點 (10500,7000)→商場 (11128,6947) 走路 5,802→613、開車 641；科里爾登鎮內 (8300,6100)→(8605,6585) 終點離目標 799→20.5 格。
 
 > 技術要點（重畫屋頂）：pzmap `af465f1` 改成整格挑圖（引擎 `IsoCell.PlaceLot` 的 `bDoneSquares`），以已發布的圖為底只換多畫的格子，其餘圖塊檔原封不動。換 56＋34 顆 pyramid zip（含這版新收的 3 顆），變色 354,483＋7,131 格，多畫格以外 0 格；外框、透明範圍、註冊與導航資料不變。`Mount Crow City`、`RustBury` 重畫後無變化，未換。
 

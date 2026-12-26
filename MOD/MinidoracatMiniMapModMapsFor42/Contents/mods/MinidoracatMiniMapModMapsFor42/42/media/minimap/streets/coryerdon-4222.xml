@@ -25,12 +25,14 @@
         <points>
             <point x="7412.0" y="5736.5"/>
             <point x="7484.0" y="5736.5"/>
+            <point x="7495.5" y="5736.5"/>
             <point x="7496.0" y="5736.5"/>
         </points>
     </street>
     <street name="Coryerdon Rd 04 (MiniMap)" width="7">
         <points>
             <point x="7514.0" y="5736.5"/>
+            <point x="7514.5" y="5736.5"/>
             <point x="7526.0" y="5736.5"/>
             <point x="9294.5" y="5736.5"/>
         </points>
