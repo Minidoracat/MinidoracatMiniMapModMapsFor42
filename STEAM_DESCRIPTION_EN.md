@@ -12,7 +12,7 @@ Requires: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3763913359
 Each mod map gets an outline and a name on both the minimap and the world map. You can turn the outlines off or change their color.
 
 [h3]Search and navigate in towns without street names[/h3]
-We added 4,542 roads that map authors left out, with names like "Atlanta Rd 01 (MiniMap)". Routes avoid marked barricades, but may still go through one where maps overlap.
+We added 4,543 roads that map authors left out, with names like "Atlanta Rd 01 (MiniMap)". Routes avoid marked barricades, but may still go through one where maps overlap.
 
 [h3]Pharmacies, parking lots and gas pumps are marked too[/h3]
 Pharmacies, police stations, parking lots and gas pumps on mod maps are marked just like the ones in vanilla towns.
@@ -27,12 +27,13 @@ Pharmacies, police stations, parking lots and gas pumps on mod maps are marked j
 [h2]❓ Common questions[/h2]
 [b]Do I need all of these maps?[/b] No, just pick the ones you want. Some maps sit on the same land, so you can only use one of them. The full guide lists them under "Conflicts and overlaps".
 [b]Do I subscribe to the map mods separately?[/b] Yes. This mod only has the images and data the minimap needs, not the maps themselves.
+[b]More vehicles after adding a map?[/b] Louisville Mall Base does that: in a new world, about 50% more vehicles spawn across the whole map. The map itself causes it, not the minimap.
 [b]Are street names translated?[/b] Into Traditional Chinese, Simplified Chinese and Japanese: the authors' street names on 26 maps, and every road we added. If translations are missing, update MiniMap and this mod, then restart the game.
 [b]Why are some streets just numbers?[/b] Naming a town's streets is up to its author, so we only trace the roads and number them. Once the author adds roads, ours are switched off for that map and theirs are used.
 [b]Can you add a map?[/b] Ask in the [url=https://steamcommunity.com/workshop/filedetails/discussion/3763914102/586187095760050601/]request thread[/url] or use the [url=https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose]GitHub form[/url] (fastest).
 
 [h2]➕ Also included[/h2]
-Search streets by original or translated name; map names in 12 languages; 170 fixes to the authors' own roads and 913 duplicate street labels hidden; servers can turn outlines off for everyone; terrain, buildings and saves are never changed.
+Search streets by original or translated name; map names in 12 languages; 182 fixes to the authors' own roads and 913 duplicate street labels hidden; servers can turn outlines off for everyone; terrain, buildings and saves are never changed.
 📖 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]Full guide: supported maps, added roads, map conflicts and server map order[/url]
 
 [h2]📦 Optional mods and languages[/h2]
