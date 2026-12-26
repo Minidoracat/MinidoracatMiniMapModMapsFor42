@@ -249,8 +249,13 @@ for _, ds in ipairs(sups) do
     print(("補充道路 %s（掛 %s%s）：%s"):format(ds, dir, how, summary))
 end
 
+local rects = {}
+for _, e in ipairs(entries) do if pathOf[e.mapDir] and e.hideVanillaRoads then for _, r in ipairs(e.hideVanillaRoads) do rects[#rects + 1] = r end end end
 local function build(streets)
-    local b = NavCore.newBuild(streets, winnerOf)
+    -- 舊主 MOD 沒有藏路：同實機，忽略登記
+    local hide = rects[1] and NavCore.hiddenRows and NavCore.hiddenRows(streets, rects, MinidoracatMiniMapRoadPatches) or nil
+    if hide then print("藏路：碰到 " .. hide.count .. " 條") end
+    local b = NavCore.newBuild(streets, winnerOf, hide)
     while not NavCore.step(b, 100000) do end
     return b.graph
 end

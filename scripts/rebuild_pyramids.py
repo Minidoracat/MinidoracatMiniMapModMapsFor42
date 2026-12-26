@@ -92,7 +92,7 @@ def lua_unescape(s):
 
 def parse_registrations(text):
     entries = []
-    # 每條目從 "{ zip =" 起、到 bounds 值結束；bounds 是唯一巢狀 {}。
+    # 每條目從 "{ zip =" 起、到 bounds 值結束；bounds 以前不能有巢狀 {}，其他巢狀欄位（hideVanillaRoads）寫在 bounds 後面。
     # zip/mapMod 之後到 bounds 之前的鍵一律寬鬆吃下（mapDir、streetNames…）：
     # 逐一列舉的話，主 MOD 每加一個註冊欄位就會讓這裡靜默漏解析＝漏渲。
     # 字串值必須以 "…" 精確匹配——mapDir 值本身含逗號（"Megurigaoka City, Kanagawa"）。

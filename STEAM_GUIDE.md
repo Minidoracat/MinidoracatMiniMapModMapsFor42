@@ -133,7 +133,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Riverside Mansion (Unofficial, Empty Start)[/td][td]河畔豪宅（非官方空物資版）[/td][td][/td][/tr]
 [tr][td]Riverside Mansion (Unofficial, Wooden Fence)[/td][td]河畔豪宅（非官方木圍欄版）[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td]羅斯伍德宅院[/td][td][/td][/tr]
-[tr][td]Rosewood VHS & Gun Stores[/td][td]羅斯伍德錄影帶店與槍店[/td][td][/td][/tr]
+[tr][td]Rosewood VHS & Gun Stores[/td][td]羅斯伍德錄影帶店與槍店[/td][td]🛠️[/td][/tr]
 [tr][td]RustBury[/td][td]鏽堡鎮[/td][td]🛠️[/td][/tr]
 [tr][td]Safeharbor Garrison[/td][td]安泊戍鎮[/td][td]🛠️[/td][/tr]
 [tr][td]SafeWayHamlet[/td][td]途安里[/td][td]🛠️[/td][/tr]
@@ -194,14 +194,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]89 張（共 112 張）[/td][td]3,330 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]90 張（共 112 張）[/td][td]3,331 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹[/td][td]1 張[/td][td]1,034 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]108 張[/b][/td][td][b]4,543 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]109 張[/b][/td][td][b]4,544 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 112 張裡，另外 23 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
+[*] 作者沒附道路資料的 112 張裡，另外 22 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
 [*] 德克丹沒載入 Map Fix 時用 1,033 條；有載入時用 34 條（01–33 號和檢查站的 1034 號），其餘沿用 Map Fix 的道路。
 [*] 另外修正 16 張地圖的作者道路：182 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
@@ -284,6 +284,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 原版的東入口往西導航會避開中央分隔島。兩版的斷橋和軍營都不作為穿越路線。Kardinal 版的北側公路不能進城，請勿沿 Main Street 北段穿林。靠近 Pearl Street 路障時請確認路線起點和終點在正確的一側。
 [/list]
 [*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或馬爾德勞 1993 等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
+[*] [b]Rosewood VHS & Gun Stores（羅斯伍德錄影帶店與槍店）[/b]：原版 Rosewood Road 中段和 Catkin St 尾段在這張圖裡是草地，不再畫出來，導航與自動駕駛改走作者新鋪的斜路（01 號）。斜路北端有一小段草地，車開得過去。需要小地圖（版號待填）以上；舊版小地圖照舊畫出那兩段，導航有時仍會走草地。
 [*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Westpoint Fire and Mall（西點消防局與商場）[/b]：接回原版 Main St、River Walk Road、Carlow Road（01–03 號），從西邊可以一路導航到商場外。作者新畫的院內車道沒有補。
@@ -303,7 +304,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Willowbrook Bastion[/b]：2026 完整版與純地圖版（Map Only）二選一。作者已移除原版，請勿在原版存檔直接切換到 2026 版。
 [*] [b]Coryerdon[/b]：舊移植版、2026 移植版與 42.22 移植版（三位不同的作者）整張重疊，只能選一個。前兩版的 mod id 相同，小地圖依伺服器實際載入的地圖資料夾（Coryerdon B42 或 Coryerdon）顯示對應版本的圖。三版都和 Taylorsville 部分重疊，建議擇一。
 [*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 分別搭配時內容不重疊，可以一起用。
-[*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，現在的原版 Rosewood Road 往東移了約 64 格，北邊的路接不上，要開過一小段草地。導航與自動駕駛沿原版路線走，有一段是草地和樹，請自己看路開。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際不在。
+[*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，和現在的原版道路對不上的地方已經處理，見「本包修正或補上的道路（K–Z）」。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際不在。
 [*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。附近 16 棟原版房屋外觀還在，但會少掉房間資料，物資可能不正常。作者用了好幾個材質包卻沒寫在需求裡，沒裝的話部分物件會消失。
 [*] [b]Louisville Mall Base[/b]：和收錄的地圖都不重疊。新世界全地圖的車會多約一半（實測）。是那張地圖本身造成的，和小地圖無關。作者提醒和 Project Indiana Expansion（未收錄）衝突。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。

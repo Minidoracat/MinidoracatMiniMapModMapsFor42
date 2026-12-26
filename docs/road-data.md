@@ -29,7 +29,7 @@
 - 作者附道路資料（Author road data）：**37** 張；沒有 **112** 張
 - 本包路名翻譯（Translated names）：**26** 張
 - 本包道路修正（Fixes）：**16** 張
-- 本包補充道路（Added roads）：**108** 張
+- 本包補充道路（Added roads）：**109** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -286,6 +286,8 @@
   - 補充道路 98 條，可搜尋 `常春藤湖鎮 01 號路（小地圖補）`～`常春藤湖鎮 98 號路（小地圖補）`（英文 `Lake Ivy Township Rd 01 (MiniMap)`～`Lake Ivy Township Rd 98 (MiniMap)`）
 - **常春藤湖鎮（屋頂修正版）（Lake Ivy Township (Roof Fix)）**
   - 補充道路 98 條，可搜尋 `常春藤湖鎮 01 號路（小地圖補）`～`常春藤湖鎮 98 號路（小地圖補）`（英文 `Lake Ivy Township Rd 01 (MiniMap)`～`Lake Ivy Township Rd 98 (MiniMap)`）
+- **羅斯伍德錄影帶店與槍店（Rosewood VHS & Gun Stores）**
+  - 補充道路 1 條，可搜尋 `羅斯伍德錄影帶店與槍店 01 號路（小地圖補）`（英文 `Rosewood VHS & Gun Stores Rd 01 (MiniMap)`）
 - **西點消防局與商場（Westpoint Fire and Mall）**
   - 補充道路 3 條，可搜尋 `西點消防局與商場 01 號路（小地圖補）`～`西點消防局與商場 03 號路（小地圖補）`（英文 `Westpoint Fire and Mall Rd 01 (MiniMap)`～`Westpoint Fire and Mall Rd 03 (MiniMap)`）
 
@@ -440,5 +442,5 @@
 | 瑞德叔叔的地堡（重製版）<br>Uncle Red's Bunker (Remaster) | [3636964628](https://steamcommunity.com/sharedfiles/filedetails/?id=3636964628) | ✅ 1 條 | — | — | — |
 | 瑞德叔叔的地堡（Redux 版）<br>Uncle Red's Bunker (Redux) | [3636964628](https://steamcommunity.com/sharedfiles/filedetails/?id=3636964628) | ✅ 1 條 | — | — | — |
 | 路易斯維爾購物中心基地<br>Louisville Mall Base | [3540209438](https://steamcommunity.com/sharedfiles/filedetails/?id=3540209438) | ❌ 無 | — | — | — |
-| 羅斯伍德錄影帶店與槍店<br>Rosewood VHS & Gun Stores | [3756111134](https://steamcommunity.com/sharedfiles/filedetails/?id=3756111134) | ❌ 無 | — | — | — |
+| 羅斯伍德錄影帶店與槍店<br>Rosewood VHS & Gun Stores | [3756111134](https://steamcommunity.com/sharedfiles/filedetails/?id=3756111134) | ❌ 無 | — | — | ✅ 1 條 |
 | 西點消防局與商場<br>Westpoint Fire and Mall | [3673217333](https://steamcommunity.com/sharedfiles/filedetails/?id=3673217333) | ❌ 無 | — | — | ✅ 3 條 |

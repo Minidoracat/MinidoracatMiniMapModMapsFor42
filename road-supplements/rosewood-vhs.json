@@ -1,0 +1,39 @@
+{
+  "dataset": "rosewood-vhs",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3756111134",
+    "map_mod": "RosewoodVhsAndGunStoresB42",
+    "map_dir": "RosewoodVhsAndGunStores",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "c7ab947b6e8b789681dcb99037ce94d5f8f8da702b3486fce1d22cfa0c5b024d",
+    "captured": "2026-12-26",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "Rosewood VHS & Gun Stores",
+    "ch": "羅斯伍德錄影帶店與槍店",
+    "cn": "罗斯伍德录像带店与枪店",
+    "jp": "ローズウッドのビデオ店と銃砲店"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 6,
+      "points": [
+        8273,
+        11982,
+        8281.5,
+        12000.5,
+        8347,
+        12131.5
+      ],
+      "evidence": {
+        "samples": 167,
+        "on_road": 152
+      }
+    }
+  ],
+  "retired": []
+}

@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 110 個 dataset／3887 條補充道路
+-- 111 個 dataset／3888 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -4648,6 +4648,15 @@ Supplements["raven-creek-kardinal"] = {
         ["Raven Creek (Kardinal port) Rd 11 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_raven-creek-kardinal_11",
         ["Raven Creek (Kardinal port) Rd 85 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_raven-creek-kardinal_85",
         ["Raven Creek (Kardinal port) Rd 86 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_raven-creek-kardinal_86",
+    },
+}
+
+-- ==== rosewood-vhs (RosewoodVhsAndGunStoresB42 / RosewoodVhsAndGunStores) ====
+Supplements["rosewood-vhs"] = {
+    schemaVersion = 1, mapMod = "RosewoodVhsAndGunStoresB42", mapDir = "RosewoodVhsAndGunStores",
+    file = "media/minimap/streets/rosewood-vhs.xml", upstreamStreetCount = 0, roadCount = 1,
+    names = {
+        ["Rosewood VHS & Gun Stores Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rosewood-vhs_01",
     },
 }
 

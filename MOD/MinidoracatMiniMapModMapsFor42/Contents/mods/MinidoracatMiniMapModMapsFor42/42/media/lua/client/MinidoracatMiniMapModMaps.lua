@@ -38,6 +38,9 @@
 --             必須明寫 mapDir。表由 scripts/gen_road_supplements.py 從
 --             road-supplements/<dataset>.json 生成在 shared/ 全域表
 --             MinidoracatMiniMapModMapsStreetSupplements，本檔只引用不定義。
+--   hideVanillaRoads = 選配，{ {x1,y1,x2,y2}, … }（世界座標，含左上、不含右下，落在 bounds 內）：
+--             地圖作者把原版道路鋪成草地的地方，這張圖載入時那裡的原版道路不畫、不導航。
+--             舊主 MOD 忽略。寫在 bounds 後面（工具只解析到 bounds）。
 -- shared/ 早於 client/ 載入 ⇒ 三張全域表此時已就緒；`or {}` 只防生成檔缺席時
 -- 整份註冊清單被 nil 索引炸掉（缺表只是街名退英文／修正不生效，不該連地圖都不掛）。
 local StreetNames = MinidoracatMiniMapModMapsStreetNames or {}
@@ -630,9 +633,13 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "Louisville Mall Base (Build 42).pyramid.zip", mapMod = "Louisville Mall Base (Build 42)",
             mapDir = "Louisville Mall Base (Build 42)",
             bounds = { 13568, 1024, 14336, 1536 }, nameKey = "UI_MinidoracatMiniMapModMaps_LouisvilleMallBase" },
-        -- Rosewood VHS & Gun Stores（3756111134）：和落明湖、特拉帕湖鎮共用 cell，逐格重疊 0（本圖 x<8400、它們 x≥8400），CLEAR 同上
+        -- Rosewood VHS & Gun Stores（3756111134）：和落明湖、特拉帕湖鎮共用 cell，逐格重疊 0（本圖 x<8400、它們 x≥8400），CLEAR 同上。
+        -- 作者把原版 Rosewood Road 中段（y 12000–12123）和 Catkin St 尾段鋪成草地，在西邊另鋪一條斜路、沒有 streets.xml：
+        -- 藏掉那兩段，補充道路 01 號沿斜路走，北端跨 14 列草地接 Rosewood Road 與 Angel Road 的轉角
         { zip = "RosewoodVhsAndGunStores.pyramid.zip", mapMod = "RosewoodVhsAndGunStoresB42", mapDir = "RosewoodVhsAndGunStores",
-            bounds = { 8192, 11776, 8448, 12288 }, nameKey = "UI_MinidoracatMiniMapModMaps_RosewoodVhsGunStores" },
+            streetSupplement = StreetSupplements["rosewood-vhs"],
+            bounds = { 8192, 11776, 8448, 12288 }, hideVanillaRoads = { { 8340, 12000, 8400, 12125 } },
+            nameKey = "UI_MinidoracatMiniMapModMaps_RosewoodVhsGunStores" },
         -- Westpoint Fire and Mall（3673217333）：和日落塔共用 cell 44_28，逐格重疊 0，CLEAR 同上。作者沒有 streets.xml，
         -- 裁掉原版 Main St、River Walk Road、Carlow Road 在 300 格 (36,23)、(37,23) 的路段，補充道路 01–03 號沿原版接回
         { zip = "WestPoint-Fire.pyramid.zip", mapMod = "Westpoint-Fire", mapDir = "WestPoint-Fire",

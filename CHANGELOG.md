@@ -8,9 +8,12 @@
   - **科里爾登 42.22 移植版（Coryerdon [42.22]）**：和另外兩個科里爾登移植版只能選一個，和 Taylorsville 部分重疊、建議擇一。伺服器地圖順序（Map=）要排在 Taylorsville 後面、Greenport, KY 前面，排反會開不了服。
   - **瑞德叔叔的地堡（Uncle Red's Bunker）**：一般版、重製版、Redux 版各有自己的圖，只能選一個。和 SecretZ 十字路口檢查站部分重疊，請擇一。
   - **路易斯維爾購物中心基地（Louisville Mall Base）**：新世界全地圖的車會多約一半，大停車場接近兩倍。這是那張地圖本身造成的（作者的檔案帶了整份舊版地圖的停車格資料），和小地圖無關。
-  - **羅斯伍德錄影帶店與槍店（Rosewood VHS & Gun Stores）**：作者只做到 42.19，現在的原版道路已經改位置，這張圖北邊的路接不上。導航與自動駕駛仍沿原版路線走，有一段是草地和樹，附近請自己看路開。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際已經不在。
+  - **羅斯伍德錄影帶店與槍店（Rosewood VHS & Gun Stores）**：有兩段原版道路在這張圖裡是草地（Rosewood Road 中段、Catkin St 尾段）。小地圖不再畫它們，導航與自動駕駛改走地圖作者新鋪的斜路。
+    - 斜路北端有一小段草地，車開得過去。
+    - 需要小地圖（版號待填）以上。舊版小地圖照舊畫出那兩段，導航有時仍會走草地。
+    - 小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際已經不在。
   - **西點消防局與商場（Westpoint Fire and Mall）**：附近 16 棟原版房屋外觀還在，但會少掉房間資料，裡面的物資可能不正常。
-- **補上兩張新地圖的路**：科里爾登 42.22 移植版補了 95 條鎮內街道與幹道，西點消防局與商場接回被切斷的原版 Main St、River Walk Road、Carlow Road，都能搜尋與導航。科里爾登的西橋被路障封死，開車進不了鎮。
+- **補上三張新地圖的路**：科里爾登 42.22 移植版補了 95 條鎮內街道與幹道，西點消防局與商場接回被切斷的原版 Main St、River Walk Road、Carlow Road，羅斯伍德錄影帶店與槍店補了作者新鋪的斜路，都能搜尋與導航。科里爾登的西橋被路障封死，開車進不了鎮。
 
 ### 變更
 
@@ -31,6 +34,8 @@
 > 技術要點：新增 7 顆 pyramid zip（3856103098、3636964628 三個 mod、3540209438、3756111134、3673217333），註冊條目 145→152、張數 142→149。與鄰圖共用 cell 但內容互補的組合，在 `rebuild_pyramids.py` 的 `CLEAR` 兩邊都把沒動過的地面設成透明：新圖 6 顆渲染時處理，既有 9 顆（Muldraugh 1993 B42、Muldraugh-SouthernCheckpoint、SZ_Checkpoint5、SnakeMansion、KillMingLake、Trapalaketown、Tikitown、Trelai_4x4、Greenport, KY）用 `--clear-only` 重寫。兩種 `Map=` 順序逐對跑 `check_map_conflicts.ps1`：只有科里爾登 42.22 有會崩的順序（排在 Taylorsville 前危險 2、排在 Greenport, KY 後危險 1）。`gen_map_resources.py` 新增 `own_areas`：地圖作者帶了整份原版 `objects.lua` 時，只留碰到這張圖自己地塊的停車區（同 MOD 的地圖資料夾合起來算；Louisville Mall Base 575→1，SZ_The_Mall 與 SZ_Muldraugh_Traindepot_Refugee 各少 1 個和原版圖層重複的，畫面不變）。Uncle Red's Bunker 作者的 `streets.xml` 只有和原版同名的 Lizard Road，不建翻譯資料。Louisville Mall Base 的車數：42.23.0 單機新世界、CarSpawnRate 3、有裝沒裝各 5 個世界 × 50 個地點，合計 503→733 輛（重複停車格最密的 14 處 1.82 倍、無重複的 8 處 1.04 倍）；全地圖照 `IsoChunk.AddVehicles` 模擬 4,032→5,999。
 
 > 技術要點（補充道路）：`coryerdon-4222`（95 條）路線逐條照 `coryerdon`。三個移植版的西橋幹道（`coryerdon`、`coryerdon-4222` 的 03、04，`coryerdon-2026` 的 07、08）在斷口兩側各加兩個同線頂點（x 7484、7495.5 與 7514.5、7526，y 5736.5）：主 MOD 起終點各取最近 2 段路，斷口每側只有 1 段時第二個會落到對岸、路線跨過路障；緊貼斷口的那一點管站在路障正前方的情況。`coryerdon-4222` 另存一份的原因：兩版 `worldmap.xml`、`streets.xml`（0 條）sha256 相同，主 MOD 要求 `streetSupplement.mapMod` 等於條目 `mapMod`，所以各自一份；對 42.22 移植版重新取樣 27,137/27,137 在路面。西橋 (7504,5733–5739) 的斷口照舊，鎮內是獨立路網，鎮外與橋對岸設目標都回 `noroad`。`westpoint-fire`（3 條，`vanilla-continuation-v1`）：01 Main St、02 River Walk Road、03 Carlow Road，取樣 1,155/1,155；03 只補被裁的 x 10800–10900，西端接在主 MOD 修正過的斜線頂點。離線導航（42.23.0、主 MOD 0.67.0）：西點 (10500,7000)→商場 (11128,6947) 走路 5,802→613、開車 641；科里爾登鎮內 (8300,6100)→(8605,6585) 終點離目標 799→20.5 格。
+
+> 技術要點（羅斯伍德）：3756111134 註冊條目加 `hideVanillaRoads = { { 8340, 12000, 8400, 12125 } }`（小地圖（版號待填）新增的欄位，舊版忽略），藏掉 Rosewood Road（x 8347）與 Catkin St 尾段。新資料集 `rosewood-vhs`（1 條，寬 6）：原版 Rosewood Road 接 Angel Road 的轉角 (8273,11982) → 跨 14 列草地（y 11986–11999）→ 斜路 → 原版 Rosewood Road (8347,12131.5)，中線無阻擋，最近的障礙物是離中線 2.46 格的兩棵樹。
 
 > 技術要點（重畫屋頂）：pzmap `af465f1` 改成整格挑圖（引擎 `IsoCell.PlaceLot` 的 `bDoneSquares`），以已發布的圖為底只換多畫的格子，其餘圖塊檔原封不動。換 56＋34 顆 pyramid zip（含這版新收的 3 顆），變色 354,483＋7,131 格，多畫格以外 0 格；外框、透明範圍、註冊與導航資料不變。`Mount Crow City`、`RustBury` 重畫後無變化，未換。
 

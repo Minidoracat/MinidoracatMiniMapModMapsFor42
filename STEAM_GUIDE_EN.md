@@ -133,7 +133,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td]Riverside Mansion (Unofficial, Empty Start)[/td][td][/td][/tr]
 [tr][td]Riverside Mansion (Unofficial, Wooden Fence)[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td][/td][/tr]
-[tr][td]Rosewood VHS & Gun Stores[/td][td][/td][/tr]
+[tr][td]Rosewood VHS & Gun Stores[/td][td]🛠️[/td][/tr]
 [tr][td]RustBury[/td][td]🛠️[/td][/tr]
 [tr][td]Safeharbor Garrison[/td][td]🛠️[/td][/tr]
 [tr][td]SafeWayHamlet[/td][td]🛠️[/td][/tr]
@@ -194,14 +194,14 @@ For what the marks mean, see "Supported maps (A–M)".
 === 🛣️ How many roads we added
 [table]
 [tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
-[tr][td]No road data from the author[/td][td]89 (of 112)[/td][td]3,330[/td][td]about 360,000 tiles[/td][/tr]
+[tr][td]No road data from the author[/td][td]90 (of 112)[/td][td]3,331[/td][td]about 360,000 tiles[/td][/tr]
 [tr][td]Author road data with gaps[/td][td]18[/td][td]179[/td][td]about 33,000 tiles[/td][/tr]
 [tr][td]Dirkerdam[/td][td]1[/td][td]1,034[/td][td]about 187,000 tiles[/td][/tr]
-[tr][td][b]Total[/b][/td][td][b]108[/b][/td][td][b]4,543[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]109[/b][/td][td][b]4,544[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
-[*] The other 23 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
+[*] The other 22 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
 [*] Dirkerdam uses 1,033 of these roads without Map Fix. With Map Fix loaded it uses 34 (Rd 01–33 and the checkpoint lane, Rd 1034) and takes the rest from Map Fix.
 [*] We also corrected the authors' road data on 16 maps: 182 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
@@ -284,6 +284,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] In the original version, westbound routes from the east entrance avoid the median. Neither version routes through the broken bridges or the military compound. The northern highway in the Kardinal port does not lead into town. Do not follow the north leg of Main Street into the woods. Check both ends of the route near the Pearl Street barricade.
 [/list]
 [*] [b]SecretZ[/b]: Use the east side at the West Point bridge checkpoint. At checkpoints 6 and 8, both Riverside checkpoints and the March Ridge research facility, roads may still have labels on both sides of a barricade. Routes stop at the barrier or go around it (MiniMap 0.52.0 or later). Overlapping roads from other maps such as Hunter’s Base, Atlanta or Muldraugh 1993 may still route you through a barricade.
+[*] [b]Rosewood VHS & Gun Stores[/b]: parts of the vanilla Rosewood Road and Catkin St are grass on this map. They are no longer drawn, and navigation and AutoDrive use the author's new diagonal road (01) instead. Its north end crosses a short strip of grass that cars can drive over. Needs MiniMap (version TBD) or newer; older versions still draw those parts and sometimes route you across the grass.
 [*] [b]Snake's Factory[/b]: reconnects the last roughly 300 tiles of the vanilla KY-60 leading to the factory, searchable as "Snake's Factory Rd 01 (MiniMap)".
 [*] [b]The Walking Dead Prison[/b]: reconnects a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, so you can navigate to its east gate. Searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
 [*] [b]Westpoint Fire and Mall[/b]: reconnects the vanilla Main St, River Walk Road and Carlow Road (01–03), so you can navigate from the west to the mall. Driveways added by the author are not covered.
@@ -303,7 +304,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Willowbrook Bastion[/b]: choose either the full 2026 version or 2026 Map Only. The author removed the original version. Do not switch an existing save from the original to either remake.
 [*] [b]Coryerdon[/b]: the older port, the 2026 port and the 42.22 port (by three different authors) cover the same area; choose one. The first two share the same mod ID, so the minimap shows the matching image based on which map folder the server loads (Coryerdon B42 or Coryerdon). All three partly overlap Taylorsville; choose one.
 [*] [b]Uncle Red's Bunker[/b]: choose one of the original, Remaster and Redux versions. Partly overlaps SecretZ Crossroads Checkpoint; choose one. Fine with any one of Muldraugh 1993, Muldraugh Checkpoint - Overpass, SecretZ Checkpoint 5 or Snake Mansion (no real overlap).
-[*] [b]Rosewood VHS & Gun Stores[/b]: fine with KillMingLake or Trapala Lake Town (no real overlap). Made for 42.19; Rosewood Road has since moved. Navigation and AutoDrive follow vanilla roads, partly grass and trees here; steer by eye. One restaurant and one gas station icon have no building.
+[*] [b]Rosewood VHS & Gun Stores[/b]: fine with KillMingLake or Trapala Lake Town (no real overlap). Made for 42.19; vanilla roads that no longer match are handled, see "Roads fixed or added by this pack (K–Z)". One restaurant and one gas station icon have no building.
 [*] [b]Westpoint Fire and Mall[/b]: fine with Sunset Tower (no real overlap). 16 nearby vanilla houses lose their room data, so their loot may be wrong. It uses tile packs it doesn't list, so some objects may be missing.
 [*] [b]Louisville Mall Base[/b]: no overlaps. In a new world, about 50% more vehicles spawn across the whole map (measured). The map itself causes it, not the minimap. Conflicts with Project Indiana Expansion (author's note).
 [*] [b]Nellis Air Force Base[/b]: overlaps Blackpine County and Atlanta; choose one.
