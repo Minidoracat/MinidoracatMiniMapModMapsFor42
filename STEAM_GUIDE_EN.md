@@ -302,7 +302,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Uncle Red's Bunker[/b]: choose one of the original, Remaster and Redux versions. Partly overlaps SecretZ Crossroads Checkpoint; choose one. Fine with any one of Muldraugh 1993, Muldraugh Checkpoint - Overpass, SecretZ Checkpoint 5 or Snake Mansion (no real overlap).
 [*] [b]Rosewood VHS & Gun Stores[/b]: fine with KillMingLake or Trapala Lake Town (no real overlap). Made for 42.19; Rosewood Road has since moved. Navigation and AutoDrive follow vanilla roads, partly grass and trees here; steer by eye. One restaurant and one gas station icon have no building.
 [*] [b]Westpoint Fire and Mall[/b]: fine with Sunset Tower (no real overlap). 16 nearby vanilla houses lose their room data, so their loot may be wrong. It uses tile packs it doesn't list, so some objects may be missing.
-[*] [b]Louisville Mall Base[/b]: no overlaps. It includes parking data for the whole older game map, so more vehicles may spawn everywhere. Conflicts with Project Indiana Expansion (author's note).
+[*] [b]Louisville Mall Base[/b]: no overlaps. It includes parking data for the whole older game map, so about 50% more vehicles spawn across the whole map (measured; not caused by the minimap). Conflicts with Project Indiana Expansion (author's note).
 [*] [b]Nellis Air Force Base[/b]: overlaps Blackpine County and Atlanta; choose one.
 [*] [b]Mount Crow City[/b]: mostly overlaps Camden County and slightly overlaps SafeWayHamlet and AnruisiTown; choose one.
 [*] [b]DuoDuo City[/b]: overlaps the edge cells of Haven Fall and Nettle Township, and one corner cell each of Tikitown and Trelai 4x4; choose one.

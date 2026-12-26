@@ -302,7 +302,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 分別搭配時內容不重疊，可以一起用。
 [*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，現在的原版 Rosewood Road 往東移了約 64 格，北邊的路接不上，要開過一小段草地。導航與自動駕駛沿原版路線走，有一段是草地和樹，請自己看路開。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際不在。
 [*] [b]Westpoint Fire and Mall[/b]：和 Sunset Tower 同格但內容不重疊，可以一起用。附近 16 棟原版房屋外觀還在，但會少掉房間資料，物資可能不正常。作者用了好幾個材質包卻沒寫在需求裡，沒裝的話部分物件會消失。
-[*] [b]Louisville Mall Base[/b]：和收錄的地圖都不重疊。作者的檔案帶了整份舊版地圖的停車格資料，啟用後全地圖的車可能變多。作者提醒和 Project Indiana Expansion（未收錄）衝突。
+[*] [b]Louisville Mall Base[/b]：和收錄的地圖都不重疊。作者的檔案帶了整份舊版地圖的停車格資料，啟用後全地圖的車約多一半（實測，和小地圖無關）。作者提醒和 Project Indiana Expansion（未收錄）衝突。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。
 [*] [b]DuoDuo City[/b]：與 Haven Fall、Nettle Township 邊緣地塊重疊，另與 Tikitown、Trelai 4x4 各重疊一個角落地塊，請擇一。
