@@ -284,7 +284,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 原版的東入口往西導航會避開中央分隔島。兩版的斷橋和軍營都不作為穿越路線。Kardinal 版的北側公路不能進城，請勿沿 Main Street 北段穿林。靠近 Pearl Street 路障時請確認路線起點和終點在正確的一側。
 [/list]
 [*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或馬爾德勞 1993 等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
-[*] [b]Rosewood VHS & Gun Stores（羅斯伍德錄影帶店與槍店）[/b]：原版 Rosewood Road 中段和 Catkin St 尾段在這張圖裡是草地，不再畫出來，導航與自動駕駛改走作者新鋪的斜路（01 號）。斜路北端有一小段草地，車開得過去。需要小地圖（版號待填）以上；舊版小地圖照舊畫出那兩段，導航有時仍會走草地。
+[*] [b]Rosewood VHS & Gun Stores（羅斯伍德錄影帶店與槍店）[/b]：原版 Rosewood Road 中段和 Catkin St 尾段在這張圖裡是草地，不再畫出來，導航與自動駕駛改走作者新鋪的斜路（01 號）。斜路北端有一小段草地，車開得過去。需要小地圖 0.68.0 以上；舊版小地圖照舊畫出那兩段，導航有時仍會走草地。
 [*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Westpoint Fire and Mall（西點消防局與商場）[/b]：接回原版 Main St、River Walk Road、Carlow Road（01–03 號），從西邊可以一路導航到商場外。作者新畫的院內車道沒有補。
