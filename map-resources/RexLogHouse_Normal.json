@@ -1,0 +1,13 @@
+{
+  "zip": "RexLogHouse_Normal.pyramid.zip",
+  "mapDir": "RexLogHouse_Normal",
+  "rawRecords": 4,
+  "aliases": {},
+  "cells300": [],
+  "entries": [
+    {"cat": "outdoor", "rects": [[12962, 6837, 6, 3], [12959, 6838, 3, 2], [12960, 6837, 2, 1]], "bbox": [12957, 6823, 12, 17], "underground": false},
+    {"cat": "retail", "rects": [[12977, 6816, 5, 5]], "bbox": [12977, 6816, 5, 5], "underground": false}
+  ],
+  "parking": [],
+  "pumps": []
+}

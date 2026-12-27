@@ -1,0 +1,12 @@
+{
+  "zip": "RexLogHouse.pyramid.zip",
+  "mapDir": "RexLogHouse",
+  "rawRecords": 4,
+  "aliases": {},
+  "cells300": [],
+  "entries": [
+    {"cat": "industry", "rects": [[12977, 6816, 5, 5]], "bbox": [12977, 6816, 5, 5], "underground": false}
+  ],
+  "parking": [],
+  "pumps": []
+}

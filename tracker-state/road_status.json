@@ -1,5 +1,9 @@
 {
   "entries": {
+    "00ARottentown.pyramid.zip": {
+      "map_dir": "00ARottentown",
+      "workshop_id": "3855235569"
+    },
     "ARC_li_township Roof Fix.pyramid.zip": {
       "map_dir": "ARC_li_township Roof Fix",
       "workshop_id": "3840538897"
@@ -276,6 +280,10 @@
       "map_dir": "MarcH RiDge ExPansion",
       "workshop_id": "3846974567"
     },
+    "MarchRidgeMilitaryBase.pyramid.zip": {
+      "map_dir": "MarchRidgeMilitaryBase",
+      "workshop_id": "3857349352"
+    },
     "Megurigaoka City, Kanagawa.pyramid.zip": {
       "map_dir": "Megurigaoka City, Kanagawa",
       "workshop_id": "3318210146"
@@ -360,6 +368,14 @@
       "map_dir": "ResearchFacilityB42Test",
       "workshop_id": "3826245228"
     },
+    "RexLogHouse.pyramid.zip": {
+      "map_dir": "RexLogHouse",
+      "workshop_id": "3845188934"
+    },
+    "RexLogHouse_Normal.pyramid.zip": {
+      "map_dir": "RexLogHouse_Normal",
+      "workshop_id": "3845188934"
+    },
     "RosewoodVhsAndGunStores.pyramid.zip": {
       "map_dir": "RosewoodVhsAndGunStores",
       "workshop_id": "3756111134"
@@ -367,6 +383,10 @@
     "RustBury.pyramid.zip": {
       "map_dir": "RustBury",
       "workshop_id": "3721711345"
+    },
+    "Ryan's Farm.pyramid.zip": {
+      "map_dir": "Ryan's Farm",
+      "workshop_id": "3789324845"
     },
     "SZ_Bunker_3.pyramid.zip": {
       "map_dir": "SZ_Bunker_3",
@@ -597,7 +617,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-25T18:39:45Z",
+  "generated_at": "2026-12-27T15:33:11Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -1799,6 +1819,16 @@
         }
       }
     },
+    "3789324845": {
+      "checked": "2026-12-27T15:33:11Z",
+      "maps": {
+        "Ryan's Farm": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "5822858eec8b6956b5bd2aaa57eddf7b02334411b766c1d29b3b85043ac37848"
+        }
+      }
+    },
     "3800233932": {
       "checked": "2026-11-17T14:55:22Z",
       "maps": {
@@ -1954,6 +1984,21 @@
         }
       }
     },
+    "3845188934": {
+      "checked": "2026-12-27T15:33:11Z",
+      "maps": {
+        "RexLogHouse": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "a8506397cb722989003a96cf0cdef8bdaab5ebef93b617348a9c558b04da691f"
+        },
+        "RexLogHouse_Normal": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "a8506397cb722989003a96cf0cdef8bdaab5ebef93b617348a9c558b04da691f"
+        }
+      }
+    },
     "3846974567": {
       "checked": "2026-11-29T12:10:25Z",
       "maps": {
@@ -1969,6 +2014,16 @@
         }
       }
     },
+    "3855235569": {
+      "checked": "2026-12-27T15:33:11Z",
+      "maps": {
+        "00ARottentown": {
+          "street_count": 0,
+          "streets_sha256": null,
+          "worldmap_sha256": "432c2c5d81521e8fc2ef50df5289d7051df77161d6aada23e98be35a8a938598"
+        }
+      }
+    },
     "3856103098": {
       "checked": "2026-12-25T18:39:35Z",
       "maps": {
@@ -1976,6 +2031,16 @@
           "street_count": 0,
           "streets_sha256": "e63287e7fadf1249acd8e5b2a2cd7fc37cace4d2cb068f530d42c69eed0d5f78",
           "worldmap_sha256": "7ce8d73f8c3211eca78701fe403ea0589a2ecca47e61f78fc580cbb8d670b4cf"
+        }
+      }
+    },
+    "3857349352": {
+      "checked": "2026-12-27T15:33:11Z",
+      "maps": {
+        "MarchRidgeMilitaryBase": {
+          "street_count": 6,
+          "streets_sha256": "3bbc6d348cf3e84676572fb4dfb4df97ef20bb1f270dffb78ee7eea2b51aa218",
+          "worldmap_sha256": "df63b5693ac531e18869d70a0bcff6972bcc39e7c34fb696316619e35a0f64be"
         }
       }
     }

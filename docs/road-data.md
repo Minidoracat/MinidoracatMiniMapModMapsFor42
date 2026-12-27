@@ -25,9 +25,9 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**149** 張
-- 作者附道路資料（Author road data）：**37** 張；沒有 **112** 張
-- 本包路名翻譯（Translated names）：**26** 張
+- 收錄地圖（Maps）：**154** 張
+- 作者附道路資料（Author road data）：**38** 張；沒有 **116** 張
+- 本包路名翻譯（Translated names）：**27** 張
 - 本包道路修正（Fixes）：**16** 張
 - 本包補充道路（Added roads）：**109** 張
 
@@ -444,3 +444,8 @@
 | 路易斯維爾購物中心基地<br>Louisville Mall Base | [3540209438](https://steamcommunity.com/sharedfiles/filedetails/?id=3540209438) | ❌ 無 | — | — | — |
 | 羅斯伍德錄影帶店與槍店<br>Rosewood VHS & Gun Stores | [3756111134](https://steamcommunity.com/sharedfiles/filedetails/?id=3756111134) | ❌ 無 | — | — | ✅ 1 條 |
 | 西點消防局與商場<br>Westpoint Fire and Mall | [3673217333](https://steamcommunity.com/sharedfiles/filedetails/?id=3673217333) | ❌ 無 | — | — | ✅ 3 條 |
+| 雷克斯木屋<br>Rex Log House | [3845188934](https://steamcommunity.com/sharedfiles/filedetails/?id=3845188934) | ❌ 無 | — | — | — |
+| 雷克斯木屋（困難版）<br>Rex Log House (Harder) | [3845188934](https://steamcommunity.com/sharedfiles/filedetails/?id=3845188934) | ❌ 無 | — | — | — |
+| 萊恩的農場<br>Ryan's Farm | [3789324845](https://steamcommunity.com/sharedfiles/filedetails/?id=3789324845) | ❌ 無 | — | — | — |
+| 羅騰鎮<br>Rottentown | [3855235569](https://steamcommunity.com/sharedfiles/filedetails/?id=3855235569) | ❌ 無 | — | — | — |
+| 三月嶺軍事基地<br>March Ridge Military Base | [3857349352](https://steamcommunity.com/sharedfiles/filedetails/?id=3857349352) | ✅ 6 條 | ✅ 6 條 | — | — |

@@ -1,0 +1,13 @@
+{
+  "zip": "Ryan's Farm.pyramid.zip",
+  "mapDir": "Ryan's Farm",
+  "rawRecords": 5,
+  "aliases": {},
+  "cells300": [[26, 35]],
+  "entries": [
+    {"cat": "farm", "rects": [[8010, 10555, 11, 7]], "bbox": [8010, 10555, 11, 7], "underground": false},
+    {"cat": "gunstore", "rects": [[8046, 10563, 3, 4]], "bbox": [8039, 10563, 13, 10], "underground": true}
+  ],
+  "parking": [],
+  "pumps": []
+}
