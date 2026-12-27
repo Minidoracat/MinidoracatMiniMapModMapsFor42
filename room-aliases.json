@@ -340,9 +340,11 @@
       "mrb_clothing": "armystorage",
       "mrb_electronics": "electronicsstorage",
       "mrb_explosives": "armystorage",
-      "mrb_hangar": "armystorage",
+      "mrb_foodstore": "restaurantstorage",
+      "mrb_hangar": "mechanic",
       "mrb_motorpool": "mechanic",
       "mrb_parts": "carsupply",
+      "mrb_radio": "electronicsstorage",
       "mrb_supply": "armystorage",
       "mrb_surgery": "medical",
       "mrb_tower": "armystorage"
@@ -352,7 +354,6 @@
       "mrb_commander",
       "mrb_crewroom",
       "mrb_dayroom",
-      "mrb_foodstore",
       "mrb_gymgear",
       "mrb_gymlockers",
       "mrb_hall",
@@ -360,7 +361,6 @@
       "mrb_mplocker",
       "mrb_officer",
       "mrb_power",
-      "mrb_radio",
       "mrb_records"
     ]
   },

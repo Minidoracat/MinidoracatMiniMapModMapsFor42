@@ -2,13 +2,14 @@
   "zip": "MarchRidgeMilitaryBase.pyramid.zip",
   "mapDir": "MarchRidgeMilitaryBase",
   "rawRecords": 49,
-  "aliases": {"mrb_ammo": "armystorage", "mrb_armory": "armystorage", "mrb_armorydesk": "armystorage", "mrb_barracks": "armystorage", "mrb_clothing": "armystorage", "mrb_electronics": "electronicsstorage", "mrb_explosives": "armystorage", "mrb_hangar": "armystorage", "mrb_motorpool": "mechanic", "mrb_parts": "carsupply", "mrb_supply": "armystorage", "mrb_surgery": "medical", "mrb_tower": "armystorage"},
+  "aliases": {"mrb_ammo": "armystorage", "mrb_armory": "armystorage", "mrb_armorydesk": "armystorage", "mrb_barracks": "armystorage", "mrb_clothing": "armystorage", "mrb_electronics": "electronicsstorage", "mrb_explosives": "armystorage", "mrb_foodstore": "restaurantstorage", "mrb_hangar": "mechanic", "mrb_motorpool": "mechanic", "mrb_parts": "carsupply", "mrb_radio": "electronicsstorage", "mrb_supply": "armystorage", "mrb_surgery": "medical", "mrb_tower": "armystorage"},
   "cells300": [[34, 43]],
   "entries": [
     {"cat": "church", "rects": [[10296, 12884, 13, 20]], "bbox": [10296, 12884, 13, 20], "underground": false},
-    {"cat": "electronics", "rects": [[10174, 12894, 8, 8]], "bbox": [10162, 12894, 20, 14], "underground": false},
+    {"cat": "electronics", "rects": [[10162, 12894, 12, 14], [10174, 12894, 8, 8]], "bbox": [10162, 12894, 20, 14], "underground": false},
+    {"cat": "electronics", "rects": [[10188, 12858, 8, 9]], "bbox": [10174, 12858, 44, 22], "underground": false},
     {"cat": "food", "rects": [[10088, 12895, 11, 6]], "bbox": [10077, 12895, 22, 6], "underground": false},
-    {"cat": "food", "rects": [[10159, 13004, 38, 15], [10159, 12995, 22, 9]], "bbox": [10159, 12995, 38, 24], "underground": false},
+    {"cat": "food", "rects": [[10159, 13004, 38, 15], [10159, 12995, 31, 9]], "bbox": [10159, 12995, 38, 24], "underground": false},
     {"cat": "medical", "rects": [[10109, 12895, 11, 6]], "bbox": [10109, 12895, 11, 6], "underground": false},
     {"cat": "medical", "rects": [[10250, 12926, 36, 10], [10250, 12939, 16, 9], [10276, 12939, 10, 9]], "bbox": [10250, 12926, 36, 22], "underground": false},
     {"cat": "military", "rects": [[10069, 12852, 3, 3]], "bbox": [10069, 12852, 3, 3], "underground": false},
@@ -36,7 +37,6 @@
     {"cat": "military", "rects": [[10158, 13098, 30, 22], [10188, 13098, 8, 13]], "bbox": [10158, 13098, 38, 22], "underground": false},
     {"cat": "military", "rects": [[10202, 13072, 24, 14]], "bbox": [10202, 13072, 24, 14], "underground": false},
     {"cat": "military", "rects": [[10226, 12852, 3, 3]], "bbox": [10226, 12852, 3, 3], "underground": false},
-    {"cat": "military", "rects": [[10254, 13062, 46, 22], [10254, 13084, 36, 8]], "bbox": [10254, 13062, 46, 30], "underground": false},
     {"cat": "military", "rects": [[10326, 13066, 8, 8]], "bbox": [10326, 13066, 8, 8], "underground": false},
     {"cat": "military", "rects": [[10334, 13088, 8, 8]], "bbox": [10334, 13088, 8, 8], "underground": false},
     {"cat": "military", "rects": [[10342, 13066, 8, 8]], "bbox": [10342, 13066, 8, 8], "underground": false},
@@ -45,7 +45,8 @@
     {"cat": "military", "rects": [[10352, 13128, 3, 3]], "bbox": [10352, 13128, 3, 3], "underground": false},
     {"cat": "police", "rects": [[10290, 12854, 16, 8], [10278, 12862, 10, 8]], "bbox": [10278, 12854, 28, 16], "underground": false},
     {"cat": "school", "rects": [[10322, 12928, 12, 18], [10339, 12928, 13, 9]], "bbox": [10322, 12928, 30, 18], "underground": false},
-    {"cat": "tools", "rects": [[10252, 12994, 36, 20], [10288, 12994, 12, 10]], "bbox": [10252, 12994, 48, 20], "underground": false}
+    {"cat": "tools", "rects": [[10252, 12994, 36, 20], [10288, 12994, 12, 10]], "bbox": [10252, 12994, 48, 20], "underground": false},
+    {"cat": "tools", "rects": [[10254, 13062, 46, 22], [10254, 13084, 36, 8]], "bbox": [10254, 13062, 46, 30], "underground": false}
   ],
   "parking": [
     {"rects": [[10122, 12954, 21, 5], [10122, 12966, 21, 5]], "box": [10122, 12954, 10142, 12970], "icon": true},
