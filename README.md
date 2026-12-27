@@ -52,7 +52,7 @@
   沿實際路面接回路網，Brooklawn Blvd（有花台分隔島的林蔭大道，作者只標一條車道寬）路寬改成實際的 11 格；
   德克丹 Map Fix 66 條、大熊湖 2 條作者標得比路面寬的路寬改成實際寬度，德克丹 3 處多畫的折返點拿掉、Euclid Ave、
   Quarry Road 北端與 Cedar Ave 東端退回圍籬前，Prospect Ave 與 Emily Ave 上的兩道高圍籬，以及 Dolores Lane、New York Ave 封死的運河橋和 Karen Ave 的關卡不再讓導航穿過，Dogwood Lane 南端與 Euclid Ave 兩處只剩兩格寬的窄口改走 Willow Ave，
-  Mauri Ave 北端的檢查站改走實際車道（補充道路 1034 號，三道門要玩家自己開，自動駕駛開不過），5 條中線畫在分隔帶上的分隔路與大熊湖 KY-18（線畫在一側車道上）改成一側車道線（對向車道由補充道路提供），
+  Mauri Ave 北端的檢查站改走實際車道（補充道路 1034 號，三道門要玩家自己開，都開著自動駕駛才開得過），5 條中線畫在分隔帶上的分隔路與大熊湖 KY-18（線畫在一側車道上）改成一側車道線（對向車道由補充道路提供），
   Main Ave、Cedar Ave、Cypress Lane 不再讓導航穿過 Mauri Ave 的分隔圍籬與樹籬（只影響導航，需主 MOD 新版）；
   大熊湖 KY-38 與德克丹 US Highway 13、Newport Road、Colonial Dr 作者畫的中線偏到路邊，逐點移到實際路面中間並改成實際路寬
   （KY-38 旁 5 條、KY-18 旁 1 條支路路尾延伸到新線上、照樣相接）（路寬需主 MOD 0.47.0 以上）。顯示與導航共用修正；原始點列或路寬改變就略過該筆，避免對新版上游盲套舊補丁。

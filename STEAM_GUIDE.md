@@ -267,7 +267,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 有載入 Map Fix 時（需小地圖 0.52.0 以上）：有兩道高圍籬沒有開口，一道沿著 Prospect Ave，一道橫跨 Emily Ave。Dolores Lane 和 New York Ave 的運河橋、Karen Ave 的關卡也都封死了。導航會繞開，圍籬對面的地點可能要多開約 0.9–1.9 公里。
 [*] 5th Ave 接 Old Turnpike 那段從路口兩根柱子中間過。
 [*] Mauri Ave 在 Main Ave 和 Cedar Ave 的分隔圍籬不能橫越；Cypress Lane 西端也有分隔帶。導航在這幾處會避開錯接（需新版小地圖主 MOD）。
-[*] 有載入 Map Fix 時（需小地圖 0.52.0 以上）：Mauri Ave 北端是檢查站，導航走它的實際車道（1034 號）。三道門都沒上鎖，要自己下車打開。自動駕駛開不過這三道門，會改走遠路；請自己開過檢查站再啟動。
+[*] 有載入 Map Fix 時（需小地圖 0.52.0 以上）：Mauri Ave 北端是檢查站，導航走它的實際車道（1034 號）。三道門都沒上鎖，要自己下車打開。三道都開著，自動駕駛就開得過去；有門關著，它會改走遠路。
 [*] 本包調整 66 條街道的路寬，並校正 US Highway 13、Newport Road、Colonial Dr 的中線（需小地圖 0.47.0 以上）。窄路和彎道仍要留意車身是否超出路面。
 [/list]
 [*] [b]JIB Peanut Butter Factory（JIB 花生醬工廠）[/b]：接回工廠前原版 KY-841（雙向兩條）與 One Horse Road 約 300 格，搜尋名稱是「JIB 花生醬工廠 01 號路（小地圖補）」這種格式。

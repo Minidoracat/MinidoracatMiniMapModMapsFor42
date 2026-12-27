@@ -267,7 +267,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] With Map Fix loaded (MiniMap 0.52.0 or later): two tall fences have no opening; one runs along Prospect Ave, the other crosses Emily Ave. The canal bridges on Dolores Lane and New York Ave and the gates on Karen Ave are sealed as well. Routes go around them, so a place just across the fence can mean an extra 0.9–1.9 km.
 [*] The 5th Ave link to Old Turnpike passes between the two posts in the junction.
 [*] The median fence on Mauri Ave blocks through traffic at Main Ave and Cedar Ave. There is also a median at the west end of Cypress Lane. Routes avoid those false junctions (requires an updated MiniMap).
-[*] With Map Fix loaded (MiniMap 0.52.0 or later): the north end of Mauri Ave is a checkpoint, and routes follow its actual lane (Rd 1034). Its three gates are unlocked, but you have to get out and open them. AutoDrive cannot get through them and takes a long detour, so drive through the checkpoint yourself, then start it.
+[*] With Map Fix loaded (MiniMap 0.52.0 or later): the north end of Mauri Ave is a checkpoint, and routes follow its actual lane (Rd 1034). Its three gates are unlocked, but you have to get out and open them. With all three open, AutoDrive drives through; if any gate is closed, it takes a long detour.
 [*] The pack adjusts 66 road widths and realigns US Highway 13, Newport Road and Colonial Dr (MiniMap 0.47.0 or later). Check your clearance on bends and narrow roads.
 [/list]
 [*] [b]JIB Peanut Butter Factory[/b]: reconnects about 300 tiles of the vanilla KY-841 (both carriageways) and One Horse Road in front of the factory, searchable as names like "JIB Peanut Butter Factory Rd 01 (MiniMap)".
