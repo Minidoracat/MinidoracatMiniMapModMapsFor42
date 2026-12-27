@@ -1,0 +1,125 @@
+<streets version="1">
+    <street name="Rottentown Rd 01 (MiniMap)" width="15">
+        <points>
+            <point x="11410.0" y="11204.5"/>
+            <point x="11090.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 02 (MiniMap)" width="8">
+        <points>
+            <point x="11284.0" y="11085.0"/>
+            <point x="11284.0" y="11103.0"/>
+            <point x="11300.0" y="11103.0"/>
+            <point x="11300.0" y="11204.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 03 (MiniMap)" width="8">
+        <points>
+            <point x="11300.0" y="11204.5"/>
+            <point x="11300.0" y="11404.0"/>
+            <point x="11260.0" y="11404.0"/>
+            <point x="11260.0" y="11474.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 04 (MiniMap)" width="4">
+        <points>
+            <point x="11300.0" y="11301.5"/>
+            <point x="11170.5" y="11301.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 05 (MiniMap)" width="6">
+        <points>
+            <point x="11207.5" y="11474.5"/>
+            <point x="11323.5" y="11474.5"/>
+            <point x="11325.5" y="11471.5"/>
+            <point x="11326.5" y="11467.5"/>
+            <point x="11337.0" y="11458.5"/>
+            <point x="11338.0" y="11452.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 06 (MiniMap)" width="8">
+        <points>
+            <point x="11390.5" y="11536.0"/>
+            <point x="11103.5" y="11536.0"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 07 (MiniMap)" width="6">
+        <points>
+            <point x="11323.5" y="11474.5"/>
+            <point x="11323.5" y="11578.0"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 08 (MiniMap)" width="6">
+        <points>
+            <point x="11207.5" y="11474.5"/>
+            <point x="11207.5" y="11538.0"/>
+            <point x="11206.5" y="11543.0"/>
+            <point x="11206.5" y="11556.0"/>
+            <point x="11207.5" y="11561.0"/>
+            <point x="11207.5" y="11626.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 09 (MiniMap)" width="6">
+        <points>
+            <point x="11148.0" y="11578.0"/>
+            <point x="11323.5" y="11578.0"/>
+            <point x="11328.5" y="11580.5"/>
+            <point x="11365.5" y="11580.5"/>
+            <point x="11369.5" y="11583.5"/>
+            <point x="11382.5" y="11586.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 10 (MiniMap)" width="6">
+        <points>
+            <point x="11148.0" y="11536.0"/>
+            <point x="11148.0" y="11626.5"/>
+            <point x="11273.0" y="11626.5"/>
+            <point x="11279.0" y="11620.5"/>
+            <point x="11279.0" y="11536.0"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 11 (MiniMap)" width="4">
+        <points>
+            <point x="11328.5" y="11580.5"/>
+            <point x="11328.0" y="11592.5"/>
+            <point x="11321.5" y="11602.5"/>
+            <point x="11320.0" y="11613.5"/>
+            <point x="11318.5" y="11620.5"/>
+            <point x="11318.5" y="11641.0"/>
+            <point x="11320.0" y="11648.0"/>
+            <point x="11328.5" y="11658.0"/>
+            <point x="11340.5" y="11664.0"/>
+            <point x="11346.5" y="11664.5"/>
+            <point x="11354.5" y="11667.0"/>
+            <point x="11368.5" y="11665.5"/>
+            <point x="11376.5" y="11662.0"/>
+            <point x="11382.0" y="11656.0"/>
+            <point x="11388.5" y="11640.5"/>
+            <point x="11390.0" y="11602.5"/>
+            <point x="11388.0" y="11596.5"/>
+            <point x="11384.5" y="11591.5"/>
+            <point x="11382.5" y="11586.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 12 (MiniMap)" width="4">
+        <points>
+            <point x="11328.5" y="11658.0"/>
+            <point x="11318.5" y="11663.0"/>
+            <point x="11311.5" y="11666.5"/>
+            <point x="11301.5" y="11669.5"/>
+            <point x="11296.5" y="11672.0"/>
+            <point x="11286.5" y="11673.5"/>
+        </points>
+    </street>
+    <street name="Rottentown Rd 13 (MiniMap)" width="4">
+        <points>
+            <point x="11300.0" y="11258.5"/>
+            <point x="11342.5" y="11258.5"/>
+            <point x="11352.5" y="11281.5"/>
+            <point x="11354.5" y="11290.0"/>
+            <point x="11356.5" y="11298.5"/>
+            <point x="11366.5" y="11303.0"/>
+            <point x="11371.5" y="11303.0"/>
+        </points>
+    </street>
+</streets>

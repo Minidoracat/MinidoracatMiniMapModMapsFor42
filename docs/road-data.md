@@ -29,7 +29,7 @@
 - 作者附道路資料（Author road data）：**38** 張；沒有 **116** 張
 - 本包路名翻譯（Translated names）：**27** 張
 - 本包道路修正（Fixes）：**16** 張
-- 本包補充道路（Added roads）：**109** 張
+- 本包補充道路（Added roads）：**111** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -290,6 +290,10 @@
   - 補充道路 1 條，可搜尋 `羅斯伍德錄影帶店與槍店 01 號路（小地圖補）`（英文 `Rosewood VHS & Gun Stores Rd 01 (MiniMap)`）
 - **西點消防局與商場（Westpoint Fire and Mall）**
   - 補充道路 3 條，可搜尋 `西點消防局與商場 01 號路（小地圖補）`～`西點消防局與商場 03 號路（小地圖補）`（英文 `Westpoint Fire and Mall Rd 01 (MiniMap)`～`Westpoint Fire and Mall Rd 03 (MiniMap)`）
+- **萊恩的農場（Ryan's Farm）**
+  - 補充道路 1 條，可搜尋 `萊恩的農場 01 號路（小地圖補）`（英文 `Ryan's Farm Rd 01 (MiniMap)`）
+- **羅騰鎮（Rottentown）**
+  - 補充道路 13 條，可搜尋 `羅騰鎮 01 號路（小地圖補）`～`羅騰鎮 13 號路（小地圖補）`（英文 `Rottentown Rd 01 (MiniMap)`～`Rottentown Rd 13 (MiniMap)`）
 
 ## 全部地圖（All maps）
 
@@ -446,6 +450,6 @@
 | 西點消防局與商場<br>Westpoint Fire and Mall | [3673217333](https://steamcommunity.com/sharedfiles/filedetails/?id=3673217333) | ❌ 無 | — | — | ✅ 3 條 |
 | 雷克斯木屋<br>Rex Log House | [3845188934](https://steamcommunity.com/sharedfiles/filedetails/?id=3845188934) | ❌ 無 | — | — | — |
 | 雷克斯木屋（困難版）<br>Rex Log House (Harder) | [3845188934](https://steamcommunity.com/sharedfiles/filedetails/?id=3845188934) | ❌ 無 | — | — | — |
-| 萊恩的農場<br>Ryan's Farm | [3789324845](https://steamcommunity.com/sharedfiles/filedetails/?id=3789324845) | ❌ 無 | — | — | — |
-| 羅騰鎮<br>Rottentown | [3855235569](https://steamcommunity.com/sharedfiles/filedetails/?id=3855235569) | ❌ 無 | — | — | — |
+| 萊恩的農場<br>Ryan's Farm | [3789324845](https://steamcommunity.com/sharedfiles/filedetails/?id=3789324845) | ❌ 無 | — | — | ✅ 1 條 |
+| 羅騰鎮<br>Rottentown | [3855235569](https://steamcommunity.com/sharedfiles/filedetails/?id=3855235569) | ❌ 無 | — | — | ✅ 13 條 |
 | 三月嶺軍事基地<br>March Ridge Military Base | [3857349352](https://steamcommunity.com/sharedfiles/filedetails/?id=3857349352) | ✅ 6 條 | ✅ 6 條 | — | — |

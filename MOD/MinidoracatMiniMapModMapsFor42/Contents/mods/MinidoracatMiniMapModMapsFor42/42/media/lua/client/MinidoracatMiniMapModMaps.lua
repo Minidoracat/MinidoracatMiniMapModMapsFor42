@@ -652,12 +652,15 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         { zip = "RexLogHouse_Normal.pyramid.zip", mapMod = "RexLogHouseHarder", mapDir = "RexLogHouse_Normal",
             bounds = { 12800, 6656, 13056, 6912 }, nameKey = "UI_MinidoracatMiniMapModMaps_RexLogHouseHarder" },
         -- Ryan's Farm（3789324845）：內容恰好佔滿 300 格 (26,35)，和台北路共用 31_41、31_42 但逐格重疊 0，兩邊 CLEAR。
-        -- 作者沒有 streets.xml，原版 Harley Chase Road 在這格被裁（路面還在）
+        -- 作者沒有 streets.xml，原版 Harley Chase Road 在這格被裁，補充道路 01 號沿原版接回
         { zip = "Ryan's Farm.pyramid.zip", mapMod = "Ryan's Farm", mapDir = "Ryan's Farm",
+            streetSupplement = StreetSupplements["ryans-farm"],
             bounds = { 7680, 10496, 8192, 11008 }, nameKey = "UI_MinidoracatMiniMapModMaps_RyansFarm" },
         -- Rottentown（3855235569）：內容恰好佔滿 300 格 (37,37)、(37,38)，和淺草湖畔小鎮、灰木鎮、SecretZ 五號檢查站、Snake 豪宅、
-        -- 瑞德叔叔的地堡三版共用 cell 但逐格重疊 0，兩邊 CLEAR。作者沒有 streets.xml，原版 KY-60、Lizard Road 在這兩格被裁
+        -- 瑞德叔叔的地堡三版共用 cell 但逐格重疊 0，兩邊 CLEAR。作者沒有 streets.xml，原版 KY-60、Lizard Road 在這兩格被裁，
+        -- 補充道路 01–02 號接回，03–13 號是鎮內道路
         { zip = "00ARottentown.pyramid.zip", mapMod = "Rottentown", mapDir = "00ARottentown",
+            streetSupplement = StreetSupplements["rottentown"],
             bounds = { 11008, 11008, 11520, 11776 }, nameKey = "UI_MinidoracatMiniMapModMaps_Rottentown" },
         -- March Ridge Military Base（3857349352）：和已支援地圖都不重疊；Map= 要排在亞特蘭大、狐步軍事倉庫前面，排反會崩服
         { zip = "MarchRidgeMilitaryBase.pyramid.zip", mapMod = "MarchRidgeMilitaryBase", mapDir = "MarchRidgeMilitaryBase",

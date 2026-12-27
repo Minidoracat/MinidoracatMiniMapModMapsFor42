@@ -137,9 +137,9 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td]Riverside Mansion (Unofficial, Wooden Fence)[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td][/td][/tr]
 [tr][td]Rosewood VHS & Gun Stores[/td][td]🛠️[/td][/tr]
-[tr][td]Rottentown[/td][td][/td][/tr]
+[tr][td]Rottentown[/td][td]🛠️[/td][/tr]
 [tr][td]RustBury[/td][td]🛠️[/td][/tr]
-[tr][td]Ryan's Farm[/td][td][/td][/tr]
+[tr][td]Ryan's Farm[/td][td]🛠️[/td][/tr]
 [tr][td]Safeharbor Garrison[/td][td]🛠️[/td][/tr]
 [tr][td]SafeWayHamlet[/td][td]🛠️[/td][/tr]
 [tr][td]SecretZ Bunker 3[/td][td][/td][/tr]
@@ -199,14 +199,14 @@ For what the marks mean, see "Supported maps (A–M)".
 === 🛣️ How many roads we added
 [table]
 [tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
-[tr][td]No road data from the author[/td][td]90 (of 116)[/td][td]3,331[/td][td]about 360,000 tiles[/td][/tr]
+[tr][td]No road data from the author[/td][td]92 (of 116)[/td][td]3,345[/td][td]about 360,000 tiles[/td][/tr]
 [tr][td]Author road data with gaps[/td][td]18[/td][td]179[/td][td]about 33,000 tiles[/td][/tr]
 [tr][td]Dirkerdam[/td][td]1[/td][td]1,034[/td][td]about 187,000 tiles[/td][/tr]
-[tr][td][b]Total[/b][/td][td][b]109[/b][/td][td][b]4,544[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]111[/b][/td][td][b]4,558[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
-[*] The other 26 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
+[*] The other 24 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
 [*] Dirkerdam uses 1,033 of these roads without Map Fix. With Map Fix loaded it uses 34 (Rd 01–33 and the checkpoint lane, Rd 1034) and takes the rest from Map Fix.
 [*] We also corrected the authors' road data on 16 maps: 182 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
@@ -242,6 +242,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] They join the vanilla Folger St and Yorktown St, so you can navigate from March Ridge into the expansion.
 [*] Driveways inside C.O.N. Research & Testing Facility are not added.
 [/list]
+[*] [b]Rottentown[/b]: 13 roads added, so you can navigate all the way to the town centre. Roads 01 and 02 reconnect the vanilla KY-60 and Lizard Road, so east-west routes go straight through town.
 [/list]
 === 🧰 Roads fixed or added by this pack (A–J)
 [list]
@@ -290,6 +291,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [/list]
 [*] [b]SecretZ[/b]: Use the east side at the West Point bridge checkpoint. At checkpoints 6 and 8, both Riverside checkpoints and the March Ridge research facility, roads may still have labels on both sides of a barricade. Routes stop at the barrier or go around it (MiniMap 0.52.0 or later). Overlapping roads from other maps such as Hunter’s Base, Atlanta or Muldraugh 1993 may still route you through a barricade.
 [*] [b]Rosewood VHS & Gun Stores[/b]: parts of the vanilla Rosewood Road and Catkin St are grass on this map. They are no longer drawn, and navigation and AutoDrive use the author's new diagonal road (01) instead. Its north end crosses a short strip of grass that cars can drive over. Needs MiniMap 0.68.0 or newer; older versions still draw those parts and sometimes route you across the grass.
+[*] [b]Ryan's Farm[/b]: reconnects the vanilla Harley Chase Road through the farm, searchable as "Ryan's Farm Rd 01 (MiniMap)". The farm's own driveway has a closed gate and is not added, so navigation stops at the roadside.
 [*] [b]Snake's Factory[/b]: reconnects the last roughly 300 tiles of the vanilla KY-60 leading to the factory, searchable as "Snake's Factory Rd 01 (MiniMap)".
 [*] [b]The Walking Dead Prison[/b]: reconnects a stretch each of the vanilla Tioga Road and Magazine Road beside the prison, so you can navigate to its east gate. Searchable as "The Walking Dead Prison Rd 01 (MiniMap)" and "The Walking Dead Prison Rd 02 (MiniMap)".
 [*] [b]Westpoint Fire and Mall[/b]: reconnects the vanilla Main St, River Walk Road and Carlow Road (01–03), so you can navigate from the west to the mall. Driveways added by the author are not covered.
@@ -333,8 +335,8 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Riverside Mansion[/b]: choose one of the standard, Empty Start and Wooden Fence versions; the Wooden Fence version also starts without loot.
 [*] [b]Rosewood Compound[/b]: shares one cell with Fort Preston and Taibei Road; choose one.
 [*] [b]Rosewood VHS & Gun Stores[/b]: fine with KillMingLake or Trapala Lake Town (no real overlap). Made for 42.19; vanilla roads that no longer match are handled, see "Roads fixed or added by this pack (K–Z)". One restaurant and one gas station icon have no building.
-[*] [b]Rottentown[/b]: fine with any one of Asakusa Lake Town, Ashenwood, SecretZ Checkpoint 5, Snake Mansion or Uncle Red's Bunker (no real overlap). The town's roads, and the parts of the vanilla KY-60 and Lizard Road inside this map, have no names or navigation yet, so nearby routes take detours.
-[*] [b]Ryan's Farm[/b]: fine with Taibei Road (no real overlap). The part of the vanilla Harley Chase Road inside this map has no name or navigation yet, so nearby routes take a detour.
+[*] [b]Rottentown[/b]: fine with any one of Asakusa Lake Town, Ashenwood, SecretZ Checkpoint 5, Snake Mansion or Uncle Red's Bunker (no real overlap).
+[*] [b]Ryan's Farm[/b]: fine with Taibei Road (no real overlap).
 [*] [b]Snake's ModPack Build 42[/b]: the author currently supports single player only. Military Complex lies entirely inside DuoDuo City; SnakeVille fully overlaps both versions of Hunter's Base and partly overlaps Tikitown, SecretZ Checkpoint 6 and SecretZ Riverside Checkpoint 2; Factory fully overlaps SafeWayHamlet and partly overlaps AnruisiTown, Camden County and Safeharbor Garrison; Numark Complex partly overlaps Blackmaze, Snake Mansion partly overlaps Ashenwood, Muldraugh 1993 and SecretZ Checkpoint 5, Barco Abandonado partly overlaps West Point Expansion, the Louisville auto shop shares a cell with SecretZ Louisville Military Complex and VaultTec Vault - Louisville, and the March Ridge auto shop shares a cell with Atlas Underground Complex and SecretZ March Ridge Research Facility; choose one. The two SnakeVille sites overlap each other by two cells; whichever is listed first in the map order wins.
 [*] [b]The Walking Dead Prison[/b]: partly overlaps VaultTec Road (including the north side of the prison), SecretZ Train Depot Refugee Camp and VaultTec Vault - Muldraugh; choose one.
 [*] [b]Uncle Red's Bunker[/b]: choose one of the original, Remaster and Redux versions. Partly overlaps SecretZ Crossroads Checkpoint; choose one. Fine with any one of Muldraugh 1993, Muldraugh Checkpoint - Overpass, SecretZ Checkpoint 5 or Snake Mansion (no real overlap).

@@ -137,9 +137,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Riverside Mansion (Unofficial, Wooden Fence)[/td][td]河畔豪宅（非官方木圍欄版）[/td][td][/td][/tr]
 [tr][td]Rosewood Compound[/td][td]羅斯伍德宅院[/td][td][/td][/tr]
 [tr][td]Rosewood VHS & Gun Stores[/td][td]羅斯伍德錄影帶店與槍店[/td][td]🛠️[/td][/tr]
-[tr][td]Rottentown[/td][td]羅騰鎮[/td][td][/td][/tr]
+[tr][td]Rottentown[/td][td]羅騰鎮[/td][td]🛠️[/td][/tr]
 [tr][td]RustBury[/td][td]鏽堡鎮[/td][td]🛠️[/td][/tr]
-[tr][td]Ryan's Farm[/td][td]萊恩的農場[/td][td][/td][/tr]
+[tr][td]Ryan's Farm[/td][td]萊恩的農場[/td][td]🛠️[/td][/tr]
 [tr][td]Safeharbor Garrison[/td][td]安泊戍鎮[/td][td]🛠️[/td][/tr]
 [tr][td]SafeWayHamlet[/td][td]途安里[/td][td]🛠️[/td][/tr]
 [tr][td]SecretZ Bunker 3[/td][td]SecretZ 三號地堡[/td][td][/td][/tr]
@@ -199,14 +199,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]90 張（共 116 張）[/td][td]3,331 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]92 張（共 116 張）[/td][td]3,345 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹[/td][td]1 張[/td][td]1,034 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]109 張[/b][/td][td][b]4,544 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]111 張[/b][/td][td][b]4,558 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 116 張裡，另外 26 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
+[*] 作者沒附道路資料的 116 張裡，另外 24 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
 [*] 德克丹沒載入 Map Fix 時用 1,033 條；有載入時用 34 條（01–33 號和檢查站的 1034 號），其餘沿用 Map Fix 的道路。
 [*] 另外修正 16 張地圖的作者道路：182 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
@@ -242,6 +242,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] 補的路接上原版 Folger St、Yorktown St，從三月嶺可以一路導航進擴張區。
 [*] 研究設施（C.O.N. Research & Testing Facility）園區內的車道沒有補。
 [/list]
+[*] [b]Rottentown（羅騰鎮）[/b]：補上 13 條路，可以一路導航到鎮中心。01、02 號接回原版 KY-60 與 Lizard Road，東西向可以直接穿過鎮。
 [/list]
 === 🧰 本包修正或補上的道路（A–J）
 [list]
@@ -290,6 +291,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/list]
 [*] [b]SecretZ[/b]：西點大橋檢查站走東側。六號、八號、河畔鎮兩處檢查站與三月嶺研究設施的路障兩側仍可看到路名，導航會繞行或在障礙前停止（需主 MOD 0.52.0 以上）。若同時載入獵人基地、亞特蘭大或馬爾德勞 1993 等有重疊道路的地圖，仍可能沿另一張圖的道路穿過路障。
 [*] [b]Rosewood VHS & Gun Stores（羅斯伍德錄影帶店與槍店）[/b]：原版 Rosewood Road 中段和 Catkin St 尾段在這張圖裡是草地，不再畫出來，導航與自動駕駛改走作者新鋪的斜路（01 號）。斜路北端有一小段草地，車開得過去。需要小地圖 0.68.0 以上；舊版小地圖照舊畫出那兩段，導航有時仍會走草地。
+[*] [b]Ryan's Farm（萊恩的農場）[/b]：接回穿過農場的原版 Harley Chase Road，搜尋名稱是「萊恩的農場 01 號路（小地圖補）」。農場裡的車道有一道關著的門，沒有補，導航會停在農場外的路邊。
 [*] [b]Snake's Factory（Snake 工廠）[/b]：接回原版 KY-60 東端通往工廠的最後約 300 格，搜尋名稱是「Snake 工廠 01 號路（小地圖補）」。
 [*] [b]The Walking Dead Prison（陰屍路監獄）[/b]：接回監獄旁原版 Tioga Road 與 Magazine Road 各一段，可以導航到監獄東門，搜尋名稱是「陰屍路監獄 01 號路（小地圖補）」「陰屍路監獄 02 號路（小地圖補）」。
 [*] [b]Westpoint Fire and Mall（西點消防局與商場）[/b]：接回原版 Main St、River Walk Road、Carlow Road（01–03 號），從西邊可以一路導航到商場外。作者新畫的院內車道沒有補。
@@ -333,8 +335,8 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Riverside Mansion[/b]：一般版、空物資版、木圍欄版只能選一個；木圍欄版同樣是空物資。
 [*] [b]Rosewood Compound[/b]：與 Fort Preston、Taibei Road 重疊一個地塊，請擇一。
 [*] [b]Rosewood VHS & Gun Stores[/b]：和 KillMingLake、Trapala Lake Town 同格但內容不重疊，可以一起用。作者只做到 42.19，和現在的原版道路對不上的地方已經處理，見「本包修正或補上的道路（K–Z）」。小地圖上有一間餐廳和一座加油站的圖示是原版留下的，實際不在。
-[*] [b]Rottentown（羅騰鎮）[/b]：和 Asakusa Lake Town、Ashenwood、SecretZ Checkpoint 5、Snake Mansion、Uncle Red's Bunker 分別搭配時內容不重疊，可以一起用。鎮內的路，還有原版 KY-60、Lizard Road 經過這張圖的路段，目前沒有路名與導航，附近的路線會繞遠路。
-[*] [b]Ryan's Farm（萊恩的農場）[/b]：和 Taibei Road 同格但內容不重疊，可以一起用。原版 Harley Chase Road 經過這張圖的路段目前沒有路名與導航，附近的路線會繞遠路。
+[*] [b]Rottentown（羅騰鎮）[/b]：和 Asakusa Lake Town、Ashenwood、SecretZ Checkpoint 5、Snake Mansion、Uncle Red's Bunker 分別搭配時內容不重疊，可以一起用。
+[*] [b]Ryan's Farm（萊恩的農場）[/b]：和 Taibei Road 同格但內容不重疊，可以一起用。
 [*] [b]Snake's ModPack Build 42[/b]：作者目前只支援單人。Military Complex 整張落在 DuoDuo City 裡；SnakeVille 與 Hunter's Base 兩版整格重疊，也和 Tikitown、SecretZ 六號檢查站、SecretZ 河畔鎮二號檢查站部分重疊；Factory 與 SafeWayHamlet 整格重疊，也和 AnruisiTown、Camden County、Safeharbor Garrison 部分重疊；Numark Complex 與 Blackmaze、Snake Mansion 與 Ashenwood／Muldraugh 1993／SecretZ 五號檢查站、Barco Abandonado 與 West Point Expansion、修車廠（路易斯維爾）與 SecretZ 路易斯維爾軍事複合區／VaultTec Vault - Louisville、修車廠（三月嶺）與 Atlas Underground Complex／SecretZ 三月嶺研究設施各有部分重疊，請擇一。SnakeVille 兩區彼此重疊兩個地塊，以地圖順序在前的為準。
 [*] [b]The Walking Dead Prison[/b]：與 VaultTec Road（含監獄建築北側）、SecretZ Train Depot Refugee Camp、VaultTec Vault - Muldraugh 部分地塊重疊，請擇一。
 [*] [b]Uncle Red's Bunker[/b]：一般版、重製版、Redux 版只能選一個；與 SecretZ Crossroads Checkpoint 部分重疊，請擇一。和 Muldraugh 1993、Muldraugh Checkpoint - Overpass、SecretZ Checkpoint 5、Snake Mansion 分別搭配時內容不重疊，可以一起用。

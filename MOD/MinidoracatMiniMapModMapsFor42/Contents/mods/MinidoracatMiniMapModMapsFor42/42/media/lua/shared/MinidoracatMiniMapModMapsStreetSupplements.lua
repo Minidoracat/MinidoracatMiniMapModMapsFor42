@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 111 個 dataset／3888 條補充道路
+-- 113 個 dataset／3902 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -4660,6 +4660,27 @@ Supplements["rosewood-vhs"] = {
     },
 }
 
+-- ==== rottentown (Rottentown / 00ARottentown) ====
+Supplements["rottentown"] = {
+    schemaVersion = 1, mapMod = "Rottentown", mapDir = "00ARottentown",
+    file = "media/minimap/streets/rottentown.xml", upstreamStreetCount = 0, roadCount = 13,
+    names = {
+        ["Rottentown Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_01",
+        ["Rottentown Rd 02 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_02",
+        ["Rottentown Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_03",
+        ["Rottentown Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_04",
+        ["Rottentown Rd 05 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_05",
+        ["Rottentown Rd 06 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_06",
+        ["Rottentown Rd 07 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_07",
+        ["Rottentown Rd 08 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_08",
+        ["Rottentown Rd 09 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_09",
+        ["Rottentown Rd 10 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_10",
+        ["Rottentown Rd 11 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_11",
+        ["Rottentown Rd 12 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_12",
+        ["Rottentown Rd 13 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rottentown_13",
+    },
+}
+
 -- ==== rust-bury (rustbury_2026_b42 / RustBury) ====
 Supplements["rust-bury"] = {
     schemaVersion = 1, mapMod = "rustbury_2026_b42", mapDir = "RustBury",
@@ -4672,6 +4693,15 @@ Supplements["rust-bury"] = {
         ["RustBury Rd 05 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rust-bury_05",
         ["RustBury Rd 06 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rust-bury_06",
         ["RustBury Rd 07 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_rust-bury_07",
+    },
+}
+
+-- ==== ryans-farm (Ryan's Farm / Ryan's Farm) ====
+Supplements["ryans-farm"] = {
+    schemaVersion = 1, mapMod = "Ryan's Farm", mapDir = "Ryan's Farm",
+    file = "media/minimap/streets/ryans-farm.xml", upstreamStreetCount = 0, roadCount = 1,
+    names = {
+        ["Ryan's Farm Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_ryans-farm_01",
     },
 }
 
