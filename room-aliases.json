@@ -331,6 +331,39 @@
       "ridge_mre_lounge"
     ]
   },
+  "MarchRidgeMilitaryBase.pyramid.zip": {
+    "aliases": {
+      "mrb_ammo": "armystorage",
+      "mrb_armory": "armystorage",
+      "mrb_armorydesk": "armystorage",
+      "mrb_barracks": "armystorage",
+      "mrb_clothing": "armystorage",
+      "mrb_electronics": "electronicsstorage",
+      "mrb_explosives": "armystorage",
+      "mrb_foodstore": "restaurantstorage",
+      "mrb_hangar": "mechanic",
+      "mrb_motorpool": "mechanic",
+      "mrb_parts": "carsupply",
+      "mrb_radio": "electronicsstorage",
+      "mrb_supply": "armystorage",
+      "mrb_surgery": "medical",
+      "mrb_tower": "armystorage"
+    },
+    "ignored": [
+      "mrb_command",
+      "mrb_commander",
+      "mrb_crewroom",
+      "mrb_dayroom",
+      "mrb_gymgear",
+      "mrb_gymlockers",
+      "mrb_hall",
+      "mrb_lobby",
+      "mrb_mplocker",
+      "mrb_officer",
+      "mrb_power",
+      "mrb_records"
+    ]
+  },
   "Megurigaoka City, Kanagawa.pyramid.zip": {
     "aliases": {},
     "ignored": [

@@ -1,0 +1,45 @@
+{
+  "dataset": "ryans-farm",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3789324845",
+    "map_mod": "Ryan's Farm",
+    "map_dir": "Ryan's Farm",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "5822858eec8b6956b5bd2aaa57eddf7b02334411b766c1d29b3b85043ac37848",
+    "captured": "2026-12-28",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "en": "Ryan's Farm",
+    "ch": "萊恩的農場",
+    "cn": "莱恩的农场",
+    "jp": "ライアンの農場"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        8100,
+        10630,
+        7821,
+        10630,
+        7810.5,
+        10625,
+        7805,
+        10619.5,
+        7800,
+        10609,
+        7800,
+        10480
+      ],
+      "evidence": {
+        "samples": 438,
+        "on_road": 438
+      }
+    }
+  ],
+  "retired": []
+}

@@ -3,7 +3,7 @@
 -- 資料用 bake 重烘，房名別名改 room-aliases.json。分類規則在主 MOD scripts/gen_poi_data.py，
 -- 停車場判定在主 MOD scripts/gen_parking_data.py（只重算停車場用 parking 子命令），
 -- 加油機判定在主 MOD scripts/gen_pump_data.py（只重算加油機用 pumps 子命令）。
--- 151 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
+-- 156 個註冊（zip＋mapMod）；poi 條目格式同 MinidoracatMiniMapPOIData，
 -- parking 條目格式同 MinidoracatMiniMapParkingData（resourceApiVersion 3 起才讀），
 -- pumps 條目格式同 MinidoracatMiniMapPumpData（5 起才讀；舊版主 MOD 不讀這兩欄，不會出錯）。
 
@@ -13,6 +13,52 @@ if not (R and type(R.registerMapResources) == "function"
     print("[MinidoracatMiniMapModMaps] MiniMap resourceApiVersion < 2; map resource points off")
     return
 end
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "Rottentown", mapDir = "00ARottentown",
+    cells300 = {
+        37, 37, 37, 38,
+    },
+    poi = {
+        { cat = "food", rn = 2, r = { { x = 11131, y = 11515, w = 7, h = 9 }, { x = 11129, y = 11515, w = 2, h = 3 } }, b = { x = 11129, y = 11515, w = 9, h = 9 } },
+        { cat = "food", rn = 4, r = { { x = 11185, y = 11590, w = 14, h = 6 }, { x = 11186, y = 11588, w = 13, h = 2 }, { x = 11188, y = 11596, w = 11, h = 2 }, { x = 11194, y = 11586, w = 5, h = 2 } }, b = { x = 11185, y = 11585, w = 14, h = 13 } },
+        { cat = "food", rn = 1, r = { { x = 11370, y = 11493, w = 12, h = 9 } }, b = { x = 11370, y = 11493, w = 25, h = 19 } },
+        { cat = "gas", rn = 4, r = { { x = 11260, y = 11235, w = 11, h = 4 }, { x = 11260, y = 11228, w = 5, h = 7 }, { x = 11266, y = 11239, w = 5, h = 4 }, { x = 11262, y = 11239, w = 2, h = 2 } }, b = { x = 11260, y = 11228, w = 11, h = 15 } },
+        { cat = "grocery", rn = 3, r = { { x = 11174, y = 11518, w = 13, h = 3 }, { x = 11174, y = 11523, w = 13, h = 3 }, { x = 11174, y = 11521, w = 15, h = 2 } }, b = { x = 11174, y = 11518, w = 21, h = 8 } },
+        { cat = "grocery", rn = 2, r = { { x = 11185, y = 11509, w = 2, h = 2 }, { x = 11192, y = 11506, w = 1, h = 4 } }, b = { x = 11185, y = 11503, w = 8, h = 11 } },
+        { cat = "grocery", rn = 1, r = { { x = 11192, y = 11612, w = 4, h = 2 } }, b = { x = 11189, y = 11610, w = 15, h = 9 } },
+        { cat = "grocery", rn = 1, r = { { x = 11214, y = 11525, w = 8, h = 4 } }, b = { x = 11214, y = 11525, w = 8, h = 4 } },
+        { cat = "grocery", rn = 14, r = { { x = 11254, y = 11180, w = 20, h = 9 }, { x = 11253, y = 11172, w = 21, h = 7 }, { x = 11253, y = 11168, w = 20, h = 4 }, { x = 11244, y = 11169, w = 5, h = 10 }, { x = 11258, y = 11164, w = 16, h = 3 }, { x = 11249, y = 11182, w = 5, h = 7 }, { x = 11244, y = 11179, w = 10, h = 3 }, { x = 11260, y = 11190, w = 14, h = 2 }, { x = 11249, y = 11189, w = 9, h = 3 }, { x = 11255, y = 11179, w = 19, h = 1 }, { x = 11259, y = 11167, w = 14, h = 1 }, { x = 11266, y = 11189, w = 8, h = 1 }, { x = 11260, y = 11189, w = 5, h = 1 }, { x = 11254, y = 11167, w = 4, h = 1 } }, b = { x = 11244, y = 11164, w = 30, h = 28 } },
+        { cat = "gunstore", rn = 5, r = { { x = 11107, y = 11414, w = 8, h = 3 }, { x = 11107, y = 11410, w = 6, h = 3 }, { x = 11107, y = 11418, w = 6, h = 3 }, { x = 11107, y = 11413, w = 7, h = 1 }, { x = 11107, y = 11417, w = 7, h = 1 } }, b = { x = 11107, y = 11410, w = 8, h = 11 } },
+        { cat = "gunstore", rn = 3, r = { { x = 11118, y = 11405, w = 11, h = 6 }, { x = 11121, y = 11411, w = 5, h = 1 }, { x = 11122, y = 11412, w = 3, h = 1 } }, b = { x = 11118, y = 11405, w = 11, h = 8 } },
+        { cat = "gunstore", rn = 4, r = { { x = 11194, y = 11561, w = 9, h = 4 }, { x = 11194, y = 11565, w = 7, h = 5 }, { x = 11194, y = 11560, w = 7, h = 1 }, { x = 11192, y = 11563, w = 2, h = 3 } }, b = { x = 11192, y = 11560, w = 11, h = 10 } },
+        { cat = "gunstore", rn = 1, r = { { x = 11377, y = 11667, w = 2, h = 2 } }, b = { x = 11377, y = 11667, w = 2, h = 2 } },
+        { cat = "medical", rn = 1, r = { { x = 11216, y = 11545, w = 6, h = 5 } }, b = { x = 11203, y = 11544, w = 24, h = 20 } },
+        { cat = "medical", rn = 2, r = { { x = 11264, y = 11669, w = 5, h = 7 }, { x = 11253, y = 11682, w = 5, h = 6 } }, b = { x = 11239, y = 11653, w = 37, h = 46 } },
+        { cat = "military", rn = 1, r = { { x = 11345, y = 11125, w = 6, h = 11 } }, b = { x = 11345, y = 11125, w = 6, h = 11 } },
+        { cat = "military", rn = 1, r = { { x = 11357, y = 11130, w = 3, h = 6 } }, b = { x = 11357, y = 11130, w = 3, h = 6 } },
+        { cat = "outdoor", rn = 1, r = { { x = 11309, y = 11520, w = 6, h = 9 } }, b = { x = 11309, y = 11520, w = 6, h = 9 } },
+        { cat = "police", rn = 3, r = { { x = 11103, y = 11334, w = 8, h = 4 }, { x = 11103, y = 11333, w = 5, h = 1 }, { x = 11105, y = 11332, w = 3, h = 1 } }, b = { x = 11103, y = 11291, w = 28, h = 47 } },
+        { cat = "police", rn = 1, r = { { x = 11106, y = 11438, w = 2, h = 21 } }, b = { x = 11102, y = 11438, w = 6, h = 25 } },
+        { cat = "police", rn = 5, r = { { x = 11267, y = 11568, w = 5, h = 3 }, { x = 11261, y = 11558, w = 4, h = 3 }, { x = 11269, y = 11566, w = 3, h = 2 }, { x = 11270, y = 11563, w = 2, h = 3 }, { x = 11267, y = 11563, w = 2, h = 2 } }, b = { x = 11257, y = 11558, w = 15, h = 13 } },
+        { cat = "retail", rn = 6, r = { { x = 11104, y = 11511, w = 15, h = 4 }, { x = 11109, y = 11515, w = 10, h = 5 }, { x = 11108, y = 11520, w = 11, h = 4 }, { x = 11104, y = 11520, w = 4, h = 5 }, { x = 11104, y = 11517, w = 5, h = 3 }, { x = 11106, y = 11515, w = 3, h = 2 } }, b = { x = 11104, y = 11511, w = 15, h = 14 } },
+        { cat = "retail", rn = 2, r = { { x = 11142, y = 11510, w = 21, h = 8 }, { x = 11142, y = 11518, w = 8, h = 6 } }, b = { x = 11142, y = 11510, w = 21, h = 14 } },
+        { cat = "tools", rn = 1, r = { { x = 11164, y = 11631, w = 12, h = 15 } }, b = { x = 11164, y = 11631, w = 18, h = 17 } },
+        { cat = "tools", rn = 7, r = { { x = 11237, y = 11564, w = 4, h = 8 }, { x = 11244, y = 11564, w = 2, h = 8 }, { x = 11237, y = 11563, w = 14, h = 1 }, { x = 11249, y = 11564, w = 1, h = 7 }, { x = 11236, y = 11567, w = 1, h = 6 }, { x = 11237, y = 11572, w = 2, h = 1 }, { x = 11249, y = 11571, w = 2, h = 1 } }, b = { x = 11231, y = 11563, w = 20, h = 10 } },
+        count = 25,
+    },
+    parking = {
+        { rn = 1, r = { { x = 11275, y = 11174, w = 4, h = 18 } }, b = { x = 11275, y = 11174, w = 4, h = 18 }, i = 1 },
+        { rn = 1, r = { { x = 11287, y = 11458, w = 18, h = 4 } }, b = { x = 11287, y = 11458, w = 18, h = 4 }, i = 1 },
+        { rn = 1, r = { { x = 11288, y = 11162, w = 4, h = 21 } }, b = { x = 11288, y = 11162, w = 4, h = 21 }, i = 1 },
+        { rn = 2, r = { { x = 11377, y = 11513, w = 15, h = 4 }, { x = 11380, y = 11525, w = 12, h = 4 } }, b = { x = 11377, y = 11513, w = 15, h = 16 }, i = 1 },
+        count = 4,
+    },
+    pumps = {
+        { n = 4, r = { { x = 11277, y = 11222, w = 2, h = 1 }, { x = 11277, y = 11229, w = 2, h = 1 }, { x = 11282, y = 11222, w = 2, h = 1 }, { x = 11282, y = 11229, w = 2, h = 1 } }, b = { x = 11277, y = 11222, w = 7, h = 8 } },
+        count = 1,
+    },
+})
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     mapMod = "ARC_LakeIvyTownship_B42", mapDir = "ARC_li_township Roof Fix",
@@ -7960,6 +8006,97 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "MarchRidgeMilitaryBase", mapDir = "MarchRidgeMilitaryBase",
+    cells300 = {
+        34, 43,
+    },
+    poi = {
+        { cat = "church", rn = 1, r = { { x = 10296, y = 12884, w = 13, h = 20 } }, b = { x = 10296, y = 12884, w = 13, h = 20 } },
+        { cat = "electronics", rn = 2, r = { { x = 10162, y = 12894, w = 12, h = 14 }, { x = 10174, y = 12894, w = 8, h = 8 } }, b = { x = 10162, y = 12894, w = 20, h = 14 } },
+        { cat = "electronics", rn = 1, r = { { x = 10188, y = 12858, w = 8, h = 9 } }, b = { x = 10174, y = 12858, w = 44, h = 22 } },
+        { cat = "food", rn = 1, r = { { x = 10088, y = 12895, w = 11, h = 6 } }, b = { x = 10077, y = 12895, w = 22, h = 6 } },
+        { cat = "food", rn = 2, r = { { x = 10159, y = 13004, w = 38, h = 15 }, { x = 10159, y = 12995, w = 31, h = 9 } }, b = { x = 10159, y = 12995, w = 38, h = 24 } },
+        { cat = "medical", rn = 1, r = { { x = 10109, y = 12895, w = 11, h = 6 } }, b = { x = 10109, y = 12895, w = 11, h = 6 } },
+        { cat = "medical", rn = 3, r = { { x = 10250, y = 12926, w = 36, h = 10 }, { x = 10250, y = 12939, w = 16, h = 9 }, { x = 10276, y = 12939, w = 10, h = 9 } }, b = { x = 10250, y = 12926, w = 36, h = 22 } },
+        { cat = "military", rn = 1, r = { { x = 10069, y = 12852, w = 3, h = 3 } }, b = { x = 10069, y = 12852, w = 3, h = 3 } },
+        { cat = "military", rn = 1, r = { { x = 10069, y = 12977, w = 3, h = 3 } }, b = { x = 10069, y = 12977, w = 3, h = 3 } },
+        { cat = "military", rn = 1, r = { { x = 10069, y = 13128, w = 3, h = 3 } }, b = { x = 10069, y = 13128, w = 3, h = 3 } },
+        { cat = "military", rn = 2, r = { { x = 10075, y = 12930, w = 17, h = 14 }, { x = 10098, y = 12930, w = 17, h = 9 } }, b = { x = 10075, y = 12930, w = 40, h = 14 } },
+        { cat = "military", rn = 2, r = { { x = 10075, y = 12954, w = 17, h = 14 }, { x = 10098, y = 12954, w = 17, h = 9 } }, b = { x = 10075, y = 12954, w = 40, h = 14 } },
+        { cat = "military", rn = 2, r = { { x = 10075, y = 12998, w = 17, h = 14 }, { x = 10098, y = 12998, w = 17, h = 9 } }, b = { x = 10075, y = 12998, w = 40, h = 14 } },
+        { cat = "military", rn = 2, r = { { x = 10075, y = 13024, w = 17, h = 14 }, { x = 10098, y = 13024, w = 17, h = 9 } }, b = { x = 10075, y = 13024, w = 40, h = 14 } },
+        { cat = "military", rn = 1, r = { { x = 10079, y = 12855, w = 4, h = 6 } }, b = { x = 10079, y = 12855, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10079, y = 12867, w = 4, h = 6 } }, b = { x = 10079, y = 12867, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10079, y = 12879, w = 4, h = 6 } }, b = { x = 10079, y = 12879, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10089, y = 12855, w = 4, h = 6 } }, b = { x = 10089, y = 12855, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10089, y = 12867, w = 4, h = 6 } }, b = { x = 10089, y = 12867, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10089, y = 12879, w = 4, h = 6 } }, b = { x = 10089, y = 12879, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10099, y = 12855, w = 4, h = 6 } }, b = { x = 10099, y = 12855, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10099, y = 12867, w = 4, h = 6 } }, b = { x = 10099, y = 12867, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10099, y = 12879, w = 4, h = 6 } }, b = { x = 10099, y = 12879, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10109, y = 12855, w = 4, h = 6 } }, b = { x = 10109, y = 12855, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10109, y = 12867, w = 4, h = 6 } }, b = { x = 10109, y = 12867, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10109, y = 12879, w = 4, h = 6 } }, b = { x = 10109, y = 12879, w = 4, h = 6 } },
+        { cat = "military", rn = 1, r = { { x = 10121, y = 12855, w = 6, h = 11 } }, b = { x = 10121, y = 12855, w = 6, h = 11 } },
+        { cat = "military", rn = 1, r = { { x = 10133, y = 12855, w = 6, h = 11 } }, b = { x = 10133, y = 12855, w = 6, h = 11 } },
+        { cat = "military", rn = 2, r = { { x = 10158, y = 13064, w = 30, h = 22 }, { x = 10188, y = 13064, w = 8, h = 13 } }, b = { x = 10158, y = 13064, w = 38, h = 22 } },
+        { cat = "military", rn = 2, r = { { x = 10158, y = 13098, w = 30, h = 22 }, { x = 10188, y = 13098, w = 8, h = 13 } }, b = { x = 10158, y = 13098, w = 38, h = 22 } },
+        { cat = "military", rn = 1, r = { { x = 10202, y = 13072, w = 24, h = 14 } }, b = { x = 10202, y = 13072, w = 24, h = 14 } },
+        { cat = "military", rn = 1, r = { { x = 10226, y = 12852, w = 3, h = 3 } }, b = { x = 10226, y = 12852, w = 3, h = 3 } },
+        { cat = "military", rn = 1, r = { { x = 10326, y = 13066, w = 8, h = 8 } }, b = { x = 10326, y = 13066, w = 8, h = 8 } },
+        { cat = "military", rn = 1, r = { { x = 10334, y = 13088, w = 8, h = 8 } }, b = { x = 10334, y = 13088, w = 8, h = 8 } },
+        { cat = "military", rn = 1, r = { { x = 10342, y = 13066, w = 8, h = 8 } }, b = { x = 10342, y = 13066, w = 8, h = 8 } },
+        { cat = "military", rn = 1, r = { { x = 10352, y = 12852, w = 3, h = 3 } }, b = { x = 10352, y = 12852, w = 3, h = 3 } },
+        { cat = "military", rn = 1, r = { { x = 10352, y = 12977, w = 3, h = 3 } }, b = { x = 10352, y = 12977, w = 3, h = 3 } },
+        { cat = "military", rn = 1, r = { { x = 10352, y = 13128, w = 3, h = 3 } }, b = { x = 10352, y = 13128, w = 3, h = 3 } },
+        { cat = "police", rn = 2, r = { { x = 10290, y = 12854, w = 16, h = 8 }, { x = 10278, y = 12862, w = 10, h = 8 } }, b = { x = 10278, y = 12854, w = 28, h = 16 } },
+        { cat = "school", rn = 2, r = { { x = 10322, y = 12928, w = 12, h = 18 }, { x = 10339, y = 12928, w = 13, h = 9 } }, b = { x = 10322, y = 12928, w = 30, h = 18 } },
+        { cat = "tools", rn = 2, r = { { x = 10252, y = 12994, w = 36, h = 20 }, { x = 10288, y = 12994, w = 12, h = 10 } }, b = { x = 10252, y = 12994, w = 48, h = 20 } },
+        { cat = "tools", rn = 2, r = { { x = 10254, y = 13062, w = 46, h = 22 }, { x = 10254, y = 13084, w = 36, h = 8 } }, b = { x = 10254, y = 13062, w = 46, h = 30 } },
+        count = 42,
+    },
+    parking = {
+        { rn = 2, r = { { x = 10122, y = 12954, w = 21, h = 5 }, { x = 10122, y = 12966, w = 21, h = 5 } }, b = { x = 10122, y = 12954, w = 21, h = 17 }, i = 1 },
+        { rn = 2, r = { { x = 10122, y = 13024, w = 21, h = 5 }, { x = 10122, y = 13036, w = 21, h = 5 } }, b = { x = 10122, y = 13024, w = 21, h = 17 }, i = 1 },
+        { rn = 1, r = { { x = 10158, y = 12854, w = 5, h = 30 } }, b = { x = 10158, y = 12854, w = 5, h = 30 }, i = 1 },
+        { rn = 2, r = { { x = 10162, y = 13031, w = 36, h = 5 }, { x = 10162, y = 13043, w = 36, h = 5 } }, b = { x = 10162, y = 13031, w = 36, h = 17 }, i = 1 },
+        { rn = 1, r = { { x = 10162, y = 13125, w = 24, h = 5 } }, b = { x = 10162, y = 13125, w = 24, h = 5 }, i = 1 },
+        { rn = 1, r = { { x = 10168, y = 13091, w = 12, h = 5 } }, b = { x = 10168, y = 13091, w = 12, h = 5 }, i = 1 },
+        { rn = 1, r = { { x = 10226, y = 12860, w = 5, h = 27 } }, b = { x = 10226, y = 12860, w = 5, h = 27 }, i = 1 },
+        { rn = 3, r = { { x = 10246, y = 12859, w = 27, h = 5 }, { x = 10246, y = 12871, w = 27, h = 5 }, { x = 10278, y = 12873, w = 12, h = 3 } }, b = { x = 10246, y = 12859, w = 44, h = 17 }, i = 1 },
+        { rn = 5, r = { { x = 10246, y = 13043, w = 12, h = 3 }, { x = 10254, y = 13024, w = 24, h = 5 }, { x = 10254, y = 13036, w = 24, h = 5 }, { x = 10282, y = 13024, w = 24, h = 5 }, { x = 10282, y = 13036, w = 24, h = 5 } }, b = { x = 10246, y = 13024, w = 60, h = 22 }, i = 1 },
+        { rn = 1, r = { { x = 10246, y = 13104, w = 5, h = 18 } }, b = { x = 10246, y = 13104, w = 5, h = 18 }, i = 1 },
+        { rn = 1, r = { { x = 10289, y = 12934, w = 12, h = 3 } }, b = { x = 10289, y = 12934, w = 12, h = 3 }, i = 1 },
+        { rn = 1, r = { { x = 10292, y = 12958, w = 15, h = 5 } }, b = { x = 10292, y = 12958, w = 15, h = 5 }, i = 1 },
+        { rn = 1, r = { { x = 10292, y = 12973, w = 15, h = 5 } }, b = { x = 10292, y = 12973, w = 15, h = 5 }, i = 1 },
+        { rn = 1, r = { { x = 10302, y = 13104, w = 5, h = 18 } }, b = { x = 10302, y = 13104, w = 5, h = 18 }, i = 1 },
+        { rn = 2, r = { { x = 10322, y = 12956, w = 21, h = 5 }, { x = 10322, y = 12969, w = 21, h = 5 } }, b = { x = 10322, y = 12956, w = 21, h = 18 }, i = 1 },
+        count = 15,
+    },
+    pumps = {
+        { n = 4, r = { { x = 10325, y = 13002, w = 2, h = 1 }, { x = 10325, y = 13008, w = 2, h = 1 }, { x = 10333, y = 13002, w = 2, h = 1 }, { x = 10333, y = 13008, w = 2, h = 1 } }, b = { x = 10325, y = 13002, w = 10, h = 7 } },
+        count = 1,
+    },
+    aliases = {
+        ["mrb_ammo"] = "armystorage",
+        ["mrb_armory"] = "armystorage",
+        ["mrb_armorydesk"] = "armystorage",
+        ["mrb_barracks"] = "armystorage",
+        ["mrb_clothing"] = "armystorage",
+        ["mrb_electronics"] = "electronicsstorage",
+        ["mrb_explosives"] = "armystorage",
+        ["mrb_foodstore"] = "restaurantstorage",
+        ["mrb_hangar"] = "mechanic",
+        ["mrb_motorpool"] = "mechanic",
+        ["mrb_parts"] = "carsupply",
+        ["mrb_radio"] = "electronicsstorage",
+        ["mrb_supply"] = "armystorage",
+        ["mrb_surgery"] = "medical",
+        ["mrb_tower"] = "armystorage",
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     mapMod = "Project Gurashi", mapDir = "Megurigaoka City, Kanagawa",
     cells300 = {
         0, 8, 0, 9, 1, 9, 0, 10, 1, 10, 2, 10, 3, 10, 0, 11, 1, 11, 2, 11, 3, 11, 0, 12, 1, 12, 2, 12, 0, 13, 1, 13,
@@ -10945,6 +11082,27 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "RexLogHouse", mapDir = "RexLogHouse",
+    cells300 = {
+    },
+    poi = {
+        { cat = "industry", rn = 1, r = { { x = 12977, y = 6816, w = 5, h = 5 } }, b = { x = 12977, y = 6816, w = 5, h = 5 } },
+        count = 1,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "RexLogHouseHarder", mapDir = "RexLogHouse_Normal",
+    cells300 = {
+    },
+    poi = {
+        { cat = "outdoor", rn = 3, r = { { x = 12962, y = 6837, w = 6, h = 3 }, { x = 12959, y = 6838, w = 3, h = 2 }, { x = 12960, y = 6837, w = 2, h = 1 } }, b = { x = 12957, y = 6823, w = 12, h = 17 } },
+        { cat = "retail", rn = 1, r = { { x = 12977, y = 6816, w = 5, h = 5 } }, b = { x = 12977, y = 6816, w = 5, h = 5 } },
+        count = 2,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     mapMod = "RosewoodVhsAndGunStoresB42", mapDir = "RosewoodVhsAndGunStores",
     cells300 = {
     },
@@ -11012,6 +11170,18 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
     pumps = {
         { n = 4, r = { { x = 9194, y = 12820, w = 1, h = 2 }, { x = 9194, y = 12824, w = 1, h = 2 }, { x = 9203, y = 12820, w = 1, h = 2 }, { x = 9203, y = 12824, w = 1, h = 2 } }, b = { x = 9194, y = 12820, w = 10, h = 6 } },
         count = 1,
+    },
+})
+
+R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
+    mapMod = "Ryan's Farm", mapDir = "Ryan's Farm",
+    cells300 = {
+        26, 35,
+    },
+    poi = {
+        { cat = "farm", rn = 1, r = { { x = 8010, y = 10555, w = 11, h = 7 } }, b = { x = 8010, y = 10555, w = 11, h = 7 } },
+        { cat = "gunstore", rn = 1, r = { { x = 8046, y = 10563, w = 3, h = 4 } }, b = { x = 8039, y = 10563, w = 13, h = 10 }, u = 1 },
+        count = 2,
     },
 })
 

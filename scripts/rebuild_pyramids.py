@@ -37,7 +37,12 @@ KY316_EAST = (9472, 8960, 10752, 9000)
 # 瑞德叔叔的地堡三版佔滿 300 格 (36,36)；四個鄰圖依序是馬爾德勞 1993、天橋、SecretZ 五號檢查站、Snake 豪宅
 UNCLE_RED = (10800, 10800, 11100, 11100)
 UNCLE_RED_NEIGHBORS = [(10752, 10752, 11100, 10800), (10752, 10800, 10758, 11264),
-                       (10800, 11100, 11100, 11264), (11100, 10800, 11264, 11100)]
+                       (10800, 11100, 11100, 11264), (11100, 10800, 11264, 11100),
+                       (11100, 11100, 11264, 11264)]
+# 羅騰鎮佔滿 300 格 (37,37)、(37,38)；五個鄰圖依序是瑞德叔叔的地堡、Snake 豪宅、SecretZ 五號檢查站、淺草湖畔小鎮、灰木鎮
+ROTTENTOWN = (11100, 11100, 11400, 11700)
+ROTTENTOWN_NEIGHBORS = [(11008, 11008, 11100, 11100), (11100, 11008, 11400, 11100), (11008, 11100, 11100, 11400),
+                        (11008, 11400, 11100, 11776), (11400, 11100, 11520, 11700)]
 CLEAR = {
     # 常春藤湖鎮兩版：只處理互補的邊界，不挖掉與柳溪堡壘、台北路實際重疊的城鎮。
     "ARC_li_township.pyramid.zip": IVY_NEIGHBORS,
@@ -56,8 +61,14 @@ CLEAR = {
     "Uncle Red's Bunker B42 Remaster.pyramid.zip": UNCLE_RED_NEIGHBORS,
     "Uncle Red's Bunker Redux B42.pyramid.zip": UNCLE_RED_NEIGHBORS,
     "Muldraugh-SouthernCheckpoint.pyramid.zip": [UNCLE_RED],
-    "SZ_Checkpoint5.pyramid.zip": [UNCLE_RED],
-    "SnakeMansion.pyramid.zip": [UNCLE_RED],
+    "SZ_Checkpoint5.pyramid.zip": [UNCLE_RED, ROTTENTOWN],
+    "SnakeMansion.pyramid.zip": [UNCLE_RED, ROTTENTOWN],
+    "00ARottentown.pyramid.zip": ROTTENTOWN_NEIGHBORS,
+    "Asakusa lake town.pyramid.zip": [ROTTENTOWN],
+    "AshenwoodNewB42.pyramid.zip": [ROTTENTOWN],
+    # 萊恩的農場佔滿 300 格 (26,35)；台北路 x≥8100
+    "Ryan's Farm.pyramid.zip": [(8100, 10500, 8192, 11008)],
+    "taibeiroad.pyramid.zip": [(7936, 10500, 8100, 10800)],
     # 羅斯伍德錄影帶店與槍店 x<8400；落明湖、特拉帕湖鎮 x≥8400，以 y 12000 為界
     "RosewoodVhsAndGunStores.pyramid.zip": [(8400, 11776, 8448, 12288)],
     "KillMingLake.pyramid.zip": [(8192, 12000, 8400, 12288)],

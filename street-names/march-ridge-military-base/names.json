@@ -1,0 +1,42 @@
+{
+  "dataset": "march-ridge-military-base",
+  "source": {
+    "workshop_id": "3857349352",
+    "map_mod": "MarchRidgeMilitaryBase",
+    "map_dir": "MarchRidgeMilitaryBase",
+    "streets_xml_sha256": "3bbc6d348cf3e84676572fb4dfb4df97ef20bb1f270dffb78ee7eea2b51aa218",
+    "captured": "2026-12-27"
+  },
+  "names": {
+    "Garrison Avenue": {
+      "ch": "駐軍大道",
+      "cn": "驻军大道",
+      "jp": "ギャリソン・アベニュー"
+    },
+    "Barracks Street": {
+      "ch": "營房街",
+      "cn": "营房街",
+      "jp": "バラックス通り"
+    },
+    "Depot Street": {
+      "ch": "倉庫街",
+      "cn": "仓库街",
+      "jp": "デポ通り"
+    },
+    "Headquarters Road": {
+      "ch": "司令部路",
+      "cn": "司令部路",
+      "jp": "ヘッドクォーターズ・ロード"
+    },
+    "Parade Road": {
+      "ch": "閱兵路",
+      "cn": "阅兵路",
+      "jp": "パレード・ロード"
+    },
+    "Supply Road": {
+      "ch": "補給路",
+      "cn": "补给路",
+      "jp": "サプライ・ロード"
+    }
+  }
+}

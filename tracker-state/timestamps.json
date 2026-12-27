@@ -3,7 +3,7 @@
     "build": "27379912",
     "detected_at": "2026-12-14T23:29:43Z"
   },
-  "generated_at": "2026-12-25T18:39:58Z",
+  "generated_at": "2026-12-27T15:33:15Z",
   "items": {
     "2384329562": {
       "last_result": 1,
@@ -852,6 +852,13 @@
       "time_updated": 1786801419,
       "title": "Muldraugh Military Base B42"
     },
+    "3789324845": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1788186005,
+      "title": "Ryan's Farm"
+    },
     "3800233932": {
       "last_result": 1,
       "removed": false,
@@ -922,6 +929,13 @@
       "time_updated": 1796316927,
       "title": "Lake Ivy Township [B42]"
     },
+    "3845188934": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1796249902,
+      "title": "Rex Log House"
+    },
     "3846974567": {
       "last_result": 1,
       "removed": false,
@@ -929,12 +943,26 @@
       "time_updated": 1796414326,
       "title": "March Ridge Expansion + C.O.N. Research & Testing Facility (Port B42.23)"
     },
+    "3855235569": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1797401166,
+      "title": "Rottentown"
+    },
     "3856103098": {
       "last_result": 1,
       "removed": false,
       "removed_at": null,
       "time_updated": 1797250425,
       "title": "Coryerdon [42.22]"
+    },
+    "3857349352": {
+      "last_result": 1,
+      "removed": false,
+      "removed_at": null,
+      "time_updated": 1797448886,
+      "title": "March Ridge Military Base"
     }
   }
 }

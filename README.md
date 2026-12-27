@@ -19,21 +19,21 @@
 
 ## 收錄地圖
 
-共 **149 張**（112 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **154 張**（116 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
-**街名翻譯**：下列 **26 組**地圖資料提供繁中／簡中／
-日文翻譯，共 854 條——提基鎮、安瑞斯鎮、渡鴉溪（本體與 Kardinal 移植版各一套）、雛菊郡、
+**街名翻譯**：下列 **27 組**地圖資料提供繁中／簡中／
+日文翻譯，共 860 條——提基鎮、安瑞斯鎮、渡鴉溪（本體與 Kardinal 移植版各一套）、雛菊郡、
 坎登郡、西點擴張、綠港、小鎮、狂鋼、黑迷宮橋頭堡、艾德汽車回收場、三葉湖、目黑丘城、
 馬爾德勞 1993 重製版、楓木林鎮、烏鴉山市、大熊湖、黑迷宮、新哈特堡、社區中心、四葉草湖 316 號公路、
-德克丹（路名來自 Dirkerdam Map Fix）、SnakeVille 兩區、路易斯維爾國際機場。英文與其他語言維持地圖作者原本的英文路名。
+德克丹（路名來自 Dirkerdam Map Fix）、SnakeVille 兩區、路易斯維爾國際機場、三月嶺軍事基地。英文與其他語言維持地圖作者原本的英文路名。
 與官方地圖同名的路直接沿用官方譯名，跨地圖用詞一致。
 其餘地圖多半**上游本來就沒有路名資料**（如浣熊市），不是翻譯缺漏——每張地圖有沒有作者道路資料、
 本包有沒有翻譯／修正／補充道路，見 [道路資料清單](docs/road-data.md)（追蹤器每日隨作者更新自動維護）。
 
-**補路**：收錄的 149 張地圖裡，112 張的作者沒附道路資料（`streets.xml`），作者新增的路在地圖上就沒有路名，也不能搜尋或導航。
-本包照地圖畫面替其中 90 張描出 3,331 條路（其餘 22 張多是地下設施、基地這類沒有對外公路的地圖），
-另補作者資料漏掉的 179 條（18 張）與德克丹的 1,034 條（沒載入 Map Fix 時用其中 1,033 條，載入時用 34 條），合計 **4,544 條、總長約 58 萬格**
+**補路**：收錄的 154 張地圖裡，116 張的作者沒附道路資料（`streets.xml`），作者新增的路在地圖上就沒有路名，也不能搜尋或導航。
+本包照地圖畫面替其中 92 張描出 3,345 條路（其餘 24 張多是地下設施、基地這類沒有對外公路的地圖），
+另補作者資料漏掉的 179 條（18 張）與德克丹的 1,034 條（沒載入 Map Fix 時用其中 1,033 條，載入時用 34 條），合計 **4,558 條、總長約 58 萬格**
 （同一張圖的不同版本只算一次）；另修正 16 張地圖的作者道路共 1,095 處。
 道路資料和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，路名也該由作者來取。
 我們不替別人的城鎮編故事，只能用「地圖名 NN 號路（小地圖補）」命名；作者日後附上道路資料，該圖補線會自動停用，改用作者的路名。
@@ -220,6 +220,11 @@
 | 路易斯維爾購物中心基地 | `Louisville Mall Base (Build 42)` | 13568,1024 – 14336,1536 |
 | 羅斯伍德錄影帶店與槍店 | `RosewoodVhsAndGunStoresB42` | 8192,11776 – 8448,12288 |
 | 西點消防局與商場 | `Westpoint-Fire` | 10752,6656 – 11520,7424 |
+| 雷克斯木屋 | `RexLogHouse` | 12800,6656 – 13056,6912 |
+| 雷克斯木屋（困難版） | `RexLogHouseHarder`（地圖資料夾 `RexLogHouse_Normal`） | 12800,6656 – 13056,6912 |
+| 萊恩的農場 | `Ryan's Farm` | 7680,10496 – 8192,11008 |
+| 羅騰鎮 | `Rottentown`（地圖資料夾 `00ARottentown`） | 11008,11008 – 11520,11776 |
+| 三月嶺軍事基地 | `MarchRidgeMilitaryBase` | 9984,12800 – 10496,13312 |
 
 ### 新增地圖的限制與衝突
 
@@ -248,6 +253,10 @@
 - [Louisville Mall Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3540209438)：和已收錄地圖都不重疊，`Map=` 順序不拘。作者頁提醒和 Project Indiana Expansion（本包未收錄）衝突。作者沒附道路資料，沒有原版道路被裁；沿原版道路可以導航到離建築約 63 格的地方。作者的 `objects.lua` 帶了整份舊版肯塔基的區域資料：約 6,900 筆會登記的區域在這張圖外面，其中停車區約 5,400 塊，多數和原版同一塊重複，遊戲生車時會多擲一次，新世界全地圖的車會多約一半（那張地圖本身造成的，和小地圖無關）：42.23.0 單機新世界、車輛生成率「低」，有裝沒裝各 5 個世界、每個世界數 50 個地點，合計 503 → 733 輛（大停車場 1.82 倍、沒有重複的地點不變）；全地圖照引擎規則推算是 1.49 倍。車只在第一次去到的地方生成，已經去過的地方不受影響。
 - [Rosewood VHS & Gun Stores](https://steamcommunity.com/sharedfiles/filedetails/?id=3756111134)：和落明湖、特拉帕湖鎮共用地塊但內容不重疊，可以一起用，`Map=` 順序不拘。作者說明只做到 42.19：現在的原版把 Rosewood Road 往東移了約 64 格，那段約 121 格、加上 Catkin St 尾段約 118 格，在這張圖裡是草地，各有 5 格長了樹。小地圖不再畫這兩段，導航與自動駕駛改走作者新鋪的斜路（本包補的「羅斯伍德錄影帶店與槍店 01 號路（小地圖補）」），斜路北端到原版 Rosewood Road 之間有 14 格長的草地，車開得過去。這需要小地圖 0.68.0 以上；舊版小地圖照舊畫出那兩段，導航有時仍會走草地。另有 7 棟原版建築和這張圖的內容錯位相疊，房間資料可能對不上；其中餐廳 (8287,12158) 與加油站 (8283,12229) 已被這張圖蓋掉，小地圖上還會留著它們的圖示。
 - [Westpoint Fire and Mall](https://steamcommunity.com/sharedfiles/filedetails/?id=3673217333)：和日落塔共用一個地塊但內容不重疊，可以一起用，`Map=` 順序不拘；和西點擴張區不重疊。用到多個材質包的圖磚，但 mod.info 沒有宣告 `require=`，本包照 mod.info 渲染（298 種找不到）。遊戲裡沒裝材質包時同樣會少掉部分物件（實機 286 種圖磚找不到）；要補裝的是 [Unofficial Mappers Community Tile Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3628736763)、[Melos Tiles for Miles](https://steamcommunity.com/sharedfiles/filedetails/?id=2879745353)、[Perts Party Tiles](https://steamcommunity.com/sharedfiles/filedetails/?id=2837923608)、[Simon MD's Tiles](https://steamcommunity.com/sharedfiles/filedetails/?id=2852704777)，四個都有時一種都不缺。作者沒附 `streets.xml`，會切斷原版 Main St（約 740 格）、River Walk Road（約 60 格）、Carlow Road（約 100 格）在這張圖範圍內的路段，本包沿原版路線接回（01–03 號）：從西邊 (10500,7000) 導航到商場走路 613 格、開車 641 格，和沒裝這張圖時相同（沒接回時要繞 5,802 格）。作者新畫的院內車道沒有補。附近 16 棟原版房屋（主要在 x 10800–11400、y 6900–7200）外觀還在，但遊戲會丟掉它們的房間資料，那裡的物資與室內判定會不正常。
+- [Rex Log House](https://steamcommunity.com/sharedfiles/filedetails/?id=3845188934)（原作者 Montium Rex）：一個 Workshop 項目含兩個 mod（`RexLogHouse` 與物資較少的 `RexLogHouseHarder`），同一塊地、只能選一個，兩版各有自己的圖與資源點。和西點擴張區整格重疊（x 12800–13056、y 6656–6912），擴張區在那一格沒有建築：`Map=` 把這張排在 `West Point Expansion_B42` 前面就能一起用，排後面會少掉木屋（兩種順序都不會崩服）。作者沒附道路資料，沒有原版道路被裁；沿原版道路可以導航到離木屋約 65 格的地方。`RexLogHouseHarder` 不加入全地圖測試組合。
+- [Ryan's Farm](https://steamcommunity.com/sharedfiles/filedetails/?id=3789324845)：和台北路共用 2 個地塊但內容不重疊，可以一起用，`Map=` 順序不拘。作者沒附道路資料，原版 Harley Chase Road 穿過這張圖的路段由補充道路 01 號接回，導航到農場外的路邊；農場內車道有關著的門，不補。
+- [Rottentown](https://steamcommunity.com/sharedfiles/filedetails/?id=3855235569)：和淺草湖畔小鎮、灰木鎮、SecretZ 五號檢查站、Snake 豪宅、瑞德叔叔的地堡三版分別搭配時共用地塊但內容不重疊，可以一起用，`Map=` 順序不拘。作者沒附道路資料，補充道路 01、02 號接回原版 KY-60 與 Lizard Road，03–13 號是鎮內道路，可以一路導航到鎮中心。
+- [March Ridge Military Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3857349352)（原作者 BlizzardWolf）：和已收錄地圖都不重疊，作者說明可以和 Abandoned Medical Bunker 一起用。`Map=` 要排在 `Atlanta`、`FoxtrotWarehouse` 前面，排反開服會崩。作者附了 6 條道路，本包翻譯路名；基地西門（Parade Road，x 10061、y 12984–12991）開局關著、沒上鎖，要玩家下車打開，導航照樣會走這裡；正門在北邊的 Garrison Avenue（10237,12843），沒有門。
 
 ### 已下架地圖與版本
 

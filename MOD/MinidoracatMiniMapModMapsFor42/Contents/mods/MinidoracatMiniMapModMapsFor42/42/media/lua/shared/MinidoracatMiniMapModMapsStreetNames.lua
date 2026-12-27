@@ -7,7 +7,7 @@
 --
 -- 空白折疊後與原名不同者會多掛一個別名鍵，讓引擎索引裡的髒名（連續空白）
 -- 也查得到；兩者指向同一個 UI 鍵。
--- 共 26 個 dataset／854 條街名。
+-- 共 27 個 dataset／860 條街名。
 MinidoracatMiniMapModMapsStreetNames = {
     ["anruisi-town"] = {
         ["Agriculture Boulevard"] = "UI_MinidoracatMiniMapModMaps_Street_anruisi-town_f5e46c6a35",
@@ -529,6 +529,14 @@ MinidoracatMiniMapModMapsStreetNames = {
         ["Maplewood Drive"] = "UI_MinidoracatMiniMapModMaps_Street_maplewood_801b8b682f",
         ["Maplewood Gardens"] = "UI_MinidoracatMiniMapModMaps_Street_maplewood_df62a5b371",
         ["Maplewood Street"] = "UI_MinidoracatMiniMapModMaps_Street_maplewood_1cd8e40887",
+    },
+    ["march-ridge-military-base"] = {
+        ["Barracks Street"] = "UI_MinidoracatMiniMapModMaps_Street_march-ridge-military-base_0f37165766",
+        ["Depot Street"] = "UI_MinidoracatMiniMapModMaps_Street_march-ridge-military-base_ed902c8c3e",
+        ["Garrison Avenue"] = "UI_MinidoracatMiniMapModMaps_Street_march-ridge-military-base_141c446c23",
+        ["Headquarters Road"] = "UI_MinidoracatMiniMapModMaps_Street_march-ridge-military-base_733b4ce0cc",
+        ["Parade Road"] = "UI_MinidoracatMiniMapModMaps_Street_march-ridge-military-base_21711f2a92",
+        ["Supply Road"] = "UI_MinidoracatMiniMapModMaps_Street_march-ridge-military-base_cfc19efa14",
     },
     ["megurigaoka-city"] = {
         ["Chuo-dori"] = "UI_MinidoracatMiniMapModMaps_Street_megurigaoka-city_d0dbd8c0a0",
