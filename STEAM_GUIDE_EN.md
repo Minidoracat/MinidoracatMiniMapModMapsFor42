@@ -321,7 +321,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 === ⚠️ Conflicts and overlaps (M–Z)
 [list]
 [*] [b]March Ridge Expansion, C.O.N. Research & Testing Facility[/b]: two maps in one subscription that can be enabled separately; the author has only tested single player. They share two cells and also share cells with RustBury and White Forest Ridge, but the contents of the four maps don't overlap, so they can be used together and the mini-map stitches them. The server map order (Map=) doesn't matter; the author suggests listing March Ridge Expansion before the research facility.
-[*] [b]March Ridge Military Base[/b]: no overlaps. List it before Atlanta and FoxtrotWarehouse in the server map order (Map=); the wrong order stops the server from starting. The west gate is shut, so drive in through the main gate on the north side.
+[*] [b]March Ridge Military Base[/b]: no overlaps. List it before Atlanta and FoxtrotWarehouse in the server map order (Map=); the wrong order stops the server from starting. The west gate starts shut but unlocked: get out and open it, or drive in through the main gate on the north side.
 [*] [b]Moores Mechanic[/b]: overlaps one cell of Chinatown Expansion and two cells of Erika's Furniture Store; choose one. The compound spans these cells, so whichever map comes later in the server map order (Map=) loses its part of the shared cells. Chinatown only borders it and does not overlap.
 [*] [b]Mount Crow City[/b]: mostly overlaps Camden County and slightly overlaps SafeWayHamlet and AnruisiTown; choose one.
 [*] [b]Muldraugh Military Base[/b]: overlaps three cells of Raccoon City and one cell of Willowbrook Bastion 2026; choose one.
