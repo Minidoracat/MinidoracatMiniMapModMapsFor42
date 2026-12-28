@@ -617,7 +617,7 @@
       "workshop_id": "3524981481"
     }
   },
-  "generated_at": "2026-12-27T15:33:11Z",
+  "generated_at": "2026-12-28T14:54:32Z",
   "items": {
     "2463499011": {
       "checked": "2026-09-27T14:48:47Z",
@@ -1395,12 +1395,12 @@
       }
     },
     "3659676359": {
-      "checked": "2026-11-11T12:59:06Z",
+      "checked": "2026-12-28T14:54:30Z",
       "maps": {
         "AnruisiTown": {
           "street_count": 59,
-          "streets_sha256": "1874b5881a8d30bf32ca5d4c96aabcd794a9c8cf778bc7b1897381c4e3756ed6",
-          "worldmap_sha256": "7ee13562b25aa2cbd0e00347bc6573d6614fc378d801ddfa6b1baef014bbada5"
+          "streets_sha256": "900929187b9bd2558c5c9700c0cb576b1af213e042b62291588d8acc7054fc45",
+          "worldmap_sha256": "fc5f7a16d087f247e0c4f562f4663c67dbe1c9e6fa31e4ea39e6f9e28dfe39f6"
         }
       }
     },
