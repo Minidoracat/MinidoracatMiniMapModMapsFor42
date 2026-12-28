@@ -43,6 +43,7 @@
   - 補充道路 54 條，可搜尋 `唐人街 01 號路（小地圖補）`～`唐人街 54 號路（小地圖補）`（英文 `Chinatown Rd 01 (MiniMap)`～`Chinatown Rd 54 (MiniMap)`）
 - **安瑞斯鎮（軍事堡壘）（AnruisiTown (Military Bastion)）**
   - 補充道路 3 條，可搜尋 `安瑞斯鎮（軍事堡壘） 01 號路（小地圖補）`～`安瑞斯鎮（軍事堡壘） 03 號路（小地圖補）`（英文 `AnruisiTown (Military Bastion) Rd 01 (MiniMap)`～`AnruisiTown (Military Bastion) Rd 03 (MiniMap)`）
+  - ⚠️ 作者道路資料已變更，待本包覆核
 - **淺草湖畔小鎮（Asakusa Lake Town）**
   - 補充道路 5 條，可搜尋 `淺草湖畔小鎮 01 號路（小地圖補）`～`淺草湖畔小鎮 05 號路（小地圖補）`（英文 `Asakusa Lake Town Rd 01 (MiniMap)`～`Asakusa Lake Town Rd 05 (MiniMap)`）
 - **灰木鎮（Ashenwood）**
@@ -304,7 +305,7 @@
 | 阿特拉斯地下複合設施（地表）<br>Atlas Underground Complex (Surface) | [3717208771](https://steamcommunity.com/sharedfiles/filedetails/?id=3717208771) | ❌ 無 | — | — | — |
 | 唐人街擴張區<br>Chinatown Expansion | [3703704638](https://steamcommunity.com/sharedfiles/filedetails/?id=3703704638) | ❌ 無 | — | — | ✅ 12 條 |
 | 唐人街<br>Chinatown | [3703704021](https://steamcommunity.com/sharedfiles/filedetails/?id=3703704021) | ❌ 無 | — | — | ✅ 54 條 |
-| 安瑞斯鎮（軍事堡壘）<br>AnruisiTown (Military Bastion) | [3659676359](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | ✅ 59 條 | ✅ 32 條 | — | ✅ 3 條 |
+| 安瑞斯鎮（軍事堡壘）<br>AnruisiTown (Military Bastion) | [3659676359](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | ✅ 59 條 | ✅ 32 條 | — | ✅ 3 條（作者道路資料已變更，待本包覆核） |
 | 淺草湖畔小鎮<br>Asakusa Lake Town | [3482962418](https://steamcommunity.com/sharedfiles/filedetails/?id=3482962418) | ❌ 無 | — | — | ✅ 5 條 |
 | 灰木鎮<br>Ashenwood | [3493916941](https://steamcommunity.com/sharedfiles/filedetails/?id=3493916941) | ❌ 無 | — | — | ✅ 25 條 |
 | 亞特蘭大安全區（華人社區）<br>Atlanta Safe Zone | [3580819781](https://steamcommunity.com/sharedfiles/filedetails/?id=3580819781) | ❌ 無 | — | — | ✅ 5 條 |

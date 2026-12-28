@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:33:15Z",
+  "generated_at": "2026-12-28T14:54:32Z",
   "items": {
     "2384329562": {
       "assets": "64012b95cae93375667707ef603dbf894ead7e8c7fa022aa100a1ac6c6675c4f",
@@ -1499,7 +1499,7 @@
       }
     },
     "3659676359": {
-      "assets": "ddf8b4102ac9f0ed89d221805ed99d7961e88030486c2f6e9524c0f8071199f2",
+      "assets": "ed4da73aae0d7e68926dc00aeb7ab12942b12fd2c030df68dbe7a7e9fd4794b2",
       "maps": {
         "AnruisiTown": {
           "bounds": [
@@ -1508,7 +1508,7 @@
             13056,
             12032
           ],
-          "hash": "6cb88337ebd38305889b62cd4e76d3d819722ecf50aa53721842656edc81e2c6"
+          "hash": "730d0c460a24c9fcc43d1c7d536061565d6c6f53663be0b4c409d4926656cc93"
         }
       },
       "mods": {
