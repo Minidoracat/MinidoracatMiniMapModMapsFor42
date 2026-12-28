@@ -7,7 +7,7 @@
 [*] AnruisiTown icons were refreshed: 65 resource buildings (was 63), a fifth fuel pump spot at the new base, and 29 parking areas (was 30).
 [*] AnruisiTown street names: in Chinese and Japanese, search and navigation show the translated names again after the author changed the names to translation codes.
 [*] In other languages, AnruisiTown streets look right on the map, but search and navigation still show codes that start with MapLabel_Street_.
-[*] Known issue: at the east end of Agriculture Boulevard in AnruisiTown, the last 50 tiles or so of a route are drawn into the woods. The author moved the road but not its road data.
+[*] Known issue: at the east end of Agriculture Boulevard in AnruisiTown, about the last 50 tiles of a route are drawn into the woods, because the author moved the road but not its road data.
 [*] Dirkerdam with Map Fix: the route from Prospect Ave into the checkpoint on Mauri Ave now follows the road instead of crossing the fence and guard booth.
 [/list]
 
