@@ -4,166 +4,166 @@
     "workshop_id": "3659676359",
     "map_mod": "AnruisiTown",
     "map_dir": "AnruisiTown",
-    "streets_xml_sha256": "1874b5881a8d30bf32ca5d4c96aabcd794a9c8cf778bc7b1897381c4e3756ed6",
-    "captured": "2026-08-26"
+    "streets_xml_sha256": "900929187b9bd2558c5c9700c0cb576b1af213e042b62291588d8acc7054fc45",
+    "captured": "2026-12-28"
   },
   "names": {
-    "Agriculture Boulevard": {
+    "MapLabel_Street_Agriculture Boulevard": {
       "ch": "農業大道",
       "cn": "农业大道",
       "jp": "農業大通り"
     },
-    "Anruisi St": {
+    "MapLabel_Street_Anruisi St": {
       "ch": "安瑞斯街",
       "cn": "安瑞斯街",
       "jp": "アンルイス通り"
     },
-    "Arms St": {
+    "MapLabel_Street_Arms St": {
       "ch": "軍械街",
       "cn": "军械街",
       "jp": "兵器通り"
     },
-    "ArmyStreet": {
+    "MapLabel_Street_ArmyStreet": {
       "ch": "軍隊街",
       "cn": "军队街",
       "jp": "アーミー通り"
     },
-    "Business Road": {
+    "MapLabel_Street_Business Road": {
       "ch": "商業路",
       "cn": "商业路",
       "jp": "ビジネス・ロード"
     },
-    "Doom St": {
+    "MapLabel_Street_Doom St": {
       "ch": "毀滅街",
       "cn": "毁灭街",
       "jp": "ドゥーム通り"
     },
-    "Engineering Road": {
+    "MapLabel_Street_Engineering Road": {
       "ch": "工兵路",
       "cn": "工兵路",
       "jp": "工兵通り"
     },
-    "Fire Protection Boulevard": {
+    "MapLabel_Street_Fire Protection Boulevard": {
       "ch": "消防大道",
       "cn": "消防大道",
       "jp": "消防大通り"
     },
-    "Forest  St": {
+    "MapLabel_Street_Forest  St": {
       "ch": "森林街",
       "cn": "森林街",
       "jp": "森林通り"
     },
-    "Forest Trail": {
+    "MapLabel_Street_Forest Trail": {
       "ch": "森林小徑",
       "cn": "森林小径",
       "jp": "森林小径"
     },
-    "Fountain Road": {
+    "MapLabel_Street_Fountain Road": {
       "ch": "噴泉路",
       "cn": "喷泉路",
       "jp": "噴水通り"
     },
-    "Gas Road": {
+    "MapLabel_Street_Gas Road": {
       "ch": "加油路",
       "cn": "加油路",
       "jp": "ガス・ロード"
     },
-    "Gongan Road": {
+    "MapLabel_Street_Gongan Road": {
       "ch": "公安路",
       "cn": "公安路",
       "jp": "公安通り"
     },
-    "Hope Boulevard": {
+    "MapLabel_Street_Hope Boulevard": {
       "ch": "希望大道",
       "cn": "希望大道",
       "jp": "希望大通り"
     },
-    "Lake Road (Under Construction)": {
+    "MapLabel_Street_Lake Road (Under Construction)": {
       "ch": "湖路（施工中）",
       "cn": "湖路（施工中）",
       "jp": "レイク・ロード（工事中）"
     },
-    "M16 Trail": {
+    "MapLabel_Street_M16 Trail": {
       "ch": "M16小徑",
       "cn": "M16小径",
       "jp": "M16小径"
     },
-    "Military Runway 18L/36R": {
+    "MapLabel_Street_Military Runway 18L/36R": {
       "ch": "軍用跑道 18L/36R",
       "cn": "军用跑道 18L/36R",
       "jp": "軍用滑走路 18L/36R"
     },
-    "Military Taxiway A": {
+    "MapLabel_Street_Military Taxiway A": {
       "ch": "軍用滑行道 A",
       "cn": "军用滑行道 A",
       "jp": "軍用誘導路 A"
     },
-    "MilitaryStreet": {
+    "MapLabel_Street_MilitaryStreet": {
       "ch": "軍事街",
       "cn": "军事街",
       "jp": "ミリタリー通り"
     },
-    "OathKeepersRoad": {
+    "MapLabel_Street_OathKeepersRoad": {
       "ch": "守誓者路",
       "cn": "守誓者路",
       "jp": "オースキーパーズ・ロード"
     },
-    "Office Street": {
+    "MapLabel_Street_Office Street": {
       "ch": "辦公街",
       "cn": "办公街",
       "jp": "オフィス通り"
     },
-    "Pilot Street": {
+    "MapLabel_Street_Pilot Street": {
       "ch": "飛行員街",
       "cn": "飞行员街",
       "jp": "パイロット通り"
     },
-    "Pretty Path": {
+    "MapLabel_Street_Pretty Path": {
       "ch": "美麗步道",
       "cn": "美丽步道",
       "jp": "プリティ・パス"
     },
-    "Purple Sky Path": {
+    "MapLabel_Street_Purple Sky Path": {
       "ch": "紫霄步道",
       "cn": "紫霄步道",
       "jp": "紫霄小径"
     },
-    "Residential St": {
+    "MapLabel_Street_Residential St": {
       "ch": "住宅街",
       "cn": "住宅街",
       "jp": "住宅通り"
     },
-    "Rose Trail": {
+    "MapLabel_Street_Rose Trail": {
       "ch": "玫瑰小徑",
       "cn": "玫瑰小径",
       "jp": "ローズ・トレイル"
     },
-    "Safety Road": {
+    "MapLabel_Street_Safety Road": {
       "ch": "安全路",
       "cn": "安全路",
       "jp": "安全通り"
     },
-    "Spike Boulevard": {
+    "MapLabel_Street_Spike Boulevard": {
       "ch": "尖刺大道",
       "cn": "尖刺大道",
       "jp": "スパイク大通り"
     },
-    "Warehouse Road": {
+    "MapLabel_Street_Warehouse Road": {
       "ch": "倉庫路",
       "cn": "仓库路",
       "jp": "倉庫通り"
     },
-    "Wheat Field Road": {
+    "MapLabel_Street_Wheat Field Road": {
       "ch": "麥田路",
       "cn": "麦田路",
       "jp": "麦畑通り"
     },
-    "Woodland Path": {
+    "MapLabel_Street_Woodland Path": {
       "ch": "林地步道",
       "cn": "林地步道",
       "jp": "ウッドランド・パス"
     },
-    "Woodland St": {
+    "MapLabel_Street_Woodland St": {
       "ch": "林地街",
       "cn": "林地街",
       "jp": "ウッドランド通り"

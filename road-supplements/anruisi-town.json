@@ -5,10 +5,10 @@
     "workshop_id": "3659676359",
     "map_mod": "AnruisiTown",
     "map_dir": "AnruisiTown",
-    "streets_xml_sha256": "1874b5881a8d30bf32ca5d4c96aabcd794a9c8cf778bc7b1897381c4e3756ed6",
+    "streets_xml_sha256": "900929187b9bd2558c5c9700c0cb576b1af213e042b62291588d8acc7054fc45",
     "upstream_street_count": 59,
-    "worldmap_xml_sha256": "7ee13562b25aa2cbd0e00347bc6573d6614fc378d801ddfa6b1baef014bbada5",
-    "captured": "2026-12-18",
+    "worldmap_xml_sha256": "fc5f7a16d087f247e0c4f562f4663c67dbe1c9e6fa31e4ea39e6f9e28dfe39f6",
+    "captured": "2026-12-28",
     "method": "surface-link-v1"
   },
   "label": {
