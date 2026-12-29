@@ -6,7 +6,7 @@
 [*] AnruisiTown: navigation and AutoDrive no longer use the old east end of Agriculture Boulevard, which the author turned into woods.
 [*] The author built a new diagonal road next to it, down to Arms St. Navigation and AutoDrive don't use it for now.
 [*] You can drive the new road by hand. Turn AutoDrive on after you leave it; halfway along, it may say you are too far from the road, or get stuck after a few tiles.
-[*] For places in the woods between Agriculture Boulevard and Arms St, navigation may now stop on the Arms St side, a little farther away than before.
+[*] For places in the woods between Agriculture Boulevard and Arms St, navigation may now stop on the Arms St side, up to about 21 tiles farther away than before.
 [*] Dirkerdam with Map Fix: south of the Mauri Ave checkpoint, the route now runs a little farther from the median fence, so AutoDrive no longer slows down or gets stuck beside it.
 [*] Known issue with MiniMap 0.68.0 or older: in languages other than Chinese and Japanese, search and navigation in AnruisiTown still show street codes that start with MapLabel_Street_. The names on the map are fine.
 [/list]
@@ -23,7 +23,7 @@
 [h3]📝 備註[/h3]
 [list]
 [*] 安瑞斯鎮的作者在旁邊新鋪了一條斜路，往南接到軍械街（Arms St），可以手動開。導航和自動駕駛暫時不走這條路：從農業大道開往軍械街，還是照原本的路線往西繞。手動開斜路時，請整段開完、回到農業大道或軍械街，再打開自動駕駛。在斜路中間打開，自動駕駛可能會說離道路太遠、不肯起步，或開不了幾格就卡住停下。
-[*] 目的地在農業大道和軍械街之間的野地時，導航可能改停在軍械街那側，離目的地會比以前遠一點。
+[*] 目的地在農業大道和軍械街之間的野地時，導航可能改停在軍械街那側，離目的地會比以前遠一點（最多約 21 格）；從那片野地出發時，自動駕駛可能說離道路太遠、不肯起步。
 [*] [b]已知問題[/b]：小地圖主 MOD 還是 0.68.0 或更舊時，遊戲語言不是繁中、簡中、日文時，安瑞斯鎮的路名在搜尋和導航裡仍會顯示英文代號，地圖上的路名是正常的。
 [*] 更新後請重新啟動遊戲。
 [/list]
