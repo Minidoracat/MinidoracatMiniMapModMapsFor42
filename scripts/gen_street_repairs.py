@@ -707,7 +707,7 @@ KIND_APPROACH = "checkpoint"
 # 原始與修後幾何一起鎖；一般規則無法從街道 XML 推斷圍欄、斷橋和車道開口。
 # 同一地圖有成對修正，整組比對，不能只收其中一半。只在重新勘驗後更新。
 _SURVEY_SHA = {
-    "anruisi-town": "b4f255be5ee507ef40141075f8da32a9587933c33cdccb4ccad9d2c490a193b7",
+    "anruisi-town": "e6280ea4eeda18986c531348004f6a6a6235e474ba89afce28a3cee4bc0d6d09",
     "daisy-county": "243698689e6e108a009feb9a1974d73661ab82e4d522a43aa956441be78eeb3c",
     "dirkerdam": "9c07cb92400da10d1d87c1b5412a5063eff94a43367f676700e931951bf0ec52",
     "megurigaoka-city": "d7ac0f2dfbb59145dad9619ecca2a2ed3a0c0fb74228a9066b566b966682325c",
@@ -1211,7 +1211,7 @@ def render_repair_table(pins_by_ds: dict[str, Pins]) -> bytes:
         f"接線 {kinds.count(KIND_BRIDGE)}、移除轉折點 {kinds.count(KIND_DROP)}、"
         f"換路寬 {kinds.count(KIND_WIDTH)}、中線平移 {kinds.count(KIND_SHIFT)}、分隔路拆線 {kinds.count(KIND_SPLIT)}、"
         f"端點退離 {kinds.count(KIND_DETACH)}、拿掉穿越分隔帶的段 {kinds.count(KIND_CUT)}、"
-        f"不建路口 {kinds.count(KIND_NOJ)}、封路 {kinds.count(KIND_BLOCK)}、改走實際路面 {kinds.count(KIND_APPROACH)}、"
+        f"不建路口 {kinds.count(KIND_NOJ)}、封路 {kinds.count(KIND_BLOCK)}、檢查站改道 {kinds.count(KIND_APPROACH)}、"
         f"隱藏標籤候選 {kinds.count(KIND_HIDE)}）",
         "--",
         "-- 執行期契約：逐值比對 expectedWidth／expectedPoints，不符就略過該筆並 log",
@@ -2435,7 +2435,7 @@ def main(argv: list[str] | None = None) -> int:
                 f" 移除轉折點 {kinds.count(KIND_DROP):4d} 換路寬 {kinds.count(KIND_WIDTH):4d} 中線平移 {kinds.count(KIND_SHIFT):4d}"
                 f" 分隔路拆線 {kinds.count(KIND_SPLIT):4d} 端點退離 {kinds.count(KIND_DETACH):4d}"
                 f" 拿掉穿越段 {kinds.count(KIND_CUT):4d} 不建路口 {kinds.count(KIND_NOJ):4d}"
-                f" 封路 {kinds.count(KIND_BLOCK):4d} 改走實際路面 {kinds.count(KIND_APPROACH):4d}"
+                f" 封路 {kinds.count(KIND_BLOCK):4d} 檢查站改道 {kinds.count(KIND_APPROACH):4d}"
                 f" 隱藏標籤候選 {kinds.count(KIND_HIDE):4d}"
             )
         return 0 if result.ok else 1
