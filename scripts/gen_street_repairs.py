@@ -707,7 +707,7 @@ KIND_APPROACH = "checkpoint"
 # 原始與修後幾何一起鎖；一般規則無法從街道 XML 推斷圍欄、斷橋和車道開口。
 # 同一地圖有成對修正，整組比對，不能只收其中一半。只在重新勘驗後更新。
 _SURVEY_SHA = {
-    "anruisi-town": "e62bd2956db53dd5fb54a3fff298e42b276cecdbf4c30b876c05fda0ac5534a4",
+    "anruisi-town": "1cb365e55ceef9ea427c0fa4b9d957941ca42972bc4f4e081bc458098d9baf51",
     "daisy-county": "243698689e6e108a009feb9a1974d73661ab82e4d522a43aa956441be78eeb3c",
     "dirkerdam": "9c07cb92400da10d1d87c1b5412a5063eff94a43367f676700e931951bf0ec52",
     "megurigaoka-city": "d7ac0f2dfbb59145dad9619ecca2a2ed3a0c0fb74228a9066b566b966682325c",

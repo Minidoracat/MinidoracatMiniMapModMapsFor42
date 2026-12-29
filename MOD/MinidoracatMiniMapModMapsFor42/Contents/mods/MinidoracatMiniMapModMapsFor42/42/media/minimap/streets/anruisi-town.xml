@@ -20,4 +20,12 @@
             <point x="12591.5" y="11212.0"/>
         </points>
     </street>
+    <street name="AnruisiTown (Military Bastion) Rd 04 (MiniMap)" width="3">
+        <points>
+            <point x="12551.0" y="11922.0"/>
+            <point x="12554.0" y="11924.5"/>
+            <point x="12579.0" y="11949.5"/>
+            <point x="12587.0" y="11956.0"/>
+        </points>
+    </street>
 </streets>
