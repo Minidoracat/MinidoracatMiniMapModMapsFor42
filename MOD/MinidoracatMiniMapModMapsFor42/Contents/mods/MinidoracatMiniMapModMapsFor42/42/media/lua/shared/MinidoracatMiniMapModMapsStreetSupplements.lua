@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 113 個 dataset／3903 條補充道路
+-- 113 個 dataset／3902 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -14,12 +14,11 @@ local Supplements = MinidoracatMiniMapModMapsStreetSupplements
 -- ==== anruisi-town (AnruisiTown / AnruisiTown) ====
 Supplements["anruisi-town"] = {
     schemaVersion = 1, mapMod = "AnruisiTown", mapDir = "AnruisiTown",
-    file = "media/minimap/streets/anruisi-town.xml", upstreamStreetCount = 59, roadCount = 4,
+    file = "media/minimap/streets/anruisi-town.xml", upstreamStreetCount = 59, roadCount = 3,
     names = {
         ["AnruisiTown (Military Bastion) Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_anruisi-town_01",
         ["AnruisiTown (Military Bastion) Rd 02 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_anruisi-town_02",
         ["AnruisiTown (Military Bastion) Rd 03 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_anruisi-town_03",
-        ["AnruisiTown (Military Bastion) Rd 04 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_anruisi-town_04",
     },
 }
 
