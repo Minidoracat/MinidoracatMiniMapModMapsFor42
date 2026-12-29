@@ -76,7 +76,7 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             streetSupplement = StreetSupplements["chinatown-base"],
             bounds = { 11008, 8448, 11520, 9472 }, nameKey = "UI_MinidoracatMiniMapModMaps_ChinatownBase" },
         { zip = "AnruisiTown.pyramid.zip", mapMod = "AnruisiTown", mapDir = "AnruisiTown",
-            streetNames = StreetNames["anruisi-town"], streetRepairs = StreetRepairs["anruisi-town"],
+            streetNames = StreetNames["anruisi-town"],
             streetSupplement = StreetSupplements["anruisi-town"],
             bounds = { 11776, 11008, 13056, 12032 }, nameKey = "UI_MinidoracatMiniMapModMaps_AnruisiTown" },
         { zip = "Asakusa lake town.pyramid.zip", mapMod = "Asakusa lake town",

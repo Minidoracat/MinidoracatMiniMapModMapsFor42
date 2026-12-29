@@ -208,7 +208,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
 [*] The other 24 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
 [*] Dirkerdam uses 1,033 of these roads without Map Fix. With Map Fix loaded it uses 34 (Rd 01–33 and the checkpoint lane, Rd 1034) and takes the rest from Map Fix.
-[*] We also corrected the authors' road data on 17 maps: 183 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
+[*] We also corrected the authors' road data on 16 maps: 182 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
 [h3]Why the roads are numbered[/h3]
 Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, the roads a map adds have no names and you can't search for them or navigate along them.
@@ -246,7 +246,6 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [/list]
 === 🧰 Roads fixed or added by this pack (A–J)
 [list]
-[*] [b]AnruisiTown[/b]: The east end of Agriculture Boulevard now follows the author's new diagonal road down to Arms St. The author's road data still has the old line, which runs through the woods.
 [*] [b]Big Bear Lake[/b]: The pack corrects the widths of Lakeview Dr and Deerhead Road and the centerline of KY-38. Rd 01–06 keep their numbers. New streets start at Rd 07. On the KY-18 bend, directions may cut across the median. Turn only at an opening.
 [*] [b]Bunker: Last Minute Prepper[/b]: Barricades split Louisville Road. Rd 01 approaches from the north and Rd 04 from the south. Through traffic takes a detour. Roads 02 and 03 reconnect Corn Road and Cob Road.
 [*] [b]Camden County[/b]: The pack adds missing streets and adjusts these junctions and road widths.
