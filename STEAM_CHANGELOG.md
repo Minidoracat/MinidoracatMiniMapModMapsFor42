@@ -5,7 +5,7 @@
 [list]
 [*] AnruisiTown: the route at the east end of Agriculture Boulevard no longer runs into the woods. It follows the author's new diagonal road down to Arms St, and AutoDrive takes it too.
 [*] Agriculture Boulevard and Arms St now connect directly in both directions, with no detour to the west.
-[*] The diagonal road is named "AnruisiTown (Military Bastion) Rd 04 (MiniMap)" on the map and in search.
+[*] AutoDrive now keeps to the middle of Agriculture Boulevard, away from the trees and boulders beside the new road.
 [*] The new road is narrow, and in some worlds boulders grow right beside it, so AutoDrive may stop near its north end. Drive between them by hand, then start AutoDrive again.
 [*] Known issue: in languages other than Chinese and Japanese, search and navigation in AnruisiTown still show street codes that start with MapLabel_Street_. The names on the map are fine.
 [/list]
@@ -16,7 +16,7 @@
 [list]
 [*] 現在導航線沿新鋪的斜路接到南邊的軍械街（Arms St），自動駕駛也會走這條路。
 [*] 農業大道和軍械街之間可以直接走斜路，不用再往西繞一圈。
-[*] 斜路在地圖和搜尋裡叫「安瑞斯鎮（軍事堡壘） 04 號路（小地圖補）」。
+[*] 自動駕駛在農業大道上改走路的正中央，避開斜路兩旁的樹和石頭。
 [/list]
 [/list]
 
