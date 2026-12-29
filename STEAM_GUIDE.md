@@ -246,7 +246,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [/list]
 === 🧰 本包修正或補上的道路（A–J）
 [list]
-[*] [b]AnruisiTown（安瑞斯鎮）[/b]：農業大道（Agriculture Boulevard）東端的舊路面已經被作者改成樹林，導航不再走那一段。作者新鋪的斜路可以手動開到軍械街（Arms St），導航和自動駕駛暫時不走。
+[*] [b]AnruisiTown（安瑞斯鎮）[/b]：農業大道（Agriculture Boulevard）東端的舊路面已經被作者改成樹林，導航不再走那一段。作者新鋪的斜路可以手動開到軍械街（Arms St），導航和自動駕駛暫時不走；請整段開完、回到農業大道或軍械街，再打開自動駕駛。
 [*] [b]Big Bear Lake（大熊湖）[/b]：校正 Lakeview Dr 和 Deerhead Road 的路寬，以及 KY-38 的中線。保留 01–06 號，新增道路從 07 號起。KY-18 彎道的導航可能跨過分隔帶，請從實際開口轉彎。
 [*] [b]Bunker: Last Minute Prepper（最後一刻末日地堡）[/b]：Louisville Road 的路障把道路分成南北兩段。01 號到北側，04 號從南側進入，跨區導航會繞行；02、03 號接回 Corn Road 和 Cob Road。
 [*] [b]Camden County（卡姆登郡）[/b]：本包補上部分漏畫的街道，並修正下列路口和路寬。

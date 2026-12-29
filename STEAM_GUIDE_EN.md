@@ -246,7 +246,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [/list]
 === 🧰 Roads fixed or added by this pack (A–J)
 [list]
-[*] [b]AnruisiTown[/b]: The author turned the old east end of Agriculture Boulevard into woods, so navigation no longer uses that stretch. You can drive the author's new diagonal road to Arms St by hand, but navigation and AutoDrive don't use it for now.
+[*] [b]AnruisiTown[/b]: The author turned the old east end of Agriculture Boulevard into woods, so navigation no longer uses that stretch. You can drive the author's new diagonal road to Arms St by hand, but navigation and AutoDrive don't use it for now. Finish the whole diagonal, back on Agriculture Boulevard or Arms St, before you turn AutoDrive on.
 [*] [b]Big Bear Lake[/b]: The pack corrects the widths of Lakeview Dr and Deerhead Road and the centerline of KY-38. Rd 01–06 keep their numbers. New streets start at Rd 07. On the KY-18 bend, directions may cut across the median. Turn only at an opening.
 [*] [b]Bunker: Last Minute Prepper[/b]: Barricades split Louisville Road. Rd 01 approaches from the north and Rd 04 from the south. Through traffic takes a detour. Roads 02 and 03 reconnect Corn Road and Cob Road.
 [*] [b]Camden County[/b]: The pack adds missing streets and adjusts these junctions and road widths.
