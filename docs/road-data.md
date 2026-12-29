@@ -28,7 +28,7 @@
 - 收錄地圖（Maps）：**154** 張
 - 作者附道路資料（Author road data）：**38** 張；沒有 **116** 張
 - 本包路名翻譯（Translated names）：**27** 張
-- 本包道路修正（Fixes）：**16** 張
+- 本包道路修正（Fixes）：**17** 張
 - 本包補充道路（Added roads）：**111** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
@@ -42,6 +42,7 @@
 - **唐人街（Chinatown）**
   - 補充道路 54 條，可搜尋 `唐人街 01 號路（小地圖補）`～`唐人街 54 號路（小地圖補）`（英文 `Chinatown Rd 01 (MiniMap)`～`Chinatown Rd 54 (MiniMap)`）
 - **安瑞斯鎮（軍事堡壘）（AnruisiTown (Military Bastion)）**
+  - 改走實際路面 1 條：作者的線經過檢查站、封鎖處或已經拆掉的路面；照入口和實際能開車的路面改線，原本那段不作為穿越路線
   - 補充道路 3 條，可搜尋 `安瑞斯鎮（軍事堡壘） 01 號路（小地圖補）`～`安瑞斯鎮（軍事堡壘） 03 號路（小地圖補）`（英文 `AnruisiTown (Military Bastion) Rd 01 (MiniMap)`～`AnruisiTown (Military Bastion) Rd 03 (MiniMap)`）
 - **淺草湖畔小鎮（Asakusa Lake Town）**
   - 補充道路 5 條，可搜尋 `淺草湖畔小鎮 01 號路（小地圖補）`～`淺草湖畔小鎮 05 號路（小地圖補）`（英文 `Asakusa Lake Town Rd 01 (MiniMap)`～`Asakusa Lake Town Rd 05 (MiniMap)`）
@@ -200,7 +201,7 @@
 - **SecretZ 購物中心（SecretZ The Mall）**
   - 補充道路 1 條，可搜尋 `SecretZ 購物中心 01 號路（小地圖補）`（英文 `SecretZ The Mall Rd 01 (MiniMap)`）
 - **SecretZ 西點大橋檢查站（SecretZ West Point Bridge Checkpoint）**
-  - 檢查站路線調整 2 條：依照入口和可行車的車道改線；封鎖處不作為穿越路線
+  - 改走實際路面 2 條：作者的線經過檢查站、封鎖處或已經拆掉的路面；照入口和實際能開車的路面改線，原本那段不作為穿越路線
 - **SecretZ 河畔鎮一號檢查站（SecretZ Riverside Checkpoint 1）**
   - 封路或錯位路段 1 條：導航略過有固定障礙、穿水或離開路面的路段，地圖仍保留作者的街名；請從可通行的一側進入
   - 補充道路 2 條，可搜尋 `SecretZ 河畔鎮一號檢查站 01 號路（小地圖補）`～`SecretZ 河畔鎮一號檢查站 02 號路（小地圖補）`（英文 `SecretZ Riverside Checkpoint 1 Rd 01 (MiniMap)`～`SecretZ Riverside Checkpoint 1 Rd 02 (MiniMap)`）
@@ -304,7 +305,7 @@
 | 阿特拉斯地下複合設施（地表）<br>Atlas Underground Complex (Surface) | [3717208771](https://steamcommunity.com/sharedfiles/filedetails/?id=3717208771) | ❌ 無 | — | — | — |
 | 唐人街擴張區<br>Chinatown Expansion | [3703704638](https://steamcommunity.com/sharedfiles/filedetails/?id=3703704638) | ❌ 無 | — | — | ✅ 12 條 |
 | 唐人街<br>Chinatown | [3703704021](https://steamcommunity.com/sharedfiles/filedetails/?id=3703704021) | ❌ 無 | — | — | ✅ 54 條 |
-| 安瑞斯鎮（軍事堡壘）<br>AnruisiTown (Military Bastion) | [3659676359](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | ✅ 59 條 | ✅ 32 條 | — | ✅ 3 條 |
+| 安瑞斯鎮（軍事堡壘）<br>AnruisiTown (Military Bastion) | [3659676359](https://steamcommunity.com/sharedfiles/filedetails/?id=3659676359) | ✅ 59 條 | ✅ 32 條 | 改走實際路面 1 條 | ✅ 3 條 |
 | 淺草湖畔小鎮<br>Asakusa Lake Town | [3482962418](https://steamcommunity.com/sharedfiles/filedetails/?id=3482962418) | ❌ 無 | — | — | ✅ 5 條 |
 | 灰木鎮<br>Ashenwood | [3493916941](https://steamcommunity.com/sharedfiles/filedetails/?id=3493916941) | ❌ 無 | — | — | ✅ 25 條 |
 | 亞特蘭大安全區（華人社區）<br>Atlanta Safe Zone | [3580819781](https://steamcommunity.com/sharedfiles/filedetails/?id=3580819781) | ❌ 無 | — | — | ✅ 5 條 |
@@ -384,7 +385,7 @@
 | SecretZ 十字路口檢查站<br>SecretZ Crossroads Checkpoint | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ❌ 無 | — | — | ✅ 4 條 |
 | SecretZ 北方檢查站<br>SecretZ North Checkpoint | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ❌ 無 | — | — | ✅ 2 條 |
 | SecretZ 購物中心<br>SecretZ The Mall | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ❌ 無 | — | — | ✅ 1 條 |
-| SecretZ 西點大橋檢查站<br>SecretZ West Point Bridge Checkpoint | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ✅ 4 條 | — | 檢查站路線調整 2 條 | — |
+| SecretZ 西點大橋檢查站<br>SecretZ West Point Bridge Checkpoint | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ✅ 4 條 | — | 改走實際路面 2 條 | — |
 | SecretZ 河畔鎮一號檢查站<br>SecretZ Riverside Checkpoint 1 | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ✅ 2 條 | — | 封路或錯位路段 1 條 | ✅ 2 條 |
 | SecretZ 河畔鎮二號檢查站<br>SecretZ Riverside Checkpoint 2 | [3494374578](https://steamcommunity.com/sharedfiles/filedetails/?id=3494374578) | ✅ 4 條 | — | 封路或錯位路段 2 條 | — |
 | 台北路<br>Taibei Road | [3401261192](https://steamcommunity.com/sharedfiles/filedetails/?id=3401261192) | ❌ 無 | — | — | ✅ 55 條 |

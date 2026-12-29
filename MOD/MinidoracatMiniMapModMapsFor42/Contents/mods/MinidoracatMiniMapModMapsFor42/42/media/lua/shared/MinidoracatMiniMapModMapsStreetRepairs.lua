@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetRepairs.lua（生成檔，勿手編）
 -- 由 scripts/gen_street_repairs.py 從 road-repairs/*.json 編譯
--- 16 個 dataset／1095 筆修正（中心線 37、接線 9、移除轉折點 4、換路寬 69、中線平移 4、分隔路拆線 7、端點退離 3、拿掉穿越分隔帶的段 2、不建路口 3、封路 42、檢查站改道 2、隱藏標籤候選 913）
+-- 17 個 dataset／1096 筆修正（中心線 37、接線 9、移除轉折點 4、換路寬 69、中線平移 4、分隔路拆線 7、端點退離 3、拿掉穿越分隔帶的段 2、不建路口 3、封路 42、改走實際路面 3、隱藏標籤候選 913）
 --
 -- 執行期契約：逐值比對 expectedWidth／expectedPoints，不符就略過該筆並 log
 -- （上游改版＝安全退回原樣，不擋同圖其他修正、也不擋新道路）。
@@ -14,6 +14,15 @@
 
 MinidoracatMiniMapModMapsStreetRepairs = MinidoracatMiniMapModMapsStreetRepairs or {}
 local Repairs = MinidoracatMiniMapModMapsStreetRepairs
+
+-- ==== anruisi-town (AnruisiTown / AnruisiTown) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/anruisi-town.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #44 MapLabel_Street_Agriculture Boulevard
+    ops[44] = { expectedWidth = 5, expectedPoints = { 12486, 11854, 12486, 11856.5, 12488.5, 11859, 12551, 11922, 12572, 11921.5, 12586, 11906.5 }, replacementPoints = { 12486, 11854, 12486, 11856.5, 12488.5, 11859, 12551, 11922, 12554, 11924.5, 12585.5, 11956 } }
+    Repairs["anruisi-town"] = { schemaVersion = 1, mapMod = "AnruisiTown", mapDir = "AnruisiTown", operations = ops }
+end
 
 -- ==== big-bear-lake (bigbearlake42 / BBL_b42) ====
 -- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/big-bear-lake.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
