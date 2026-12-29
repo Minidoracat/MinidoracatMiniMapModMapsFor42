@@ -20,7 +20,7 @@ local Repairs = MinidoracatMiniMapModMapsStreetRepairs
 do
     local ops = {}
     -- #44 MapLabel_Street_Agriculture Boulevard
-    ops[44] = { expectedWidth = 5, expectedPoints = { 12486, 11854, 12486, 11856.5, 12488.5, 11859, 12551, 11922, 12572, 11921.5, 12586, 11906.5 }, replacementPoints = { 12486, 11854, 12486, 11856.5, 12488.5, 11859, 12551, 11922, 12554, 11924.5, 12585.5, 11956 } }
+    ops[44] = { expectedWidth = 5, expectedPoints = { 12486, 11854, 12486, 11856.5, 12488.5, 11859, 12551, 11922, 12572, 11921.5, 12586, 11906.5 }, replacementPoints = { 12486, 11854, 12486, 11856.5, 12488.5, 11859, 12551, 11922, 12554, 11924.5, 12579, 11949.5, 12587, 11956 } }
     Repairs["anruisi-town"] = { schemaVersion = 1, mapMod = "AnruisiTown", mapDir = "AnruisiTown", operations = ops }
 end
 
