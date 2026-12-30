@@ -123,7 +123,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]Nettle Township[/td][td]蕁麻鎮[/td][td]🛠️[/td][/tr]
 [tr][td]New Coalfield[/td][td]新煤田鎮[/td][td]🛠️[/td][/tr]
 [tr][td]New Ellroy[/td][td]新艾爾羅伊[/td][td]🛠️[/td][/tr]
-[tr][td]New Hartburg, KY[/td][td]新哈特堡[/td][td]✅ 13 條[/td][/tr]
+[tr][td]New Hartburg, KY[/td][td]新哈特堡[/td][td]✅ 13 條 🛠️[/td][/tr]
 [tr][td]Oakshire[/td][td]奧克郡[/td][td]🛠️[/td][/tr]
 [tr][td]Path of Zenith[/td][td]天頂號郵輪[/td][td][/td][/tr]
 [tr][td]Raccoon City[/td][td]浣熊市[/td][td]🛠️[/td][/tr]
@@ -200,15 +200,15 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
 [tr][td]作者沒附道路資料[/td][td]92 張（共 116 張）[/td][td]3,345 條[/td][td]約 36 萬格[/td][/tr]
-[tr][td]作者有附、但漏了路[/td][td]18 張[/td][td]179 條[/td][td]約 3.3 萬格[/td][/tr]
+[tr][td]作者有附、但漏了路[/td][td]19 張[/td][td]180 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹[/td][td]1 張[/td][td]1,034 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]111 張[/b][/td][td][b]4,558 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]112 張[/b][/td][td][b]4,559 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
 [*] 作者沒附道路資料的 116 張裡，另外 24 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
 [*] 德克丹沒載入 Map Fix 時用 1,033 條；有載入時用 34 條（01–33 號和檢查站的 1034 號），其餘沿用 Map Fix 的道路。
-[*] 另外修正 17 張地圖的作者道路：183 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
+[*] 另外修正 18 張地圖的作者道路：184 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
 [h3]為什麼路名是流水號[/h3]
 道路資料（streets.xml）和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，哪條是大街、哪條通往舊工廠，也該由作者來取名。作者沒附時，作者新增的路在地圖上沒有路名，也不能搜尋或導航。
@@ -285,6 +285,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Li Shiya's Safehouse（李詩雅的安全屋）[/b]：接回原版 Tioga Road 約 300 格，搜尋名稱是「李詩雅的安全屋 01 號路（小地圖補）」。安全屋與別墅區內的道路沒有補。
 [*] [b]Louisville Shipping Port（路易斯維爾貨運港）[/b]：Dixie Highway 南段沿用 01 號，北段為 06 號，07 號沿實際彎道避開立柱。02–05 號分別接回 Bearcamp、Tinsley、Oliver 和 Appletree。
 [*] [b]Moores Mechanic（摩爾修車廠）[/b]：Riverside Road 被水泥路障截斷，01 號在東側、02 號在西側。兩邊都能導航到院區外，不能直接穿過路障。
+[*] [b]New Hartburg, KY（新哈特堡）[/b]：補上穿過工廠、接通 KY-60 和 Krypton Road 的路，搜尋名稱是「新哈特堡 01 號路（小地圖補）」。工廠裡的停車場和岔路沒有補。Dogwood St 轉角多畫的折返點也拿掉了。
 [*] [b]Raven Creek（渡鴉溪）[/b]：
 [list]
 [*] 兩版都保留 KY-79 的 01 號彎道，請擇一載入。原版從 02 號起補鎮內街道。Kardinal 版另有東南側的 11、85、86 號路，封閉城區沒有新增補線。

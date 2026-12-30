@@ -123,7 +123,7 @@ For what the marks mean, see "Supported maps (A–M)".
 [tr][td]Nettle Township[/td][td]🛠️[/td][/tr]
 [tr][td]New Coalfield[/td][td]🛠️[/td][/tr]
 [tr][td]New Ellroy[/td][td]🛠️[/td][/tr]
-[tr][td]New Hartburg, KY[/td][td]✅ 13 streets[/td][/tr]
+[tr][td]New Hartburg, KY[/td][td]✅ 13 streets 🛠️[/td][/tr]
 [tr][td]Oakshire[/td][td]🛠️[/td][/tr]
 [tr][td]Path of Zenith[/td][td][/td][/tr]
 [tr][td]Raccoon City[/td][td]🛠️[/td][/tr]
@@ -200,15 +200,15 @@ For what the marks mean, see "Supported maps (A–M)".
 [table]
 [tr][th]Maps[/th][th]Count[/th][th]Roads added[/th][th]Length[/th][/tr]
 [tr][td]No road data from the author[/td][td]92 (of 116)[/td][td]3,345[/td][td]about 360,000 tiles[/td][/tr]
-[tr][td]Author road data with gaps[/td][td]18[/td][td]179[/td][td]about 33,000 tiles[/td][/tr]
+[tr][td]Author road data with gaps[/td][td]19[/td][td]180[/td][td]about 33,000 tiles[/td][/tr]
 [tr][td]Dirkerdam[/td][td]1[/td][td]1,034[/td][td]about 187,000 tiles[/td][/tr]
-[tr][td][b]Total[/b][/td][td][b]111[/b][/td][td][b]4,558[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
+[tr][td][b]Total[/b][/td][td][b]112[/b][/td][td][b]4,559[/b][/td][td][b]about 580,000 tiles[/b][/td][/tr]
 [/table]
 [list]
 [*] Roads with identical coordinates count once, even across different maps or versions; length is measured along each road's centre line.
 [*] The other 24 maps without road data have no added roads yet. Most are underground complexes, bases, farms and similar maps with no public roads.
 [*] Dirkerdam uses 1,033 of these roads without Map Fix. With Map Fix loaded it uses 34 (Rd 01–33 and the checkpoint lane, Rd 1034) and takes the rest from Map Fix.
-[*] We also corrected the authors' road data on 17 maps: 183 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
+[*] We also corrected the authors' road data on 18 maps: 184 fixes to gaps, widths, divided roads and more, plus 913 duplicate street labels hidden. See the two "Roads fixed or added by this pack" chapters.
 [/list]
 [h3]Why the roads are numbered[/h3]
 Road data (streets.xml) and street names should come from the map's author: only they know their town's story — which road is Main Street, which one leads to the old factory — so the names are theirs to give. Without road data, the roads a map adds have no names and you can't search for them or navigate along them.
@@ -285,6 +285,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [*] [b]Li Shiya's Safehouse[/b]: reconnects about 300 tiles of the vanilla Tioga Road, searchable as "Li Shiya's Safehouse Rd 01 (MiniMap)". The roads inside the safehouse and villa compound are not added.
 [*] [b]Louisville Shipping Port[/b]: Dixie Highway retains Rd 01 in the south. Rd 06 covers the north and Rd 07 follows the bend around the posts. Roads 02–05 reconnect Bearcamp, Tinsley, Oliver and Appletree.
 [*] [b]Moores Mechanic[/b]: Concrete barriers split Riverside Road. Use Rd 01 from the east or Rd 02 from the west. Both sides are reachable, but there is no through route.
+[*] [b]New Hartburg, KY[/b]: adds the road through the factory that links KY-60 and Krypton Road, searchable as "New Hartburg Rd 01 (MiniMap)". The factory's parking lots and side roads are not added. A stray turn-back point at the Dogwood St corner is also removed.
 [*] [b]Raven Creek[/b]:
 [list]
 [*] Use only one version. Both include the KY-79 bend as Rd 01. Town streets in the original version start at Rd 02. The Kardinal port also has Rds 11, 85 and 86 in the east and south, but no new routes inside the sealed town.
