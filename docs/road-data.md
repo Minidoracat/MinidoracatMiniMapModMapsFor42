@@ -28,8 +28,8 @@
 - 收錄地圖（Maps）：**154** 張
 - 作者附道路資料（Author road data）：**38** 張；沒有 **116** 張
 - 本包路名翻譯（Translated names）：**27** 張
-- 本包道路修正（Fixes）：**17** 張
-- 本包補充道路（Added roads）：**111** 張
+- 本包道路修正（Fixes）：**18** 張
+- 本包補充道路（Added roads）：**112** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -157,6 +157,9 @@
   - 補充道路 2 條，可搜尋 `內利斯空軍基地 01 號路（小地圖補）`～`內利斯空軍基地 02 號路（小地圖補）`（英文 `Nellis Air Force Base Rd 01 (MiniMap)`～`Nellis Air Force Base Rd 02 (MiniMap)`）
 - **蕁麻鎮（Nettle Township）**
   - 補充道路 114 條，可搜尋 `蕁麻鎮 01 號路（小地圖補）`～`蕁麻鎮 114 號路（小地圖補）`（英文 `Nettle Township Rd 01 (MiniMap)`～`Nettle Township Rd 114 (MiniMap)`）
+- **新哈特堡（New Hartburg, KY）**
+  - 移除多餘轉折點 1 處：作者的路在路口旁多畫了轉折點或尾巴，導航會把路線拉到隔壁路上或走成 Z 字而偏離路面；拿掉這些點後沿實際路面走
+  - 補充道路 1 條，可搜尋 `新哈特堡 01 號路（小地圖補）`（英文 `New Hartburg Rd 01 (MiniMap)`）
 - **新煤田鎮（New Coalfield）**
   - 補充道路 3 條，可搜尋 `新煤田鎮 01 號路（小地圖補）`～`新煤田鎮 03 號路（小地圖補）`（英文 `New Coalfield Rd 01 (MiniMap)`～`New Coalfield Rd 03 (MiniMap)`）
 - **浣熊市（Raccoon City）**
@@ -358,7 +361,7 @@
 | 貓又嶺<br>Nekomata Ridge | [3782173659](https://steamcommunity.com/sharedfiles/filedetails/?id=3782173659) | ❌ 無 | — | — | ✅ 227 條 |
 | 內利斯空軍基地<br>Nellis Air Force Base | [3783433804](https://steamcommunity.com/sharedfiles/filedetails/?id=3783433804) | ❌ 無 | — | — | ✅ 2 條 |
 | 蕁麻鎮<br>Nettle Township | [3391349130](https://steamcommunity.com/sharedfiles/filedetails/?id=3391349130) | ❌ 無 | — | — | ✅ 114 條 |
-| 新哈特堡<br>New Hartburg, KY | [3741334453](https://steamcommunity.com/sharedfiles/filedetails/?id=3741334453) | ✅ 13 條 | ✅ 13 條 | — | — |
+| 新哈特堡<br>New Hartburg, KY | [3741334453](https://steamcommunity.com/sharedfiles/filedetails/?id=3741334453) | ✅ 13 條 | ✅ 13 條 | 移除多餘轉折點 1 處 | ✅ 1 條 |
 | 天頂號郵輪<br>Path of Zenith | [3589905072](https://steamcommunity.com/sharedfiles/filedetails/?id=3589905072) | ❌ 無 | — | — | — |
 | 新煤田鎮<br>New Coalfield | [3452917446](https://steamcommunity.com/sharedfiles/filedetails/?id=3452917446) | ❌ 無 | — | — | ✅ 3 條 |
 | 浣熊市<br>Raccoon City | [3388468313](https://steamcommunity.com/sharedfiles/filedetails/?id=3388468313) | ❌ 無 | — | — | ✅ 1 條 |
