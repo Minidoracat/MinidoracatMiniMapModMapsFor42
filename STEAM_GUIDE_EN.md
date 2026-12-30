@@ -222,7 +222,7 @@ We won't make up a story for someone else's town. All we can do is trace each ro
 [list]
 [*] Search by map name and number, for example "Wheatfield Town Rd 02 (MiniMap)", and navigate there.
 [*] Numbers are local to each map and stay with a road when its alignment changes.
-[*] Public routes stop at the entrances to bases, compounds and private yards. Gates and fixed barricades can block what looks like a through road. Approach from the open side.
+[*] Public routes stop at the entrances to bases, compounds and private yards, except the New Hartburg factory road, which you can drive through. Gates and fixed barricades can block what looks like a through road. Approach from the open side.
 [*] For VaultTec Vault - Muldraugh, also include VaultTec_road in Map= (same mod) to connect to Tioga Road.
 [*] The Dixie Highway link in Chinatown Expansion is available only in the Less Traffic Jam variant. The regular variant has barricades at the entrances.
 [*] At LV International Airport, Rd 01 follows the outside of the east fence. It does not cross runways or the freight yard.
