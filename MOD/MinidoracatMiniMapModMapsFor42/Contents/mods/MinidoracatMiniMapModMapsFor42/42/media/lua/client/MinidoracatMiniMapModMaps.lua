@@ -295,7 +295,8 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
             bounds = { 6400, 8960, 7424, 9728 }, nameKey = "UI_MinidoracatMiniMapModMaps_NettleTownship" },
         -- 新哈特堡：20 個 cell 全落在葡萄籽鎮範圍內，與 SecretZ 八號檢查站（4）、康斯鎮與綠葉鎮（各 3）、SecretZ 三號地堡與 VaultTec 羅斯伍德（各 1）重疊。
         { zip = "New Hartburg, KY.pyramid.zip", mapMod = "newhartburg", mapDir = "New Hartburg, KY",
-            streetNames = StreetNames["new-hartburg"],
+            streetNames = StreetNames["new-hartburg"], streetSupplement = StreetSupplements["new-hartburg"],
+            streetRepairs = StreetRepairs["new-hartburg"],
             bounds = { 6144, 10752, 7424, 11776 }, nameKey = "UI_MinidoracatMiniMapModMaps_NewHartburg" },
         { zip = "Path of Zenith, Louisville.pyramid.zip", mapMod = "PZ_ACSM_LV",
             bounds = { 12800, 768, 13312, 1280 }, nameKey = "UI_MinidoracatMiniMapModMaps_PathOfZenith" },

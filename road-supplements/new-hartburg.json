@@ -1,0 +1,51 @@
+{
+  "dataset": "new-hartburg",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3741334453",
+    "map_mod": "newhartburg",
+    "map_dir": "New Hartburg, KY",
+    "streets_xml_sha256": "2a7b121a8f8f7054041f33e05caac6841e1ae75e7d0216b6a80939ed1d6e4889",
+    "upstream_street_count": 13,
+    "worldmap_xml_sha256": "d122892d08125c8e8e7aa02f5f0241630a1b7b7fa067a91849499413fc4083a8",
+    "captured": "2026-12-30",
+    "method": "surface-link-v1"
+  },
+  "label": {
+    "en": "New Hartburg",
+    "ch": "新哈特堡",
+    "cn": "新哈特堡",
+    "jp": "ニューハートブルク"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 4,
+      "points": [
+        7127.5,
+        11204.5,
+        7127.5,
+        11262.5,
+        7120.5,
+        11269.5,
+        7065,
+        11269.5,
+        7055.5,
+        11279,
+        7055.5,
+        11363.5,
+        7060,
+        11368,
+        7114.5,
+        11368,
+        7114.5,
+        11371
+      ],
+      "evidence": {
+        "samples": 283,
+        "on_road": 283
+      }
+    }
+  ],
+  "retired": []
+}
