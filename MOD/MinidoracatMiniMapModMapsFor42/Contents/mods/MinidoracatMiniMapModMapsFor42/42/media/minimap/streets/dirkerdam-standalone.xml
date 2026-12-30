@@ -3595,10 +3595,11 @@
     <street name="Dirkerdam Rd 462 (MiniMap)" width="7">
         <points>
             <point x="7309.5" y="3602.0"/>
-            <point x="7307.0" y="3607.0"/>
-            <point x="7293.0" y="3610.0"/>
-            <point x="7286.0" y="3610.0"/>
-            <point x="7278.0" y="3601.0"/>
+            <point x="7305.0" y="3605.0"/>
+            <point x="7298.0" y="3610.0"/>
+            <point x="7294.0" y="3613.0"/>
+            <point x="7286.0" y="3613.0"/>
+            <point x="7278.0" y="3604.0"/>
             <point x="7268.0" y="3600.0"/>
             <point x="7258.0" y="3606.0"/>
             <point x="7201.0" y="3604.0"/>
@@ -3771,13 +3772,13 @@
     <street name="Dirkerdam Rd 485 (MiniMap)" width="6">
         <points>
             <point x="6812.0" y="3695.0"/>
-            <point x="6980.0" y="3698.0"/>
+            <point x="6980.0" y="3698.550048828125"/>
         </points>
     </street>
     <street name="Dirkerdam Rd 486 (MiniMap)" width="3">
         <points>
-            <point x="6980.0" y="3698.0"/>
-            <point x="7061.0" y="3698.0"/>
+            <point x="6980.0" y="3698.550048828125"/>
+            <point x="7061.0" y="3698.550048828125"/>
         </points>
     </street>
     <street name="Dirkerdam Rd 487 (MiniMap)" width="4">
@@ -4081,7 +4082,7 @@
     </street>
     <street name="Dirkerdam Rd 524 (MiniMap)" width="8">
         <points>
-            <point x="6980.0" y="3698.0"/>
+            <point x="6980.0" y="3698.550048828125"/>
             <point x="6978.0" y="3918.0"/>
         </points>
     </street>
@@ -7967,7 +7968,7 @@
     </street>
     <street name="Dirkerdam Rd 1026 (MiniMap)" width="8">
         <points>
-            <point x="7293.0" y="3610.0"/>
+            <point x="7294.0" y="3613.0"/>
             <point x="7293.0" y="3669.0"/>
         </points>
     </street>
