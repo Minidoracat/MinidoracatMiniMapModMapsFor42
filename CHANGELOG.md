@@ -8,11 +8,12 @@
 
 ### 備註
 
-- 伺服器有裝這張圖的，伺服器地圖順序（Map=）裡的 `Moores Mechanic Plus` 要改成 `MooresMechanicPlus`。
-- **已知問題**：作者另外附了一個給舊存檔用的版本，名稱是「Moores Mechanic Plus (Legacy / Old Saves)」。啟用那個版本時，小地圖目前不會顯示這張圖的圖片、圖示和補上的路。作者提醒兩個版本不要同時啟用。
+- 伺服器用的是一般版（Mod ID `MooresMechanicPlus`）時，地圖順序（Map=）裡的 `Moores Mechanic Plus` 要改成 `MooresMechanicPlus`。改之前先關伺服器，並備份設定和存檔。
+- 伺服器用的是給舊存檔的版本（Mod ID `Moores Mechanic Plus`）時，地圖順序維持原樣，不用改。
+- **已知問題**：作者另外附了一個給舊存檔用的版本，名稱是「Moores Mechanic Plus (Legacy / Old Saves)」。小地圖目前不會顯示那個版本的圖片、圖示和補上的路。作者提醒兩個版本不要同時啟用。
 - 更新後請重新啟動遊戲。
 
-> 技術要點：#136，核對的是 Workshop 3699636604 的 `time_updated` 1798709107（12-31 09:25 UTC）。`mod id` 仍是 `MooresMechanicPlus`，地圖目錄由 `Moores Mechanic Plus` 改名 `MooresMechanicPlus`；lotheader、lotpack、chunkdata、objects.lua 逐檔相同，只有 `worldmap.xml` 換新。註冊的 `mapDir`、zip 檔名、資源點與補充道路的目標目錄跟著改。圖沿用 11-10 裁定保留的那顆：重渲只差 27／262,144 個像素，其中 20 個是 42.22 缺圖的透明破洞。資源點 13、停車 4、加油 1，和改名前相同。補充道路 01 號 363/363、02 號 100/100（地圖範圍內）取樣在路面；離線導航 (10900,8328)→(11600,8328) 5,761 格、(11600,8328)→(11250,8328) 349 格，和收錄時相同。同項目新增的 mod id `Moores Mechanic Plus`（Legacy）用舊目錄名，還沒收錄。
+> 技術要點：#136，核對的是 Workshop 3699636604 的 `time_updated` 1798709107（12-31 09:25 UTC）。`mod id` 仍是 `MooresMechanicPlus`，地圖目錄由 `Moores Mechanic Plus` 改名 `MooresMechanicPlus`；lotheader、lotpack、chunkdata、objects.lua 逐檔相同，只有 `worldmap.xml` 和它的 `.bin` 換新。註冊的 `mapDir`、zip 檔名、資源點與補充道路的目標目錄跟著改。圖沿用 11-10 裁定保留的那顆：重渲後任一通道差超過 2 的只有 27／262,144 個像素，其中 20 個是 42.22 缺圖的透明破洞。資源點 13、停車 4、加油 1，和改名前相同。補充道路 01 號 363/363、02 號 100/100（地圖範圍內）取樣在路面；離線導航 (10900,8328)→(11600,8328) 5,761 格、(11600,8328)→(11250,8328) 349 格，和改名前的 0.38.3 相同。同項目新增的 mod id `Moores Mechanic Plus`（Legacy）用舊目錄名，還沒收錄。
 
 ## [42.23.0-0.38.3] - 2026-12-31
 

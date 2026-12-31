@@ -4,7 +4,8 @@
 [b]English summary[/b]
 [list]
 [*] Moores Mechanic [B42]: the map image, icons and added roads show up again. The map author renamed the map folder on Dec 31, so the previous version no longer recognized it.
-[*] Servers using this map: change "Moores Mechanic Plus" to "MooresMechanicPlus" in the server map order (Map=).
+[*] Servers using the regular version (Mod ID "MooresMechanicPlus"): change "Moores Mechanic Plus" to "MooresMechanicPlus" in the server map order (Map=). Stop the server and back up its settings and save first.
+[*] Servers using the author's version for old saves (Mod ID "Moores Mechanic Plus"): keep the map order as it is.
 [*] Known issue: the author's separate version for old saves, "Moores Mechanic Plus (Legacy / Old Saves)", does not show the image, icons or added roads yet. The author asks players not to enable both versions.
 [*] Restart the game after updating.
 [/list]
@@ -16,7 +17,8 @@
 
 [h3]📝 備註[/h3]
 [list]
-[*] 伺服器有裝這張圖的，伺服器地圖順序（Map=）裡的 Moores Mechanic Plus 要改成 MooresMechanicPlus。
-[*] [b]已知問題[/b]：作者另外附了一個給舊存檔用的版本，名稱是「Moores Mechanic Plus (Legacy / Old Saves)」。啟用那個版本時，小地圖目前不會顯示這張圖的圖片、圖示和補上的路。作者提醒兩個版本不要同時啟用。
+[*] 伺服器用的是一般版（Mod ID MooresMechanicPlus）時，地圖順序（Map=）裡的 Moores Mechanic Plus 要改成 MooresMechanicPlus。改之前先關伺服器，並備份設定和存檔。
+[*] 伺服器用的是給舊存檔的版本（Mod ID Moores Mechanic Plus）時，地圖順序維持原樣，不用改。
+[*] [b]已知問題[/b]：作者另外附了一個給舊存檔用的版本，名稱是「Moores Mechanic Plus (Legacy / Old Saves)」。小地圖目前不會顯示那個版本的圖片、圖示和補上的路。作者提醒兩個版本不要同時啟用。
 [*] 更新後請重新啟動遊戲。
 [/list]
