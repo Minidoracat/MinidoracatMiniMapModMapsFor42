@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:41:56Z",
+  "generated_at": "2026-12-31T13:33:00Z",
   "items": {
     "2384329562": {
       "assets": "64012b95cae93375667707ef603dbf894ead7e8c7fa022aa100a1ac6c6675c4f",
@@ -1769,12 +1769,24 @@
             11520,
             8448
           ],
-          "hash": "5d2e4a687a22d85b7c5ec98981371dbe87e084bba47196086556a52ccb0af27a"
+          "hash": "9226c9353b504ddc3b94bd3cca4443e3db753f02dbcadeeebe098d3430bd9c2b"
+        },
+        "MooresMechanicPlus": {
+          "bounds": [
+            11008,
+            7936,
+            11520,
+            8448
+          ],
+          "hash": "4de099b73ae66356d4b0a0d2cbd29f5954a6d2a342d1260ac9bc7b72a163be8e"
         }
       },
       "mods": {
-        "MooresMechanicPlus": [
+        "Moores Mechanic Plus": [
           "Moores Mechanic Plus"
+        ],
+        "MooresMechanicPlus": [
+          "MooresMechanicPlus"
         ]
       }
     },

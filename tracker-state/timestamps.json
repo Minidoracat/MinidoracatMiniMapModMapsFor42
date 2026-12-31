@@ -3,7 +3,7 @@
     "build": "27379912",
     "detected_at": "2026-12-14T23:29:43Z"
   },
-  "generated_at": "2026-12-30T13:12:04Z",
+  "generated_at": "2026-12-31T13:33:00Z",
   "items": {
     "2384329562": {
       "last_result": 1,
@@ -562,7 +562,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1798624106,
+      "time_updated": 1798661240,
       "title": "AnruisiTown (Military Bastion)"
     },
     "3664225685": {
@@ -653,7 +653,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1794280844,
+      "time_updated": 1798709107,
       "title": "Moores Mechanic [B42]"
     },
     "3701164856": {
@@ -926,7 +926,7 @@
       "last_result": 1,
       "removed": false,
       "removed_at": null,
-      "time_updated": 1796316927,
+      "time_updated": 1798671133,
       "title": "Lake Ivy Township [B42]"
     },
     "3845188934": {
