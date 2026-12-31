@@ -3913,9 +3913,9 @@ Supplements["megurigaoka-city"] = {
     },
 }
 
--- ==== moores-mechanic (MooresMechanicPlus / Moores Mechanic Plus) ====
+-- ==== moores-mechanic (MooresMechanicPlus / MooresMechanicPlus) ====
 Supplements["moores-mechanic"] = {
-    schemaVersion = 1, mapMod = "MooresMechanicPlus", mapDir = "Moores Mechanic Plus",
+    schemaVersion = 1, mapMod = "MooresMechanicPlus", mapDir = "MooresMechanicPlus",
     file = "media/minimap/streets/moores-mechanic.xml", upstreamStreetCount = 0, roadCount = 2,
     names = {
         ["Moores Mechanic Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_moores-mechanic_01",

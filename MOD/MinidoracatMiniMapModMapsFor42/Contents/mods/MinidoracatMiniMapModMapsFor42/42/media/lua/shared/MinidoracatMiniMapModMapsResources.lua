@@ -8260,7 +8260,7 @@ R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
 })
 
 R.registerMapResources("MinidoracatMiniMapModMapsFor42", {
-    mapMod = "MooresMechanicPlus", mapDir = "Moores Mechanic Plus",
+    mapMod = "MooresMechanicPlus", mapDir = "MooresMechanicPlus",
     cells300 = {
         37, 27,
     },
