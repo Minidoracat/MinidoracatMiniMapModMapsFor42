@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetSupplements.lua（生成檔，勿手編）
 -- 由 scripts/gen_road_supplements.py 從 road-supplements/*.json 編譯
--- 113 個 dataset／3902 條補充道路
+-- 114 個 dataset／3903 條補充道路
 --
 -- 作者沒放進 streets.xml 的路由本包補上；路名帶「(MiniMap)」＝不是作者取的名字。
 -- 執行期（主 MOD）：地圖目錄自己的 streets.xml 街道數 ≠ upstreamStreetCount 就整份停用，
@@ -3913,9 +3913,9 @@ Supplements["megurigaoka-city"] = {
     },
 }
 
--- ==== moores-mechanic (MooresMechanicPlus / Moores Mechanic Plus) ====
+-- ==== moores-mechanic (MooresMechanicPlus / MooresMechanicPlus) ====
 Supplements["moores-mechanic"] = {
-    schemaVersion = 1, mapMod = "MooresMechanicPlus", mapDir = "Moores Mechanic Plus",
+    schemaVersion = 1, mapMod = "MooresMechanicPlus", mapDir = "MooresMechanicPlus",
     file = "media/minimap/streets/moores-mechanic.xml", upstreamStreetCount = 0, roadCount = 2,
     names = {
         ["Moores Mechanic Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_moores-mechanic_01",
@@ -4416,6 +4416,15 @@ Supplements["new-ellroy"] = {
         ["New Ellroy Rd 58 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_new-ellroy_58",
         ["New Ellroy Rd 59 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_new-ellroy_59",
         ["New Ellroy Rd 60 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_new-ellroy_60",
+    },
+}
+
+-- ==== new-hartburg (newhartburg / New Hartburg, KY) ====
+Supplements["new-hartburg"] = {
+    schemaVersion = 1, mapMod = "newhartburg", mapDir = "New Hartburg, KY",
+    file = "media/minimap/streets/new-hartburg.xml", upstreamStreetCount = 13, roadCount = 1,
+    names = {
+        ["New Hartburg Rd 01 (MiniMap)"] = "UI_MinidoracatMiniMapModMaps_Road_new-hartburg_01",
     },
 }
 

@@ -1,6 +1,6 @@
 -- MinidoracatMiniMapModMapsStreetRepairs.lua（生成檔，勿手編）
 -- 由 scripts/gen_street_repairs.py 從 road-repairs/*.json 編譯
--- 17 個 dataset／1096 筆修正（中心線 37、接線 9、移除轉折點 4、換路寬 69、中線平移 4、分隔路拆線 7、端點退離 3、拿掉穿越分隔帶的段 2、不建路口 3、封路 43、檢查站改道 2、隱藏標籤候選 913）
+-- 18 個 dataset／1097 筆修正（中心線 37、接線 9、移除轉折點 5、換路寬 69、中線平移 4、分隔路拆線 7、端點退離 3、拿掉穿越分隔帶的段 2、不建路口 3、封路 43、檢查站改道 2、隱藏標籤候選 913）
 --
 -- 執行期契約：逐值比對 expectedWidth／expectedPoints，不符就略過該筆並 log
 -- （上游改版＝安全退回原樣，不擋同圖其他修正、也不擋新道路）。
@@ -2215,6 +2215,15 @@ do
     -- #1037 Northwestern Railroad (Muldraugh - Brandenburg)
     ops[1037] = { expectedWidth = 5, expectedPoints = { 2238, 6695.5, 2574.5, 6695.5, 2646.5, 6623.5, 2646.5, 6210.5, 2691.5, 6165.5, 3138.5, 6165.5, 3197.5, 6224.5, 3603.5, 6224.5, 3729, 6350.5, 4331.5, 6350.5, 4350.5, 6369.5, 4350.5, 6706.5, 4424.5, 6780.5, 5222.5, 6780.5, 5323.5, 6881.5, 6607, 6881.5, 6724.5, 6998.5, 6724.5, 7514.5, 6762.5, 7552.5, 6949.5, 7552.5, 6994.5, 7597.5, 7453.5, 7597.5, 7482.5, 7626.5, 7482.5, 7778.5, 7549.5, 7845.5, 8298.5, 7845.5, 8421.5, 7968.5, 8421.5, 8080.5, 8456.5, 8115.5, 8655.5, 8115.5, 8699.5, 8071.5, 10724.5, 8071.5, 10761.5, 8108.5, 12104, 8108.5 }, hideLabel = true, reference = { index = 1068, width = 5, points = { 2238, 6695.5, 2574.5, 6695.5, 2646.5, 6623.5, 2646.5, 6210.5, 2691.5, 6165.5, 3138.5, 6165.5, 3197.5, 6224.5, 3603.5, 6224.5, 3729, 6350.5, 4331.5, 6350.5, 4350.5, 6369.5, 4350.5, 6706.5, 4424.5, 6780.5, 5222.5, 6780.5, 5323.5, 6881.5, 6607, 6881.5, 6724.5, 6998.5, 6724.5, 7514.5, 6762.5, 7552.5, 6949.5, 7552.5, 6994.5, 7597.5, 7453.5, 7597.5, 7482.5, 7626.5, 7482.5, 7778.5, 7549.5, 7845.5, 8298.5, 7845.5, 8421.5, 7968.5, 8421.5, 8080.5, 8456.5, 8115.5, 8655.5, 8115.5, 8699.5, 8071.5, 10724.5, 8071.5, 10761.5, 8108.5, 12104, 8108.5 } } }
     Repairs["muldraugh-1993"] = { schemaVersion = 1, mapMod = "muldraugh1993b42", mapDir = "Muldraugh 1993 B42", operations = ops }
+end
+
+-- ==== new-hartburg (newhartburg / New Hartburg, KY) ====
+-- 逐筆理由（rect-outline／gap-bridge／drop-vertex／width-fix／center-shift／median-split／trim-detach／median-cut／no-junction／exact-copy／survey）在 road-repairs/new-hartburg.json 的 reason；有 replacementPoints＝改幾何，有 replacementWidth＝換路寬，有 hideLabel＝藏重複路名，有 navCut／noJunction＝只改導航路網
+do
+    local ops = {}
+    -- #11 Dogwood St
+    ops[11] = { expectedWidth = 6, expectedPoints = { 6798, 11276, 6855, 11276, 6868.5, 11277.5, 6861, 11281, 6861, 11414, 6867, 11427, 6875, 11436, 6883, 11451, 6883, 11498 }, replacementPoints = { 6798, 11276, 6855, 11276, 6861, 11281, 6861, 11414, 6867, 11427, 6875, 11436, 6883, 11451, 6883, 11498 } }
+    Repairs["new-hartburg"] = { schemaVersion = 1, mapMod = "newhartburg", mapDir = "New Hartburg, KY", operations = ops }
 end
 
 -- ==== raven-creek (RavenCreekB42 / Raven Creek B42) ====
