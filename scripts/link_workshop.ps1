@@ -125,7 +125,8 @@ $MapModExclude = @(
     'Oakshire42',
     # Moores Mechanic：和已在 maptest 的艾莉卡家具店（44_31、44_32）、唐人街擴張區（43_32）整格重疊，
     # 院區跨四格、哪張排前面另一張都會缺一塊。掛載與補充道路用 E2E 單圖情境 moores-mp 驗。
-    'MooresMechanicPlus',
+    # 'Moores Mechanic Plus' 是作者給舊存檔的 Legacy 版，同座標、作者提醒兩版不可同開；用 E2E 情境 moores-oldsave 驗。
+    'MooresMechanicPlus', 'Moores Mechanic Plus',
     # Delta Creek Munitions：6 個 cell 全落在已在 maptest 的多多市裡，另和大熊湖重疊 2 格；
     # Muldraugh Military Base：和浣熊市（3 格）、柳溪堡壘兩版（1 格）整格重疊。掛載與補充道路用 E2E 情境驗。
     'Delta-Creek-Munitions', 'MMB_B42',
