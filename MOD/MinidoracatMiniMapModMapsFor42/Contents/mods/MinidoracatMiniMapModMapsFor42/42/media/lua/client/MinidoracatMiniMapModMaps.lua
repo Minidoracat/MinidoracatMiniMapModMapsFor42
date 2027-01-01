@@ -549,10 +549,14 @@ if MinidoracatMiniMapAPI and MinidoracatMiniMapAPI.registerMaps then
         -- 艾莉卡家具店（44_31、44_32）重疊；唐人街本體只在 y 8448 相鄰。作者沒有 streets.xml，
         -- 佔滿 300 格 (37,27)：補充道路沿原版補回被裁的 Riverside Road（鐵道在這格被作者拿掉，不補）
         -- 2026-12-31 作者把地圖目錄 Moores Mechanic Plus 改名 MooresMechanicPlus，mod ID 不變；
-        -- 舊目錄改由同項目的舊存檔版（mod ID `Moores Mechanic Plus`）提供，還沒收錄
+        -- 舊目錄改由同項目的舊存檔版（mod ID `Moores Mechanic Plus`，作者寫明兩版不可同開）提供。
+        -- 兩版地圖檔逐檔相同，但資源點與道路追蹤依地圖目錄登記，仍各給一顆 zip
         { zip = "MooresMechanicPlus.pyramid.zip", mapMod = "MooresMechanicPlus", mapDir = "MooresMechanicPlus",
             streetSupplement = StreetSupplements["moores-mechanic"],
             bounds = { 11008, 7936, 11520, 8448 }, nameKey = "UI_MinidoracatMiniMapModMaps_MooresMechanic" },
+        { zip = "Moores Mechanic Plus.pyramid.zip", mapMod = "Moores Mechanic Plus", mapDir = "Moores Mechanic Plus",
+            streetSupplement = StreetSupplements["moores-mechanic-legacy"],
+            bounds = { 11008, 7936, 11520, 8448 }, nameKey = "UI_MinidoracatMiniMapModMaps_MooresMechanicLegacy" },
         -- Delta-Creek-Munitions-B42 Alpha（3665994726）：6 cell（x 23–25、y 32–33），整張落在多多市範圍內，
         -- 另和大熊湖重疊 2 個 cell（23_32、23_33）。作者沒有 streets.xml，佔滿 300 格 (20,28)(21,28)：
         -- 補充道路沿原版補回被裁的 Trinca Road、Jasper Road，園區內道路不補

@@ -25,11 +25,11 @@
 
 ## 統計（Summary）
 
-- 收錄地圖（Maps）：**154** 張
-- 作者附道路資料（Author road data）：**38** 張；沒有 **116** 張
+- 收錄地圖（Maps）：**155** 張
+- 作者附道路資料（Author road data）：**38** 張；沒有 **117** 張
 - 本包路名翻譯（Translated names）：**27** 張
 - 本包道路修正（Fixes）：**18** 張
-- 本包補充道路（Added roads）：**112** 張
+- 本包補充道路（Added roads）：**113** 張
 
 ## 本包補過道路資料的地圖（Maps we fixed or extended）
 
@@ -272,6 +272,8 @@
   - 補充道路 88 條，可搜尋 `奧克郡 01 號路（小地圖補）`～`奧克郡 88 號路（小地圖補）`（英文 `Oakshire Rd 01 (MiniMap)`～`Oakshire Rd 88 (MiniMap)`）
 - **摩爾修車廠（Moores Mechanic）**
   - 補充道路 2 條，可搜尋 `摩爾修車廠 01 號路（小地圖補）`～`摩爾修車廠 02 號路（小地圖補）`（英文 `Moores Mechanic Rd 01 (MiniMap)`～`Moores Mechanic Rd 02 (MiniMap)`）
+- **摩爾修車廠（舊存檔版）（Moores Mechanic (Old Saves)）**
+  - 補充道路 2 條，可搜尋 `摩爾修車廠 01 號路（小地圖補）`～`摩爾修車廠 02 號路（小地圖補）`（英文 `Moores Mechanic Rd 01 (MiniMap)`～`Moores Mechanic Rd 02 (MiniMap)`）
 - **德爾塔溪軍火庫（Delta Creek Munitions）**
   - 補充道路 2 條，可搜尋 `德爾塔溪軍火庫 01 號路（小地圖補）`～`德爾塔溪軍火庫 02 號路（小地圖補）`（英文 `Delta Creek Munitions Rd 01 (MiniMap)`～`Delta Creek Munitions Rd 02 (MiniMap)`）
 - **最後一刻末日地堡（Bunker: Last Minute Prepper）**
@@ -433,6 +435,7 @@
 | 地下室 06<br>Basement 06 | [3599769747](https://steamcommunity.com/sharedfiles/filedetails/?id=3599769747) | ❌ 無 | — | — | — |
 | 奧克郡<br>Oakshire | [3535422434](https://steamcommunity.com/sharedfiles/filedetails/?id=3535422434) | ❌ 無 | — | — | ✅ 88 條 |
 | 摩爾修車廠<br>Moores Mechanic | [3699636604](https://steamcommunity.com/sharedfiles/filedetails/?id=3699636604) | ❌ 無 | — | — | ✅ 2 條 |
+| 摩爾修車廠（舊存檔版）<br>Moores Mechanic (Old Saves) | [3699636604](https://steamcommunity.com/sharedfiles/filedetails/?id=3699636604) | ❌ 無 | — | — | ✅ 2 條 |
 | 德爾塔溪軍火庫<br>Delta Creek Munitions | [3665994726](https://steamcommunity.com/sharedfiles/filedetails/?id=3665994726) | ❌ 無 | — | — | ✅ 2 條 |
 | 最後一刻末日地堡<br>Bunker: Last Minute Prepper | [3428165477](https://steamcommunity.com/sharedfiles/filedetails/?id=3428165477) | ❌ 無 | — | — | ✅ 4 條 |
 | 路易斯維爾國際機場<br>LV International Airport | [3045726312](https://steamcommunity.com/sharedfiles/filedetails/?id=3045726312) | ✅ 22 條 | ✅ 19 條 | — | ✅ 1 條 |

@@ -180,6 +180,11 @@
           "zip": "Kentucky Center Manor_Renovation_B42.pyramid.zip"
         },
         {
+          "map_mod": "Moores Mechanic Plus",
+          "workshop_id": "3699636604",
+          "zip": "Moores Mechanic Plus.pyramid.zip"
+        },
+        {
           "map_mod": "MooresMechanicPlus",
           "workshop_id": "3699636604",
           "zip": "MooresMechanicPlus.pyramid.zip"
@@ -264,6 +269,11 @@
           "map_mod": "Kentucky Center Manor_Renovation",
           "workshop_id": "3494693499",
           "zip": "Kentucky Center Manor_Renovation_B42.pyramid.zip"
+        },
+        {
+          "map_mod": "Moores Mechanic Plus",
+          "workshop_id": "3699636604",
+          "zip": "Moores Mechanic Plus.pyramid.zip"
         },
         {
           "map_mod": "MooresMechanicPlus",

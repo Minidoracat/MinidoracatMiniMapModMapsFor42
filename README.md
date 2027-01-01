@@ -19,7 +19,7 @@
 
 ## 收錄地圖
 
-共 **154 張**（116 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
+共 **155 張**（116 個 Workshop 項目；亦見 [Steam 收藏](https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352)）。
 支援新地圖申請與圖像問題回報請走 [GitHub Issue 表單](https://github.com/Minidoracat/MinidoracatMiniMapModMapsFor42/issues/new/choose)。
 
 **街名翻譯**：下列 **27 組**地圖資料提供繁中／簡中／
@@ -32,8 +32,8 @@
 其餘地圖多半**上游本來就沒有路名資料**（如浣熊市），不是翻譯缺漏——每張地圖有沒有作者道路資料、
 本包有沒有翻譯／修正／補充道路，見 [道路資料清單](docs/road-data.md)（追蹤器每日隨作者更新自動維護）。
 
-**補路**：收錄的 154 張地圖裡，116 張的作者沒附道路資料（`streets.xml`），作者新增的路在地圖上就沒有路名，也不能搜尋或導航。
-本包照地圖畫面替其中 92 張描出 3,345 條路（其餘 24 張多是地下設施、基地這類沒有對外公路的地圖），
+**補路**：收錄的 155 張地圖裡，117 張的作者沒附道路資料（`streets.xml`），作者新增的路在地圖上就沒有路名，也不能搜尋或導航。
+本包照地圖畫面替其中 93 張描出 3,345 條路（其餘 24 張多是地下設施、基地這類沒有對外公路的地圖），
 另補作者資料漏掉的 180 條（19 張）與德克丹的 1,034 條（沒載入 Map Fix 時用其中 1,033 條，載入時用 34 條），合計 **4,559 條、總長約 58 萬格**
 （同一張圖的不同版本只算一次）；另修正 18 張地圖的作者道路共 1,097 處。
 道路資料和路名本來應該由地圖作者附上：城鎮的故事只有作者知道，路名也該由作者來取。
@@ -202,7 +202,8 @@
 | JIB 花生醬工廠 | `jibsMap` | 14080,3072 – 14592,3840 |
 | 地下室 06 | `Basement06` | 4864,11520 – 5632,12032 |
 | 奧克郡 | `Oakshire42` | 7936,7424 – 9216,8448 |
-| 摩爾修車廠 | `MooresMechanicPlus` | 11008,7936 – 11520,8448 |
+| 摩爾修車廠 | `MooresMechanicPlus`，兩版擇一 | 11008,7936 – 11520,8448 |
+| 摩爾修車廠（舊存檔版） | `Moores Mechanic Plus`，兩版擇一 | 11008,7936 – 11520,8448 |
 | 德爾塔溪軍火庫 | `Delta-Creek-Munitions` | 5888,8192 – 6656,8704 |
 | 最後一刻末日地堡 | `LastMinutePrepperReloadedB42` | 13056,3584 – 13568,4096 |
 | 路易斯維爾國際機場 | `SimonMDLVInternationalAirport` | 12544,4096 – 13568,4864 |
@@ -237,7 +238,7 @@
 - [Snake's ModPack Build 42](https://steamcommunity.com/sharedfiles/filedetails/?id=3800233932)（原作者 Snake）：作者目前只支援單人。每張圖是合集裡的一個子 MOD，啟用哪個就掛哪張；修車廠三處跟著玩法子 MOD Snake's Mechanical Overhaul。地塊和已收錄地圖重疊：軍事複合區整張落在多多市裡，SnakeVille 零號區與獵人基地兩版整格重疊、和 SecretZ 六號檢查站、SecretZ 河畔鎮二號檢查站、提基鎮部分重疊，SnakeVille 一號區與獵人基地、提基鎮部分重疊，工廠與途安里整格重疊、和安瑞斯鎮、卡姆登郡、安泊戍鎮部分重疊，Numark 複合區與黑迷宮、豪宅與灰木鎮／馬爾德勞 1993／SecretZ 五號檢查站、廢棄船與西點擴張區各重疊一部分；修車廠路易斯維爾那處與 SecretZ 路易斯維爾軍事複合區、VaultTec 避難所－路易斯維爾同格，三月嶺那處與阿特拉斯地下複合設施、SecretZ 三月嶺研究設施同格。SnakeVille 兩區彼此重疊兩格，以 `Map=` 在前的為準。不加入全地圖測試組合，掛載用 E2E 單機情境 `snake-sp` 驗。
 - [Bedford Falls 贝德福德瀑布 [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3824438499)（原作者 MX145，B41 舊圖的 B42 移植）：大部分地塊與卡姆登郡重疊，另與烏鴉山市、貓又嶺、安瑞斯鎮、亞特蘭大、途安里、安泊戍鎮、Snake 工廠、西點擴張區、SecretZ 一號檢查站、VaultTec 避難所－馬爾德勞部分重疊，請擇一。範圍框西側兩欄（x 12032–12544）大多沒有本圖地塊，小地圖在那裡畫原版影像：和陰屍路監獄、海棠鎮、VaultTec 聯絡道路一起用時，`Map=` 要把它排在這幾張後面。作者沒附 `streets.xml`，鎮內 74 條路由本包依作者世界地圖補上，另沿原版補回被裁的 KY-60 東端。不加入全地圖測試組合，掛載與補充道路用 E2E 單圖情境 `bedford-mp` 驗。
 - [Oakshire [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3535422434)（原作者 Txoba）：和亞特蘭大安全區、綠港、艾德汽車回收場、小鎮區、楓木林鎮部分重疊，請擇一。作者沒附 `streets.xml`，鎮內 84 條路由本包依作者世界地圖補上，另沿原版補回被裁的 River Walk Road、Riverside Road 兩段與 Riverside Link Road。不加入全地圖測試組合，掛載與補充道路用 E2E 情境 `oakshire-jib-mp` 驗。
-- [Moores Mechanic [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3699636604)（原作者 Auxhu）：和唐人街擴張區（1 格）、艾莉卡家具店（2 格）重疊，請擇一；院區跨這幾格，哪張排在 `Map=` 前面，另一張在重疊格的內容就不見。唐人街本體只相鄰、不重疊。作者沒附 `streets.xml`，沿原版補回被裁的 Riverside Road 一段；院區內車道不補，被作者拿掉的鐵道也不補。作者 2026-12-31 把地圖資料夾改名 `MooresMechanicPlus`，舊名 `Moores Mechanic Plus` 移到給舊存檔用的另一個 mod ID（Legacy），那個版本還沒收錄。不加入全地圖測試組合，掛載與補充道路用 E2E 單圖情境 `moores-mp` 驗。
+- [Moores Mechanic [B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3699636604)（原作者 Auxhu）：和唐人街擴張區（1 格）、艾莉卡家具店（2 格）重疊，請擇一；院區跨這幾格，哪張排在 `Map=` 前面，另一張在重疊格的內容就不見。唐人街本體只相鄰、不重疊。作者沒附 `streets.xml`，沿原版補回被裁的 Riverside Road 一段；院區內車道不補，被作者拿掉的鐵道也不補。作者 2026-12-31 把地圖資料夾改名 `MooresMechanicPlus`，舊名 `Moores Mechanic Plus` 移到給舊存檔用的另一個 mod ID（Legacy）。兩版地圖檔相同、都有收錄，作者寫明不可同時啟用。一般版不加入全地圖測試組合，掛載與補充道路用 E2E 單圖情境 `moores-mp` 驗。
 - [Delta-Creek-Munitions-B42 Alpha](https://steamcommunity.com/sharedfiles/filedetails/?id=3665994726)：整張落在多多市範圍內，另和大熊湖重疊 2 格，請擇一。作者沒附 `streets.xml`，沿原版補回被裁的 Trinca Road、Jasper Road；園區內道路不補。不加入全地圖測試組合，掛載與補充道路用 E2E 情境 `lv-delta-bunker-mmb-mp` 驗。
 - [Bunker: Last Minute Prepper (B42)](https://steamcommunity.com/sharedfiles/filedetails/?id=3428165477)：和已收錄地圖都不重疊，南緣緊鄰路易斯維爾國際機場。作者沒附 `streets.xml`，沿原版補回被裁的 Louisville Road、Corn Road、Cob Road。
 - [LV International Airport [B41/B42]](https://steamcommunity.com/sharedfiles/filedetails/?id=3045726312)（原作者 Simon MD）：和同作者的路易斯維爾貨運港共用 3 個地塊，兩張一起用時 `Map=` 要把機場排在港口前面（見下方貨運港那條）；和其他已收錄地圖都不重疊。作者有附道路資料（22 條，本包翻譯 19 個路名）；原版 Louisville Road 經過機場的一段被作者改成跑道，本包不補。範圍框西北角一格（49_16）不是本圖地塊，小地圖在那裡畫原版影像。

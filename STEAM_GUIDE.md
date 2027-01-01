@@ -2,7 +2,7 @@
 <!-- Steam 指南稿源（繁中）：MOD 的完整說明以本指南為準，簡介只放摘要。格式與同步方式見 pz-family-docs/release.md「完整說明：Steam 指南」 -->
 <!-- 支援地圖表來自 docs/road-data.md（road-scan 產生）；新增／移除地圖或道路資料變動時，同步更新本檔與 STEAM_GUIDE_EN.md -->
 <!-- 標題：📖 小地圖 - MOD 地圖擴充 完整說明：支援地圖、道路修正與衝突 -->
-<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 116 個地圖 MOD（154 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
+<!-- 摘要：Minidoracat 小地圖 MOD 地圖擴充的說明：怎麼開始用、支援的 116 個地圖 MOD（155 張地圖）與道路資料、本包修正或補上的道路、地圖衝突與重疊，以及常見問題。 -->
 === 🚀 快速上手
 [b]English version:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3817840392]MiniMap - MOD Maps Guide[/url]
 
@@ -28,7 +28,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 {{img:region.gif}}
 [i]世界地圖：每張 MOD 地圖都有框線和名稱，框線裡畫出那座鎮。[/i]
 === 🧰 支援地圖（A–M）
-共 116 個地圖 MOD、154 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
+共 116 個地圖 MOD、155 張地圖。想一次訂閱可以用[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3766382352]支援地圖收藏[/url]。
 [list]
 [*] [b]✅[/b]：原作者附有道路資料，地圖上有路名，可以搜尋與導航（數字是街道數）。
 [*] [b]🛠️[/b]：本包修正或補上了道路。下方列出部分城鎮、封路和改道的例子。
@@ -108,6 +108,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [tr][td]March Ridge Military Base[/td][td]三月嶺軍事基地[/td][td]✅ 6 條[/td][/tr]
 [tr][td]Megurigaoka, Kanagawa[/td][td]巡之丘市（學園孤島）[/td][td]✅ 2 條 🛠️[/td][/tr]
 [tr][td]Moores Mechanic[/td][td]摩爾修車廠[/td][td]🛠️[/td][/tr]
+[tr][td]Moores Mechanic (Old Saves)[/td][td]摩爾修車廠（舊存檔版）[/td][td]🛠️[/td][/tr]
 [tr][td]Mount Crow City[/td][td]烏鴉山市[/td][td]✅ 87 條 🛠️[/td][/tr]
 [tr][td]Muldraugh 1993[/td][td]馬爾德勞 1993[/td][td]✅ 1092 條 🛠️[/td][/tr]
 [tr][td]Muldraugh Checkpoint - Overpass[/td][td]馬爾德勞軍事檢查站－天橋[/td][td]🛠️[/td][/tr]
@@ -199,14 +200,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 === 🛣️ 我們補了多少路
 [table]
 [tr][th]地圖[/th][th]張數[/th][th]補上的路[/th][th]總長[/th][/tr]
-[tr][td]作者沒附道路資料[/td][td]92 張（共 116 張）[/td][td]3,345 條[/td][td]約 36 萬格[/td][/tr]
+[tr][td]作者沒附道路資料[/td][td]93 張（共 117 張）[/td][td]3,345 條[/td][td]約 36 萬格[/td][/tr]
 [tr][td]作者有附、但漏了路[/td][td]19 張[/td][td]180 條[/td][td]約 3.3 萬格[/td][/tr]
 [tr][td]德克丹[/td][td]1 張[/td][td]1,034 條[/td][td]約 18.7 萬格[/td][/tr]
-[tr][td][b]合計[/b][/td][td][b]112 張[/b][/td][td][b]4,559 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
+[tr][td][b]合計[/b][/td][td][b]113 張[/b][/td][td][b]4,559 條[/b][/td][td][b]約 58 萬格[/b][/td][/tr]
 [/table]
 [list]
 [*] 座標完全相同的路只算一次，在不同地圖或不同版本裡也一樣；總長是道路中線的長度。
-[*] 作者沒附道路資料的 116 張裡，另外 24 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
+[*] 作者沒附道路資料的 117 張裡，另外 24 張還沒補，多半是地下設施、基地、農場這類沒有對外公路的地圖。
 [*] 德克丹沒載入 Map Fix 時用 1,033 條；有載入時用 34 條（01–33 號和檢查站的 1034 號），其餘沿用 Map Fix 的道路。
 [*] 另外修正 18 張地圖的作者道路：184 處斷點、路寬、分隔路等，再藏起 913 個重複的路名。見「本包修正或補上的道路」兩章。
 [/list]
@@ -284,7 +285,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [*] [b]Kentucky Center Manor（肯塔基中央莊園）[/b]：接回莊園前原版 KY-163 約 300 格，以及 Old Logging Road 南段與 Angler Road，搜尋名稱是「肯塔基中央莊園 01 號路（小地圖補）」這種格式。
 [*] [b]Li Shiya's Safehouse（李詩雅的安全屋）[/b]：接回原版 Tioga Road 約 300 格，搜尋名稱是「李詩雅的安全屋 01 號路（小地圖補）」。安全屋與別墅區內的道路沒有補。
 [*] [b]Louisville Shipping Port（路易斯維爾貨運港）[/b]：Dixie Highway 南段沿用 01 號，北段為 06 號，07 號沿實際彎道避開立柱。02–05 號分別接回 Bearcamp、Tinsley、Oliver 和 Appletree。
-[*] [b]Moores Mechanic（摩爾修車廠）[/b]：Riverside Road 被水泥路障截斷，01 號在東側、02 號在西側。兩邊都能導航到院區外，不能直接穿過路障。
+[*] [b]Moores Mechanic（摩爾修車廠）[/b]：Riverside Road 被水泥路障截斷，01 號在東側、02 號在西側。兩邊都能導航到院區外，不能直接穿過路障。一般版和舊存檔版補的路相同。
 [*] [b]New Hartburg, KY（新哈特堡）[/b]：補上穿過工廠、接通 KY-60 和 Krypton Road 的路，搜尋名稱是「新哈特堡 01 號路（小地圖補）」。工廠裡的停車場和岔路沒有補。Dogwood St 轉角多畫的折返點也拿掉了。
 [*] [b]Raven Creek（渡鴉溪）[/b]：
 [list]
@@ -326,7 +327,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [list]
 [*] [b]March Ridge Expansion、C.O.N. Research & Testing Facility[/b]：同一個訂閱裡的兩張圖，可以分開啟用；作者只測過單人。兩張共用兩個地塊，也和 RustBury、White Forest Ridge 同格，但四張的內容互不重疊，可以一起用，小地圖會把它們拼在一起顯示。伺服器地圖順序（Map=）不影響；作者建議三月嶺擴張區排在研究設施前面。
 [*] [b]March Ridge Military Base（三月嶺軍事基地）[/b]：和收錄的地圖都不重疊。伺服器地圖順序（Map=）要排在 Atlanta、FoxtrotWarehouse 前面，排反會開不了服。西門開局關著、沒上鎖，下車就能打開；不想下車就走北邊的正門。
-[*] [b]Moores Mechanic[/b]：與 Chinatown Expansion 重疊一個地塊、與 Erika's Furniture Store 重疊兩個地塊，請擇一；院區跨這幾個地塊，伺服器地圖順序（Map=）排在後面的那張，在重疊地塊的內容會不見。Chinatown 只相鄰、不重疊。
+[*] [b]Moores Mechanic[/b]：一般版（Map= 寫 MooresMechanicPlus）和作者給舊存檔用的版本（Map= 寫 Moores Mechanic Plus）只能選一個。兩版都與 Chinatown Expansion 重疊一個地塊、與 Erika's Furniture Store 重疊兩個地塊，請擇一；院區跨這幾個地塊，伺服器地圖順序（Map=）排在後面的那張，在重疊地塊的內容會不見。Chinatown 只相鄰、不重疊。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。
 [*] [b]Muldraugh Military Base[/b]：與 Raccoon City 重疊三個地塊、與 Willowbrook Bastion 2026 重疊一個地塊，請擇一。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。

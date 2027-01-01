@@ -1,0 +1,51 @@
+{
+  "dataset": "moores-mechanic-legacy",
+  "schemaVersion": 1,
+  "source": {
+    "workshop_id": "3699636604",
+    "map_mod": "Moores Mechanic Plus",
+    "map_dir": "Moores Mechanic Plus",
+    "streets_xml_sha256": null,
+    "upstream_street_count": 0,
+    "worldmap_xml_sha256": "5565f929b4a34ddf65deaa5b158d27427f52bdaefa7008e4fddfc40d6369c4e6",
+    "captured": "2026-12-31",
+    "method": "vanilla-continuation-v1"
+  },
+  "label": {
+    "en": "Moores Mechanic",
+    "ch": "摩爾修車廠",
+    "cn": "摩尔修车厂",
+    "jp": "ムーアズ整備工場"
+  },
+  "roads": [
+    {
+      "no": 1,
+      "width": 8,
+      "points": [
+        11138,
+        8328,
+        11500,
+        8328
+      ],
+      "evidence": {
+        "samples": 363,
+        "on_road": 363
+      }
+    },
+    {
+      "no": 2,
+      "width": 8,
+      "points": [
+        11000,
+        8328,
+        11107,
+        8328
+      ],
+      "evidence": {
+        "samples": 108,
+        "on_road": 108
+      }
+    }
+  ],
+  "retired": []
+}

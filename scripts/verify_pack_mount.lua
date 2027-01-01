@@ -308,6 +308,14 @@ for _, id in ipairs({ "RMSafeHouseUnofficial", "RMSafeHouseEmpty", "RMSafeHouseW
         first == id .. ".pyramid.zip" and next(g, first) == nil) and pass
 end
 
+-- 4f) 摩爾修車廠兩版（Workshop 3699636604，作者寫明不可同開、地圖目錄不同）：各掛自己的 zip
+for _, id in ipairs({ "MooresMechanicPlus", "Moores Mechanic Plus" }) do
+    g = run({ id }, id .. ";Muldraugh, KY", { [id] = { id } })
+    local first = next(g)
+    pass = check("摩爾修車廠：只啟用 " .. id,
+        first == id .. ".pyramid.zip" and next(g, first) == nil) and pass
+end
+
 -- 5) 全量：所有 mapMod 啟用且所有地圖目錄都載入 → 掛上全部 zip（alias 去重後）。
 --    有 mapDir 的條目（SecretZ 據點類）吃「該目錄實際載入」閘門，故 mapStr 要含全部目錄
 local allMods, uniq, dirList, folders = {}, {}, {}, {}
