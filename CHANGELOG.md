@@ -4,12 +4,14 @@
 
 ### 新增
 
-- **摩爾修車廠的舊存檔版**：作者給舊存檔用的「Moores Mechanic Plus (Legacy / Old Saves)」，現在也會顯示地圖圖片、框線、名稱、資源點與停車場。門前 Riverside Road 補上的兩段路也能搜尋和導航，和一般版相同。
+- **摩爾修車廠的舊存檔版**：作者給舊存檔用的「Moores Mechanic Plus (Legacy / Old Saves)」，現在也會顯示地圖圖片、框線、名稱、資源點、停車場與加油機，和一般版相同。
+- 門前 Riverside Road 路障兩側補上的路，舊存檔版也能導航。搜尋名稱是「摩爾修車廠 01 號路（小地圖補）」和「02 號路」。
 
 ### 備註
 
-- 一般版和舊存檔版只能選一個，作者提醒不要同時啟用。
-- 伺服器地圖順序（Map=）用哪一版就寫哪一版的名稱：一般版是 `MooresMechanicPlus`，舊存檔版是 `Moores Mechanic Plus`。
+- **作者 12 月 31 日更新前就在用這張圖的單人存檔**，要改用舊存檔版才開得起來。先備份存檔，再到「載入遊戲」選那個存檔，按「更多...」→「選擇模組...」，關掉一般版、打開「Moores Mechanic Plus (Legacy / Old Saves)」。只改主選單的模組設定沒有用。
+- 更新後才用一般版新開的存檔，繼續用一般版。作者提醒兩版不要同時啟用。
+- 伺服器的模組清單（Mods=）和地圖順序（Map=）要選同一版：一般版都寫 `MooresMechanicPlus`，舊存檔版都寫 `Moores Mechanic Plus`。改之前先關伺服器，並備份設定和存檔。
 - 更新後請重新啟動遊戲。
 
 > 技術要點：Workshop 3699636604 的第二個 mod ID `Moores Mechanic Plus`（資料夾 `MooresMechanicPlus_Legacy`，地圖目錄 `Moores Mechanic Plus`），`time_updated` 1798709107。地圖檔和一般版逐檔相同；資源點與道路追蹤依地圖目錄登記，所以照河畔豪宅空物資版另給一顆內容相同的 zip，補充道路另開資料集 `moores-mechanic-legacy`（2 條，點列和 `moores-mechanic` 相同）。註冊 158 條、zip 155 顆。

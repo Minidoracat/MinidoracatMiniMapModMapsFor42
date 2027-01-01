@@ -327,7 +327,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3763914102
 [list]
 [*] [b]March Ridge Expansion、C.O.N. Research & Testing Facility[/b]：同一個訂閱裡的兩張圖，可以分開啟用；作者只測過單人。兩張共用兩個地塊，也和 RustBury、White Forest Ridge 同格，但四張的內容互不重疊，可以一起用，小地圖會把它們拼在一起顯示。伺服器地圖順序（Map=）不影響；作者建議三月嶺擴張區排在研究設施前面。
 [*] [b]March Ridge Military Base（三月嶺軍事基地）[/b]：和收錄的地圖都不重疊。伺服器地圖順序（Map=）要排在 Atlanta、FoxtrotWarehouse 前面，排反會開不了服。西門開局關著、沒上鎖，下車就能打開；不想下車就走北邊的正門。
-[*] [b]Moores Mechanic[/b]：一般版（Map= 寫 MooresMechanicPlus）和作者給舊存檔用的版本（Map= 寫 Moores Mechanic Plus）只能選一個。兩版都與 Chinatown Expansion 重疊一個地塊、與 Erika's Furniture Store 重疊兩個地塊，請擇一；院區跨這幾個地塊，伺服器地圖順序（Map=）排在後面的那張，在重疊地塊的內容會不見。Chinatown 只相鄰、不重疊。
+[*] [b]Moores Mechanic[/b]：一般版（Map= 寫 MooresMechanicPlus）和作者給舊存檔用的版本（Map= 寫 Moores Mechanic Plus）只能選一個。作者 2026-12-31 更新前就在用的單人存檔要用舊存檔版：先備份，再到「載入遊戲」選存檔 →「更多...」→「選擇模組...」切換。兩版都與 Chinatown Expansion 重疊一個地塊、與 Erika's Furniture Store 重疊兩個地塊，請擇一；院區跨這幾個地塊，伺服器地圖順序（Map=）排在後面的那張，在重疊地塊的內容會不見。Chinatown 只相鄰、不重疊。
 [*] [b]Mount Crow City[/b]：與 Camden County 大部分地塊重疊，另與 SafeWayHamlet、AnruisiTown 小部分重疊，請擇一。
 [*] [b]Muldraugh Military Base[/b]：與 Raccoon City 重疊三個地塊、與 Willowbrook Bastion 2026 重疊一個地塊，請擇一。
 [*] [b]Nellis Air Force Base[/b]：與 Blackpine County、Atlanta 地塊重疊，請擇一。
