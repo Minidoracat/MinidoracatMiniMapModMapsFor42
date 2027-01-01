@@ -1,5 +1,5 @@
 [h1]Minidoracat MiniMap - MOD Maps for B42 42.23.0-0.39.0[/h1]
-[i]2027-01-01[/i]
+[i]2027-01-02[/i]
 
 [b]English summary[/b]
 [list]
