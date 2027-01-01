@@ -1,24 +1,26 @@
-[h1]Minidoracat MiniMap - MOD Maps for B42 42.23.0-0.38.4[/h1]
-[i]2026-12-31[/i]
+[h1]Minidoracat MiniMap - MOD Maps for B42 42.23.0-0.38.5[/h1]
+[i]2027-01-02[/i]
 
 [b]English summary[/b]
 [list]
-[*] Moores Mechanic [B42]: the map image, icons and added roads show up again. The map author renamed the map folder on Dec 31, so the previous version no longer recognized it.
-[*] Servers using the regular version (Mod ID "MooresMechanicPlus"): change "Moores Mechanic Plus" to "MooresMechanicPlus" in the server map order (Map=). Stop the server and back up its settings and save first.
-[*] Servers using the author's version for old saves (Mod ID "Moores Mechanic Plus"): keep the map order as it is.
-[*] Known issue: the author's separate version for old saves, "Moores Mechanic Plus (Legacy / Old Saves)", does not show the image, icons or added roads yet. The author asks players not to enable both versions.
+[*] Dirkerdam, without Dirkerdam Map Fix loaded: at one bend in town, trees growing on the grass often blocked AutoDrive when towing a trailer. The route now follows the middle of the road, away from the grass.
+[*] The bend is where Dirkerdam Rd 462 meets Dirkerdam Rd 1026. You can search for both names.
+[*] With Dirkerdam Map Fix loaded, nothing changes.
+[*] AutoDrive may still stop if something is parked or placed on the road, or if a tree grows elsewhere on the grass.
 [*] Restart the game after updating.
 [/list]
 
 [h3]🔧 修正[/h3]
 [list]
-[*] [b]摩爾修車廠（Moores Mechanic [B42]）的小地圖圖片、圖示和補上的路不見了[/b]：地圖作者 12 月 31 日更新時改了地圖資料夾的名稱，舊版因此認不出這張圖。現在圖片、框線、資源點、停車場，還有 Riverside Road 的導航都回來了，內容和以前一樣。
+[*] [b]德克丹（Dirkerdam）鎮上，貼著草地的那個轉彎（沒有載入 Map Fix 時）[/b]：以前拖著拖車開自動駕駛經過，常被草地上長出來的樹擋住，停下來過不去。現在導航線移到馬路中間、離開那塊草地，拖車可以順著開過去。
+[list]
+[*] 位置在「德克丹 462 號路」和「德克丹 1026 號路」相接的地方，可以用路名搜尋。
+[/list]
 [/list]
 
 [h3]📝 備註[/h3]
 [list]
-[*] 伺服器用的是一般版（Mod ID MooresMechanicPlus）時，地圖順序（Map=）裡的 Moores Mechanic Plus 要改成 MooresMechanicPlus。改之前先關伺服器，並備份設定和存檔。
-[*] 伺服器用的是給舊存檔的版本（Mod ID Moores Mechanic Plus）時，地圖順序維持原樣，不用改。
-[*] [b]已知問題[/b]：作者另外附了一個給舊存檔用的版本，名稱是「Moores Mechanic Plus (Legacy / Old Saves)」。小地圖目前不會顯示那個版本的圖片、圖示和補上的路。作者提醒兩個版本不要同時啟用。
+[*] 只有沒另外裝德克丹地圖修正檔（Dirkerdam Map Fix）的世界會看到差別。有載入 Map Fix 時，路線和以前一樣。
+[*] 路上有人停車、擺了東西，或草地別處又長出樹時，自動駕駛還是可能停下來。
 [*] 更新後請重新啟動遊戲。
 [/list]
